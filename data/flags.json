@@ -1879,19 +1879,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-06T00:17:21Z",
-   "lane": "cloud",
-   "mode": "big",
-   "summary": "Merged the Labyrinth you approved in chat, denied the Box art Health card, and deleted its flag.",
-   "items": [
-    {
-     "kind": "merged",
-     "project": "Study Decks",
-     "text": "Labyrinth trial rooms: pitch-black mazes with riddle gates and a torch key."
-    }
-   ]
-  },
-  {
    "at": "2026-11-06T00:26:25Z",
    "lane": "cloud",
    "mode": "big",
@@ -2395,6 +2382,13 @@
      "text": "Flags move the instant you tap and save in the background."
     }
    ]
+  },
+  {
+   "at": "2026-11-29T08:53:37Z",
+   "lane": "cloud",
+   "mode": "light",
+   "summary": "Quiet night: nothing approved or sent back, no open Cloud fixes to work, and the instant-flags proposal is still waiting for you.",
+   "items": []
   }
  ],
  "digestAt": "2026-11-10T08:58:58Z",
