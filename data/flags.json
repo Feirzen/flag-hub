@@ -1870,11 +1870,12 @@
     "previews/p1128instant/before.png",
     "previews/p1128instant/after.png"
    ],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-11-28T09:05:00Z",
    "flagIds": [
     "fmwzl4wqo"
-   ]
+   ],
+   "decidedAt": "2026-11-30T19:46:44.901Z"
   }
  ],
  "runs": [
