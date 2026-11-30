@@ -1879,19 +1879,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-06T00:26:25Z",
-   "lane": "cloud",
-   "mode": "big",
-   "summary": "Built the Answer Stones, a second Tower challenge room, as a proposal.",
-   "items": [
-    {
-     "kind": "proposed",
-     "project": "Study Decks",
-     "text": "Answer Stones: walk onto the lettered stone with the right answer, three to break the seal."
-    }
-   ]
-  },
-  {
    "at": "2026-11-06T09:01:45Z",
    "lane": "cloud",
    "mode": "light",
@@ -2388,6 +2375,13 @@
    "lane": "cloud",
    "mode": "light",
    "summary": "Quiet night: nothing approved or sent back, no open Cloud fixes to work, and the instant-flags proposal is still waiting for you.",
+   "items": []
+  },
+  {
+   "at": "2026-11-30T08:58:00Z",
+   "lane": "cloud",
+   "mode": "light",
+   "summary": "Quiet night: nothing approved or sent back and no open Cloud fixes to work; the instant-flags proposal still merges cleanly and is waiting for you.",
    "items": []
   }
  ],
