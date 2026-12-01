@@ -786,6 +786,107 @@
    "created": "2026-10-31T08:04:32Z",
    "resolvedAt": "2026-11-02T09:05:05Z",
    "resolution": "The narration players have back 10 and forward 10 second buttons."
+  },
+  {
+   "id": "fmvq4bwdf",
+   "project": "RetroBat Wizard",
+   "text": "continued x2 …. can be opened, and lives under the “what the wizard is” box.",
+   "kind": "fix",
+   "status": "done",
+   "source": "hub",
+   "created": "2026-10-27T03:20:56.739Z",
+   "resolvedAt": "2026-11-05T06:50:00Z",
+   "resolution": "Shipped in wizard 3.3.1: How this setup works is rewritten and opens in its own window from the What the Wizard is box."
+  },
+  {
+   "id": "fmvq3wb7p",
+   "project": "RetroBat Wizard",
+   "text": "Okay I tried downloading it on another computer as a test. It actually worked really well this time and I was really happy about it. The three wizard loading bars was very functional, but I don’t want the wizard to ride the loading bar as much as I want him to stand at the end while it loads good idea though.\nAlso, on this new dummy set up it seems to be working pretty well, the downloader could use some work which I’ve already told you about. When I log into an account, it doesn’t seem to save my favorites, so on the social tab where I have my three favorites and then the recently played and all of that nothing was saved there, except for my profile picture. My hope was that I could save my favorites and maybe even total playtime and maybe even recently played and all of that info saves to the cloud and comes back down. I don’t know at least for sure. The three favorites need to save. Also, I tried inviting my other account from this dummy account and the invite was never received on my end. It says it was sent and it gave me a timer till it expired but it just never showed on the other end. Is there any way to make that work better or fix the thing? As another note, I would love to move the Steam on this computer from this computer and settings, and instead have it as a section of the online library. So basically there’s PlayStation Sega all of the different consoles add one more console under PC and more and include a pixelated steam icon I can upload later, and… continued",
+   "kind": "fix",
+   "status": "done",
+   "source": "hub",
+   "created": "2026-10-27T03:08:49.480Z",
+   "editedAt": "2026-10-27T03:09:26.006Z",
+   "reviewedAt": "2026-10-27T03:09:26.006Z",
+   "resolvedAt": "2026-11-05T06:50:00Z",
+   "resolution": "Shipped in wizard 3.3.1: the mage stands at the end of each install bar, your three favourites come back at login, invites arrive, and Steam is on the Games tab (the pixel Steam icon is still yours to drop in)."
+  },
+  {
+   "id": "fmvq3damh",
+   "project": "RetroBat Wizard",
+   "text": "When downloading games on the retro bat wizard the download progress jump jumped from 0 to 42 to 85 but it still took forever to do. It waited like 30 seconds between jumping and updating. Make it update more quickly and when I download a game, I want to be able to add games to the queue. Maybe a more similar set up to the publish games from admin? So basically I want to be able to download multiple at once control what order they download and see an amount of time that it’s gonna take to do it etc.. also it freezes up a lot on that screen when I go to download games so that could be improved on for sure. For both publishing and downloading I think I have mentioned this before, but I think I want the banner on the top that says downloading or uploading to include the details and if possible, have an actual progress bar instead of just a scrolling bar. Also, if it can match the aesthetic in general, that would be a win. Honestly, I would be down to have that happen for all of the times that banner pops up, not just here.",
+   "kind": "fix",
+   "status": "done",
+   "source": "hub",
+   "created": "2026-10-27T02:54:02.251Z",
+   "resolvedAt": "2026-11-05T06:50:00Z",
+   "resolution": "Shipped in wizard 3.3.1: downloads show smooth progress with speed and time left, and the Games tab stops rebuilding every game (already live on the drive, so nothing was replaced and no backup was needed)."
+  },
+  {
+   "created": "2026-10-19T16:10:00-06:00",
+   "kind": "you",
+   "project": "3DS Setup",
+   "source": "reminders",
+   "status": "done",
+   "text": "Get all Pokemon games",
+   "id": "rem-07",
+   "resolvedAt": "2026-11-10T04:51:29.033Z",
+   "resolution": "marked done by you"
+  },
+  {
+   "created": "2026-10-19T16:10:00-06:00",
+   "kind": "you",
+   "project": "Trip Board",
+   "source": "reminders",
+   "status": "done",
+   "text": "Finish travel review project: sign up for aero-seat and Google trip alerts, forward them to Resend through the Feirzen email, flesh out details for planned trips, give Ri access",
+   "id": "rem-23",
+   "resolvedAt": "2026-11-10T04:51:19.694Z",
+   "resolution": "marked done by you"
+  },
+  {
+   "created": "2026-10-19T16:10:00-06:00",
+   "kind": "you",
+   "project": "RetroBat",
+   "source": "reminders",
+   "status": "done",
+   "text": "Complete the collection of games",
+   "id": "rem-29",
+   "resolvedAt": "2026-11-10T04:51:55.131Z",
+   "resolution": "marked done by you"
+  },
+  {
+   "created": "2026-10-19T16:10:00-06:00",
+   "kind": "you",
+   "project": "RetroBat",
+   "source": "reminders",
+   "status": "done",
+   "text": "Add sports games like Madden and 2K",
+   "id": "rem-46",
+   "resolvedAt": "2026-11-10T04:52:04.195Z",
+   "resolution": "marked done by you"
+  },
+  {
+   "id": "sd-playstyles",
+   "project": "Study Decks",
+   "kind": "feature",
+   "status": "done",
+   "source": "claude",
+   "created": "2026-10-30T22:40:00Z",
+   "text": "Study Decks: more playstyles in the Tower beyond fight-everything. Real platforming obstacle courses, mazes, and other crazy dynamic sections, with questions built in (answer to open a gate, jump the right answer, etc.) so it stays fun and keeps forcing real learning.",
+   "resolvedAt": "2026-11-08T08:56:51Z",
+   "resolution": "The Tower now has three challenge rooms: the Labyrinth, the Answer Stones, and the Chasm."
+  },
+  {
+   "id": "sd-seasonal-adventures",
+   "project": "Study Decks",
+   "kind": "feature",
+   "status": "done",
+   "source": "claude",
+   "created": "2026-10-30T22:40:00Z",
+   "text": "Study Decks: more seasonal holiday adventures like the Halloween one (tower.js SEASONS + a STORIES entry). Each runs around its holiday on its own (Halloween = Oct 16 to Nov 10). Ideas: Christmas, Valentine's, St. Patrick's, Easter, Fourth of July, Thanksgiving.",
+   "resolvedAt": "2026-11-04T09:03:21Z",
+   "resolution": "The Christmas adventure shipped and runs Dec 1 to 31; other holidays can follow the same pattern if you flag them."
   }
  ],
  "proposals": [
@@ -1616,6 +1717,216 @@
      "from": "approved"
     }
    ]
+  },
+  {
+   "id": "p1031rbdl",
+   "project": "RetroBat Wizard",
+   "lane": "pc",
+   "title": "Smoother downloads: real progress, speed, time left, less freezing",
+   "summary": "Downloads count their own bytes, so the percent climbs smoothly with MB/s and time left, and the top banner becomes a real filling bar for downloads and uploads. The Games tab also stops rebuilding all ~470 games whenever a download starts or ends, which should end most of the freezing.",
+   "link": "_night-shift/proposals/p1031rbdl (README.md inside)",
+   "applyOn": "pc",
+   "status": "shipped",
+   "created": "2026-10-31T05:40:00Z",
+   "flagIds": [
+    "fmvq3damh"
+   ],
+   "decidedAt": "2026-10-31T06:54:41.882Z",
+   "shippedAt": "2026-11-05T06:50:00Z"
+  },
+  {
+   "id": "p1103sdxadv",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "Christmas adventure: The Stolen Christmas",
+   "summary": "From Dec 1 to 31, starting an adventure on any deck gives you a Christmas story instead, like Halloween did: climb Tinsel Tower past gingerbread shrooms, rogue elves, and the Nutcracker General to beat the Humbug King. Snowy red-and-green rooms with presents around, and a Humbug King's Star trophy at the end.",
+   "link": "https://github.com/Feirzen/study-decks/pull/8",
+   "images": [
+    "previews/p1103sdxadv/before.png",
+    "previews/p1103sdxadv/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.4,
+     "y": 0.09,
+     "r": 0.12
+    }
+   ],
+   "status": "shipped",
+   "created": "2026-11-03T09:04:59Z",
+   "flagIds": [
+    "sd-seasonal-adventures"
+   ],
+   "decidedAt": "2026-11-04T03:54:26.331Z",
+   "shippedAt": "2026-11-04T09:03:21Z"
+  },
+  {
+   "id": "p1104sdmaze",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "Labyrinth trial rooms in the Tower",
+   "summary": "Reworked: the Labyrinth now flashes and goes pitch black, your light stops at walls so you have to feel your way through dead ends, only the riddle gate locks glow (plus the odd pair of eyes), and a key in one dead end lights dim torches across the whole room. Floors you're already partway through stay exactly the same.",
+   "link": "https://github.com/Feirzen/study-decks/pull/9",
+   "images": [
+    "previews/p1104sdmaze/before.png",
+    "previews/p1104sdmaze/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.51,
+     "y": 0.19,
+     "r": 0.14
+    }
+   ],
+   "status": "shipped",
+   "created": "2026-11-04T09:03:21Z",
+   "flagIds": [
+    "sd-playstyles"
+   ],
+   "decidedAt": "2026-11-06T00:14:57Z",
+   "feedback": "This is actually such a cool idea! Don’t resolve my flag about unique challenge rooms for the game mode because I want more ideas like this, but absolutely let’s integrate this. I like the labyrinth idea at Alexis core, however, I would love for you to apply somewhat differently. Make the whole room. Go pitch black after a flash of light When you enter. The only things visible is directly around you similar to the existing dark rooms, and glowing ruins on the Riddle Gates. Everything else is literally invisible except maybe occasional ambience, glowing or torches or maybe even fun, monster animations or something. The light that the player exudes though only shines on the walls around them, meaning you can see up and down in a vertical hallway, but not very far, and can’t see past the walls on either side. That way you can’t just work the maze out in your head, but actually have to try different pathways, hit dead ends, and etc. maybe make a key in one deadend allow you to turn on torches that dimly light the whole room so once you solve it you can come back without having to resolve it. Make sense?",
+   "history": [
+    {
+     "at": "2026-11-04T22:33:58.577Z",
+     "status": "redo",
+     "feedback": "This is actually such a cool idea! Don’t resolve my flag about unique challenge rooms for the game mode because I want more ideas like this, but absolutely let’s integrate this. I like the labyrinth idea at Alexis core, however, I would love for you to apply somewhat differently. Make the whole room. Go pitch black after a flash of light When you enter. The only things visible is directly around you similar to the existing dark rooms, and glowing ruins on the Riddle Gates. Everything else is literally invisible except maybe occasional ambience, glowing or torches or maybe even fun, monster animations or something. The light that the player exudes though only shines on the walls around them, meaning you can see up and down in a vertical hallway, but not very far, and can’t see past the walls on either side. That way you can’t just work the maze out in your head, but actually have to try different pathways, hit dead ends, and etc. maybe make a key in one deadend allow you to turn on torches that dimly light the whole room so once you solve it you can come back without having to resolve it. Make sense?"
+    },
+    {
+     "at": "2026-11-04T22:34:00.621Z",
+     "status": "redo",
+     "feedback": "This is actually such a cool idea! Don’t resolve my flag about unique challenge rooms for the game mode because I want more ideas like this, but absolutely let’s integrate this. I like the labyrinth idea at Alexis core, however, I would love for you to apply somewhat differently. Make the whole room. Go pitch black after a flash of light When you enter. The only things visible is directly around you similar to the existing dark rooms, and glowing ruins on the Riddle Gates. Everything else is literally invisible except maybe occasional ambience, glowing or torches or maybe even fun, monster animations or something. The light that the player exudes though only shines on the walls around them, meaning you can see up and down in a vertical hallway, but not very far, and can’t see past the walls on either side. That way you can’t just work the maze out in your head, but actually have to try different pathways, hit dead ends, and etc. maybe make a key in one deadend allow you to turn on torches that dimly light the whole room so once you solve it you can come back without having to resolve it. Make sense?"
+    },
+    {
+     "at": "2026-11-06T00:14:57Z",
+     "status": "approved",
+     "feedback": "Approved in chat (Hub wasn't responding)."
+    }
+   ],
+   "revision": 2,
+   "reworkedAt": "2026-11-05T23:41:45Z",
+   "shippedAt": "2026-11-06T00:14:57Z"
+  },
+  {
+   "id": "p1105rbart",
+   "project": "RetroBat Wizard",
+   "lane": "pc",
+   "title": "Health page: Box art light with a count and how to scrape",
+   "summary": "A new green Box art card on Health and repair says how many games have no pictures at all, which consoles have the most, and gives two plain steps for scraping all games or one game in RetroBat. Everything else in that flag already shipped in 3.3.1, so this is the last piece, and it only changes Check-DriveHealth.ps1.",
+   "link": "_night-shift/proposals/p1105rbart (README.md inside)",
+   "applyOn": "pc",
+   "status": "denied",
+   "created": "2026-11-05T06:50:00Z",
+   "flagIds": [
+    "fmvq49pjn"
+   ],
+   "decidedAt": "2026-11-06T00:14:57Z",
+   "history": [
+    {
+     "at": "2026-11-06T00:14:57Z",
+     "status": "denied",
+     "feedback": "Denied in chat (Hub wasn't responding)."
+    }
+   ]
+  },
+  {
+   "id": "p1106sdstone",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "Answer Stones trial room in the Tower",
+   "summary": "Some floors now have a sealed room with four lettered stones in the floor: you read the question under the map, then walk onto the stone with your answer and stand still. Get three right to break the seal, and floors you're already partway through stay exactly the same.",
+   "link": "https://github.com/Feirzen/study-decks/pull/10",
+   "images": [
+    "previews/p1106sdstone/before.png",
+    "previews/p1106sdstone/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.48,
+     "y": 0.2,
+     "r": 0.16
+    }
+   ],
+   "status": "shipped",
+   "created": "2026-11-06T00:26:25Z",
+   "flagIds": [
+    "sd-playstyles"
+   ],
+   "decidedAt": "2026-11-06T01:07:56.183Z",
+   "shippedAt": "2026-11-06T08:54:11Z"
+  },
+  {
+   "id": "p1106sdchasm",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "The Chasm trial room in the Tower",
+   "summary": "Some floors now have a sealed room that's one big drop, with narrow bridges to an island and a lever that breaks the seal. Cracked planks block the bridges: answer right to brace one, miss and it snaps and drops you back by the door.",
+   "link": "https://github.com/Feirzen/study-decks/pull/11",
+   "images": [
+    "previews/p1106sdchasm/before.png",
+    "previews/p1106sdchasm/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.42,
+     "y": 0.22,
+     "r": 0.22
+    }
+   ],
+   "status": "shipped",
+   "created": "2026-11-06T09:01:45Z",
+   "flagIds": [
+    "sd-playstyles"
+   ],
+   "decidedAt": "2026-11-07T21:13:45.637Z",
+   "shippedAt": "2026-11-08T08:56:51Z"
+  },
+  {
+   "id": "p1108sddeck",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "Tidier deck page on your phone",
+   "summary": "Chapter rows are tighter so about twice as many fit before you scroll, and the Shuffle and Battle tiles now match with the note under the name. The back arrow also lines up with the first line of a long deck title.",
+   "link": "https://github.com/Feirzen/study-decks/pull/12",
+   "images": [
+    "previews/p1108sddeck/before.png",
+    "previews/p1108sddeck/after.png"
+   ],
+   "status": "shipped",
+   "created": "2026-11-08T08:35:00Z",
+   "source": "weekly polish",
+   "flagIds": [],
+   "decidedAt": "2026-11-10T04:50:25.349Z",
+   "shippedAt": "2026-11-10T08:58:58Z"
+  },
+  {
+   "id": "p1108sdshuf",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "Shuffle header: streak pill and cleaner chapter tag",
+   "summary": "Streak and Best now share one small pill at the top right that turns gold and gives a soft pop when your streak goes up. The chapter name gets its own line on the question card so it never wraps awkwardly.",
+   "link": "https://github.com/Feirzen/study-decks/pull/13",
+   "images": [
+    "previews/p1108sdshuf/before.png",
+    "previews/p1108sdshuf/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.77,
+     "y": 0.08,
+     "r": 0.16
+    },
+    {
+     "x": 0.38,
+     "y": 0.2,
+     "r": 0.2
+    }
+   ],
+   "status": "shipped",
+   "created": "2026-11-08T08:35:00Z",
+   "source": "weekly polish",
+   "flagIds": [],
+   "decidedAt": "2026-11-10T04:50:54.082Z",
+   "shippedAt": "2026-11-10T08:58:58Z"
   }
  ]
 }
