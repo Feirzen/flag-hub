@@ -1570,13 +1570,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-07T08:53:39Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Nothing new tonight. The Chasm is still waiting on you, and the party mode flag stays on hold until the challenge rooms are in.",
-   "items": []
-  },
-  {
    "at": "2026-11-08T08:35:00Z",
    "lane": "cloud",
    "mode": "light",
@@ -2069,6 +2062,13 @@
      "text": "Flags move the instant you tap and save in the background."
     }
    ]
+  },
+  {
+   "at": "2026-12-02T08:56:00Z",
+   "lane": "cloud",
+   "mode": "light",
+   "summary": "Quiet night: nothing approved or sent back, no new flags or Siri notes, and no open Cloud fixes to work.",
+   "items": []
   }
  ],
  "digestAt": "2026-11-10T08:58:58Z",
