@@ -1570,24 +1570,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-08T08:35:00Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Weekly polish: two small Study Decks tidy-ups are ready for you to look at.",
-   "items": [
-    {
-     "kind": "proposed",
-     "project": "Study Decks",
-     "text": "Tighter chapter list and matching Shuffle/Battle tiles on the deck page."
-    },
-    {
-     "kind": "proposed",
-     "project": "Study Decks",
-     "text": "Streak pill and a cleaner chapter tag in Shuffle."
-    }
-   ]
-  },
-  {
    "at": "2026-11-08T08:56:51Z",
    "lane": "cloud",
    "mode": "light",
@@ -2065,6 +2047,13 @@
   },
   {
    "at": "2026-12-02T08:56:00Z",
+   "lane": "cloud",
+   "mode": "light",
+   "summary": "Quiet night: nothing approved or sent back, no new flags or Siri notes, and no open Cloud fixes to work.",
+   "items": []
+  },
+  {
+   "at": "2026-12-03T08:57:00Z",
    "lane": "cloud",
    "mode": "light",
    "summary": "Quiet night: nothing approved or sent back, no new flags or Siri notes, and no open Cloud fixes to work.",
