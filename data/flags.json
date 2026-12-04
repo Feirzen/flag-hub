@@ -1570,19 +1570,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-08T08:56:51Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Merged the Chasm, so all three Tower challenge rooms are live; party mode needs one answer from you before it's built.",
-   "items": [
-    {
-     "kind": "merged",
-     "project": "Study Decks",
-     "text": "The Chasm trial room is live in the Tower."
-    }
-   ]
-  },
-  {
    "at": "2026-11-09T08:53:38Z",
    "lane": "cloud",
    "mode": "light",
@@ -2054,6 +2041,13 @@
   },
   {
    "at": "2026-12-03T08:57:00Z",
+   "lane": "cloud",
+   "mode": "light",
+   "summary": "Quiet night: nothing approved or sent back, no new flags or Siri notes, and no open Cloud fixes to work.",
+   "items": []
+  },
+  {
+   "at": "2026-12-04T08:57:00Z",
    "lane": "cloud",
    "mode": "light",
    "summary": "Quiet night: nothing approved or sent back, no new flags or Siri notes, and no open Cloud fixes to work.",
