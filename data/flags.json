@@ -1570,13 +1570,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-09T08:53:38Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Nothing new tonight. Two Study Decks tidy-ups are waiting on you, and party mode still needs your answer (controllers or phones).",
-   "items": []
-  },
-  {
    "at": "2026-11-10T08:58:58Z",
    "lane": "cloud",
    "mode": "light",
@@ -2048,6 +2041,13 @@
   },
   {
    "at": "2026-12-04T08:57:00Z",
+   "lane": "cloud",
+   "mode": "light",
+   "summary": "Quiet night: nothing approved or sent back, no new flags or Siri notes, and no open Cloud fixes to work.",
+   "items": []
+  },
+  {
+   "at": "2026-12-05T08:54:00Z",
    "lane": "cloud",
    "mode": "light",
    "summary": "Quiet night: nothing approved or sent back, no new flags or Siri notes, and no open Cloud fixes to work.",
