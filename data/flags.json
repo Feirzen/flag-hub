@@ -444,7 +444,8 @@
    "status": "open",
    "source": "claude",
    "created": "2026-11-16T09:20:00Z",
-   "text": "Immich: self-hosted Google Photos on the Z240. Auto phone backup, face recognition, partner sharing like iCloud's shared library, and a free-up-space feature. Only start once backups are solid (new internal drive + dad's 4TB backup), and keep iCloud until then."
+   "text": "Immich: self-hosted Google Photos on the Z240. Auto phone backup, face recognition, partner sharing like iCloud's shared library, and a free-up-space feature. Only start once backups are solid (new internal drive + dad's 4TB backup), and keep iCloud until then.",
+   "note": "Claude did a piece of this: notes/c1123immich.md"
   },
   {
    "id": "fmvzugs7y",
@@ -1100,7 +1101,7 @@
    "id": "c1123immich",
    "project": "Big ideas",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "helps": "fmw16immich",
    "text": "For your Immich idea: I write a safe, numbered plan for the Z240 (backups first, then install, iPhone auto-backup, and partner sharing) so it's ready the day your drives are in.\n\nNotes only, nothing gets installed. It would also cover how to keep iCloud running side by side until you trust it.",
    "source": "concept",
@@ -1111,7 +1112,9 @@
     "created": "2026-11-23T15:53:03.224Z"
    },
    "plantedAt": "2026-11-23T15:53:04.249Z",
-   "reviewedAt": "2026-11-23T15:53:04.249Z"
+   "reviewedAt": "2026-11-23T15:53:04.249Z",
+   "resolvedAt": "2026-12-06T09:00:00Z",
+   "resolution": "Ready: notes/c1123immich.md"
   },
   {
    "id": "c1123msunlock",
@@ -1569,24 +1572,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-10T08:58:58Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Merged both Study Decks tidy-ups you approved; party mode still needs your answer (controllers or phones).",
-   "items": [
-    {
-     "kind": "merged",
-     "project": "Study Decks",
-     "text": "Tidier deck page on your phone is live."
-    },
-    {
-     "kind": "merged",
-     "project": "Study Decks",
-     "text": "Shuffle header with the streak pill is live."
-    }
-   ]
-  },
   {
    "at": "2026-11-11T08:54:29Z",
    "lane": "cloud",
@@ -2052,6 +2037,19 @@
    "mode": "light",
    "summary": "Quiet night: nothing approved or sent back, no new flags or Siri notes, and no open Cloud fixes to work.",
    "items": []
+  },
+  {
+   "at": "2026-12-06T09:00:00Z",
+   "lane": "cloud",
+   "mode": "light",
+   "summary": "Wrote your step-by-step Immich plan for the Z240, now that the new drive is in.",
+   "items": [
+    {
+     "kind": "fixed",
+     "project": "Big ideas",
+     "text": "Immich plan ready: backups first, install, phone backup, partner sharing (notes/c1123immich.md)."
+    }
+   ]
   }
  ],
  "digestAt": "2026-11-10T08:58:58Z",
