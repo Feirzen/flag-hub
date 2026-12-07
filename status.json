@@ -1,11 +1,11 @@
 {
- "mode": "light",
+ "mode": "off",
  "openFlags": 28,
  "waiting": 0,
  "lastRun": {
   "at": "2026-12-06T09:00:00Z",
   "summary": "Wrote your step-by-step Immich plan for the Z240, now that the new drive is in."
  },
- "updated": "2026-12-06T09:00:00Z",
+ "updated": "2026-12-07T06:55:11.023Z",
  "suggestions": 0
 }
