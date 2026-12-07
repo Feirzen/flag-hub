@@ -104,6 +104,9 @@ void main(){ vec2 uv=(gl_FragCoord.xy-.5*R)/R.y; vec2 q=uv; float rim=0., inside
   gl_FragColor=vec4(finish(col,uv),1.); }` },
   };
   const NAMES = { shards: "Shards", caustics: "Caustics", silk: "Silk", fluted: "Fluted glass", pond: "Rain on the pond", snow: "Glass snow", orbs: "Glass orbs", prism: "Prism" };
+  /* gallery pieces from bg-gallery.js */
+  const GROUPS = { "Originals": ["shards", "caustics", "silk", "fluted", "orbs", "pond", "snow", "prism"] };
+  Object.entries(window.OSBG_EXTRA || {}).forEach(([k, v]) => { FX[k] = { scale: v.scale || .6, src: v.src }; NAMES[k] = v.name; (GROUPS[v.group] = GROUPS[v.group] || []).push(k); });
 
   const cv = document.getElementById("gl");
   const gl = cv.getContext("webgl", { antialias: false, premultipliedAlpha: false, preserveDrawingBuffer: false });
@@ -165,5 +168,5 @@ void main(){ vec2 uv=(gl_FragCoord.xy-.5*R)/R.y; vec2 q=uv; float rim=0., inside
   /* mood: speed and brightness (focus slows and dims, breaks brighten); pause stops drawing (night mode) */
   function mood(speed, bright) { spdTo = speed; briTo = bright; }
   function pause(v) { paused = v; cv.style.visibility = v ? "hidden" : ""; if (v) { cancelAnimationFrame(raf); raf = 0; } else if (prog && !raf) raf = requestAnimationFrame(frame); if (window.OSPrism) window.OSPrism.run(!v && cur === "prism"); }
-  return { show, use, palette, mood, pause, names: NAMES, list: ["shards", "caustics", "silk", "fluted", "orbs", "pond", "snow", "prism"], get: () => cur, setFps: f => fps = f, hasGL: !!gl };
+  return { show, use, palette, mood, pause, names: NAMES, groups: GROUPS, list: [].concat(...Object.values(GROUPS)), get: () => cur, setFps: f => fps = f, hasGL: !!gl };
 })();

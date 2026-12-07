@@ -2,7 +2,7 @@
    Swipe through panels (it loops forever). Live data comes from os/data (locked so only this
    phone can read it) and from Flag Hub. Timers, alarms and settings live on this device. */
 (() => {
-  const VERSION = "2.7"; /* bump together with os/version.json so the desk phone reloads */
+  const VERSION = "2.8"; /* bump together with os/version.json so the desk phone reloads */
   const RAW = "https://raw.githubusercontent.com/Feirzen/flag-hub/main/";
   const HUB = "https://feirzen.github.io/flag-hub/";
   const $ = s => document.querySelector(s);
@@ -16,7 +16,7 @@
 
   const S = Object.assign({
     h24: false, idleAfter: 90, night: true, nightFrom: "22:00", nightTo: "06:30", nightLevel: 0.55, vol: 0.6, msgChime: true, motion: "full",
-    bg: "rotate", bgEvery: 30, calView: 3, moods: true, seasonal: true,
+    bg: "rotate", bgSet: "favorites", bgEvery: 30, calView: 3, moods: true, seasonal: true,
     nightMode: true, nmFrom: "00:00", nmTo: "06:00", idleDim: 60, focusPlan: "25/5",
     panels: { today: true, calendar: true, focus: true, inbox: true, apps: true, flags: false, music: true },
     idleShow: { music: true, timers: true, focus: true, alarm: false, next: false }, tapSound: true,
@@ -886,7 +886,9 @@
       <div class="h" style="margin-top:14px">Screensaver shows <span class="mut">(faint, along the bottom)</span></div>
       <div class="tog">${Object.keys(IN).map(k => `<div class="row sp tight"><span>${IN[k]}</span>${sw(k, S.idleShow)}</div>`).join("")}</div>
       <div class="h" style="margin-top:14px">Background</div>
-      <div class="row" style="margin-top:4px">${seg("bg", [["rotate", "Rotate"], ["shards", "Shards"], ["caustics", "Caustics"], ["silk", "Silk"], ["fluted", "Fluted"], ["prism", "Prism"]])}</div>
+      <div class="row sp"><span>Rotate through</span>${seg("bgSet", [["favorites", "Favorites"], ["Glass and light", "Glass"], ["Anime scenery", "Anime"], ["Gouache", "Gouache"], ["time", "Time of day"], ["all", "Everything"]])}</div>
+      <div class="row" style="margin-top:4px">${seg("bg", [["rotate", "Rotate"]])}</div>
+      ${Object.entries(window.OSBG.groups || {}).map(([g, ks]) => `<div class="lbl2" style="margin-top:8px">${esc(g)}</div><div class="row bgpick">${seg("bg", ks.map(k => [k, window.OSBG.names[k]]))}</div>`).join("")}
       <div class="tog"><div class="row sp tight"><span>Weather moods</span>${sw("moods")}</div></div>
       <div class="row sp"><span>Rotate every</span>${seg("bgEvery", [[10, "10m"], [30, "30m"], [60, "1h"], [180, "3h"]])}</div>
       <div class="row sp"><span>Motion</span>${seg("motion", [["full", "Smooth"], ["calm", "Battery saver"]])}</div>
@@ -916,8 +918,9 @@
       });
       s.querySelectorAll("[data-seg]").forEach(g => g.querySelectorAll("button").forEach(b => b.onclick = () => {
         const k = g.dataset.seg, v = b.dataset.v; S[k] = isNaN(+v) ? v : +v; saveS();
-        g.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b));
-        if (k === "bg" || k === "bgEvery") pickBg(true); if (k === "motion") window.OSBG.setFps(S.motion === "calm" ? 30 : 60);
+        if (k === "bgSet") { S.bg = "rotate"; saveS(); s.querySelectorAll('[data-seg="bg"] button').forEach(x => x.classList.toggle("on", x.dataset.v === "rotate")); }
+        s.querySelectorAll(`[data-seg="${k}"] button`).forEach(x => x.classList.toggle("on", x === b));
+        if (k === "bg" || k === "bgEvery" || k === "bgSet") pickBg(true); if (k === "motion") window.OSBG.setFps(S.motion === "calm" ? 30 : 60);
       }));
       s.querySelectorAll("[data-mdel]").forEach(b => b.onclick = () => { S.music.splice(+b.dataset.mdel, 1); saveS(); renderMusic(); renderGlance(); openSettings(); });
       if ($("#spIn")) $("#spIn").onclick = () => Spot.login();
@@ -946,7 +949,18 @@
     const skip = load("moodSkip", null); if (skip && skip.mood === m && skip.day === dayKey(new Date())) return null;
     return m;
   }
-  const rotation = () => ROTATE;
+  /* rotation sets: his favorites, one gallery group, everything, or by time of day
+     (anime skies at sunrise and sunset, glass and light by day, gouache at night) */
+  const G = () => window.OSBG.groups || {};
+  function rotation() {
+    const set = S.bgSet || "favorites", g = G();
+    if (set === "favorites") return ROTATE;
+    if (set === "all") return window.OSBG.list.filter(k => k !== "prism");
+    if (set === "time") { const h = new Date().getHours();
+      const k = h >= 5 && h < 9 ? "Anime scenery" : h >= 9 && h < 17 ? "Glass and light" : h >= 17 && h < 21 ? "Anime scenery" : "Gouache";
+      return (g[k] && g[k].length) ? g[k] : ROTATE; }
+    return (g[set] && g[set].length) ? g[set] : ROTATE;
+  }
   let bgSince = load("bgSince", 0);
   function pickBg(force) {
     const mb = moodBg(); if (mb) { window.OSBG.show(mb); return; }
