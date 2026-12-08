@@ -1211,8 +1211,9 @@ $("#mic").onclick = () => {
 };
 
 /* ================= share sheet: ?shot=<file> opens this ================= */
-const API_C = "https://api.github.com/repos/Feirzen/flag-hub/contents/";
-const ghHead = () => ({ Authorization: "Bearer " + store.token(), Accept: "application/vnd.github+json" });
+/* On Cloudflare the Hub's own server holds the GitHub key (see _cf/hub.js); on github.io this device's key is used. */
+const API_C = Kit.cf ? Kit.api : "https://api.github.com/repos/Feirzen/flag-hub/contents/";
+const ghHead = () => (Kit.cf ? { Accept: "application/vnd.github+json" } : { Authorization: "Bearer " + store.token(), Accept: "application/vnd.github+json" });
 async function openShot(name) {
   if (!/^[\w.-]+\.(jpe?g|png|heic|webp)$/i.test(name)) return;
   const path = "shots/" + name; S.shot = { path, name };
@@ -1323,7 +1324,8 @@ $("#tokenSave").onclick = async () => {
   catch (e) { store.setToken(""); err.textContent = "GitHub didn't accept that key. Check that it's for flag-hub with Contents: Read and write."; }
 };
 $("#disconnect").onclick = () => { store.setToken(""); $("#disconnect").hidden = true; $("#connect").hidden = false; };
-if (store.token()) $("#disconnect").hidden = false; else $("#connect").hidden = false;
+if (Kit.cf) { /* signed in through Cloudflare: no key to connect or disconnect */ }
+else if (store.token()) $("#disconnect").hidden = false; else $("#connect").hidden = false;
 render();
 load().then(() => { const sh = new URLSearchParams(location.search).get("shot"); if (sh) openShot(sh); });
 setInterval(() => { if (!document.hidden) load(); }, 60000);

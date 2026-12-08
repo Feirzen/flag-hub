@@ -50,13 +50,20 @@
      this device once (localStorage, never in any repo). Every app on feirzen.github.io
      shares that storage, so with it saved, flags send in one tap. Without it, flags
      open a filled-in GitHub page instead. */
-  const API = "https://api.github.com/repos/" + REPO + "/contents/";
+  /* On Cloudflare (any address that isn't feirzen.github.io), flags go through this app's
+     own /_fh/ door to the Hub, which holds the GitHub key. No key is saved in the browser.
+     The Hub's own page is always signed in; other apps ask /_fh/ping once to find out. */
+  const CF = location.protocol === "https:" && !/\.github\.io$/.test(location.hostname);
+  let cfOK = CF && APP === "flag-hub";
+  if (CF && !cfOK) fetch("/_fh/ping", { cache: "no-store", credentials: "same-origin" })
+    .then(r => r.ok ? r.json() : null).then(j => { if (j && j.ok) { cfOK = true; try { syncFlagNote(); } catch (e) {} } }).catch(() => {});
+  const API = CF ? location.origin + "/_fh/contents/" : "https://api.github.com/repos/" + REPO + "/contents/";
   const TKEY = "fh.token";
   const b64e = str => { const b = new TextEncoder().encode(str); let s = ""; b.forEach(c => s += String.fromCharCode(c)); return btoa(s); };
   const b64d = b64 => new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\n/g, "")), c => c.charCodeAt(0)));
   const store = {
-    token() { try { return localStorage.getItem(TKEY) || ""; } catch (e) { return ""; } },
-    setToken(t) { try { t ? localStorage.setItem(TKEY, t.trim()) : localStorage.removeItem(TKEY); } catch (e) {} },
+    token() { if (CF) return cfOK ? "cf" : ""; try { return localStorage.getItem(TKEY) || ""; } catch (e) { return ""; } },
+    setToken(t) { if (CF) return; try { t ? localStorage.setItem(TKEY, t.trim()) : localStorage.removeItem(TKEY); } catch (e) {} },
     async read(path) {
       const t = store.token();
       if (!t) {
@@ -64,7 +71,7 @@
         if (!r.ok) throw new Error("read " + r.status);
         return { data: await r.json(), sha: null };
       }
-      const r = await fetch(API + path + "?ref=main&t=" + Date.now(), { headers: { Authorization: "Bearer " + t, Accept: "application/vnd.github+json" }, cache: "no-store" });
+      const r = await fetch(API + path + "?ref=main&t=" + Date.now(), { headers: CF ? { Accept: "application/vnd.github+json" } : { Authorization: "Bearer " + t, Accept: "application/vnd.github+json" }, cache: "no-store" });
       if (r.status === 401 || r.status === 403) { const e = new Error("token"); e.code = "token"; throw e; }
       if (!r.ok) throw new Error("read " + r.status);
       const j = await r.json();
@@ -77,7 +84,7 @@
       for (let i = 0; i < 4; i++) {
         const { data, sha } = await store.read(path);
         const next = fn(data) || data;
-        const r = await fetch(API + path, { method: "PUT", headers: { Authorization: "Bearer " + t, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
+        const r = await fetch(API + path, { method: "PUT", headers: CF ? { Accept: "application/vnd.github+json", "Content-Type": "application/json" } : { Authorization: "Bearer " + t, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
           body: JSON.stringify({ message, content: b64e(JSON.stringify(next, null, 1) + "\n"), sha, branch: "main" }) });
         if (r.ok) return next;
         if (r.status === 401 || r.status === 403) { const e = new Error("token"); e.code = "token"; throw e; }
@@ -608,6 +615,11 @@
     return `https://github.com/${REPO}/issues/new?${q.toString()}`;
   }
 
+  function syncFlagNote() {
+    const n = document.querySelector(".fk-note");
+    if (n && store.token()) n.textContent = "Goes straight to your Flag Hub.";
+  }
+
   function toast(msg) {
     const t = el(`<div class="fk fk-tip">${IC.flag}<span>${esc(msg)}</span></div>`);
     document.body.appendChild(t);
@@ -647,6 +659,8 @@
   window.Kit = {
     app: APP,
     store,
+    cf: CF,
+    api: API,
     theme: {
       get: () => ({ ...cur(), palette: current }),
       refresh: () => syncUI(),
