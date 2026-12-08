@@ -1,5 +1,5 @@
 {
- "_about": "App library for the Flag Hub and night shift. state: on (normal), focus (look here first at every step), off (paused: don't build or look). lane: cloud or pc. labels: the flag labels that belong to this app. vision: what it's for, what it must never become, current priorities. Suggestions must tie back to the vision. denied: suggestions he turned down (never re-propose these). say: spoken nicknames the Siri inbox matches. otherSay: nicknames for labels that aren't apps.",
+ "_about": "App library for the Flag Hub and night shift. state: on (normal), focus (look here first at every step), off (paused: don't build or look). lane: cloud or pc. labels: the flag labels that belong to this app. vision: what it's for, what it must never become, current priorities. Suggestions must tie back to the vision. denied: suggestions he turned down (never re-propose these). say: spoken nicknames the Siri inbox matches. otherSay: nicknames for labels that aren't apps. archived: true = retired on purpose (Dec 2026). Never work, suggest for, or follow up on it.",
  "apps": [
   {
    "id": "study-decks",
@@ -68,7 +68,7 @@
     "Bulk Manager"
    ],
    "lane": "cloud",
-   "state": "on",
+   "state": "off",
    "repo": "Feirzen/bulk-manager",
    "url": "https://feirzen.github.io/bulk-manager/",
    "icon": "https://feirzen.github.io/bulk-manager/assets/apple-touch-icon.png",
@@ -89,7 +89,8 @@
     "bulk",
     "workout app",
     "lift log"
-   ]
+   ],
+   "archived": true
   },
   {
    "id": "panicbutton",
@@ -187,7 +188,7 @@
     "Claude OS"
    ],
    "lane": "cloud",
-   "state": "on",
+   "state": "off",
    "repo": "Feirzen/flag-hub",
    "path": "os/",
    "url": "https://feirzen.github.io/flag-hub/os/",
@@ -215,7 +216,8 @@
      "text": "A big test countdown card on the desk display, like \"Bio exam in 3 days\", with one tap to open that Study Deck.",
      "at": "2026-11-20T21:50:14.011Z"
     }
-   ]
+   ],
+   "archived": true
   },
   {
    "id": "retrobat-wizard",
@@ -332,7 +334,8 @@
    },
    "say": [
     "interview"
-   ]
+   ],
+   "archived": true
   },
   {
    "id": "notemaker",
@@ -401,7 +404,8 @@
    },
    "say": [
     "trip board"
-   ]
+   ],
+   "archived": true
   }
  ],
  "otherSay": {

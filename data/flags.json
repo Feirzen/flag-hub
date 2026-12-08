@@ -26,6 +26,15 @@
  ],
  "flags": [
   {
+   "id": "fcfmove1",
+   "project": "Flag Hub",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-08T00:17:31.139Z",
+   "text": "Cloudflare move is prepped and waiting on you. Nothing live changed. When ready, tell Claude \"go\". Checklist and notes: https://github.com/Feirzen/flag-hub/blob/cloudflare/MIGRATION.md"
+  },
+  {
    "id": "fmwzl4wqo",
    "project": "Flag Hub",
    "text": "The buttons on the flags and flag hub don’t react when I push them. They take a long time to react such as the trash, checkmark arrows to move or priority buttons they all seem to take a while to react, and I need them to react faster so that I at least know that it worked and I don’t need to press it again because if I go to press it again and it worked but was delayed I’ll accidentally press the next one so I just need the buttons to react immediately even if the flag takes its time to go where it needs to go. I just need the buttons to work immediately. Also, if we can get it to react completely faster that would also be pretty nice but bigger deal is that the flags buttons work",
