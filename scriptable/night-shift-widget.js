@@ -34,6 +34,7 @@ function ago(iso) {
 const status = await getJSON("status.json");
 const data = await getJSON("data/flags.json");
 const mode = MODES[(status && status.mode) || "light"] || MODES.light;
+const pcm = MODES[(status && status.pcMode) || "off"] || MODES.off;   // the PC run has its own switch
 const waiting = data ? (data.proposals || []).filter(p => p.status === "waiting") : [];
 const openFlags = data ? (data.flags || []).filter(f => f.status === "open").length : (status ? status.openFlags : 0);
 const runs = data ? (data.runs || []).slice().sort((a, b) => (b.at || "").localeCompare(a.at || "")) : [];
@@ -66,7 +67,7 @@ const mrow = left.addStack(); mrow.centerAlignContent();
 const dot = mrow.addText("●"); dot.font = Font.systemFont(15); dot.textColor = new Color(mode.color);
 mrow.addSpacer(5);
 const ml = mrow.addText(mode.label); ml.font = Font.boldRoundedSystemFont(26); ml.textColor = ink; ml.minimumScaleFactor = 0.7; ml.lineLimit = 1;
-const mn = left.addText(mode.note); mn.font = Font.systemFont(12); mn.textColor = soft;
+const mn = left.addText("Cloud run · PC run: " + pcm.label); mn.font = Font.systemFont(12); mn.textColor = soft;
 left.addSpacer(8);
 const cnt = left.addText(`${openFlags} open flags`); cnt.font = Font.mediumSystemFont(12); cnt.textColor = soft;
 
