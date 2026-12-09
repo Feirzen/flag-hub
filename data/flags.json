@@ -643,11 +643,13 @@
    "kind": "you",
    "project": "3DS Setup",
    "source": "reminders",
-   "status": "open",
+   "status": "done",
    "text": "Set up DS emulator (TWiLight Menu)",
    "id": "rem-03",
    "prevKind": "idea",
-   "reviewedAt": "2026-10-21T19:46:04.380Z"
+   "reviewedAt": "2026-10-21T19:46:04.380Z",
+   "resolvedAt": "2026-12-09T21:35:47.461Z",
+   "resolution": "marked done by you"
   },
   {
    "created": "2026-10-19T16:10:00-06:00",
