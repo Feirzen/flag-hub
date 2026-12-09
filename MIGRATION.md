@@ -1,10 +1,8 @@
 # Moving to Cloudflare
 
-Status: **groundwork done, nothing live has changed.** Every app still runs from GitHub Pages
-exactly like before. The Cloudflare setup sits on a branch called `cloudflare` in each repo and
-does nothing until you connect it.
-
-When you're ready, tell Claude **"go"** and work through the checklist below together.
+Status (Dec 9): **"go" given.** The Cloudflare setup is now on `main` in every repo. GitHub Pages
+keeps working the same (the kit falls back to github.io there), so both addresses run side by side
+until Pages is turned off.
 
 ## What's on the `cloudflare` branches
 
@@ -53,9 +51,7 @@ fallback loaded the kit fine too.
 
 **You (about 2 minutes per app):**
 1. Cloudflare dashboard > Workers & Pages > Create > **Import a repository** > pick the repo.
-2. Keep the name it suggests (it matches the table). Set the **production branch** to
-   `cloudflare` for now (if the import screen doesn't ask, it's under the app's
-   Settings > Build > Branch control). Deploy.
+2. Keep the name it suggests (it matches the table) and the production branch `main`. Deploy.
 3. Do `flag-hub` first. Then in flag-hub > Settings > Variables and Secrets, add:
    - `ACCESS_TEAM` = your Zero Trust team name (Claude will look it up)
    - `ALLOWED_EMAILS` = your email
@@ -66,8 +62,6 @@ fallback loaded the kit fine too.
 
 **Claude:**
 - Checks every new address loads, the gear shows, and a test flag lands in the Hub.
-- After you've tried them for a bit: merges each `cloudflare` branch into `main`, then you
-  flip each app's production branch back to `main` (one dropdown each).
 - Updates `url` and `icon` for each app in `data/apps.json`, the social preview links
   (`og:image`), and the Scriptable widgets that point at github.io (Music Space Campfire,
   Bulk Manager, Interview Prep).
