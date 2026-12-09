@@ -1,12 +1,12 @@
 {
  "mode": "light",
  "openFlags": 29,
- "waiting": 0,
+ "waiting": 2,
  "lastRun": {
-  "at": "2026-12-06T09:00:00Z",
-  "summary": "Wrote your step-by-step Immich plan for the Z240, now that the new drive is in."
+  "at": "2026-12-09T22:40:00Z",
+  "summary": "Trial night: found the Doghouse keyboard and couch-mouse work already done and proposed the last Steam piece, plus a short Jellyfin-on-Roku plan."
  },
- "updated": "2026-12-09T21:30:27.291Z",
+ "updated": "2026-12-09T22:40:00Z",
  "suggestions": 0,
  "pcMode": "light"
 }
