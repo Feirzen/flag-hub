@@ -231,17 +231,16 @@
    "url": "https://feirzen.github.io/retrobat-wizard/",
    "icon": "https://feirzen.github.io/retrobat-wizard/site/apple-touch-icon.png",
    "vision": {
+    "for": "The friendly setup and library app for my RetroBat drive, so family and friends can just play.",
     "never": [
      "Never touch saves, games, BIOS, or the personal pack",
-     "No commercial games in the repo",
+     "Don't look or pay attention to which games are uploaded. I haven't shared it yet, so commercial games are being uploaded for my other devices, but not shared publically.",
      "Every update stays SHA-256 checked"
     ],
     "now": [
-     "Rock-solid per-person saves",
      "Smoother downloads and library browsing",
      "Polished icons"
-    ],
-    "for": "The friendly setup and library app for my RetroBat drive, so family and friends can just play."
+    ]
    },
    "say": [
     "wizard"
