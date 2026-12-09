@@ -48,6 +48,7 @@ function firstLine(t) { return String(t || "").split("\n").map(s => s.trim()).fi
 const status = await getJSON("status.json");
 const data = await getJSON("data/flags.json");
 const mode = MODES[(status && status.mode) || "light"] || MODES.light;
+const pcm = MODES[(status && status.pcMode) || "off"] || MODES.off;   // the PC run has its own switch
 
 // ---- lanes, same rules as the Hub
 const lanes = (data && data.lanes) || {};
@@ -101,7 +102,7 @@ function icon(stack, name, size, color) {
 const top = w.addStack(); top.centerAlignContent();
 txt(top, "●", Font.systemFont(11), new Color(mode.color));
 top.addSpacer(4);
-txt(top, mode.label, Font.boldRoundedSystemFont(16), ink, 1);
+txt(top, mode.label + " · PC " + pcm.label, Font.boldRoundedSystemFont(16), ink, 1);
 top.addSpacer();
 icon(top, CLOUD_ICON, 12, soft); top.addSpacer(3);
 txt(top, ago(cloudAt), Font.mediumSystemFont(10), soft, 1);

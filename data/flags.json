@@ -26,6 +26,15 @@
  ],
  "flags": [
   {
+   "id": "fcfmove1",
+   "project": "Flag Hub",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-08T00:17:31.139Z",
+   "text": "Cloudflare move is prepped and waiting on you. Nothing live changed. When ready, tell Claude \"go\". Checklist and notes: https://github.com/Feirzen/flag-hub/blob/cloudflare/MIGRATION.md"
+  },
+  {
    "id": "fmwzl4wqo",
    "project": "Flag Hub",
    "text": "The buttons on the flags and flag hub don’t react when I push them. They take a long time to react such as the trash, checkmark arrows to move or priority buttons they all seem to take a while to react, and I need them to react faster so that I at least know that it worked and I don’t need to press it again because if I go to press it again and it worked but was delayed I’ll accidentally press the next one so I just need the buttons to react immediately even if the flag takes its time to go where it needs to go. I just need the buttons to work immediately. Also, if we can get it to react completely faster that would also be pretty nice but bigger deal is that the flags buttons work",
@@ -328,10 +337,12 @@
    "project": "RetroBat",
    "text": "For RetroBat: I'd be down to get into Xbox Kinect and other games that use cameras.",
    "kind": "idea",
-   "status": "open",
+   "status": "done",
    "source": "siri",
    "heard": "For Retrobat I would be down to get into Xbox connect and other games that use cameras",
-   "created": "2026-11-18T23:08:34Z"
+   "created": "2026-11-18T23:08:34Z",
+   "resolvedAt": "2026-12-09T21:33:04.221Z",
+   "resolution": "marked done by you"
   },
   {
    "id": "s20261118150244",
@@ -608,33 +619,39 @@
    "kind": "you",
    "project": "3DS Setup",
    "source": "reminders",
-   "status": "open",
+   "status": "done",
    "text": "Inject game titles to 3DS main page?",
    "id": "rem-01",
    "prevKind": "idea",
-   "reviewedAt": "2026-10-21T19:45:57.384Z"
+   "reviewedAt": "2026-10-21T19:45:57.384Z",
+   "resolvedAt": "2026-12-09T21:35:36.907Z",
+   "resolution": "marked done by you"
   },
   {
    "created": "2026-10-19T16:10:00-06:00",
    "kind": "you",
    "project": "3DS Setup",
    "source": "reminders",
-   "status": "open",
+   "status": "done",
    "text": "Set up GB emulators. Open_gba_firm? Can be played natively or emulated: native is faster, emulated has lots of perks.",
    "id": "rem-02",
    "prevKind": "idea",
-   "reviewedAt": "2026-10-21T19:46:00.228Z"
+   "reviewedAt": "2026-10-21T19:46:00.228Z",
+   "resolvedAt": "2026-12-09T21:35:51.412Z",
+   "resolution": "marked done by you"
   },
   {
    "created": "2026-10-19T16:10:00-06:00",
    "kind": "you",
    "project": "3DS Setup",
    "source": "reminders",
-   "status": "open",
+   "status": "done",
    "text": "Set up DS emulator (TWiLight Menu)",
    "id": "rem-03",
    "prevKind": "idea",
-   "reviewedAt": "2026-10-21T19:46:04.380Z"
+   "reviewedAt": "2026-10-21T19:46:04.380Z",
+   "resolvedAt": "2026-12-09T21:35:47.461Z",
+   "resolution": "marked done by you"
   },
   {
    "created": "2026-10-19T16:10:00-06:00",
@@ -773,17 +790,6 @@
    "kind": "you",
    "project": "RetroBat",
    "source": "reminders",
-   "status": "open",
-   "text": "Pokemon ROM hacks: Lazarus, Odyssey, ROWE, Unbound",
-   "id": "rem-26",
-   "reviewedAt": "2026-11-10T04:51:37.904Z",
-   "reviewEvery": 45
-  },
-  {
-   "created": "2026-10-19T16:10:00-06:00",
-   "kind": "you",
-   "project": "RetroBat",
-   "source": "reminders",
    "status": "done",
    "text": "Pokemon fan games: Tectonic, Reloaded, Reborn (passwords?), Reminiscencia, Infinite Fusion, Infinity, Awakening",
    "id": "rem-27",
@@ -846,11 +852,13 @@
    "kind": "you",
    "project": "RetroBat",
    "source": "reminders",
-   "status": "open",
+   "status": "done",
    "text": "Add more console intro videos and find new RetroBat startup videos",
    "id": "rem-45",
    "prevKind": "idea",
-   "reviewedAt": "2026-10-21T19:44:52.476Z"
+   "reviewedAt": "2026-10-21T19:44:52.476Z",
+   "resolvedAt": "2026-12-09T21:32:58.197Z",
+   "resolution": "marked done by you"
   },
   {
    "id": "c1120quick",

@@ -400,6 +400,7 @@ header{padding-right:120px}
 .fy .more{font-size:12.5px;color:var(--tealInk);font-weight:600}
 /* tonight */
 .modes.compact{grid-template-columns:repeat(3,1fr)}
+.modelane{display:flex;align-items:center;gap:10px;margin:0 0 8px}.modelane .mlab{flex:0 0 86px;display:flex;align-items:center;gap:6px;font:600 13px var(--fb);color:var(--ink2)}.modelane .modes{flex:1;margin:0}
 .modes.compact .mode{padding:9px 6px;font-size:14px;flex-direction:row;justify-content:center;gap:7px}
 .tonight{margin-top:0}
 .tl .ln{display:inline-flex;color:var(--ink3);margin-right:4px;vertical-align:-2px}
@@ -534,7 +535,7 @@ window.KitConfig = Object.assign(window.KitConfig || {}, { gear: "#gearBtn" });
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const ago = t => { if (!t) return ""; const m = Math.round((Date.now() - new Date(t)) / 60000); if (m < 1) return "just now"; if (m < 60) return m + "m ago"; const h = Math.round(m / 60); if (h < 24) return h + "h ago"; const d = Math.round(h / 24); return d < 30 ? d + "d ago" : new Date(t).toLocaleDateString(); };
-const S = { mode: "light", projects: [], colors: {}, lanes: {}, flags: [], concepts: [], props: [], runs: [], apps: [], otherSay: {}, notes: {}, noteOpen: {}, sNotes: {}, sEdit: null,
+const S = { mode: "light", pcMode: "off", projects: [], colors: {}, lanes: {}, flags: [], concepts: [], props: [], runs: [], apps: [], otherSay: {}, notes: {}, noteOpen: {}, sNotes: {}, sEdit: null,
   editing: null, draft: null, sure: null, keeping: null, labSure: null, allTab: "claude", allApp: "all", appLane: "cloud", vEdit: null, fyI: 0,
   newWho: "claude", pick: null, pri: false, pcRun: false, manual: {}, siri: [], arch: { flags: [], proposals: [], loaded: false } };
 try { const l = localStorage.getItem("fh.appLane"); if (l === "pc" || l === "cloud") S.appLane = l; } catch (e) {}
@@ -700,6 +701,7 @@ function openShots(p, start) {
 /* ================= tonight's plan ================= */
 const BUDGET = { cloud: { light: 2, big: 5 }, pc: { light: 1, big: 3 } };
 const MODE_NAME = { off: "Off", light: "Light", big: "Heavy" };
+const modeOf = lane => (lane === "pc" ? S.pcMode : S.mode);   /* two switches: cloud run (status.mode) and PC run (status.pcMode) */
 const skipped = f => f.skipUntil && new Date(f.skipUntil) > new Date();
 function tonightLines(lane) {
   const ok = label => { const st = appState(label); return st ? st !== "off" : lane === "pc"; };
@@ -708,7 +710,7 @@ function tonightLines(lane) {
   const redo = S.props.filter(p => propLane(p) === lane && p.status === "redo" && appState(p.project) !== "off");
   const flags = S.flags.filter(f => f.status === "open" && f.kind !== "you" && !isIdea(f) && laneOf(f) === lane && ok(f.project))
     .sort((a, b) => (b.priority ? 1 : 0) - (a.priority ? 1 : 0) || rank(a) - rank(b) || (a.created || "").localeCompare(b.created || ""));
-  const cap = BUDGET[lane][S.mode] || 2, L = []; let used = 0, priUsed = false, later = 0;
+  const cap = BUDGET[lane][modeOf(lane)] || 2, L = []; let used = 0, priUsed = false, later = 0;
   const ic = lane === "pc" ? ICON.pcS : ICON.cloudS;
   decide.forEach(p => L.push(`<div class="tl"><span class="k">✓</span><span class="t"><span class="ln">${ic}</span><b>${esc(p.project)}</b> · put in: ${esc(p.title)}</span><span></span></div>`));
   redo.forEach(p => { if (used < cap) { used++; L.push(`<div class="tl"><span class="k">•</span><span class="t"><span class="ln">${ic}</span><b>${esc(p.project)}</b> · rework: ${esc(p.title)}</span><span></span></div>`); } });
@@ -724,16 +726,18 @@ function tonightBox() {
   const runs = S.runs.slice(0, 2), last = runs[0];
   const items = S.runs.filter(x => new Date(x.at) > Date.now() - 30 * 3600e3).flatMap(x => x.items || []);
   let body;
-  if (S.mode === "off") body = `<p class="note" style="margin:0">Night shift is off, so nothing runs tonight.</p>`;
+  if (S.mode === "off" && S.pcMode === "off") body = `<p class="note" style="margin:0">Both night shifts are off, so nothing runs tonight.</p>`;
   else {
-    const c = tonightLines("cloud"), p = tonightLines("pc"), later = c.later + p.later;
+    const c = S.mode === "off" ? { L: [], later: 0 } : tonightLines("cloud"), p = S.pcMode === "off" ? { L: [], later: 0 } : tonightLines("pc"), later = c.later + p.later;
     const lines = [...c.L, ...p.L];
+    if (S.mode === "off") lines.push(`<div class="tl more"><span class="ln">${ICON.cloudS}</span><span>Cloud run is off tonight</span></div>`);
+    if (S.pcMode === "off") lines.push(`<div class="tl more"><span class="ln">${ICON.pcS}</span><span>PC run is off tonight</span></div>`);
     if (later) lines.push(`<div class="tl more"><span></span><span>${later} more wait${later === 1 ? "s" : ""} for another night</span></div>`);
     if (S.mode === "big") lines.push(`<div class="tl more"><span class="k" style="color:var(--clIdea)">✦</span><span>Plus a few ideas from Claude if there's room</span></div>`);
     body = lines.length ? lines.join("") : `<p class="note" style="margin:0">Nothing to do tonight.</p>`;
   }
   return `<section aria-labelledby="ns"><h2 id="ns"><span class="ht"><i class="hd" style="--c:var(--big)"></i>Tonight</span><span class="n" id="modeSaved"></span></h2>
-    <div class="modes compact" role="group" aria-label="Night shift">${["off", "light", "big"].map(m => `<button class="mode" data-m="${m}" aria-pressed="${S.mode === m}"><span class="dot"></span>${MODE_NAME[m]}</button>`).join("")}</div>
+    ${[["cloud", "Cloud run"], ["pc", "PC run"]].map(([ln, nm]) => `<div class="modelane"><span class="mlab"><span class="ln">${ln === "pc" ? ICON.pcS : ICON.cloudS}</span>${nm}</span><div class="modes compact" role="group" aria-label="${nm}">${["off", "light", "big"].map(m => `<button class="mode" data-lane="${ln}" data-m="${m}" aria-pressed="${modeOf(ln) === m}"><span class="dot"></span>${MODE_NAME[m]}</button>`).join("")}</div></div>`).join("")}
     <div class="tonight" id="tonight">${body}</div>
     ${last ? `<details><summary>Last run ${ago(last.at)}: ${esc(last.summary || "")}</summary><div class="digest">${items.map(i => `<div class="dl"><span class="dk ${esc(i.kind)}">${esc(i.kind)}</span><span><b style="font-weight:600;color:var(--ink)">${esc(i.project)}</b> ${esc(i.text)}</span></div>`).join("") || '<p class="note">Nothing in the last day.</p>'}</div></details>` : ""}
   </section>`;
@@ -943,14 +947,15 @@ async function saveApps(fn, msg) {
   try { const d = await store.change("data/apps.json", fn, msg); S.apps = d.apps || []; render(); return true; }
   catch (e) { $("#syncNote").textContent = "Didn't save. Try again."; return false; }
 }
-async function setMode(m) {
-  if (m === S.mode) return;
+async function setMode(m, lane) {
+  const key = lane === "pc" ? "pcMode" : "mode";
+  if (m === S[key]) return;
   if (!store.token()) { showConnect("Connect this device to change the night shift."); return; }
-  const prev = S.mode; S.mode = m; render(); const ms = () => $("#modeSaved"); if (ms()) ms().textContent = "Saving…";
+  const prev = S[key]; S[key] = m; render(); const ms = () => $("#modeSaved"); if (ms()) ms().textContent = "Saving…";
   try {
-    await store.change("status.json", st => { st.mode = m; st.openFlags = S.flags.filter(f => f.status === "open").length; st.waiting = S.props.filter(p => p.status === "waiting").length; st.updated = new Date().toISOString(); }, "Night shift mode: " + m);
+    await store.change("status.json", st => { st[key] = m; st.openFlags = S.flags.filter(f => f.status === "open").length; st.waiting = S.props.filter(p => p.status === "waiting").length; st.updated = new Date().toISOString(); }, (lane === "pc" ? "PC night shift: " : "Cloud night shift: ") + m);
     if (ms()) ms().textContent = "Saved";
-  } catch (e) { S.mode = prev; render(); if (ms()) ms().textContent = "Didn't save. Try again."; }
+  } catch (e) { S[key] = prev; render(); if (ms()) ms().textContent = "Didn't save. Try again."; }
 }
 async function loadArchive() {
   if (S.arch.loaded) return; S.arch.loaded = true;
@@ -963,7 +968,7 @@ document.addEventListener("click", async e => {
   const g = t.closest("[data-go]"); if (g) { e.preventDefault(); go(g.dataset.go); return; }
   if (t.closest("#appsBtn")) { go("apps"); return; }
   const rz = t.closest("[data-raise]"); if (rz) { openRaise(rz.dataset.raise); return; }
-  const m = t.closest(".mode"); if (m) return setMode(m.dataset.m);
+  const m = t.closest(".mode"); if (m) return setMode(m.dataset.m, m.dataset.lane);
   const al = t.closest("[data-al]"); if (al) { S.appLane = al.dataset.al; try { localStorage.setItem("fh.appLane", S.appLane); } catch (e) {} render(); return; }
   const at = t.closest("[data-at]"); if (at) { S.allTab = at.dataset.at; S.allApp = "all"; render(); return; }
   const af = t.closest("[data-af]"); if (af) { S.allApp = af.dataset.af; render(); return; }
@@ -1311,7 +1316,7 @@ function showConnect(msg) { const c = $("#connect"); c.hidden = false; if (msg) 
 async function load() {
   if (busy) return;
   try { const { data } = await store.read("data/apps.json"); S.apps = data.apps || []; S.otherSay = data.otherSay || {}; } catch (e) {}
-  try { const { data } = await store.read("status.json"); S.mode = data.mode || "light"; } catch (e) {}
+  try { const { data } = await store.read("status.json"); S.mode = data.mode || "light"; S.pcMode = data.pcMode || "off"; } catch (e) {}
   try { const { data } = await store.read("data/flags.json"); apply(data); }
   catch (e) { if (e.code === "token") showConnect("That key stopped working. Make a new one below."); else $("#syncNote").textContent = "Couldn't reach GitHub. Showing last view."; render(); }
   if (!busy) pullSiri();
