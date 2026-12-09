@@ -619,11 +619,13 @@
    "kind": "you",
    "project": "3DS Setup",
    "source": "reminders",
-   "status": "open",
+   "status": "done",
    "text": "Inject game titles to 3DS main page?",
    "id": "rem-01",
    "prevKind": "idea",
-   "reviewedAt": "2026-10-21T19:45:57.384Z"
+   "reviewedAt": "2026-10-21T19:45:57.384Z",
+   "resolvedAt": "2026-12-09T21:35:36.907Z",
+   "resolution": "marked done by you"
   },
   {
    "created": "2026-10-19T16:10:00-06:00",
