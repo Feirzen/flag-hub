@@ -433,11 +433,13 @@
    "id": "fmw16steamrb",
    "project": "RetroBat",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "claude",
    "created": "2026-11-16T09:20:00Z",
    "text": "Bug: Steam has a hard time connecting with RetroBat. Launching Steam games from RetroBat throws lots of little popups and issues, none of them controller friendly. Make Steam launches from RetroBat smooth and controller-only (check how Steam is started, any Steam popups, focus returning to RetroBat on exit). Related: the cloud sync error flag fmvv9xqib.",
-   "note": "Built 2026-11-22, waiting on a test: PLAY now starts Steam quietly in the tray (-silent) so a Steam game never cold-starts Steam and RetroBat stops killing Steam when the game closes; RetroBat's menu is pulled back to the front when a game ends; Steam games get a both-sticks couch mouse (handed to the Doghouse when it runs)."
+   "note": "Built 2026-11-22, waiting on a test: PLAY now starts Steam quietly in the tray (-silent) so a Steam game never cold-starts Steam and RetroBat stops killing Steam when the game closes; RetroBat's menu is pulled back to the front when a game ends; Steam games get a both-sticks couch mouse (handed to the Doghouse when it runs).",
+   "resolvedAt": "2026-12-09T21:36:10.390Z",
+   "resolution": "marked done by you"
   },
   {
    "id": "fmw16spanish",
