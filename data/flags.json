@@ -337,10 +337,12 @@
    "project": "RetroBat",
    "text": "For RetroBat: I'd be down to get into Xbox Kinect and other games that use cameras.",
    "kind": "idea",
-   "status": "open",
+   "status": "done",
    "source": "siri",
    "heard": "For Retrobat I would be down to get into Xbox connect and other games that use cameras",
-   "created": "2026-11-18T23:08:34Z"
+   "created": "2026-11-18T23:08:34Z",
+   "resolvedAt": "2026-12-09T21:33:04.221Z",
+   "resolution": "marked done by you"
   },
   {
    "id": "s20261118150244",
