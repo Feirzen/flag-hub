@@ -782,17 +782,6 @@
    "kind": "you",
    "project": "RetroBat",
    "source": "reminders",
-   "status": "open",
-   "text": "Pokemon ROM hacks: Lazarus, Odyssey, ROWE, Unbound",
-   "id": "rem-26",
-   "reviewedAt": "2026-11-10T04:51:37.904Z",
-   "reviewEvery": 45
-  },
-  {
-   "created": "2026-10-19T16:10:00-06:00",
-   "kind": "you",
-   "project": "RetroBat",
-   "source": "reminders",
    "status": "done",
    "text": "Pokemon fan games: Tectonic, Reloaded, Reborn (passwords?), Reminiscencia, Infinite Fusion, Infinity, Awakening",
    "id": "rem-27",
