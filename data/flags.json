@@ -784,7 +784,7 @@
    "kind": "fix",
    "project": "Jellyfin",
    "source": "reminders",
-   "status": "open",
+   "status": "proposed",
    "text": "Jellyfin (ARR stack?): stream ripped DVDs to Roku. Ideas: FAST channels (Pluto, Tubi), IPTV m3u live TV, plugins for live TV, intro/credit skipping, trailers.",
    "id": "rem-19",
    "reviewedAt": "2026-10-25T05:24:17.688Z"
@@ -1065,7 +1065,7 @@
    "project": "HomeBox",
    "kind": "fix",
    "lane": "pc",
-   "status": "open",
+   "status": "proposed",
    "source": "claude",
    "created": "2026-11-22T07:30:00Z",
    "text": "Ruby's Doghouse: same keyboard and couch-mouse update RetroBat just got (Steven asked for both to match).\n\n1) Swap the Windows touch keyboard (TabTip) for the new controller keyboard: R:\\HomeBox\\Arcade\\RetroBat\\_Wizard\\Program\\scripts\\PadKeyboard.cs. It is one C# 5 class (WinForms, no focus stealing, types through SendInput as Unicode), so copy it into Apps\\HomeBoxHome\\src and compile it in with HomeBox.cs. Its API: Open, Dismiss, IsOpen, Nav(dx,dy), Press, Backspace, Space, TypeEnter, CursorLeft, CursorRight, ToggleShift, Tick (call every ~16 ms). Map it Xbox style from XInput: D-pad or a left-stick flick moves (repeat after 380 ms, then every 90), A types, X deletes, Y space, LB/RB move the text cursor, LT shift, Menu = Enter and close, B close. Keep Menu opening it and the auto-open when a text box gets focus.\n2) Two mice fight in RetroBat browser/Flash games: skip the Doghouse couch mouse (and its L3+R3 toggle) while the named mutex Local\\RetroBatCouchMouse exists. RetroBat's own couch mouse already steps aside for Steam and Jackbox games whenever HomeBox.exe is running.\n3) Start Steam with -silent at sign-in, after the R: drive shows up (homebox-startup.ps1), so Steam games never cold-start Steam (the pop-ups) and RetroBat never kills Steam mid cloud-save.",
@@ -1581,16 +1581,39 @@
    ],
    "decidedAt": "2026-11-30T19:46:44.901Z",
    "shippedAt": "2026-12-01T08:57:27Z"
+  },
+  {
+   "id": "n1209steam",
+   "project": "HomeBox",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Steam waits quietly in the tray from sign-in",
+   "summary": "The Doghouse keyboard and couch-mouse parts of this flag were already built, so only the Steam part was left. At sign-in, HomeBox now starts Steam silently in the tray (same rules as RetroBat's PLAY), so Steam and Jackbox tiles open without pop-ups and cloud saves always finish.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1209steam",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-09T22:40:00Z",
+   "flagIds": [
+    "c1122dogkb"
+   ]
+  },
+  {
+   "id": "n1209jelly",
+   "project": "HomeBox",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Jellyfin on the Roku: a short plan",
+   "summary": "Add the free Jellyfin Roku app, rip DVDs to MKV, and add Intro Skipper so the Roku shows Skip Intro and Skip Credits buttons. Skip the FAST and IPTV playlists in Jellyfin (the popular ones were shut down and the rest are shaky); use Pluto or Tubi's own Roku apps instead.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1209jelly",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-09T22:40:00Z",
+   "flagIds": [
+    "rem-19"
+   ]
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-11T08:54:29Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Nothing new tonight. Party mode still needs your answer (controllers or phones).",
-   "items": []
-  },
   {
    "at": "2026-11-12T08:53:56Z",
    "lane": "cloud",
@@ -2060,6 +2083,24 @@
      "kind": "fixed",
      "project": "Big ideas",
      "text": "Immich plan ready: backups first, install, phone backup, partner sharing (notes/c1123immich.md)."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-09T22:40:00Z",
+   "lane": "pc",
+   "mode": "light",
+   "summary": "Trial night: found the Doghouse keyboard and couch-mouse work already done and proposed the last Steam piece, plus a short Jellyfin-on-Roku plan.",
+   "items": [
+    {
+     "kind": "proposed",
+     "project": "HomeBox",
+     "text": "Steam starts quietly in the tray at sign-in, so Steam and Jackbox tiles open without pop-ups."
+    },
+    {
+     "kind": "proposed",
+     "project": "HomeBox",
+     "text": "Jellyfin on the Roku plan: Roku app, DVDs as MKV, skip-intro buttons, no IPTV."
     }
    ]
   }
