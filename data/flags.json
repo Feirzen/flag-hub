@@ -844,11 +844,13 @@
    "kind": "you",
    "project": "RetroBat",
    "source": "reminders",
-   "status": "open",
+   "status": "done",
    "text": "Add more console intro videos and find new RetroBat startup videos",
    "id": "rem-45",
    "prevKind": "idea",
-   "reviewedAt": "2026-10-21T19:44:52.476Z"
+   "reviewedAt": "2026-10-21T19:44:52.476Z",
+   "resolvedAt": "2026-12-09T21:32:58.197Z",
+   "resolution": "marked done by you"
   },
   {
    "id": "c1120quick",
