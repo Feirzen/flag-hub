@@ -632,11 +632,13 @@
    "kind": "you",
    "project": "3DS Setup",
    "source": "reminders",
-   "status": "open",
+   "status": "done",
    "text": "Set up GB emulators. Open_gba_firm? Can be played natively or emulated: native is faster, emulated has lots of perks.",
    "id": "rem-02",
    "prevKind": "idea",
-   "reviewedAt": "2026-10-21T19:46:00.228Z"
+   "reviewedAt": "2026-10-21T19:46:00.228Z",
+   "resolvedAt": "2026-12-09T21:35:51.412Z",
+   "resolution": "marked done by you"
   },
   {
    "created": "2026-10-19T16:10:00-06:00",
