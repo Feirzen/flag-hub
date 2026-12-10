@@ -10,8 +10,8 @@
    "lane": "cloud",
    "state": "focus",
    "repo": "Feirzen/study-decks",
-   "url": "https://feirzen.github.io/study-decks/",
-   "icon": "https://feirzen.github.io/study-decks/favicon.png",
+   "url": "https://study-decks.wills-steven02.workers.dev/",
+   "icon": "icons/apps/study-decks.png",
    "vision": {
     "never": [
      "Never touch the decks in sets/ or anyone's saved progress",
@@ -40,8 +40,8 @@
    "lane": "cloud",
    "state": "focus",
    "repo": "Feirzen/music-space",
-   "url": "https://feirzen.github.io/music-space/",
-   "icon": "https://feirzen.github.io/music-space/icons/apple-touch-icon.png",
+   "url": "https://music-space.wills-steven02.workers.dev/",
+   "icon": "icons/apps/music-space.png",
    "vision": {
     "never": [
      "No copyrighted lyrics or songs in the public repo (mine live in the private library)",
@@ -70,8 +70,8 @@
    "lane": "cloud",
    "state": "on",
    "repo": "Feirzen/bulk-manager",
-   "url": "https://feirzen.github.io/bulk-manager/",
-   "icon": "https://feirzen.github.io/bulk-manager/assets/apple-touch-icon.png",
+   "url": "https://bulk-manager.wills-steven02.workers.dev/",
+   "icon": "icons/apps/bulk-manager.png",
    "vision": {
     "never": [
      "Never edit data/ or logs (shortcuts and the logging skill own them)",
@@ -101,8 +101,8 @@
    "lane": "cloud",
    "state": "off",
    "repo": "Feirzen/panicbutton",
-   "url": "https://feirzen.github.io/panicbutton/",
-   "icon": "https://feirzen.github.io/panicbutton/icons/apple-touch-icon.png",
+   "url": "https://panicbutton.wills-steven02.workers.dev/",
+   "icon": "icons/apps/panicbutton.png",
    "vision": {
     "never": [
      "Never put log data or a readable token in the public repo",
@@ -155,8 +155,8 @@
    "lane": "cloud",
    "state": "focus",
    "repo": "Feirzen/flag-hub",
-   "url": "https://feirzen.github.io/flag-hub/",
-   "icon": "https://feirzen.github.io/flag-hub/icons/apple-touch-icon.png",
+   "url": "https://flag-hub.wills-steven02.workers.dev/",
+   "icon": "icons/apps/flag-hub.png",
    "vision": {
     "never": [
      "Always clear whose turn it is",
@@ -193,8 +193,8 @@
    "state": "off",
    "repo": "Feirzen/flag-hub",
    "path": "os/",
-   "url": "https://feirzen.github.io/flag-hub/os/",
-   "icon": "https://feirzen.github.io/flag-hub/os/icons/apple-touch-icon.png",
+   "url": "https://flag-hub.wills-steven02.workers.dev/os/",
+   "icon": "os/icons/apple-touch-icon.png",
    "vision": {
     "never": [
      "Never commit unlocked personal data (os/data stays sealed)",
@@ -322,8 +322,8 @@
    "lane": "cloud",
    "state": "off",
    "repo": "Feirzen/interview-prep",
-   "url": "https://feirzen.github.io/interview-prep/",
-   "icon": "https://feirzen.github.io/interview-prep/icons/apple-touch-icon.png",
+   "url": "https://interview-prep.wills-steven02.workers.dev/",
+   "icon": "icons/apps/interview-prep.png",
    "vision": {
     "never": [
      "Never touch the data branch"
@@ -347,8 +347,8 @@
    "lane": "cloud",
    "state": "off",
    "repo": "Feirzen/Resilience-notes",
-   "url": "https://feirzen.github.io/Resilience-notes/",
-   "icon": "https://feirzen.github.io/Resilience-notes/icons/apple-touch-icon.png",
+   "url": "https://resilience-notes.wills-steven02.workers.dev/",
+   "icon": "icons/apps/notemaker.png",
    "vision": {
     "never": [
      "No patient info anywhere, ever (repo, screenshots, tests)",
@@ -394,7 +394,7 @@
    "lane": "cloud",
    "state": "off",
    "repo": "Feirzen/Trip-Board",
-   "url": "https://feirzen.github.io/Trip-Board/",
+   "url": "https://trip-board.wills-steven02.workers.dev/",
    "glyph": "plane",
    "vision": {
     "never": [
