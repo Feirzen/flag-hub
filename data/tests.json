@@ -576,6 +576,78 @@
    "step": "Next morning: BB Hub shows that flag as fixed or waiting for your OK, with before/after pictures.",
    "status": "open",
    "created": "2026-12-10T15:30:04Z"
+  },
+  {
+   "id": "t059",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Laptop copy of the Vault",
+   "step": "When the laptop's Syncthing says Up to Date, C:\\HomeBoxVault on the laptop is about the same size as R:\\Vault (about 27 GB).",
+   "status": "open",
+   "created": "2026-12-10T15:53:12Z"
+  },
+  {
+   "id": "t060",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Restore from Vault",
+   "step": "Double-click R:\\HomeBox\\Restore from Vault.bat, drag in a small file (like R:\\HomeBox\\RUNBOOK.md), pick the newest version: a folder opens in R:\\HomeBox\\Restored with the file.",
+   "status": "open",
+   "created": "2026-12-10T15:53:12Z"
+  },
+  {
+   "id": "t061",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "YARG launcher",
+   "step": "Doghouse YARG tile: the first card is clickable and sharp; Yes, Wii guitars shows the connect card on the right edge, and you can drag it.",
+   "status": "open",
+   "created": "2026-12-10T15:53:12Z"
+  },
+  {
+   "id": "t062",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "YARG launcher",
+   "step": "Quit YARG: WiitarThing closes and the Doghouse comes back by itself within a few seconds (no clicking back).",
+   "status": "open",
+   "created": "2026-12-10T15:53:12Z"
+  },
+  {
+   "id": "t063",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "YARG launcher",
+   "step": "If WiitarThing ever crashes mid-song: it reopens by itself and a small Guitars dropped card shows top right.",
+   "status": "open",
+   "created": "2026-12-10T15:53:12Z"
+  },
+  {
+   "id": "t064",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "JDMO tile",
+   "step": "Doghouse JDMO tile opens the JDMO Hub; press Play there and the phones connect.",
+   "status": "open",
+   "created": "2026-12-10T15:53:12Z"
+  },
+  {
+   "id": "t065",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "PC night shift",
+   "step": "Set PC run to Light in the Hub, plant a small HomeBox or RetroBat fix flag; next morning there's a PC run entry with it fixed (with Undo) or a proposal.",
+   "status": "open",
+   "created": "2026-12-10T15:53:12Z"
+  },
+  {
+   "id": "t066",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Two night shift switches",
+   "step": "If you pasted the Scriptable widgets yourself: re-paste both from the repo's scriptable folder; the widget shows the PC run setting too.",
+   "status": "open",
+   "created": "2026-12-10T15:53:12Z"
   }
  ]
 }
