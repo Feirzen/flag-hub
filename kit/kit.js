@@ -83,7 +83,7 @@
     async change(path, fn, message) {
       const t = store.token();
       if (!t) { const e = new Error("token"); e.code = "token"; throw e; }
-      for (let i = 0; i < 4; i++) {
+      for (let i = 0; i < 7; i++) {
         const { data, sha } = await store.read(path);
         const next = fn(data) || data;
         const r = await fetch(API + path, { method: "PUT", headers: CF ? { Accept: "application/vnd.github+json", "Content-Type": "application/json" } : { Authorization: "Bearer " + t, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
@@ -91,7 +91,7 @@
         if (r.ok) return next;
         if (r.status === 401 || r.status === 403) { const e = new Error("token"); e.code = "token"; throw e; }
         if (r.status !== 409 && r.status !== 422) throw new Error("save " + r.status);
-        await new Promise(res => setTimeout(res, 400 + i * 500));
+        await new Promise(res => setTimeout(res, 500 + i * 900)); /* GitHub can lag a few seconds after another save */
       }
       throw new Error("busy");
     },
