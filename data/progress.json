@@ -383,9 +383,9 @@
    "stage": "testing",
    "purpose": "Your couch entertainment center: games, movies, music games and karaoke, built to share with family.",
    "status": "Moved to the new 10TB internal drive Dec 9. Doghouse builds 19-22, the YARG launcher and Vault backups are built.",
-   "next": "Run the After the drive move checks at the PC. The PC night shift applies the approved Steam-in-tray change.",
+   "next": "Go-Box: run setup 48 with the Seagate plugged in. Then the theme concepts are waiting for your pick in chat.",
    "who": "you",
-   "updated": "2026-12-10T18:00:00Z",
+   "updated": "2026-12-10T19:00:00Z",
    "labels": [
     "HomeBox"
    ],
@@ -411,7 +411,7 @@
      "done": false
     },
     {
-     "t": "Streaming away from home",
+     "t": "Streaming away from home (Go-Box)",
      "done": false
     }
    ],
@@ -425,6 +425,47 @@
     "homebox|Laptop copy of the Vault",
     "homebox|Restore from Vault",
     "homebox|PC night shift"
+   ]
+  },
+  {
+   "id": "gobox",
+   "name": "Go-Box",
+   "area": "Doghouse",
+   "stage": "testing",
+   "purpose": "The Doghouse on the Seagate: plays on the laptop or a friend's PC, streams the heavy stuff from the Hub, and doubles as a backup.",
+   "status": "Built Dec 10: tiles show runs here / streams / plays here only, Moonlight streaming to Apollo, Sync now, and trip saves always come home first.",
+   "next": "Plug in the Seagate and run setup 48, then the Go-Box steps on the To test page.",
+   "who": "you",
+   "updated": "2026-12-10T19:00:00Z",
+   "labels": [
+    "HomeBox"
+   ],
+   "testGroups": [
+    "homebox|Go-Box setup",
+    "homebox|Go-Box on the laptop",
+    "homebox|Go-Box streaming away"
+   ],
+   "steps": [
+    {
+     "t": "Tile rules + badges",
+     "done": true
+    },
+    {
+     "t": "Sync + Sync now",
+     "done": true
+    },
+    {
+     "t": "Seagate set up (setup 48)",
+     "done": false
+    },
+    {
+     "t": "Tested on the laptop",
+     "done": false
+    },
+    {
+     "t": "Streaming away tested",
+     "done": false
+    }
    ]
   },
   {

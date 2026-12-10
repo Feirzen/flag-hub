@@ -48,10 +48,12 @@
    "id": "i1210big3",
    "project": "HomeBox",
    "kind": "idea",
-   "status": "open",
+   "status": "done",
    "source": "chat",
    "created": "2026-12-10T17:51:05Z",
-   "text": "Go-Box: the Doghouse setup on the external drive. Runs everything that runs well locally; only streams Steam or heavy emulated games (no special controllers) from the Hub. Tie it into RetroBat or the Doghouse, whichever is cleaner."
+   "text": "Go-Box: the Doghouse setup on the external drive. Runs everything that runs well locally; only streams Steam or heavy emulated games (no special controllers) from the Hub. Tie it into RetroBat or the Doghouse, whichever is cleaner.",
+   "resolvedAt": "2026-12-10T19:00:00Z",
+   "resolution": "Built Dec 10 in chat: Go-Box Doghouse with per-tile rules, Moonlight to Apollo streaming, safe sync and Sync now. Test steps are on To test (Go-Box groups). Undo: the .before-gobox copies next to each changed file."
   },
   {
    "id": "i1210big2",
@@ -60,7 +62,7 @@
    "status": "open",
    "source": "chat",
    "created": "2026-12-10T17:51:05Z",
-   "text": "Doghouse: finish all the themes and idle screens, and add a new theme in Camp Map's hand-drawn style."
+   "text": "Doghouse: finish all the themes and idle screens, and add a new theme in Camp Map's hand-drawn style. Dec 10: concepts for the Camp Map theme (and the empty Prism slot) shown in chat first; Studio idle screens get real light versions, Gouache gets idle screens."
   },
   {
    "id": "i1210big1",
@@ -69,7 +71,7 @@
    "status": "open",
    "source": "chat",
    "created": "2026-12-10T17:51:05Z",
-   "text": "Doghouse: build or connect every app tile still marked \"coming\"."
+   "text": "Doghouse: build or connect every app tile still marked \"coming\". Dec 10 picks: build Classics, Lyric maker and Storybook maker (next chat). Build challenge, Family recipes, Where in the world and 3D print stay coming soon."
   },
   {
    "id": "fh1210av1",

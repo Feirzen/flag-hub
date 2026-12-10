@@ -912,6 +912,120 @@
    "step": "On another device, sign in with the test account: the same decks show up.",
    "status": "open",
    "created": "2026-12-10T18:37:52Z"
+  },
+  {
+   "id": "t093",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Go-Box setup",
+   "step": "Plug the Seagate into the Hub. Run Rebuild Doghouse on the desktop, then double-click R:\\HomeBox\\Apps\\HomeBox\\setup\\48_make_gobox.bat and say Yes to Windows. It ends with \"done\"; the log says Moonlight ready and Apollo is at C:\\Program Files\\Apollo.",
+   "status": "open",
+   "created": "2026-12-10T19:00:00Z",
+   "tip": "Takes a few minutes. Nothing gets deleted: leftovers from the old copy move to P:\\_old-safety-copy."
+  },
+  {
+   "id": "t094",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Go-Box setup",
+   "step": "On the Hub open https://localhost:47990 (Apollo's page). Make a username and password the first time. Under Applications you see RetroBat and Jackbox next to Desktop and Steam Big Picture.",
+   "status": "open",
+   "created": "2026-12-10T19:00:00Z",
+   "tip": "If RetroBat or Jackbox is missing, add it there: name + the program path from the 48 log."
+  },
+  {
+   "id": "t095",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Go-Box setup",
+   "step": "Doghouse > Settings > Health > Go-Box: it says Syncing now. Later (first sync can take hours) it shows Last sync with a fresh time, and Sync Go-Box now works when you press it.",
+   "status": "open",
+   "created": "2026-12-10T19:00:00Z"
+  },
+  {
+   "id": "t096",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Go-Box setup",
+   "step": "Open P:\\GoBox: there's Mirror, Moonlight, Vault and Start Doghouse.bat. P:\\GoBox\\Mirror has no Downloads, Personal or SteamLibrary folders.",
+   "status": "open",
+   "created": "2026-12-10T19:00:00Z"
+  },
+  {
+   "id": "t097",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Go-Box on the laptop",
+   "step": "Plug the Go-Box into the laptop, open the drive and double-click Start Doghouse.bat: the Doghouse opens. Games tiles show a little house (runs here) or a wifi mark (streams from the Hub); focus one and the word slides out.",
+   "status": "open",
+   "created": "2026-12-10T19:00:00Z",
+   "tip": "The drive letter may not be P: on the laptop. That's fine."
+  },
+  {
+   "id": "t098",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Go-Box on the laptop",
+   "step": "Jam tiles (UltraStar, YARG, ITGmania) show a filled orange house: Plays here only. Plug a mic into the laptop and open UltraStar: it runs from the drive.",
+   "status": "open",
+   "created": "2026-12-10T19:00:00Z"
+  },
+  {
+   "id": "t099",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Go-Box on the laptop",
+   "step": "On the laptop open Moonlight from the Go-Box folder, pick wills-home-pc, and type the PIN it shows into Apollo's page on the Hub (PIN tab). Then in Moonlight: Add PC > naverogflix.duckdns.org.",
+   "status": "open",
+   "created": "2026-12-10T19:00:00Z",
+   "tip": "One-time pairing. Do it at home."
+  },
+  {
+   "id": "t100",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Go-Box on the laptop",
+   "step": "Steam tile on the laptop: Steam Big Picture from the Hub shows up on the laptop and your controller works. Quit it: you're back in the Doghouse.",
+   "status": "open",
+   "created": "2026-12-10T19:00:00Z"
+  },
+  {
+   "id": "t101",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Go-Box on the laptop",
+   "step": "Play RetroBat on the laptop: a SNES or Wii game runs. PS2, PS3, Wii U and Xbox aren't in the list; the Big consoles tile streams them from the Hub instead.",
+   "status": "open",
+   "created": "2026-12-10T19:00:00Z"
+  },
+  {
+   "id": "t102",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Go-Box on the laptop",
+   "step": "Family photos tile says it lives at home. Jellyfin opens the naverogflix site and you can sign in.",
+   "status": "open",
+   "created": "2026-12-10T19:00:00Z"
+  },
+  {
+   "id": "t103",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Go-Box on the laptop",
+   "step": "Save a game on the laptop, plug the Go-Box back into the Hub, press Sync Go-Box now: the save is there on the Hub.",
+   "status": "open",
+   "created": "2026-12-10T19:00:00Z",
+   "tip": "Saves always come home before the Hub copies anything to the drive."
+  },
+  {
+   "id": "t104",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Go-Box streaming away",
+   "step": "Laptop on your phone's hotspot (not home Wi-Fi): press the Steam tile. It streams from the Hub.",
+   "status": "open",
+   "created": "2026-12-10T19:00:00Z",
+   "tip": "If it can't connect, your router didn't open the ports by itself. Forward TCP 47984, 47989, 48010 and UDP 47998-48000 to the Hub in the router (never 47990, that's Apollo's settings page)."
   }
  ],
  "guides": {
@@ -1174,6 +1288,38 @@
    "mins": 18,
    "about": "Step 5 of your big list: public copies of your apps that anyone can use, with their own stuff saved in their own browser. Your private apps and data stay exactly as they are. Music Space and Study Decks go first.",
    "waitFor": "Approve the two proposals first, then wait for the night shift to merge them."
+  },
+  "homebox|Go-Box setup": {
+   "order": 6,
+   "tags": [
+    "At the PC",
+    "One-time setup"
+   ],
+   "where": "Z240 with the Seagate plugged in",
+   "mins": 15,
+   "about": "The Seagate becomes the Go-Box: the same Ruby's Doghouse you can run on the laptop or a friend's PC. This sets it up, puts Moonlight on it and installs Apollo (the streaming host) on the Hub."
+  },
+  "homebox|Go-Box on the laptop": {
+   "order": 7,
+   "tags": [
+    "Laptop",
+    "Controller"
+   ],
+   "where": "Laptop at home, Go-Box plugged in",
+   "mins": 20,
+   "about": "Checks the Go-Box Doghouse on the laptop: what runs right there, what streams from the Hub, and that trip saves come back home.",
+   "waitFor": "Do Go-Box setup first and let the first sync finish."
+  },
+  "homebox|Go-Box streaming away": {
+   "order": 8,
+   "tags": [
+    "Laptop",
+    "Quick"
+   ],
+   "where": "Laptop on a phone hotspot",
+   "mins": 5,
+   "about": "You chose streaming from anywhere, like Jellyfin. This checks the Hub can be reached when you're not on home Wi-Fi.",
+   "waitFor": "Pair Moonlight at home first (Go-Box on the laptop)."
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."
