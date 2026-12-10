@@ -108,7 +108,56 @@ async function handle(request, env) {
     });
   }
 
+  if (p === "/_fh/song-request") return songRequest(request, env);
+
   return json(404, { message: "Not found." });
+}
+
+/* ---------- song requests (public: guests on Jam Index can ask for songs) ----------
+   One inbox for every app: data/requests.json, each entry tagged with its app and room.
+   Anyone may ADD a request (no login), but only through this narrow door: short text
+   fields, known apps/tags only, one request per visitor every 20 seconds, 300 open max.
+   Reading and marking them done happens in requests.html, signed in like the rest of the Hub. */
+const REQUEST_APPS = { jam: ["dance", "rock", "sing", "step"] };
+const REQ_FILE = "data/requests.json";
+const clip = (v, n) => String(v ?? "").replace(/[\u0000-\u001f\u007f]/g, " ").replace(/\s+/g, " ").trim().slice(0, n);
+async function songRequest(request, env) {
+  if (request.method !== "POST") return json(405, { error: "Send a POST." });
+  if (!env.GITHUB_TOKEN) return json(503, { error: "Requests aren't switched on yet." });
+  let body; try { body = await request.json(); } catch { return json(400, { error: "That didn't look right. Try again." }); }
+  if (body.hp) return json(200, { ok: true }); // the hidden "leave empty" box was filled: a bot. Pretend it worked.
+  const app = clip(body.app, 20), tag = clip(body.room || body.tag, 20).toLowerCase();
+  if (!REQUEST_APPS[app] || !REQUEST_APPS[app].includes(tag)) return json(400, { error: "Pick a room first." });
+  const song = clip(body.song, 120), artist = clip(body.artist, 120), name = clip(body.name, 40);
+  if (song.length < 2) return json(400, { error: "Type the song name." });
+  const ip = request.headers.get("cf-connecting-ip") || "unknown";
+  const cache = caches.default, key = new Request(`https://rate.flag-hub/req/${encodeURIComponent(ip)}`);
+  if (await cache.match(key)) return json(429, { error: "One at a time! Try again in a few seconds." });
+  await cache.put(key, new Response("1", { headers: { "cache-control": "max-age=20" } }));
+  const gh = (method, payload) => fetch(`https://api.github.com/repos/${REPO}/contents/${REQ_FILE}`, {
+    method,
+    headers: { authorization: `Bearer ${env.GITHUB_TOKEN}`, accept: "application/vnd.github+json", "user-agent": "flag-hub-worker", "x-github-api-version": "2022-11-28", "content-type": "application/json" },
+    body: payload ? JSON.stringify(payload) : undefined,
+  });
+  const entry = { id: "r" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), app, tag, song, artist, name, at: new Date().toISOString(), status: "new" };
+  for (let tries = 0; tries < 3; tries++) {
+    const cur = await gh("GET");
+    let data = { version: 1, requests: [] }, sha;
+    if (cur.ok) {
+      const j = await cur.json(); sha = j.sha;
+      try { data = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g, "")), (c) => c.charCodeAt(0)))); } catch { return json(500, { error: "The inbox file is damaged. Nothing was saved." }); }
+    } else if (cur.status !== 404) return json(502, { error: "Couldn't reach the inbox. Try again in a bit." });
+    data.requests = Array.isArray(data.requests) ? data.requests : [];
+    if (data.requests.filter((r) => r.status === "new").length >= 300) return json(429, { error: "The request box is full right now. Tell the host!" });
+    const dupe = data.requests.find((r) => r.status === "new" && r.tag === tag && r.song.toLowerCase() === song.toLowerCase());
+    if (dupe) { dupe.votes = (dupe.votes || 1) + 1; } else data.requests.push(entry);
+    const text = JSON.stringify(data, null, 1);
+    const b64 = btoa(Array.from(new TextEncoder().encode(text), (b) => String.fromCharCode(b)).join(""));
+    const put = await gh("PUT", { message: `Song request (${tag}): ${song}`, content: b64, ...(sha ? { sha } : {}) });
+    if (put.ok) return json(200, { ok: true, votes: dupe ? dupe.votes : 1 });
+    if (put.status !== 409 && put.status !== 422) return json(502, { error: "Couldn't save the request. Try again in a bit." });
+  }
+  return json(503, { error: "Lots of requests at once. Try again in a minute." });
 }
 
 /* The private door other apps use (their wrangler.jsonc points HUB at this entrypoint). */

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Requests · Flag Hub</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f0f13">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root { --bg:#0f0f13; --card:#18181f; --card2:#131318; --line:#26262f; --ink:#ececf1; --ink2:#b9b9c4; --ink3:#7d7d89; --yes:#2fa86a; --no:#e5484d; --teal:#2bb5a0;
+  --fd:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif; --fb:"Instrument Sans",ui-sans-serif,system-ui,sans-serif; --ease:cubic-bezier(.2,.8,.2,1); }
+@media (prefers-color-scheme: light) { :root { --bg:#f6f5f1; --card:#fff; --card2:#f0eee8; --line:#e2dfd6; --ink:#1b1b20; --ink2:#4a4a55; --ink3:#77778a; } }
+* { box-sizing: border-box; } html, body { margin: 0; }
+body { background: var(--bg); color: var(--ink); font-family: var(--fb); padding: calc(16px + env(safe-area-inset-top)) 16px 40px; -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.wrap { max-width: 640px; margin: 0 auto; }
+header { display: flex; align-items: center; gap: 10px; }
+header a { width: 42px; height: 42px; border-radius: 12px; border: 1px solid var(--line); display: grid; place-items: center; color: var(--ink); }
+h1 { font-family: var(--fd); font-size: 28px; margin: 0; }
+.sub { color: var(--ink3); font-size: 13px; margin: 2px 0 0; }
+.tabs { display: flex; gap: 6px; overflow-x: auto; margin: 16px 0 10px; scrollbar-width: none; }
+.tabs button { flex: none; height: 40px; padding: 0 14px; border-radius: 20px; border: 1px solid var(--line); background: var(--card); display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 14px; }
+.tabs button.on { background: var(--ink); color: var(--bg); border-color: transparent; }
+.tabs .n { font-size: 12px; opacity: .7; }
+.tabs .dot { width: 9px; height: 9px; border-radius: 50%; }
+.show { display: flex; gap: 6px; margin-bottom: 12px; }
+.show button { height: 32px; padding: 0 12px; border-radius: 16px; border: 0; background: transparent; color: var(--ink3); font-size: 13px; font-weight: 600; }
+.show button.on { background: var(--card2); color: var(--ink); }
+.list { display: grid; gap: 8px; }
+.req { display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); animation: in .3s var(--ease); }
+@keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.req.gone { opacity: 0; transform: translateX(30px); transition: all .3s var(--ease); }
+.tagdot { width: 40px; height: 40px; flex: none; border-radius: 12px; display: grid; place-items: center; color: #1b1b20; }
+.req .m { flex: 1; min-width: 0; }
+.req .t { font-weight: 700; font-size: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.req .a { color: var(--ink2); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.req .w { color: var(--ink3); font-size: 12px; margin-top: 2px; }
+.votes { font-weight: 700; color: var(--teal); }
+.act { width: 44px; height: 44px; flex: none; border-radius: 14px; border: 1px solid var(--line); background: var(--card2); display: grid; place-items: center; transition: transform .2s; }
+.act:active { transform: scale(.9); }
+.act.yes { color: var(--yes); } .act.no { color: var(--no); }
+.act:disabled { opacity: .4; }
+.empty, .note { text-align: center; color: var(--ink3); padding: 40px 10px; }
+.note.bad { color: var(--no); }
+.tools { display: flex; gap: 8px; margin-top: 16px; }
+.tools button { flex: 1; height: 44px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); font-weight: 600; display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); opacity: 0; padding: 10px 16px; border-radius: 14px; background: var(--ink); color: var(--bg); font-weight: 600; transition: all .25s; pointer-events: none; }
+.toast.on { opacity: 1; transform: translate(-50%, 0); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="./" aria-label="Back to the Flag Hub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+    <div><h1>Requests</h1><p class="sub" id="sub">Songs guests asked for</p></div>
+  </header>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Filter by room"></div>
+  <div class="show" role="group" aria-label="Show"><button class="on" data-show="new">To add</button><button data-show="done">Added</button><button data-show="skip">Skipped</button></div>
+  <div class="list" id="list"><p class="note">Loading…</p></div>
+  <div class="tools"><button id="copy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>Copy list</button><button id="reload"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>Refresh</button></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function () {
+  'use strict';
+  // Tags: one per app room. Add new apps here when they get a request button.
+  const TAGS = {
+    dance: { name: 'Dance', color: '#E85D9A', icon: '<circle cx="13" cy="4" r="2"/><path d="M13 7l-2 6 3 3v5M11 13l-4 2M13 8l4 3 3-1"/>' },
+    rock: { name: 'Rock', color: '#F0A33A', icon: '<path d="M14 4l6 6-3 1-6 6a3 3 0 1 1-4-4l6-6z"/><path d="M8 16l-4 4"/>' },
+    sing: { name: 'Sing', color: '#5BB6B0', icon: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>' },
+    step: { name: 'Step', color: '#A8C94A', icon: '<path d="M12 3l-4 4h3v4h2V7h3zM12 21l4-4h-3v-4h-2v4H8zM3 12l4-4v3h4v2H7v3zM21 12l-4 4v-3h-4v-2h4V8z"/>' },
+  };
+  const FILE = 'data/requests.json';
+  const onCF = !/github\.io$/.test(location.hostname);
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  let data = { version: 1, requests: [] }, sha = null, tag = 'all', show = 'new', busy = false;
+
+  function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('on'), 2400); }
+  const dec = (b64) => new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\n/g, '')), (c) => c.charCodeAt(0)));
+  const enc = (txt) => btoa(Array.from(new TextEncoder().encode(txt), (b) => String.fromCharCode(b)).join(''));
+  const ago = (iso) => { const m = Math.round((Date.now() - new Date(iso)) / 60000); return m < 60 ? `${m}m ago` : m < 1440 ? `${Math.round(m / 60)}h ago` : new Date(iso).toLocaleDateString(); };
+
+  async function load() {
+    $('#list').innerHTML = '<p class="note">Loading…</p>';
+    try {
+      let r;
+      if (onCF) r = await fetch('/_fh/contents/' + FILE, { cache: 'no-store' });
+      else r = await fetch('https://raw.githubusercontent.com/Feirzen/flag-hub/main/' + FILE + '?t=' + Date.now());
+      if (r.status === 404) { data = { version: 1, requests: [] }; sha = null; return render(); }
+      if (r.status === 401) { $('#list').innerHTML = '<p class="note bad">Sign in to see requests. Open the Flag Hub first, then come back.</p>'; return; }
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      if (onCF) { const j = await r.json(); sha = j.sha; data = JSON.parse(dec(j.content)); }
+      else data = await r.json();
+      if (!Array.isArray(data.requests)) data.requests = [];
+      render();
+    } catch (e) {
+      $('#list').innerHTML = '<p class="note bad">Couldn\'t load requests. <button class="act" id="retry" aria-label="Try again" style="display:inline-grid;vertical-align:middle;margin-left:6px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg></button></p>';
+      $('#retry').onclick = load;
+    }
+  }
+  function visible() { return data.requests.filter((r) => (tag === 'all' || r.tag === tag) && (r.status || 'new') === show).sort((a, b) => (b.votes || 1) - (a.votes || 1) || b.at.localeCompare(a.at)); }
+  function render() {
+    const openN = (t) => data.requests.filter((r) => (r.status || 'new') === 'new' && (t === 'all' || r.tag === t)).length;
+    $('#tabs').innerHTML = [['all', 'All', '']].concat(Object.entries(TAGS).map(([k, v]) => [k, v.name, v.color]))
+      .map(([k, n, c]) => `<button role="tab" aria-selected="${tag === k}" class="${tag === k ? 'on' : ''}" data-tag="${k}">${c ? `<span class="dot" style="background:${c}"></span>` : ''}${n}<span class="n">${openN(k) || ''}</span></button>`).join('');
+    document.querySelectorAll('[data-show]').forEach((b) => b.classList.toggle('on', b.dataset.show === show));
+    $('#sub').textContent = onCF ? `${openN('all')} waiting to be added` : 'Read-only here. Open the Hub on Cloudflare to mark them.';
+    const list = visible();
+    if (!list.length) { $('#list').innerHTML = `<p class="empty">${show === 'new' ? 'No requests waiting.' : 'Nothing here yet.'}</p>`; return; }
+    $('#list').innerHTML = list.map((r) => { const t = TAGS[r.tag] || { name: r.tag, color: '#999', icon: '' }; return `<div class="req" data-id="${esc(r.id)}">
+      <span class="tagdot" style="background:${t.color}" title="${esc(t.name)}"><svg viewBox="0 0 24 24" aria-hidden="true">${t.icon}</svg></span>
+      <div class="m"><div class="t">${esc(r.song)}</div>${r.artist ? `<div class="a">${esc(r.artist)}</div>` : ''}<div class="w">${(r.votes || 1) > 1 ? `<span class="votes">×${r.votes}</span> · ` : ''}${r.name ? esc(r.name) + ' · ' : ''}${ago(r.at)}</div></div>
+      ${onCF ? (show === 'new' ? `<button class="act yes" data-do="done" aria-label="Added"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button><button class="act no" data-do="skip" aria-label="Skip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>` : `<button class="act" data-do="new" aria-label="Move back to To add"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14L4 9l5-5M4 9h11a5 5 0 0 1 0 10h-3"/></svg></button>`) : ''}
+    </div>`; }).join('');
+  }
+  async function save(id, status, row) {
+    if (busy) return; busy = true;
+    row.querySelectorAll('button').forEach((b) => { b.disabled = true; });
+    for (let tries = 0; tries < 2; tries++) {
+      const item = data.requests.find((r) => r.id === id); if (!item) break;
+      const before = item.status; item.status = status; item.doneAt = status === 'new' ? undefined : new Date().toISOString();
+      try {
+        const r = await fetch('/_fh/contents/' + FILE, { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ message: `Requests: ${status} "${item.song}"`, content: enc(JSON.stringify(data, null, 1)), sha }) });
+        if (r.ok) { sha = (await r.json()).content.sha; row.classList.add('gone'); setTimeout(render, 280); toast(status === 'done' ? 'Marked added ✓' : status === 'skip' ? 'Skipped' : 'Moved back'); busy = false; return; }
+        item.status = before;
+        if (r.status === 409 || r.status === 422) { await load(); continue; } // someone added a request meanwhile
+        throw new Error('HTTP ' + r.status);
+      } catch (e) { item.status = before; toast("Couldn't save. Check your connection."); break; }
+    }
+    row.querySelectorAll('button').forEach((b) => { b.disabled = false; }); busy = false;
+  }
+  document.addEventListener('click', (e) => {
+    const t = e.target.closest('[data-tag]'); if (t) { tag = t.dataset.tag; render(); return; }
+    const s = e.target.closest('[data-show]'); if (s) { show = s.dataset.show; render(); return; }
+    const d = e.target.closest('[data-do]'); if (d) { const row = d.closest('.req'); save(row.dataset.id, d.dataset.do, row); }
+  });
+  $('#reload').onclick = load;
+  $('#copy').onclick = async () => {
+    const list = data.requests.filter((r) => (r.status || 'new') === 'new');
+    const txt = 'Song requests to add:\n' + Object.entries(TAGS).map(([k, v]) => { const l = list.filter((r) => r.tag === k); return l.length ? `\n${v.name}:\n` + l.map((r) => `- ${r.song}${r.artist ? ' by ' + r.artist : ''}${(r.votes || 1) > 1 ? ` (x${r.votes})` : ''}`).join('\n') : ''; }).join('');
+    try { await navigator.clipboard.writeText(txt); toast('Copied. Paste it to Claude.'); } catch (e) { toast("Couldn't copy on this device"); }
+  };
+  load();
+})();
+</script>
+</body>
+</html>
