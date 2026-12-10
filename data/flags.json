@@ -1606,11 +1606,12 @@
    "summary": "Add the free Jellyfin Roku app, rip DVDs to MKV, and add Intro Skipper so the Roku shows Skip Intro and Skip Credits buttons. Skip the FAST and IPTV playlists in Jellyfin (the popular ones were shut down and the rest are shaky); use Pluto or Tubi's own Roku apps instead.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1209jelly",
    "images": [],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-09T22:40:00Z",
    "flagIds": [
     "rem-19"
-   ]
+   ],
+   "decidedAt": "2026-12-10T06:03:53.416Z"
   }
  ],
  "runs": [
