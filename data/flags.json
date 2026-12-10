@@ -58,7 +58,8 @@
    "status": "open",
    "source": "claude",
    "created": "2026-12-10T10:56:33.982Z",
-   "text": "Cloudflare move: the test steps moved to the To test page. Left for you: in about a week, tell Claude to turn off GitHub Pages (mention the Music Space Campfire and Interview Prep widgets still load data from github.io)."
+   "text": "Cloudflare move: the test steps moved to the To test page. Left for you: in about a week, tell Claude to turn off GitHub Pages (mention the Music Space Campfire and Interview Prep widgets still load data from github.io).\nAlso: the RetroBat Wizard 3.6 prep (flag frbw36cf) is built by the PC night shift, which is switched off right now. Turn the PC switch on (Light is enough) on a night your PC is on, and it'll build it as a proposal only, nothing goes to your friends' drives until you approve.",
+   "editedAt": "2026-12-10T15:30:04Z"
   },
   {
    "id": "frbw36cf",

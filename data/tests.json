@@ -540,6 +540,42 @@
    "step": "On your phone off Wi-Fi, open https://books.naverogflix.duckdns.org : Audiobookshelf loads and plays.",
    "status": "open",
    "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t055",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Branch previews fixed",
+   "step": "Open a waiting proposal in the Hub (Music Space sheet notes or Jam Index polish) and tap its preview link: it asks you to sign in, then shows the proposed version.",
+   "status": "open",
+   "created": "2026-12-10T15:30:04Z"
+  },
+  {
+   "id": "t056",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Branch previews fixed",
+   "step": "On that preview, open the gear and tap Flag: the sheet opens (flags from previews save to the same Hub).",
+   "status": "open",
+   "created": "2026-12-10T15:30:04Z"
+  },
+  {
+   "id": "t057",
+   "app": "blueprints",
+   "lane": "cloud",
+   "for": "Bilingual Blueprints night shift",
+   "step": "In BB Hub, set the night shift switch to Light, then plant a small test flag (like a typo fix) on the example site.",
+   "status": "open",
+   "created": "2026-12-10T15:30:04Z"
+  },
+  {
+   "id": "t058",
+   "app": "blueprints",
+   "lane": "cloud",
+   "for": "Bilingual Blueprints night shift",
+   "step": "Next morning: BB Hub shows that flag as fixed or waiting for your OK, with before/after pictures.",
+   "status": "open",
+   "created": "2026-12-10T15:30:04Z"
   }
  ]
 }
