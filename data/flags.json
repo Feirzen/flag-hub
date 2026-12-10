@@ -64,10 +64,12 @@
    "id": "i1210big5",
    "project": "Flag Hub",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "chat",
    "created": "2026-12-10T17:51:05Z",
-   "text": "Build the public side of the Cloudflare apps as planned in the Cloudflare move chat (public copies with their own logins or fake data, your data stays private). First step built: public copies of Music Space and Study Decks (waiting under Needs you)."
+   "text": "Build the public side of the Cloudflare apps as planned in the Cloudflare move chat (public copies with their own logins or fake data, your data stays private). First step built: public copies of Music Space and Study Decks (waiting under Needs you).",
+   "resolvedAt": "2026-12-10T22:18:36Z",
+   "resolution": "Live Dec 10: music-space-public and study-decks-public (make your own decks, free accounts, share links). Panic Button stays private; Bulk Manager waits for its rebuild."
   },
   {
    "id": "i1210big4",
