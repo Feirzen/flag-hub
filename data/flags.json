@@ -22,7 +22,8 @@
   "Unsorted",
   "Flag Hub",
   "Bilingual Blueprints",
-  "HomeBox"
+  "HomeBox",
+  "Jam Index"
  ],
  "flags": [
   {
@@ -1688,6 +1689,33 @@
     "rem-19"
    ],
    "decidedAt": "2026-12-10T06:03:53.416Z"
+  },
+  {
+   "id": "p1210jamfx",
+   "project": "Jam Index",
+   "lane": "cloud",
+   "title": "Jam Index: soft animations, room touches, and TV mode",
+   "summary": "Songs rise in gently when a room opens, Rock's title sways like a taped-up poster, Step glows like an arcade marquee, and Sing breathes soft neon, all off with Reduce Motion. On the Doghouse TV, arrow keys, a remote or a controller move a big focus ring around every page (A opens, B goes back), and the buttons stay in the same spots in every room.",
+   "link": "https://github.com/Feirzen/Dance-index/pull/2",
+   "images": [
+    "previews/p1210jamfx/before.png",
+    "previews/p1210jamfx/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.4,
+     "y": 0.37,
+     "r": 0.12
+    },
+    {
+     "x": 0.82,
+     "y": 0.86,
+     "r": 0.12
+    }
+   ],
+   "status": "waiting",
+   "created": "2026-12-10T12:00:00Z",
+   "flagIds": []
   }
  ],
  "runs": [
