@@ -1,0 +1,15 @@
+{
+ "version": 1,
+ "requests": [
+  {
+   "id": "rmxi1yk12vggl",
+   "app": "jam",
+   "tag": "dance",
+   "song": "Claude test request (skip me)",
+   "artist": "",
+   "name": "Test",
+   "at": "2026-12-10T21:11:50.246Z",
+   "status": "new"
+  }
+ ]
+}
