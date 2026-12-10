@@ -1,8 +1,22 @@
 # Moving to Cloudflare
 
-Status (Dec 9): **"go" given.** The Cloudflare setup is now on `main` in every repo. GitHub Pages
-keeps working the same (the kit falls back to github.io there), so both addresses run side by side
-until Pages is turned off.
+Status (Dec 9-10): **live.** Every app below runs on Cloudflare at
+`https://<name>.wills-steven02.workers.dev/`, built automatically from `main`. GitHub Pages
+still works too, until it gets turned off.
+
+## Who can open what
+
+- **Just you** (sign-in with your Cloudflare account): flag-hub, study-decks, music-space,
+  panicbutton, resilience-notes, bulk-manager, trip-board, interview-prep, gre-quant-daily.
+  Preview links (branch builds) are behind the same sign-in.
+- **Public:** camp-map, dance-index.
+- **Change who can open an app:** Zero Trust > Access controls > Applications > the app > Policies.
+  To let friends or coworkers in, make a reusable policy (Access controls > Policies) that
+  allows their emails, and add it to that app. Free for up to 50 people.
+- **Saving flags** only works for the email in flag-hub's `ALLOWED_EMAILS`, even for people
+  who can open an app.
+- **Make an app public:** delete its Access application. **Make a public app private:** add one
+  (Workers & Pages > the app > Settings > Domains & Routes > Enable Cloudflare Access).
 
 ## What's on the `cloudflare` branches
 
