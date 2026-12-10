@@ -407,6 +407,63 @@
     "trip board"
    ],
    "archived": true
+  },
+  {
+   "id": "jam-index",
+   "name": "Jam Index",
+   "labels": [
+    "Jam Index",
+    "Dance Index"
+   ],
+   "lane": "cloud",
+   "repo": "Feirzen/Dance-index",
+   "url": "https://dance-index.wills-steven02.workers.dev/",
+   "state": "on",
+   "vision": {
+    "for": "Every song we can dance, rock, sing and step to at the Doghouse, so guests and family pick songs together fast",
+    "never": [
+     "Hand-edit the song lists (Dance comes from scripts/build_data.py, Rock/Sing/Step from scripts/scan_jam.py)",
+     "Move buttons to different spots between rooms",
+     "Add logins or accounts",
+     "Loud or shrill sounds"
+    ],
+    "now": "Polish, TV mode, and song requests flowing into the Hub inbox"
+   },
+   "say": [
+    "jam index",
+    "dance index",
+    "jam",
+    "song index"
+   ],
+   "denied": [],
+   "icon": "icons/apps/jam-index.png"
+  },
+  {
+   "id": "camp-map",
+   "name": "Camp Map",
+   "labels": [
+    "Camp Map"
+   ],
+   "lane": "cloud",
+   "repo": "Feirzen/camp-map",
+   "url": "https://camp-map.wills-steven02.workers.dev/",
+   "state": "on",
+   "vision": {
+    "for": "Find free, dog-friendly, Civic-friendly camping near Lehi with the rules and cool spots nearby, even offline",
+    "never": [
+     "Hand-edit data/ land, poi or trails files (a bot refreshes them)",
+     "Change how saved pins are stored",
+     "Research current fire restrictions or bear sightings automatically"
+    ],
+    "now": "Pin export and sharing with Ri, smoother offline"
+   },
+   "say": [
+    "camp map",
+    "camping map",
+    "camping app"
+   ],
+   "denied": [],
+   "icon": "icons/apps/camp-map.png"
   }
  ],
  "otherSay": {
