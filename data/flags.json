@@ -1787,6 +1787,18 @@
    "flagIds": [],
    "shippedAt": "2026-12-10T14:05:16Z",
    "decidedAt": "2026-12-10T14:05:16Z"
+  },
+  {
+   "id": "p1210cmpins",
+   "project": "Camp Map",
+   "lane": "cloud",
+   "title": "Export, import and share your pins",
+   "summary": "The gear menu gets My pins: save your pins as a GPX file that opens in Apple Maps, or bring them back in without duplicates. Every spot card gets a Share button that sends the name plus an Apple Maps link, great for Ri.",
+   "link": "https://github.com/Feirzen/camp-map/pull/2",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-10T14:07:55Z",
+   "flagIds": []
   }
  ],
  "runs": [
