@@ -131,7 +131,8 @@
    "link": "https://github.com/Feirzen/Dance-index/pull/2",
    "step": "Rooms: songs float in softly; Rock title sways a little, Step glows, Sing pulses. Nothing feels fast or busy.",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "tip": "Claude checked the timing: the loops take 4 to 26 seconds and entrances under a second, and it calms down if your phone has Reduce Motion on. This is just your eye test."
   },
   {
    "id": "t012",
@@ -253,7 +254,8 @@
    "link": "https://github.com/Feirzen/study-decks/pull/24",
    "step": "Open Study Decks online, close it, airplane mode on, reopen and start a quiz: it still works.",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "tip": "Needs your phone in real airplane mode, so Claude can't do this one."
   },
   {
    "id": "t023",
@@ -310,7 +312,8 @@
    "link": "https://github.com/Feirzen/camp-map/pull/1",
    "step": "Airplane mode, reopen Camp Map: the map opens; tap a spot and weather says \"Weather unavailable offline\".",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "tip": "Needs your phone in real airplane mode, so Claude can't do this one."
   },
   {
    "id": "t028",
