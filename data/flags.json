@@ -1424,11 +1424,12 @@
    "summary": "Anyone can use Music Space at its own -public address: built-in songs, lessons and tools, with their stuff saved in their browser. No sync, no Spotify, no family password, and the lessons say \"your duet partner\" instead of Ri. Your private app doesn't change.",
    "link": "https://github.com/Feirzen/music-space/pull/9",
    "images": [],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-10T18:15:30Z",
    "flagIds": [
     "i1210big5"
-   ]
+   ],
+   "decidedAt": "2026-12-10T20:28:23.485Z"
   },
   {
    "id": "prbw36",
