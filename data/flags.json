@@ -1757,6 +1757,21 @@
    "status": "waiting",
    "created": "2026-12-10T12:30:00Z",
    "flagIds": []
+  },
+  {
+   "id": "p1210msstamp",
+   "project": "Music Space",
+   "lane": "cloud",
+   "title": "One command keeps phones on the newest version",
+   "summary": "Adds a tiny script that stamps sw.js with a fingerprint of the app files, so phones always see \"New version ready\" after a change and nobody has to remember to bump the version by hand. Nothing in the app changes; if you like it, the same script copies into your other apps.",
+   "link": "https://github.com/Feirzen/music-space/pull/8",
+   "images": [
+    "previews/p1210msstamp/before.png",
+    "previews/p1210msstamp/after.png"
+   ],
+   "status": "waiting",
+   "created": "2026-12-10T13:30:00Z",
+   "flagIds": []
   }
  ],
  "runs": [
