@@ -26,6 +26,17 @@
  ],
  "flags": [
   {
+   "id": "frbw36cf",
+   "project": "RetroBat Wizard",
+   "kind": "fix",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-10T06:48:00.163Z",
+   "priority": true,
+   "lane": "pc",
+   "text": "BIG CHANGE, PROPOSAL ONLY (never ship, never publish a release, never change latest.ini or latest-dev.ini, never make the repo private): build wizard 3.6 so the repo can go private later without breaking friends' drives. Why: the installer zip in the public repo has the friends key (GitHub key for retrobat-wizard-social) built in, so anyone can unpack it; and every drive downloads updates (UpdateEngine.ps1 Invoke-UpdFetch / Get-UpdRawUrl) and the library (GameLibrary.ps1 Get-LibCatalog / Invoke-LibFetch, raw.githubusercontent.com/Feirzen/retrobat-wizard) with no key, so going private today would break them. Build on a branch: (1) when a friends key exists (Get-SocialToken) and the URL is raw.githubusercontent.com/Feirzen/retrobat-wizard/..., add 'Authorization: token <key>' to those requests; with no key, behave exactly as today. Never send the key to any other host, and never log it. (2) Same for the installer (Install-Wizard.ps1, $RBI.Token) when it downloads package/wizard-package.zip. (3) Tests in tools/tests for: key present, key missing, other hosts get no header. Run the existing tests too. Then write the proposal for Naverog: what changed, test results, and the go-private order: release 3.6 to Dev, then Stable; wait until every drive reports 3.6; he edits the friends key so it can also read retrobat-wizard (or makes a new one) and sends it out; make the repo private; move the website to Cloudflare behind a Friends login; turn off GitHub Pages. Follow NIGHTSHIFT.md for proposals."
+  },
+  {
    "id": "fmxh6jxit",
    "project": "Claude OS",
    "text": "Ok for Claude OS- I'm going to need something to change. I think it's best use is #1 the cool visuals on my desk and #2 a nice spotify controller, barely better than my phone sitting next to it. All the rest is just a solution looking for a porblem. I think the only huge potential wins it could get into would be integrating into my claude workflow, making projects easier to see and visualize and potentially making them run better, as well as keeping tabs on where things stand. I work in lots of sessions and one database to come back to all the time might be very helpful, especially on multiple devices. Similar to flag hub, but not only visualizing problems, visualizing progress and apps or project's  statuses and etc. Basically a mirror to the flag hub, but the progress and purposes side of it? Idk, maybe we just need to expand the flag hub and retire Claude OS instead, I need it to update quickly and be more helpful than annoying you know? Sometimes there are so many chats it's hard to keep up, but I dont want to add extra steps that hinder our progress either if every chat has to check in with this app all the time, I'd hate to waste so much usage. If we could do it without wasting usage though? I'd love a dashboard for statuses on projects and such. Especially if I can view it from all devices and see flags and all that.",
