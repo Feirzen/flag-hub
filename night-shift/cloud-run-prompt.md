@@ -70,7 +70,7 @@ Only when mode is "big" and budget items are left after step 3. At most 2 new su
 A planted flag with `concept.helps` (or `helps`) is work for him, not app code. Do it like any flag in the budget. Put research, drafts, and plans in flag-hub `notes/<flag id>.md` (short, plain, links at the bottom), mark the flag done with `resolution` "Ready: notes/<flag id>.md", and add one line to the original flag's `note`: "Claude did a piece of this: notes/<flag id>.md". If it means building something in an app, treat it as a normal flag (fix or proposal).
 
 ## 6. Safety (never break these)
-- Merge only PRs he approved in the Hub. Push to main only for the small fixes in step 4, reverts in step 2, and flag-hub's data/flags.json, data/archive.json, data/siri/, status.json, previews/, concepts/, and notes/. Never edit data/apps.json except to append to an app's `denied` list.
+- Merge only PRs he approved in the Hub. Push to main only for the small fixes in step 4, reverts in step 2, and flag-hub's data/flags.json, data/archive.json, data/siri/, data/tests.json, data/progress.json, status.json, previews/, concepts/, and notes/. Never edit data/apps.json except to append to an app's `denied` list.
 - Never edit his data or records: bulk-manager/data/** and logs, study-decks/sets/**, Trip-Board/data/**, flag-hub os/data/**, any file holding his progress or entries. Never delete files (the one exception: Siri notes in data/siri/ after you file them), force-push, rewrite history, or change repo settings, secrets, tokens, or .github/ workflows.
 - Every app keeps the kit `<script src="/_fh/kit.js" …>` tag at the bottom of its pages (it reaches the Hub through the app's own `_cf/worker.js`). Put it back if it's missing (small fix).
 - Apps are hosted on Cloudflare (Workers with static assets), built automatically from `main`. Never edit `wrangler.jsonc`, `_cf/` or `.assetsignore` as part of a fix; those are hosting setup, not app code. Each app's live address is its `url` in data/apps.json.
@@ -82,6 +82,7 @@ A planted flag with `concept.helps` (or `helps`) is work for him, not app code. 
 - Fixed flags: status "done", `resolvedAt`, `resolution` (one plain sentence of what changed).
 - One run entry {at, lane: "cloud", mode, summary (one sentence), items: [{kind: "fixed"|"merged"|"proposed"|"suggested"|"failed", project, text (one short plain sentence)}]}. A rework is a "proposed" item whose text starts "Reworked:". Keep only the last 30 runs.
 - Re-read data/flags.json right before saving and merge your changes in, so you never overwrite flags or notes he added overnight.
+- data/progress.json (the Progress board): for each project you shipped, proposed or changed tonight, update that card's `status` (one plain line), `next`, `who` and `updated`, and tick any `steps` that are now done. Don't touch other cards. When you ship something he should check, add steps to data/tests.json plus a `guides` entry for the group (about, where, mins, tags; see its `_about`).
 - status.json: keep `mode`; set `openFlags` (open flags, all lanes, not counting concepts), `waiting` (proposals "waiting"), `suggestions` (open concepts), `lastRun: {at, summary}`, `updated`.
 - No notifications, no email, no desk display post. The run entry is the report; the Hub shows it.
 

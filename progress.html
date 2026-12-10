@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Progress · Flag Hub</title>
+<meta name="theme-color" content="#0f0f13">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root { --bg:#0f0f13; --card:#18181f; --card2:#131318; --line:#26262f; --ink:#ececf1; --ink2:#b9b9c4; --ink3:#7d7d89;
+  --yes:#2fa86a; --flag:#f08c2e; --teal:#2bb5a0; --violet:#8b7cf6; --blue:#4c9bf0; --grey:#6b6b78;
+  --fd:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif; --fb:"Instrument Sans",ui-sans-serif,system-ui,sans-serif; --ease:cubic-bezier(.2,.8,.2,1); }
+@media (prefers-color-scheme: light) { :root { --bg:#f6f5f1; --card:#fff; --card2:#f0eee8; --line:#e2dfd6; --ink:#1b1b20; --ink2:#4a4a55; --ink3:#77778a; --grey:#a3a3ad; } }
+* { box-sizing: border-box; } html, body { margin: 0; }
+body { background: var(--bg); color: var(--ink); font-family: var(--fb); padding: calc(16px + env(safe-area-inset-top)) 16px 48px; -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+a { color: inherit; }
+svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+[hidden] { display: none !important; }
+.wrap { max-width: 680px; margin: 0 auto; }
+header { display: flex; align-items: center; gap: 10px; }
+header > a { width: 42px; height: 42px; border-radius: 12px; border: 1px solid var(--line); display: grid; place-items: center; }
+h1 { font-family: var(--fd); font-size: 28px; margin: 0; }
+.sub { color: var(--ink3); font-size: 13px; margin: 2px 0 0; }
+.sum { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 16px 0 12px; }
+.sum button { border: 1px solid var(--line); background: var(--card); border-radius: 16px; padding: 10px 12px; text-align: left; transition: transform .2s var(--ease), border-color .2s; }
+.sum button:active { transform: scale(.97); }
+.sum button.on { border-color: var(--ink); }
+.sum b { display: block; font-family: var(--fd); font-size: 24px; line-height: 1.1; }
+.sum span { font-size: 12px; color: var(--ink3); font-weight: 600; }
+.sum .you b { color: var(--teal); } .sum .night b { color: var(--violet); } .sum .test b { color: var(--flag); }
+.filters { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin-bottom: 14px; }
+.filters button { flex: none; height: 32px; padding: 0 12px; border-radius: 16px; border: 0; background: transparent; color: var(--ink3); font-size: 13px; font-weight: 600; }
+.filters button.on { background: var(--card2); color: var(--ink); }
+h2 { font-family: var(--fd); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink3); margin: 20px 4px 8px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; margin-bottom: 10px; overflow: hidden;
+  opacity: 0; transform: translateY(8px); animation: in .45s var(--ease) forwards; animation-delay: calc(var(--i) * 40ms); }
+@keyframes in { to { opacity: 1; transform: none; } }
+.top { width: 100%; display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: start; padding: 14px; border: 0; background: none; text-align: left; }
+.ic { width: 40px; height: 40px; border-radius: 11px; background: var(--card2); display: grid; place-items: center; font-family: var(--fd); font-weight: 700; font-size: 17px; color: var(--ink2); overflow: hidden; }
+.ic img { width: 100%; height: 100%; object-fit: cover; }
+.nm { font-family: var(--fd); font-weight: 700; font-size: 17px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.hd { display: flex; align-items: flex-start; gap: 8px; } .hd .nm { flex: 1; min-width: 0; }
+.body { display: block; min-width: 0; }
+.stage { font-family: var(--fb); font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 9px; background: color-mix(in srgb, var(--c) 16%, transparent); color: var(--c); }
+.track { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; margin: 7px 0 8px; max-width: 220px; }
+.track i { height: 4px; border-radius: 2px; background: var(--line); transform-origin: left; }
+.track i.on { background: var(--c); animation: grow .6s var(--ease) both; animation-delay: calc(var(--i) * 40ms + var(--k) * 90ms + 150ms); }
+@keyframes grow { from { transform: scaleX(0); } }
+.st { font-size: 14px; line-height: 1.45; color: var(--ink2); margin: 0; }
+.next { margin-top: 8px; display: flex; gap: 8px; align-items: flex-start; font-size: 14px; line-height: 1.4; }
+.who { flex: none; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 9px; margin-top: 1px; }
+.who.you { background: color-mix(in srgb, var(--teal) 18%, transparent); color: var(--teal); }
+.who.claude { background: color-mix(in srgb, var(--flag) 18%, transparent); color: var(--flag); }
+.who.night { background: color-mix(in srgb, var(--violet) 20%, transparent); color: var(--violet); }
+.who.none { background: var(--card2); color: var(--ink3); }
+.side { font-size: 11.5px; color: var(--ink3); white-space: nowrap; display: flex; gap: 4px; align-items: center; padding-top: 3px; }
+.cnts { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 9px; }
+.cnt { font-size: 11.5px; font-weight: 700; padding: 2px 7px; border-radius: 8px; background: var(--card2); color: var(--ink2); display: inline-flex; gap: 4px; align-items: center; text-decoration: none; }
+.cnt svg { width: 12px; height: 12px; }
+.cnt.w { color: var(--flag); }
+.chev { transition: transform .3s var(--ease); color: var(--ink3); }
+.card.open .chev { transform: rotate(180deg); }
+.more { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s var(--ease); }
+.card.open .more { grid-template-rows: 1fr; }
+.more > div { overflow: hidden; }
+.in { padding: 0 14px 14px 66px; display: grid; gap: 10px; }
+.purpose { font-size: 13.5px; color: var(--ink3); margin: 0; font-style: italic; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.steps li { display: flex; gap: 8px; align-items: center; font-size: 13.5px; color: var(--ink2); }
+.steps li i { width: 16px; height: 16px; border-radius: 5px; border: 2px solid var(--line); flex: none; display: grid; place-items: center; }
+.steps li.d i { background: var(--yes); border-color: var(--yes); }
+.steps li.d i::after { content: ""; width: 7px; height: 4px; border: 2px solid #fff; border-top: 0; border-right: 0; transform: rotate(-45deg) translate(1px, -1px); }
+.steps li.d { color: var(--ink3); }
+.links { display: flex; gap: 6px; flex-wrap: wrap; }
+.links a { font-size: 12.5px; font-weight: 600; padding: 6px 11px; border-radius: 12px; border: 1px solid var(--line); text-decoration: none; display: inline-flex; gap: 5px; align-items: center; }
+.links a svg { width: 13px; height: 13px; }
+.card.paused { opacity: .72; }
+.empty, .msg { text-align: center; color: var(--ink3); padding: 40px 10px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .card { opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="./" aria-label="Back to the Flag Hub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+    <div><h1>Progress</h1><p class="sub" id="sub">Where every project stands</p></div>
+  </header>
+  <div class="sum" id="sum"></div>
+  <div class="filters" id="filters" role="group" aria-label="Show"></div>
+  <div id="list"><p class="msg">Loading…</p></div>
+</div>
+<script>
+(function () {
+  'use strict';
+  /* data/progress.json holds the hand-kept part (status, next step, whose move, milestones).
+     Counts (open flags, waiting proposals, open tests) are worked out here from the live files, so they're never stale. */
+  const onCF = !/github\.io$/.test(location.hostname);
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const dec = (b64) => new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\n/g, '')), (c) => c.charCodeAt(0)));
+  async function getFile(path) {
+    const r = onCF ? await fetch('/_fh/contents/' + path, { cache: 'no-store' })
+      : await fetch('https://raw.githubusercontent.com/Feirzen/flag-hub/main/' + path + '?t=' + Date.now());
+    if (r.status === 404) return null;
+    if (r.status === 401) throw new Error('signin');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    if (onCF) return JSON.parse(dec((await r.json()).content));
+    return r.json();
+  }
+  const STAGES = { idea: ['Idea', 'var(--grey)', 1], building: ['Building', 'var(--blue)', 2], testing: ['Testing', 'var(--flag)', 3], live: ['Live', 'var(--yes)', 4], paused: ['Paused', 'var(--grey)', 0] };
+  const WHO = { you: 'Your move', claude: 'Claude', night: 'Night shift', none: 'No rush' };
+  const AREAS = ['Apps', 'Doghouse', 'Work', 'Other'];
+  const FILTERS = [['all', 'All'], ['you', 'Your move'], ['building', 'Building'], ['testing', 'Testing'], ['live', 'Live'], ['quiet', 'Paused + ideas']];
+  let P = [], flags = [], props = [], tests = [], apps = {}, filt = 'all', openId = null;
+
+  function ago(iso) {
+    if (!iso) return ''; const m = (Date.now() - new Date(iso)) / 60000;
+    if (m < 60) return 'just now'; const h = m / 60; if (h < 24) return Math.round(h) + 'h ago';
+    const d = h / 24; return d < 14 ? Math.round(d) + 'd ago' : Math.round(d / 7) + 'w ago';
+  }
+  function counts(p) {
+    const labs = p.labels || [];
+    const f = flags.filter((x) => x.status === 'open' && labs.includes(x.project) && x.kind !== 'concept').length;
+    const w = props.filter((x) => x.status === 'waiting' && labs.includes(x.project)).length;
+    const groups = p.testGroups;
+    const t = tests.filter((x) => x.status === 'open' && (groups ? groups.includes(x.app + '|' + x.for) : (x.app === (p.app || p.id)))).length;
+    return { f, w, t };
+  }
+  function card(p, i) {
+    const [sName, sCol, sN] = STAGES[p.stage] || STAGES.idea;
+    const c = counts(p), a = apps[p.app] || {};
+    const icon = a.icon ? `<img src="${esc(a.icon)}" alt="" loading="lazy">` : esc((p.name || '?')[0]);
+    const track = [1, 2, 3, 4].map((k) => `<i class="${k <= sN ? 'on' : ''}" style="--k:${k}"></i>`).join('');
+    const cn = [c.w ? `<span class="cnt w" title="Waiting for your yes or no">${c.w} to approve</span>` : '',
+      c.t ? `<a class="cnt" href="tests.html" title="Open tests">${c.t} to test</a>` : '',
+      c.f ? `<span class="cnt" title="Open flags">${c.f} flag${c.f === 1 ? '' : 's'}</span>` : ''].join('');
+    const steps = (p.steps || []).length ? `<ul class="steps">${p.steps.map((s) => `<li class="${s.done ? 'd' : ''}"><i></i>${esc(s.t)}</li>`).join('')}</ul>` : '';
+    const links = (p.links || []).length ? `<div class="links">${p.links.map((l) => `<a href="${esc(l.url)}" ${/^https?:/.test(l.url) ? 'target="_blank" rel="noopener"' : ''}>${esc(l.label)}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>`).join('')}</div>` : '';
+    const hasMore = p.purpose || steps || links;
+    return `<div class="card ${p.stage === 'paused' ? 'paused' : ''} ${openId === p.id ? 'open' : ''}" style="--i:${i};--c:${sCol}" data-id="${esc(p.id)}">
+      <button class="top" ${hasMore ? `aria-expanded="${openId === p.id}"` : 'tabindex="-1"'}>
+        <span class="ic">${icon}</span>
+        <span class="body"><span class="hd"><span class="nm">${esc(p.name)}<span class="stage">${sName}</span></span>
+            <span class="side"><span>${ago(p.updated)}</span>${hasMore ? '<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>' : ''}</span></span>
+          <span class="track" aria-hidden="true">${track}</span>
+          <p class="st">${esc(p.status)}</p>
+          ${p.next ? `<span class="next"><span class="who ${esc(p.who || 'none')}">${WHO[p.who] || WHO.none}</span><span>${esc(p.next)}</span></span>` : ''}
+          ${cn ? `<span class="cnts">${cn}</span>` : ''}
+        </span>
+      </button>
+      ${hasMore ? `<div class="more"><div><div class="in">${p.purpose ? `<p class="purpose">${esc(p.purpose)}</p>` : ''}${steps}${links}</div></div></div>` : ''}
+    </div>`;
+  }
+  function keep(p) {
+    if (filt === 'all') return true;
+    if (filt === 'you') return p.who === 'you' || counts(p).w > 0;
+    if (filt === 'quiet') return p.stage === 'paused' || p.stage === 'idea';
+    return p.stage === filt;
+  }
+  function render() {
+    const act = P.filter((p) => p.stage !== 'paused');
+    const you = P.filter((p) => p.who === 'you' || counts(p).w > 0).length;
+    const night = P.filter((p) => p.who === 'night').length;
+    const tst = tests.filter((t) => t.status === 'open').length;
+    $('#sum').innerHTML = `<button class="you ${filt === 'you' ? 'on' : ''}" data-f="you"><b>${you}</b><span>your move</span></button>
+      <button class="night" data-f="all"><b>${night}</b><span>night shift has it</span></button>
+      <a class="test" href="tests.html" style="text-decoration:none"><button tabindex="-1" style="width:100%;height:100%"><b>${tst}</b><span>steps to test</span></button></a>`;
+    $('#filters').innerHTML = FILTERS.map(([k, l]) => `<button data-f="${k}" class="${filt === k ? 'on' : ''}">${l}</button>`).join('');
+    $('#sub').textContent = `${act.length} active project${act.length === 1 ? '' : 's'} · updated ${ago(P.reduce((m, p) => (p.updated > m ? p.updated : m), '')) || 'never'}`;
+    let i = 0;
+    const html = AREAS.concat([...new Set(P.map((p) => p.area))].filter((a) => !AREAS.includes(a))).map((area) => {
+      const list = P.filter((p) => (p.area || 'Other') === area && keep(p))
+        .sort((a, b) => ((a.stage === 'paused') - (b.stage === 'paused')) || ((a.who !== 'you') - (b.who !== 'you')));
+      return list.length ? `<h2>${esc(area)}</h2>` + list.map((p) => card(p, i++)).join('') : '';
+    }).join('');
+    $('#list').innerHTML = html || '<p class="empty">Nothing here.</p>';
+  }
+  async function load() {
+    try {
+      const [pr, fl, ts, ap] = await Promise.all([getFile('data/progress.json'), getFile('data/flags.json'), getFile('data/tests.json'), getFile('data/apps.json')]);
+      P = (pr && pr.projects) || []; flags = (fl && fl.flags) || []; props = (fl && fl.proposals) || []; tests = (ts && ts.tests) || [];
+      ((ap && ap.apps) || []).forEach((a) => { apps[a.id] = a; });
+      render();
+    } catch (e) {
+      $('#list').innerHTML = e.message === 'signin' ? '<p class="msg">Sign in first: open the Flag Hub, then come back.</p>' : '<p class="msg">Couldn\'t load. Pull down to try again.</p>';
+    }
+  }
+  document.addEventListener('click', (e) => {
+    const f = e.target.closest('[data-f]'); if (f) { filt = f.dataset.f; openId = null; render(); return; }
+    if (e.target.closest('a')) return;
+    const top = e.target.closest('.top'); if (!top) return;
+    const c = top.closest('.card'); if (!c.querySelector('.more')) return;
+    const id = c.dataset.id; openId = openId === id ? null : id;
+    document.querySelectorAll('.card').forEach((x) => { const on = x.dataset.id === openId; x.classList.toggle('open', on); const b = x.querySelector('.top'); if (b && x.querySelector('.more')) b.setAttribute('aria-expanded', on); });
+  });
+  load();
+})();
+</script>
+</body>
+</html>

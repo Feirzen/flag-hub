@@ -1,0 +1,490 @@
+{
+ "_about": "Where every project stands. One card per project: stage idea|building|testing|live|paused, status (one plain line, where it stands now), next (the very next step), who (you|claude|night|none: whose move it is), updated (ISO time), purpose (why it exists), labels (flag project names, for the live counts), app (apps.json id, for the icon), testGroups? [\"app|for\"] (which To test groups count for this card; default: every group whose app is this card's app or id), links [{label,url}], steps [{t,done}] (big milestones only). Counts of open flags, waiting proposals and open tests are computed live by progress.html, so never copy them here. Any Claude that ships something or changes a project's state: update that card's status/next/who/updated in the same commit. Keep it short and plain.",
+ "projects": [
+  {
+   "id": "flag-hub",
+   "name": "Flag Hub",
+   "area": "Apps",
+   "stage": "live",
+   "purpose": "One place for every fix, idea and test across your projects, so small stuff gets handled overnight.",
+   "status": "Moved to Cloudflare Dec 10. The To test page now explains every test, and this Progress board is new.",
+   "next": "Run the Cloudflare move checks on the To test page. Dec 17: Claude asks before turning off the old github.io pages.",
+   "who": "you",
+   "updated": "2026-12-10T18:00:00Z",
+   "app": "flag-hub",
+   "labels": [
+    "Flag Hub"
+   ],
+   "links": [
+    {
+     "label": "Open",
+     "url": "https://flag-hub.wills-steven02.workers.dev/"
+    },
+    {
+     "label": "To test",
+     "url": "tests.html"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Flags + night shift",
+     "done": true
+    },
+    {
+     "t": "Redesign (no tabs)",
+     "done": true
+    },
+    {
+     "t": "Move to Cloudflare",
+     "done": true
+    },
+    {
+     "t": "Progress board",
+     "done": true
+    },
+    {
+     "t": "Turn off old github.io pages",
+     "done": false
+    }
+   ],
+   "testGroups": [
+    "flag-hub|This To test page",
+    "flag-hub|Branch previews fixed"
+   ]
+  },
+  {
+   "id": "cloudflare-move",
+   "name": "Cloudflare move",
+   "area": "Apps",
+   "stage": "testing",
+   "purpose": "Heavier hosting with real logins, so some apps can go public while your data stays yours.",
+   "status": "All 11 apps run on Cloudflare with a real sign-in. Branch previews fixed. GitHub Pages still on as a backup.",
+   "next": "Move your Study Decks progress and retype passwords on the new addresses before Dec 17.",
+   "who": "you",
+   "updated": "2026-12-10T18:00:00Z",
+   "labels": [],
+   "steps": [
+    {
+     "t": "Prep",
+     "done": true
+    },
+    {
+     "t": "Go day",
+     "done": true
+    },
+    {
+     "t": "Your data moved over",
+     "done": false
+    },
+    {
+     "t": "Old pages off (Dec 17 check)",
+     "done": false
+    },
+    {
+     "t": "RetroBat Wizard site",
+     "done": false
+    }
+   ],
+   "testGroups": [
+    "flag-hub|Cloudflare move"
+   ]
+  },
+  {
+   "id": "study-decks",
+   "name": "Study Decks",
+   "area": "Apps",
+   "stage": "live",
+   "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
+   "status": "Offline mode and Battle fixes shipped. The Battle art revamp is waiting on your hero picks.",
+   "next": "Pick a knight, wizard and ranger from the 6 new designs.",
+   "who": "you",
+   "updated": "2026-12-10T18:00:00Z",
+   "app": "study-decks",
+   "labels": [
+    "Study Decks"
+   ],
+   "links": [
+    {
+     "label": "Open",
+     "url": "https://study-decks.wills-steven02.workers.dev/"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Battle revamp",
+     "done": true
+    },
+    {
+     "t": "Offline",
+     "done": true
+    },
+    {
+     "t": "New hero art",
+     "done": false
+    },
+    {
+     "t": "Party (phone multiplayer)",
+     "done": false
+    },
+    {
+     "t": "Public version with logins",
+     "done": false
+    }
+   ]
+  },
+  {
+   "id": "music-space",
+   "name": "Music Space",
+   "area": "Apps",
+   "stage": "live",
+   "purpose": "Guitar, uke, piano and voice practice for you and Ri.",
+   "status": "Sheet notes (tap a word) and the update banner shipped Dec 10.",
+   "next": "Try the new notes and the update banner on your phone.",
+   "who": "you",
+   "updated": "2026-12-10T18:00:00Z",
+   "app": "music-space",
+   "labels": [
+    "Music Space"
+   ],
+   "links": [
+    {
+     "label": "Open",
+     "url": "https://music-space.wills-steven02.workers.dev/"
+    }
+   ]
+  },
+  {
+   "id": "jam-index",
+   "name": "Jam Index",
+   "area": "Apps",
+   "stage": "testing",
+   "purpose": "Find any song in your Just Dance, YARG, karaoke and ITGmania setups, and let guests request songs.",
+   "status": "Dance Index became Jam Index: four rooms (Dance, Rock, Sing, Step), song requests, soft animations and a TV mode.",
+   "next": "Run the Jam Index steps on the To test page.",
+   "who": "you",
+   "updated": "2026-12-10T18:00:00Z",
+   "app": "jam-index",
+   "labels": [
+    "Jam Index",
+    "Dance Index"
+   ],
+   "links": [
+    {
+     "label": "Open",
+     "url": "https://dance-index.wills-steven02.workers.dev/"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Dance directory",
+     "done": true
+    },
+    {
+     "t": "Four rooms",
+     "done": true
+    },
+    {
+     "t": "Song requests",
+     "done": true
+    },
+    {
+     "t": "TV mode",
+     "done": true
+    },
+    {
+     "t": "Tested live",
+     "done": false
+    }
+   ]
+  },
+  {
+   "id": "camp-map",
+   "name": "Camp Map",
+   "area": "Apps",
+   "stage": "live",
+   "purpose": "Free, dog-friendly, Civic-OK camping near Lehi, even with no signal.",
+   "status": "Works offline now, and you can export, import and share pins. A weekly scout adds a new area every Wednesday night.",
+   "next": "Test the offline mode and pins on your phone.",
+   "who": "you",
+   "updated": "2026-12-10T18:00:00Z",
+   "app": "camp-map",
+   "labels": [
+    "Camp Map"
+   ],
+   "links": [
+    {
+     "label": "Open",
+     "url": "https://camp-map.wills-steven02.workers.dev/"
+    }
+   ]
+  },
+  {
+   "id": "panicbutton",
+   "name": "Panic Button",
+   "area": "Apps",
+   "stage": "paused",
+   "status": "Paused. The bad-signal fix already shipped.",
+   "next": "Quick airplane-mode check when you have a minute.",
+   "who": "you",
+   "updated": "2026-12-10T18:00:00Z",
+   "app": "panicbutton",
+   "labels": [
+    "Panic Button"
+   ],
+   "links": [
+    {
+     "label": "Open",
+     "url": "https://panicbutton.wills-steven02.workers.dev/"
+    }
+   ]
+  },
+  {
+   "id": "claude-os",
+   "name": "Claude OS",
+   "area": "Apps",
+   "stage": "building",
+   "purpose": "The old iPhone on your desk: pretty light-and-glass visuals plus music controls.",
+   "status": "Slimmed down to what it's best at: desk visuals and a Spotify controller. Status now lives here in Flag Hub.",
+   "next": "Try it on the desk iPhone.",
+   "who": "you",
+   "updated": "2026-12-10T18:00:00Z",
+   "app": "claude-os",
+   "labels": [
+    "Claude OS"
+   ],
+   "links": [
+    {
+     "label": "Open",
+     "url": "https://flag-hub.wills-steven02.workers.dev/os/"
+    }
+   ]
+  },
+  {
+   "id": "bulk-manager",
+   "name": "Bulk Manager",
+   "area": "Apps",
+   "stage": "idea",
+   "purpose": "Workouts first, any goal: weight, strength, a race.",
+   "status": "Archived as a showcase. You want it rebuilt as a general workout coach, with calories as one feature.",
+   "next": "When you're ready: concept mockups in a few styles first.",
+   "who": "you",
+   "updated": "2026-12-10T18:00:00Z",
+   "app": "bulk-manager",
+   "labels": [
+    "Bulk Manager"
+   ]
+  },
+  {
+   "id": "blueprints",
+   "name": "Bilingual Blueprints",
+   "area": "Apps",
+   "stage": "building",
+   "purpose": "Bilingual sites for small businesses, as light side income during school.",
+   "status": "Its own night shift runs at 2:47am and fixes flags on client sites. The pricing card has a For me flag.",
+   "next": "Dry run: plant a small test flag on the example site with BB's switch on Light.",
+   "who": "you",
+   "updated": "2026-12-10T18:00:00Z",
+   "app": "blueprints",
+   "labels": [
+    "Bilingual Blueprints"
+   ]
+  },
+  {
+   "id": "notemaker",
+   "name": "NoteMaker",
+   "area": "Work",
+   "stage": "paused",
+   "status": "On hold until you hear what's next at work. Its old github.io address stays on for coworkers.",
+   "next": "Nothing until work says go.",
+   "who": "none",
+   "updated": "2026-12-10T18:00:00Z",
+   "app": "notemaker",
+   "labels": [
+    "NoteMaker"
+   ]
+  },
+  {
+   "id": "scribe-scheduler",
+   "name": "Scribe scheduler",
+   "area": "Work",
+   "stage": "building",
+   "purpose": "Builds the monthly scribe schedule inside her Google Sheet, one email per finished month.",
+   "status": "Mockups done. Your boss liked the calendar grid (A) with the week board (B) for review before locking.",
+   "next": "Share her Google Sheet with edit access, then say \"build the scheduler\".",
+   "who": "you",
+   "updated": "2026-12-10T18:00:00Z",
+   "labels": [
+    "Scribe Scheduler"
+   ]
+  },
+  {
+   "id": "homebox",
+   "name": "Doghouse / HomeBox",
+   "area": "Doghouse",
+   "stage": "testing",
+   "purpose": "Your couch entertainment center: games, movies, music games and karaoke, built to share with family.",
+   "status": "Moved to the new 10TB internal drive Dec 9. Doghouse builds 19-22, the YARG launcher and Vault backups are built.",
+   "next": "Run the After the drive move checks at the PC. The PC night shift applies the approved Steam-in-tray change.",
+   "who": "you",
+   "updated": "2026-12-10T18:00:00Z",
+   "labels": [
+    "HomeBox"
+   ],
+   "steps": [
+    {
+     "t": "New 10TB drive",
+     "done": true
+    },
+    {
+     "t": "Doghouse launcher",
+     "done": true
+    },
+    {
+     "t": "YARG + JDMO tiles",
+     "done": true
+    },
+    {
+     "t": "Vault backups",
+     "done": true
+    },
+    {
+     "t": "Steam waits in tray",
+     "done": false
+    },
+    {
+     "t": "Streaming away from home",
+     "done": false
+    }
+   ],
+   "testGroups": [
+    "homebox|After the drive move",
+    "homebox|Front USB + powered hub",
+    "homebox|Doghouse builds 19-22",
+    "homebox|YARG launcher",
+    "homebox|Rock Band drums",
+    "homebox|JDMO tile",
+    "homebox|Laptop copy of the Vault",
+    "homebox|Restore from Vault",
+    "homebox|PC night shift"
+   ]
+  },
+  {
+   "id": "jellyfin",
+   "name": "Jellyfin + parents' DVDs",
+   "area": "Doghouse",
+   "stage": "building",
+   "purpose": "Your parents stream their movies on their Roku, no DVD player.",
+   "status": "Burning your parents' discs with the Burn List. Remote access and Audiobookshelf are live. Tangled won't play (AV1), flagged for the night shift.",
+   "next": "Keep burning. The Roku plan is approved: Jellyfin Roku app plus Intro Skipper.",
+   "who": "you",
+   "updated": "2026-12-10T18:00:00Z",
+   "labels": [
+    "Jellyfin"
+   ],
+   "links": [
+    {
+     "label": "Burn List",
+     "url": "https://claude.ai/artifact/96sjBuE4Kgn9XxbKi21GjV"
+    },
+    {
+     "label": "Roadmap",
+     "url": "https://claude.ai/artifact/H9Xv9kxS49BwLs53nMxW3Y"
+    }
+   ],
+   "testGroups": [
+    "homebox|Tangled plays (AV1 fix)"
+   ]
+  },
+  {
+   "id": "retrobat-wizard",
+   "name": "RetroBat Wizard",
+   "area": "Doghouse",
+   "stage": "testing",
+   "purpose": "Sets up and updates RetroBat on your drive and your friends' drives.",
+   "status": "3.6 (ready for a private repo) is merged. Tonight the PC night shift runs the tests and publishes it to Dev only.",
+   "next": "Tomorrow: check the run, then press Update now on your own drive.",
+   "who": "night",
+   "updated": "2026-12-10T18:00:00Z",
+   "app": "retrobat-wizard",
+   "labels": [
+    "RetroBat Wizard"
+   ],
+   "steps": [
+    {
+     "t": "3.5.1 Setup Pack",
+     "done": true
+    },
+    {
+     "t": "3.6 merged",
+     "done": true
+    },
+    {
+     "t": "3.6 on Dev",
+     "done": false
+    },
+    {
+     "t": "3.6 on Stable",
+     "done": false
+    },
+    {
+     "t": "Repo private + Cloudflare site",
+     "done": false
+    }
+   ]
+  },
+  {
+   "id": "retrobat",
+   "name": "RetroBat",
+   "area": "Doghouse",
+   "stage": "live",
+   "status": "Running from the new drive. On your list: icon polish, a flash games wishlist, a showcase video.",
+   "next": "Nothing urgent.",
+   "who": "none",
+   "updated": "2026-12-10T18:00:00Z",
+   "app": "retrobat",
+   "labels": [
+    "RetroBat"
+   ]
+  },
+  {
+   "id": "3ds",
+   "name": "2DS setup",
+   "area": "Doghouse",
+   "stage": "building",
+   "status": "Homebrewed and moving to the 128GB card. Save backup steps are in your For me list.",
+   "next": "Back up saves with Checkpoint, then themes and Pretendo when you feel like it.",
+   "who": "you",
+   "updated": "2026-12-10T18:00:00Z",
+   "labels": [
+    "3DS Setup"
+   ]
+  },
+  {
+   "id": "home-assistant",
+   "name": "Home Assistant",
+   "area": "Other",
+   "stage": "idea",
+   "status": "Parked: turning the old Echos into a custom smart home with Claude for hard questions.",
+   "next": "Nothing for now.",
+   "who": "none",
+   "updated": "2026-12-10T18:00:00Z",
+   "labels": [
+    "Home Assistant"
+   ]
+  },
+  {
+   "id": "archived",
+   "name": "Archived apps",
+   "area": "Other",
+   "stage": "paused",
+   "status": "Trip Board, Interview Prep and GRE Quant Daily are kept but get no follow-ups.",
+   "next": "Nothing.",
+   "who": "none",
+   "updated": "2026-12-10T18:00:00Z",
+   "labels": [
+    "Trip Board",
+    "Interview Prep"
+   ]
+  }
+ ]
+}

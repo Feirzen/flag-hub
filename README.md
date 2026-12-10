@@ -7,6 +7,8 @@ Home base for flags across every app and project, plus the shared kit every app 
 - **App flags:** with the device connected (key saved once in the Hub), flags from any app go straight into data/flags.json. Without it, they open a filled-in GitHub Issue labeled `flag`.
 - **data/apps.json:** the app library. Each app's state (on, focus, paused), lane (cloud or PC), labels, north-star vision, and suggestions he turned down. Edited from the Apps tab in the Hub.
 - **Suggestions:** concept flags (kind `concept`, purple) that only Claude creates. Plant one and it becomes a normal flag; turn it down and it's remembered in apps.json so it never comes back.
+- **data/progress.json + progress.html:** the Progress board. One card per project (stage, where it stands, next step, whose move). Open flags, waiting proposals and tests are counted live. Any Claude that changes a project updates its card in the same commit.
+- **data/tests.json + tests.html:** the To test list. Every group has a `guides` entry (what it is, where, how long, tags) so steps make sense without asking.
 - **status.json:** what the Scriptable widget and Claude OS read (mode, open flags, waiting proposals, last run).
 - **Claude OS:** https://feirzen.github.io/flag-hub/os/ (desk display on the old iPhone: clock, weather, the day, timers, alarms, flags, and a message board). Personal data in `os/data/` is locked so only the phone can read it. Tasks post to it with `os/POSTING.md`.
 
