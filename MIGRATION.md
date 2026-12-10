@@ -74,11 +74,15 @@ fallback loaded the kit fine too.
 4. For each **private** app: Settings > Domains & Routes > workers.dev > turn on
    **Cloudflare Access**, and allow your email. Skip this for Camp Map and Dance Index.
 
-**Claude:**
-- Checks every new address loads, the gear shows, and a test flag lands in the Hub.
-- Updates `url` and `icon` for each app in `data/apps.json`, the social preview links
-  (`og:image`), and the Scriptable widgets that point at github.io (Music Space Campfire,
-  Bulk Manager, Interview Prep).
+**Claude (done Dec 10):**
+- [x] `url` and `icon` for each app in `data/apps.json`.
+- [x] Social preview links on the public apps (Camp Map, Dance Index). The private apps sit
+  behind the login, so link previews can't read them anyway; left as is.
+- [x] Scriptable widgets open the new addresses (Music Space Campfire, Flag Hub large,
+  Night Shift, Bulk Manager, Interview Prep). Campfire and Interview Prep now read their data
+  from raw.githubusercontent.com, so they keep working once Pages is off.
+- [x] "Flag this" share-sheet instructions in the Hub point at the new address.
+- [x] All 11 Workers checked in Cloudflare.
 - About a week later, once nothing's missed: turns off GitHub Pages for each repo.
 
 ## Things that won't carry over by themselves
@@ -100,9 +104,11 @@ night shift still works through GitHub. All flags and data stay in this repo.
 ## Bilingual Blueprints
 
 - The BB Hub already runs on Cloudflare (`bb-flag-hub` Worker + `bb-hub` database + login).
-- Its night shift never ran because Claude's GitHub access doesn't include the
-  **Bilingual-Blueprints** org. Fix: GitHub > Settings > Applications > Claude > Configure >
-  grant access to the org. Then Claude sets up a separate BB night shift.
+- Org access is granted. The BB night shift rulebook is `night-shift/bb-run-prompt.md` in
+  BB-flag-hub, and the scheduled task "Night Shift: Bilingual Blueprints" runs it nightly at
+  2:47 AM (Denver). It suggests quotes to you instead of sending them to owners.
+- Not tested yet: no flag has gone through BB Hub so far. Plant a test flag on the example site
+  and check an issue shows up in BB-flag-hub. If none does, finish README step 5 (GITHUB_TOKEN).
 
 ## Undo
 
