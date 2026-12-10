@@ -27,6 +27,19 @@
  ],
  "flags": [
   {
+   "id": "fmxi21td1",
+   "project": "Music Space",
+   "text": "Claude test flag from the To test list (Dec 10). Safe to ignore, Claude closes it.",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-10T21:14:22.309Z",
+   "where": {
+    "app": "music-space",
+    "page": "https://music-space.wills-steven02.workers.dev/"
+   }
+  },
+  {
    "id": "i1210big5",
    "project": "Flag Hub",
    "kind": "fix",
