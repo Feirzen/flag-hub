@@ -729,6 +729,71 @@
    "status": "open",
    "created": "2026-12-10T17:36:15Z",
    "tip": "No power switch on these. They turn on from USB and stay dark until a game picks them up."
+  },
+  {
+   "id": "t076",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Progress board",
+   "step": "In the Flag Hub tap the bar-chart button (top right, left of the To test button): the Progress page opens with your projects grouped into Apps, Doghouse, Work and Other.",
+   "status": "open",
+   "created": "2026-12-10T17:43:13Z"
+  },
+  {
+   "id": "t077",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Progress board",
+   "step": "Tap \"your move\" at the top: only projects waiting on you show. Tap a card like Doghouse / HomeBox: it opens to show its milestones and links.",
+   "status": "open",
+   "created": "2026-12-10T17:43:13Z"
+  },
+  {
+   "id": "t078",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Progress board",
+   "step": "Tap a \"to test\" count on any card: it takes you to this To test page.",
+   "status": "open",
+   "created": "2026-12-10T17:43:13Z"
+  },
+  {
+   "id": "t079",
+   "app": "claude-os",
+   "lane": "cloud",
+   "for": "Claude OS 3.0 (visuals + music)",
+   "step": "On the desk iPhone, wait up to 5 minutes (or tap Refresh now in settings): Settings shows Claude OS 3.0 and the only panels are the clock home and Music.",
+   "status": "open",
+   "created": "2026-12-10T17:43:13Z",
+   "tip": "Miss a panel? Settings > Panels turns any of them back on."
+  },
+  {
+   "id": "t080",
+   "app": "claude-os",
+   "lane": "cloud",
+   "for": "Claude OS 3.0 (visuals + music)",
+   "step": "Play something on Spotify: within a few seconds the background picks up the album's colors. Change to a very different album: the colors slowly shift.",
+   "status": "open",
+   "created": "2026-12-10T17:43:13Z",
+   "tip": "Don't like it? Settings > Music > Tint the background with the album's colors."
+  },
+  {
+   "id": "t081",
+   "app": "claude-os",
+   "lane": "cloud",
+   "for": "Claude OS 3.0 (visuals + music)",
+   "step": "On the Music panel tap the album art: a big album view opens over the blurred visuals with controls and Up next. Tap the X or the edges to close.",
+   "status": "open",
+   "created": "2026-12-10T17:43:13Z"
+  },
+  {
+   "id": "t082",
+   "app": "claude-os",
+   "lane": "cloud",
+   "for": "Claude OS 3.0 (visuals + music)",
+   "step": "Tap partway along the progress bar: the song jumps there. Tap shuffle and repeat: they light up green (repeat shows a 1 on its second tap, meaning repeat this song).",
+   "status": "open",
+   "created": "2026-12-10T17:43:13Z"
   }
  ],
  "guides": {
@@ -973,7 +1038,25 @@
    "mins": 10,
    "about": "3.6 lets the RetroBat Wizard repo go private without breaking friends' drives. The PC night shift tests and publishes it to Dev tonight, then you try it on your own drive before it goes to everyone.",
    "waitFor": "Needs tonight's PC run. Leave the PC on with the Claude app open."
+  },
+  "flag-hub|Progress board": {
+   "order": 3,
+   "tags": [
+    "Quick"
+   ],
+   "where": "iPhone",
+   "mins": 3,
+   "about": "Your Claude OS flag asked for one place that shows where every project stands. This is it: stage, where it's at, the next step and whose move it is. Claude and the night shift update it as they work, so it costs your chats nothing."
+  },
+  "claude-os|Claude OS 3.0 (visuals + music)": {
+   "order": 60,
+   "tags": [
+    "At the desk"
+   ],
+   "where": "Desk iPhone + Spotify playing",
+   "mins": 6,
+   "about": "Claude OS is now just what it's best at: the light-and-glass visuals and a Spotify remote that beats your phone (album-colored background, big album view, seek, shuffle, repeat, Up next)."
   }
  },
- "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."
+ "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."
 }

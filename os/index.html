@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <title>Claude OS</title>
-<meta name="description" content="A desk display for Steven: clock, weather, the day ahead, timers, alarms, flags, and messages from Claude.">
+<meta name="description" content="A desk display: light-and-glass visuals and a Spotify remote.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -16,15 +16,16 @@
 <link rel="manifest" href="manifest.webmanifest?v=1">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Claude OS">
-<meta property="og:description" content="Clock, weather, the day ahead, timers, alarms, and messages from Claude.">
-<meta property="og:image" content="https://feirzen.github.io/flag-hub/os/icons/og-image.png?v=1">
-<meta property="og:url" content="https://feirzen.github.io/flag-hub/os/">
+<meta property="og:description" content="Light-and-glass visuals and a Spotify remote for the desk.">
+<meta property="og:image" content="https://flag-hub.wills-steven02.workers.dev/os/icons/og-image.png?v=1">
+<meta property="og:url" content="https://flag-hub.wills-steven02.workers.dev/os/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="os.css?v=9">
+<link rel="stylesheet" href="os.css?v=10">
 </head>
 <body>
 <canvas id="gl" aria-hidden="true"></canvas>
 <canvas id="prism" aria-hidden="true"></canvas>
+<div id="tint" aria-hidden="true"></div>
 <div id="dim" aria-hidden="true"></div>
 
 <div id="mini" class="glass"></div>
@@ -38,12 +39,13 @@
 
 <div id="sheetBack" hidden><div id="sheet" class="glass" role="dialog" aria-modal="true"></div></div>
 <div id="ring" hidden></div>
+<div id="stage" hidden role="dialog" aria-label="Now playing"></div>
 <div id="gate"></div>
 
 <script src="bg-gallery.js?v=1"></script>
 <script src="bg.js?v=8"></script>
 <script src="prism.js?v=7"></script>
-<script src="os.js?v=10"></script>
-<script src="https://feirzen.github.io/flag-hub/kit/kit.js" data-app="claude-os" data-name="Claude OS" data-longpress="off" defer></script>
+<script src="os.js?v=11"></script>
+<script src="../kit/kit.js" data-app="claude-os" data-name="Claude OS" data-longpress="off" defer></script>
 </body>
 </html>

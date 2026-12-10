@@ -2,9 +2,9 @@
    Swipe through panels (it loops forever). Live data comes from os/data (locked so only this
    phone can read it) and from Flag Hub. Timers, alarms and settings live on this device. */
 (() => {
-  const VERSION = "2.8"; /* bump together with os/version.json so the desk phone reloads */
+  const VERSION = "3.0"; /* bump together with os/version.json so the desk phone reloads */
   const RAW = "https://raw.githubusercontent.com/Feirzen/flag-hub/main/";
-  const HUB = "https://feirzen.github.io/flag-hub/";
+  const HUB = "https://flag-hub.wills-steven02.workers.dev/";
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -21,7 +21,7 @@
     panels: { today: true, calendar: true, focus: true, inbox: true, apps: true, flags: false, music: true },
     idleShow: { music: true, timers: true, focus: true, alarm: false, next: false }, tapSound: true,
     glance: { next: true, inbox: true, flags: true, blueprints: false, music: false, study: true, workout: true },
-    music: [],
+    music: [], albumTint: true,
   }, load("settings", {}));
   if (!S.v23) { S.glance = Object.assign({}, S.glance, { blueprints: true }); S.v23 = true; }
   ["panels", "glance"].forEach(k => S[k] = Object.assign(k === "panels" ? { focus: true, apps: true } : { focus: false, study: true, workout: true }, S[k]));
@@ -29,6 +29,14 @@
   if (S.tapSound == null) S.tapSound = true;
   const saveS = () => save("settings", S);
   if (!S.v27) { S.panels.flags = false; S.v27 = true; saveS(); } /* 2.7: Flags tab is off unless he turns it back on */
+  /* 3.0: slimmed down to what it's best at, the visuals and music. Everything else is still in Settings > Panels if he wants it back. */
+  if (!S.v30) {
+    S.panels = { today: false, calendar: false, focus: false, inbox: false, apps: false, flags: false, music: true };
+    S.glance = { next: false, inbox: false, flags: false, blueprints: false, music: true, focus: false, study: false, workout: false };
+    S.idleShow = Object.assign(S.idleShow, { music: true, timers: true, focus: false, next: false });
+    if (S.albumTint == null) S.albumTint = true;
+    S.v30 = true; saveS(); save("panel", "home");
+  }
   window.OSSettings = S;
 
   /* ---------- icons ---------- */
@@ -611,20 +619,24 @@
       return j;
     },
   };
-  let sp = { st: null, at: 0, lists: load("sp.lists", []), devs: [], noDev: false }, musicShown = null;
+  let sp = { st: null, at: 0, lists: load("sp.lists", []), devs: [], noDev: false, queue: [], qFor: null }, musicShown = null;
   const SPI = {
     prev: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9.5 12z"/></svg>',
     next: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l10.5-7z"/></svg>',
     play: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg>',
     pause: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 4.5h4v15h-4zM13.5 4.5h4v15h-4z"/></svg>',
     vol: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>',
+    shuf: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h3.5c2 0 3.2 1 4.3 2.8l2.4 4.4C14.3 16 15.5 17 17.5 17H21M3 17h3.5c1.6 0 2.6-.6 3.5-1.7M14 8.7c.9-1.1 1.9-1.7 3.5-1.7H21M18.5 4.5 21 7l-2.5 2.5M18.5 14.5 21 17l-2.5 2.5"/></svg>',
+    rep: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11V9.5A3.5 3.5 0 0 1 7.5 6H20M17 3l3 3-3 3M20 13v1.5a3.5 3.5 0 0 1-3.5 3.5H4M7 21l-3-3 3-3"/></svg>',
+    x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
   };
   async function pullSpotify() {
     if (!Spot.on()) return;
-    try { sp.st = await Spot.api("GET", "/me/player"); sp.at = Date.now(); sp.devs = ((await Spot.api("GET", "/me/player/devices")) || {}).devices || []; if (sp.devs.length) sp.noDev = false; }
+    try { sp.st = await Spot.api("GET", "/me/player"); sp.at = Date.now(); sp.devs = ((await Spot.api("GET", "/me/player/devices")) || {}).devices || []; if (sp.devs.length) sp.noDev = false;
+      const id = sp.st && sp.st.item && sp.st.item.id; if (id && id !== sp.qFor) { sp.qFor = id; try { sp.queue = (((await Spot.api("GET", "/me/player/queue")) || {}).queue || []).filter(Boolean).slice(0, 3); } catch (e) { sp.queue = []; } } }
     catch (e) { if (!Spot.on()) toast("Spotify disconnected. Connect again in Settings."); }
     if (!sp.lists.length) pullLists();
-    renderMusic(); renderGlance(); renderIdle(); syncClones();
+    renderMusic(); renderGlance(); renderIdle(); syncClones(); tintNow(); renderStage();
   }
   async function pullLists() { try { const j = await Spot.api("GET", "/me/playlists?limit=24"); sp.lists = (j.items || []).filter(Boolean).map(x => ({ name: x.name, uri: x.uri, img: (x.images && x.images.length && x.images[x.images.length - 1].url) || "" })); save("sp.lists", sp.lists); renderMusic(); } catch (e) {} }
   async function spDo(act, arg) {
@@ -641,10 +653,13 @@
       if (act === "next") await Spot.api("POST", "/me/player/next");
       if (act === "prev") await Spot.api("POST", "/me/player/previous");
       if (act === "vol") await Spot.api("PUT", "/me/player/volume?volume_percent=" + Math.round(arg));
+      if (act === "seek" && sp.st && sp.st.item) { const ms = Math.round(Math.max(0, Math.min(1, arg)) * sp.st.item.duration_ms); await Spot.api("PUT", "/me/player/seek?position_ms=" + ms); sp.st.progress_ms = ms; sp.at = Date.now(); tickMusic(); }
+      if (act === "shuffle" && sp.st) { const on = !sp.st.shuffle_state; await Spot.api("PUT", "/me/player/shuffle?state=" + on); sp.st.shuffle_state = on; }
+      if (act === "repeat" && sp.st) { const nx = { off: "context", context: "track", track: "off" }[sp.st.repeat_state || "off"]; await Spot.api("PUT", "/me/player/repeat?state=" + nx); sp.st.repeat_state = nx; }
       if (act === "device") { save("sp.dev", arg); sp.noDev = false; await Spot.api("PUT", "/me/player", { device_ids: [arg], play: true }); }
       if (sp.st && act === "toggle") sp.st.is_playing = !sp.st.is_playing;
     } catch (e) { if (e.status === 404) { sp.noDev = true; musicShown = null; } else toast(e.reason === "PREMIUM_REQUIRED" ? "That needs Spotify Premium" : e.message); }
-    renderMusic(); renderIdle(); setTimeout(pullSpotify, 700);
+    musicShown = null; renderMusic(); renderIdle(); renderStage(); setTimeout(pullSpotify, 700);
   }
   async function spTarget() {
     sp.devs = ((await Spot.api("GET", "/me/player/devices")) || {}).devices || [];
@@ -669,27 +684,91 @@
     const st = sp.st, it = st && st.item;
     const saved = S.music.map(m => ({ name: m.name, uri: linkURI(m.link), img: "" })).filter(x => x.uri);
     const lists = [...saved, ...sp.lists.filter(l => !saved.some(x => x.uri === l.uri))].slice(0, 24);
-    const sig = "remote" + JSON.stringify([it && it.id, st && st.is_playing, st && st.device && st.device.volume_percent, st && st.device && st.device.name, sp.devs.map(d => d.id + d.is_active), lists.map(l => l.uri), sp.noDev]);
+    const sig = "remote" + JSON.stringify([it && it.id, st && st.is_playing, st && st.shuffle_state, st && st.repeat_state, sp.queue.map(q => q.id), st && st.device && st.device.volume_percent, st && st.device && st.device.name, sp.devs.map(d => d.id + d.is_active), lists.map(l => l.uri), sp.noDev]);
     if (sig === musicShown) return; musicShown = sig;
     const tabs = el.querySelector(".js-mtabs");
     if (!tabs.querySelector(".js-spq")) tabs.innerHTML = `<div class="spsearch"><input class="field js-spq" type="search" placeholder="Search songs, artists, albums, playlists" autocomplete="off" autocorrect="off" enterkeyhint="search"><button class="mt" data-sp="clear" hidden>Clear</button></div><div class="spres js-spres"></div>`;
     const art = it && it.album && it.album.images && it.album.images[0] ? it.album.images[0].url : "";
     const now = it ? `
       <div class="np">
-        <div class="art glass">${art ? `<img src="${esc(art)}" alt="">` : ""}</div>
+        <button class="art glass" data-act="stage" aria-label="Big album view">${art ? `<img src="${esc(art)}" alt="">` : ""}</button>
         <div class="npi">
           <div class="h">${st.is_playing ? "Now playing" : "Paused"} · ${esc(st.device ? st.device.name : "")}</div>
           <div class="sptt">${esc(it.name)}</div><div class="mut">${esc((it.artists || []).map(a => a.name).join(", ") || (it.show && it.show.name) || "")}</div>
-          <div class="spbar"><i class="js-spbar" style="width:${spPos() * 100}%"></i></div>
-          <div class="ctrl"><button class="glass round" data-sp="prev" aria-label="Previous">${SPI.prev}</button><button class="glass round big" data-sp="toggle" aria-label="Play or pause">${st.is_playing ? SPI.pause : SPI.play}</button><button class="glass round" data-sp="next" aria-label="Next">${SPI.next}</button></div>
+          <div class="spbar seek" data-seek="1" role="slider" aria-label="Seek" aria-valuemin="0" aria-valuemax="100"><i class="js-spbar" style="width:${spPos() * 100}%"></i></div>
+          ${ctrlRow(st)}
           ${st.device && st.device.volume_percent != null ? `<div class="vol">${SPI.vol}<input type="range" min="0" max="100" step="2" value="${st.device.volume_percent}" data-spvol="1"></div>` : ""}
         </div>
       </div>`
       : `<div class="np idle"><div class="npi"><div class="h">Nothing playing</div>
           ${sp.devs.length ? `<div class="mut" style="margin-bottom:8px">Tap a playlist below, or start one of these:</div>` : `<div class="nodev">No Spotify app is awake right now, so there's nothing to play on. Open Spotify on this phone, your PC or a speaker, then tap a playlist here. <button class="link" data-sp="refresh">Check again</button></div>`}</div></div>`;
     const devRow = sp.devs.length ? `<div class="devs" style="margin-top:10px"><span class="lbl2">Play on</span>${sp.devs.map(d => `<button class="mt ${d.is_active ? "on" : ""}" data-spdev="${esc(d.id)}">${esc(d.name)}</button>`).join("")}</div>` : "";
-    el.querySelector(".js-player").innerHTML = now + devRow + (lists.length ? `<div class="h" style="margin-top:12px">Play a playlist</div><div class="plist">${lists.map(l => `<button class="pl" data-spplay="${esc(l.uri)}">${l.img ? `<img src="${esc(l.img)}" alt="">` : `<span class="noimg"></span>`}<span>${esc(l.name)}</span></button>`).join("")}</div>` : "");
+    const upNext = it && sp.queue.length ? `<div class="h" style="margin-top:12px">Up next</div><div class="upnext">${sp.queue.map(q => qRow(q)).join("")}</div>` : "";
+    el.querySelector(".js-player").innerHTML = now + upNext + devRow + (lists.length ? `<div class="h" style="margin-top:12px">Play a playlist</div><div class="plist">${lists.map(l => `<button class="pl" data-spplay="${esc(l.uri)}">${l.img ? `<img src="${esc(l.img)}" alt="">` : `<span class="noimg"></span>`}<span>${esc(l.name)}</span></button>`).join("")}</div>` : "");
   }
+  function ctrlRow(st) {
+    const r = st.repeat_state || "off";
+    return `<div class="ctrl"><button class="glass round sm ${st.shuffle_state ? "lit" : ""}" data-sp="shuffle" aria-label="Shuffle" aria-pressed="${!!st.shuffle_state}">${SPI.shuf}</button><button class="glass round" data-sp="prev" aria-label="Previous">${SPI.prev}</button><button class="glass round big" data-sp="toggle" aria-label="Play or pause">${st.is_playing ? SPI.pause : SPI.play}</button><button class="glass round" data-sp="next" aria-label="Next">${SPI.next}</button><button class="glass round sm ${r !== "off" ? "lit" : ""}" data-sp="repeat" aria-label="Repeat: ${r}">${SPI.rep}${r === "track" ? "<sup>1</sup>" : ""}</button></div>`;
+  }
+  function qRow(q) {
+    const im = q.album && q.album.images && q.album.images.length ? q.album.images[q.album.images.length - 1].url : (q.images && q.images.length ? q.images[q.images.length - 1].url : "");
+    return `<div class="qr">${im ? `<img src="${esc(im)}" alt="">` : `<span class="noimg"></span>`}<span class="srt"><b>${esc(q.name)}</b><span class="mut">${esc((q.artists || []).map(a => a.name).join(", ") || (q.show && q.show.name) || "")}</span></span></div>`;
+  }
+  /* tap or drag anywhere on a progress bar to jump there */
+  function seekFrom(e, bar) { const r = bar.getBoundingClientRect(); spDo("seek", (e.clientX - r.left) / r.width); }
+  document.addEventListener("click", e => { const bar = e.target.closest("[data-seek]"); if (bar && Spot.on()) { e.stopPropagation(); seekFrom(e, bar); } }, true);
+
+  /* ---------- Stage: big album art over the visuals, with the controls underneath ---------- */
+  function renderStage() {
+    const el = $("#stage"); if (!el || el.hidden) return;
+    const st = sp.st, it = st && st.item;
+    if (!it) { el.innerHTML = `<div class="stin"><div class="sttl">Nothing playing</div><button class="glass round sx" data-stage="close" aria-label="Close">${SPI.x}</button></div>`; return; }
+    const art = it.album && it.album.images && it.album.images[0] ? it.album.images[0].url : "";
+    const sig = JSON.stringify([it.id, st.is_playing, st.shuffle_state, st.repeat_state, sp.queue.map(q => q.id)]);
+    if (el.dataset.sig === sig) return; el.dataset.sig = sig;
+    el.innerHTML = `<div class="stin">
+      <button class="glass round sx" data-stage="close" aria-label="Close">${SPI.x}</button>
+      <div class="bigart">${art ? `<img src="${esc(art)}" alt=""><img class="refl" src="${esc(art)}" alt="" aria-hidden="true">` : ""}</div>
+      <div class="stinfo">
+        <div class="h">${st.is_playing ? "Now playing" : "Paused"}${st.device ? " · " + esc(st.device.name) : ""}</div>
+        <div class="sttl">${esc(it.name)}</div><div class="mut">${esc((it.artists || []).map(a => a.name).join(", ") || (it.show && it.show.name) || "")}</div>
+        <div class="spbar seek" data-seek="1"><i class="js-spbar" style="width:${spPos() * 100}%"></i></div>
+        ${ctrlRow(st)}
+        ${sp.queue.length ? `<div class="h" style="margin-top:14px">Up next</div><div class="upnext">${sp.queue.map(q => qRow(q)).join("")}</div>` : ""}
+      </div></div>`;
+  }
+  function openStage() { const el = $("#stage"); el.hidden = false; el.dataset.sig = ""; renderStage(); requestAnimationFrame(() => el.classList.add("on")); }
+  function closeStage() { const el = $("#stage"); el.classList.remove("on"); setTimeout(() => { el.hidden = true; }, 450); }
+  $("#stage").addEventListener("click", e => {
+    if (e.target.closest("[data-stage=close]") || e.target === e.currentTarget) { closeStage(); return; }
+    const b = e.target.closest("[data-sp]"); if (b) spDo(b.dataset.sp);
+  });
+
+  /* ---------- Album tint: the background takes on the colors of the album that's playing ---------- */
+  let tintFor = null;
+  function tintNow() {
+    const el = $("#tint"), st = sp.st, it = st && st.item;
+    const art = it && it.album && it.album.images && it.album.images.length ? it.album.images[it.album.images.length - 1].url : "";
+    if (!S.albumTint || !st || !st.is_playing || !art || nmOn) { el.classList.remove("on"); return; }
+    if (art === tintFor) { el.classList.add("on"); return; }
+    tintFor = art;
+    const im = new Image(); im.crossOrigin = "anonymous";
+    im.onload = () => {
+      try {
+        const c = document.createElement("canvas"); c.width = c.height = 12; const x = c.getContext("2d", { willReadFrequently: true }); x.drawImage(im, 0, 0, 12, 12);
+        const d = x.getImageData(0, 0, 12, 12).data, px = [];
+        for (let i = 0; i < d.length; i += 4) { const r = d[i], g = d[i + 1], b = d[i + 2], mx = Math.max(r, g, b), mn = Math.min(r, g, b); px.push({ r, g, b, sat: mx ? (mx - mn) / mx : 0, lum: mx / 255 }); }
+        px.sort((a, b) => (b.sat * (0.4 + b.lum)) - (a.sat * (0.4 + a.lum)));
+        const a = px[0], far = px.find(p => Math.abs(p.r - a.r) + Math.abs(p.g - a.g) + Math.abs(p.b - a.b) > 120) || px[Math.min(8, px.length - 1)];
+        const col = p => `rgb(${p.r},${p.g},${p.b})`;
+        el.style.setProperty("--t1", col(a)); el.style.setProperty("--t2", col(far));
+        el.classList.add("on");
+      } catch (e) { el.classList.remove("on"); }
+    };
+    im.onerror = () => el.classList.remove("on");
+    im.src = art;
+  }
+
   deck.addEventListener("change", e => { if (e.target.dataset && e.target.dataset.spvol) spDo("vol", +e.target.value); });
   /* search Spotify as you type */
   let spQT = 0, spQN = 0;
@@ -893,6 +972,7 @@
       <div class="row sp"><span>Rotate every</span>${seg("bgEvery", [[10, "10m"], [30, "30m"], [60, "1h"], [180, "3h"]])}</div>
       <div class="row sp"><span>Motion</span>${seg("motion", [["full", "Smooth"], ["calm", "Battery saver"]])}</div>
       <div class="h" style="margin-top:14px">Music</div>
+      <div class="row sp tight"><span>Tint the background with the album's colors</span>${sw("albumTint")}</div>
       <div class="row sp tight"><span>Spotify remote ${Spot.on() ? `<span class="mut">· connected</span>` : `<span class="mut">· needs Premium</span>`}</span>${Spot.on() ? `<button class="btn bad" id="spOut">Disconnect</button>` : `<button class="btn pri" id="spIn">Connect</button>`}</div>
       <div class="lbl2" style="margin-top:6px">Saved links below show first in the playlist list.</div>
       ${S.music.map((m, i) => `<div class="row sp tight"><span>${esc(m.name)}</span><button class="btn bad" data-mdel="${i}">Remove</button></div>`).join("")}
@@ -914,7 +994,7 @@
       s.querySelectorAll("[data-sw]").forEach(b => b.onclick = () => {
         const obj = b.dataset.in ? S[b.dataset.in] : S, k = b.dataset.sw;
         obj[k] = !obj[k]; saveS(); b.classList.toggle("on");
-        if (k === "moods") { save("moodSkip", null); pickBg(true); } if (b.dataset.in === "panels") buildDeck(); else { lastMin = -1; nightOn = null; tickClock(new Date()); renderGlance(); renderChips(); renderIdle(); syncClones(); }
+        if (k === "moods") { save("moodSkip", null); pickBg(true); } if (k === "albumTint") tintNow(); if (b.dataset.in === "panels") buildDeck(); else { lastMin = -1; nightOn = null; tickClock(new Date()); renderGlance(); renderChips(); renderIdle(); syncClones(); }
       });
       s.querySelectorAll("[data-seg]").forEach(g => g.querySelectorAll("button").forEach(b => b.onclick = () => {
         const k = g.dataset.seg, v = b.dataset.v; S[k] = isNaN(+v) ? v : +v; saveS();
@@ -996,6 +1076,7 @@
     const a = t.dataset.act;
     if (a === "clock") openClock(); else if (a === "timer") openClock("timer"); else if (a === "alarms") openClock("alarms");
     else if (a === "sleep") setTimeout(() => setIdle(true), 50);
+    else if (a === "stage") openStage();
     else if (a === "bg") nextBg();
     else if (a === "calnow") { const sc = t.closest(".calcard").querySelector(".cscroll"); if (sc) sc.scrollTo({ top: Math.max(0, (nowMins(new Date()) / 60 - H0 - 1.5) * (S.calView === 7 ? 30 : 34)), behavior: "smooth" }); }
     else if (a === "fgo") fStart(); else if (a === "fskip") fNext(false); else if (a === "freset") fReset();

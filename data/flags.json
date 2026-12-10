@@ -127,10 +127,12 @@
    "project": "Claude OS",
    "text": "Ok for Claude OS- I'm going to need something to change. I think it's best use is #1 the cool visuals on my desk and #2 a nice spotify controller, barely better than my phone sitting next to it. All the rest is just a solution looking for a porblem. I think the only huge potential wins it could get into would be integrating into my claude workflow, making projects easier to see and visualize and potentially making them run better, as well as keeping tabs on where things stand. I work in lots of sessions and one database to come back to all the time might be very helpful, especially on multiple devices. Similar to flag hub, but not only visualizing problems, visualizing progress and apps or project's  statuses and etc. Basically a mirror to the flag hub, but the progress and purposes side of it? Idk, maybe we just need to expand the flag hub and retire Claude OS instead, I need it to update quickly and be more helpful than annoying you know? Sometimes there are so many chats it's hard to keep up, but I dont want to add extra steps that hinder our progress either if every chat has to check in with this app all the time, I'd hate to waste so much usage. If we could do it without wasting usage though? I'd love a dashboard for statuses on projects and such. Especially if I can view it from all devices and see flags and all that.",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "hub",
    "created": "2026-12-10T06:32:39.797Z",
-   "priority": true
+   "priority": true,
+   "resolvedAt": "2026-12-10T17:43:13Z",
+   "resolution": "Done both ways. Claude OS 3.0 is just the desk visuals and music now (other panels are off, still in Settings > Panels if you miss one), with the background tinting to the album's colors, a big album view (tap the art), tap-to-seek, shuffle, repeat and Up next. The status dashboard you wanted is the new Progress board in Flag Hub (bar-chart button, top right), which Claude and the night shift keep current with no extra steps in your chats."
   },
   {
    "id": "fmxh6dplz",

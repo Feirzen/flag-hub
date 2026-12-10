@@ -242,12 +242,12 @@
    "id": "claude-os",
    "name": "Claude OS",
    "area": "Apps",
-   "stage": "building",
+   "stage": "testing",
    "purpose": "The old iPhone on your desk: pretty light-and-glass visuals plus music controls.",
-   "status": "Slimmed down to what it's best at: desk visuals and a Spotify controller. Status now lives here in Flag Hub.",
-   "next": "Try it on the desk iPhone.",
+   "status": "3.0: just the desk visuals and a Spotify remote (album-colored background, big album view, seek, shuffle, repeat, Up next). Status moved to this Progress board.",
+   "next": "Try it on the desk iPhone with music playing.",
    "who": "you",
-   "updated": "2026-12-10T18:00:00Z",
+   "updated": "2026-12-10T17:43:13Z",
    "app": "claude-os",
    "labels": [
     "Claude OS"
@@ -256,6 +256,24 @@
     {
      "label": "Open",
      "url": "https://flag-hub.wills-steven02.workers.dev/os/"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Backgrounds round 2",
+     "done": true
+    },
+    {
+     "t": "Slim to visuals + music",
+     "done": true
+    },
+    {
+     "t": "Album-colored background",
+     "done": true
+    },
+    {
+     "t": "Tested on the desk",
+     "done": false
     }
    ]
   },
