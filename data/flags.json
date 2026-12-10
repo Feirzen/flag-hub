@@ -27,6 +27,17 @@
  ],
  "flags": [
   {
+   "id": "frbw36pub",
+   "project": "RetroBat Wizard",
+   "kind": "fix",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-10T17:20:23.928Z",
+   "priority": true,
+   "lane": "pc",
+   "text": "Publish wizard 3.6 to DEV only, following NIGHTSHIFT.md and tools/PUBLISHING.md. Naverog asked for 3.6 to be published once it's ready. The code is already merged on retrobat-wizard main (PR #6: the friends key goes only to the wizard's own repo, with a no-key fallback). Steps: (1) bring the changed files (Program/scripts/UpdateEngine.ps1, GameLibrary.ps1, SetupPack.ps1) from repo main onto the drive's _Wizard folder, since the drive is the source of truth; (2) run tools/tests/test-repokey.ps1 plus test-update, test-channels, test-games and test-installer; ANY failure: stop, publish nothing, and report it; (3) if all pass, bump version to 3.6.0, build and publish to the DEV channel only (latest-dev.ini), and rebuild installer/RetroBat-Wizard-Installer.zip since Install-Wizard.ps1 changed; (4) never touch latest.ini (Stable): that waits for Naverog to try Dev on his own drive. Report in the run log and leave To test steps."
+  },
+  {
    "id": "fbig1210",
    "project": "Flag Hub",
    "kind": "you",
@@ -58,8 +69,8 @@
    "status": "open",
    "source": "claude",
    "created": "2026-12-10T10:56:33.982Z",
-   "text": "Cloudflare move: the test steps moved to the To test page. Left for you: in about a week, tell Claude to turn off GitHub Pages (mention the Music Space Campfire and Interview Prep widgets still load data from github.io).\nBefore GitHub Pages turns off: your coworkers open NoteMaker at the old github.io address. Its new address only lets you in, so send Claude their work emails to add to NoteMaker's login (or decide to keep it open), or they'll lose it.",
-   "editedAt": "2026-12-10T16:55:00.548Z"
+   "text": "Cloudflare move: the test steps moved to the To test page. Left for you: in about a week, tell Claude to turn off GitHub Pages (mention the Music Space Campfire and Interview Prep widgets still load data from github.io).\nWhen the Dec 17 Pages check asks: keep Pages ON for Resilience-notes (NoteMaker is on hold until you hear what's next at work, and coworkers use the old address) and for retrobat-wizard (friends' drives use it until the repo goes private).",
+   "editedAt": "2026-12-10T17:20:23.928Z"
   },
   {
    "id": "frbw36cf",

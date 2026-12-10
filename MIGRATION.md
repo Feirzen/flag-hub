@@ -83,7 +83,7 @@ fallback loaded the kit fine too.
   from raw.githubusercontent.com, so they keep working once Pages is off.
 - [x] "Flag this" share-sheet instructions in the Hub point at the new address.
 - [x] All 11 Workers checked in Cloudflare.
-- About a week later, once nothing's missed: turns off GitHub Pages for each repo.
+- About a week later, once nothing's missed: turns off GitHub Pages for each repo, except Resilience-notes (NoteMaker, on hold) and retrobat-wizard (until its repo goes private).
 
 ## Things that won't carry over by themselves
 
