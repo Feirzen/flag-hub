@@ -195,8 +195,8 @@
    "status": "open",
    "source": "claude",
    "created": "2026-12-10T10:56:33.982Z",
-   "text": "Cloudflare move: the test steps moved to the To test page. Left for you: in about a week, tell Claude to turn off GitHub Pages (mention the Music Space Campfire and Interview Prep widgets still load data from github.io).\nWhen the Dec 17 Pages check asks: keep Pages ON for Resilience-notes (NoteMaker is on hold until you hear what's next at work, and coworkers use the old address) and for retrobat-wizard (friends' drives use it until the repo goes private).",
-   "editedAt": "2026-12-10T17:20:23.928Z"
+   "text": "Cloudflare move: the test steps moved to the To test page. Left for you: in about a week, tell Claude to turn off GitHub Pages (mention the Music Space Campfire and Interview Prep widgets still load data from github.io).\nWhen the Dec 17 Pages check asks: keep Pages ON for Resilience-notes (NoteMaker is on hold until you hear what's next at work, and coworkers use the old address) and for retrobat-wizard (friends' drives use it until the repo goes private).\nDec 17: the scheduled check will ask before turning off GitHub Pages. Its list still includes NoteMaker, so tell it: keep Pages ON for NoteMaker (Resilience-notes) and the RetroBat Wizard.",
+   "editedAt": "2026-12-10T22:18:43Z"
   },
   {
    "id": "frbw36cf",
