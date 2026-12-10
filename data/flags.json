@@ -1646,11 +1646,12 @@
    "summary": "The Doghouse keyboard and couch-mouse parts of this flag were already built, so only the Steam part was left. At sign-in, HomeBox now starts Steam silently in the tray (same rules as RetroBat's PLAY), so Steam and Jackbox tiles open without pop-ups and cloud saves always finish.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1209steam",
    "images": [],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-09T22:40:00Z",
    "flagIds": [
     "c1122dogkb"
-   ]
+   ],
+   "decidedAt": "2026-12-10T06:33:12.061Z"
   },
   {
    "id": "n1209jelly",
