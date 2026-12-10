@@ -10,7 +10,7 @@
 // the home screen > + > Scriptable > LARGE size > Add Widget > long-press it > Edit Widget > Script.)
 
 const RAW = "https://raw.githubusercontent.com/Feirzen/flag-hub/main/";
-const HUB = "https://feirzen.github.io/flag-hub/";
+const HUB = "https://flag-hub.wills-steven02.workers.dev/";
 
 const MODES = {
   off:   { label: "Off",    color: "#8a948e" },

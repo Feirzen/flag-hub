@@ -7,7 +7,7 @@
 // Long-press the new widget > Edit Widget > Script > choose "Night Shift".
 
 const RAW = "https://raw.githubusercontent.com/Feirzen/flag-hub/main/";
-const HUB = "https://feirzen.github.io/flag-hub/";
+const HUB = "https://flag-hub.wills-steven02.workers.dev/";
 
 const MODES = {
   off:   { label: "Off",    color: "#8a948e", note: "Skipping tonight" },
