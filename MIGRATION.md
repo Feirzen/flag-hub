@@ -101,6 +101,19 @@ phone is concerned):
 Unchanged: Plant a Flag and Flag This (Siri / share sheet) still save straight to GitHub. The
 night shift still works through GitHub. All flags and data stay in this repo.
 
+## Public copies (Dec 10)
+
+Each app can have a second, public Worker built from the same repo: `<app>-public.wills-steven02.workers.dev`.
+- `wrangler.public.jsonc` + `_cf/public.js` in the app repo. The public Worker serves the same files,
+  blocks private paths (`BLOCK` in the config), serves the settings kit from this repo, and never reaches the Hub.
+- The app sees the `-public` address (or `?public=1` for testing) and turns off sync, Spotify, flags and anything personal.
+- The kit shows Look only on `-public` addresses.
+- To add one: Workers & Pages > Create > Import a repository > the repo. Name `<app>-public`. Deploy command
+  `npx wrangler deploy -c wrangler.public.jsonc`, non-production deploy command
+  `npx wrangler versions upload -c wrangler.public.jsonc`. No Access.
+- Built so far: Music Space, Study Decks (PRs waiting). Not planned: Flag Hub, NoteMaker, Trip Board,
+  Interview Prep, GRE (archived or private by nature). Bulk Manager waits for its rebuild.
+
 ## Bilingual Blueprints
 
 - The BB Hub already runs on Cloudflare (`bb-flag-hub` Worker + `bb-hub` database + login).

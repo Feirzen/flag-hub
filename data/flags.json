@@ -29,11 +29,11 @@
   {
    "id": "i1210big5",
    "project": "Flag Hub",
-   "kind": "idea",
-   "status": "open",
+   "kind": "fix",
+   "status": "proposed",
    "source": "chat",
    "created": "2026-12-10T17:51:05Z",
-   "text": "Build the public side of the Cloudflare apps as planned in the Cloudflare move chat (public copies with their own logins or fake data, your data stays private)."
+   "text": "Build the public side of the Cloudflare apps as planned in the Cloudflare move chat (public copies with their own logins or fake data, your data stays private). First step built: public copies of Music Space and Study Decks (waiting under Needs you)."
   },
   {
    "id": "i1210big4",
@@ -1399,6 +1399,34 @@
   }
  ],
  "proposals": [
+  {
+   "id": "p1210sdpub",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "Public copy of Study Decks",
+   "summary": "Anyone can use Study Decks at its own -public address: a sample deck, Battle mode, and Make your own deck (copy a prompt, paste it into their AI with a study guide, paste the deck back). Your decks, lesson audio and figures are blocked there, and nothing of yours changes. Real sign-ups and shared decks come next.",
+   "link": "https://github.com/Feirzen/study-decks/pull/25",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-10T18:15:30Z",
+   "flagIds": [
+    "i1210big5"
+   ]
+  },
+  {
+   "id": "p1210mspub",
+   "project": "Music Space",
+   "lane": "cloud",
+   "title": "Public copy of Music Space",
+   "summary": "Anyone can use Music Space at its own -public address: built-in songs, lessons and tools, with their stuff saved in their browser. No sync, no Spotify, no family password, and the lessons say \"your duet partner\" instead of Ri. Your private app doesn't change.",
+   "link": "https://github.com/Feirzen/music-space/pull/9",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-10T18:15:30Z",
+   "flagIds": [
+    "i1210big5"
+   ]
+  },
   {
    "id": "prbw36",
    "project": "RetroBat Wizard",

@@ -90,6 +90,47 @@
    ]
   },
   {
+   "id": "public-apps",
+   "name": "Public copies of your apps",
+   "area": "Apps",
+   "stage": "building",
+   "purpose": "Let anyone use your apps with their own space, while yours stays private.",
+   "status": "Music Space and Study Decks public copies are built and waiting for your OK. Study Decks gets real sign-ups and shared decks next.",
+   "next": "Approve the two proposals, then add the two -public Workers in Cloudflare (steps on the To test page).",
+   "who": "you",
+   "updated": "2026-12-10T18:15:30Z",
+   "labels": [],
+   "testGroups": [
+    "flag-hub|Public copies go live"
+   ],
+   "steps": [
+    {
+     "t": "Kit hides flags on public copies",
+     "done": true
+    },
+    {
+     "t": "Music Space public",
+     "done": true
+    },
+    {
+     "t": "Study Decks public (local decks)",
+     "done": true
+    },
+    {
+     "t": "Live on Cloudflare",
+     "done": false
+    },
+    {
+     "t": "Study Decks sign-ups + shared decks",
+     "done": false
+    },
+    {
+     "t": "Bulk Manager showcase (after its rebuild)",
+     "done": false
+    }
+   ]
+  },
+  {
    "id": "study-decks",
    "name": "Study Decks",
    "area": "Apps",

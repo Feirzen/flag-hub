@@ -829,6 +829,61 @@
    "step": "Tap partway along the progress bar: the song jumps there. Tap shuffle and repeat: they light up green (repeat shows a 1 on its second tap, meaning repeat this song).",
    "status": "open",
    "created": "2026-12-10T17:43:13Z"
+  },
+  {
+   "id": "t084",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Public copies go live",
+   "step": "In the Hub, approve the two proposals under Needs you (Public copy of Music Space, Public copy of Study Decks). The next night shift merges them.",
+   "status": "open",
+   "created": "2026-12-10T18:15:30Z"
+  },
+  {
+   "id": "t085",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Public copies go live",
+   "step": "On a computer: Cloudflare dashboard > Workers & Pages > Create > Import a repository > music-space. Name it music-space-public. In the build settings set Deploy command to: npx wrangler deploy -c wrangler.public.jsonc and Non-production branch deploy command to: npx wrangler versions upload -c wrangler.public.jsonc. Deploy. Don't turn on Cloudflare Access for it.",
+   "status": "open",
+   "created": "2026-12-10T18:15:30Z",
+   "tip": "Do this after the merge, or the build won't find wrangler.public.jsonc. About 3 minutes."
+  },
+  {
+   "id": "t086",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Public copies go live",
+   "step": "Same thing for study-decks: name it study-decks-public, same two commands, no Access.",
+   "status": "open",
+   "created": "2026-12-10T18:15:30Z"
+  },
+  {
+   "id": "t087",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Public copies go live",
+   "step": "Open music-space-public.wills-steven02.workers.dev in a private browser tab: it opens without a sign-in, Settings says \"This is the open version\" with no sync or Spotify, and the gear has Look but no Flag.",
+   "status": "open",
+   "created": "2026-12-10T18:15:30Z"
+  },
+  {
+   "id": "t088",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Public copies go live",
+   "step": "Open study-decks-public.wills-steven02.workers.dev in a private tab: only the \"Try it out\" deck shows. Tap Make your own deck, copy the prompt, paste it into Claude with any study guide, paste the reply back: the deck shows under My decks and plays.",
+   "status": "open",
+   "created": "2026-12-10T18:15:30Z"
+  },
+  {
+   "id": "t089",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Public copies go live",
+   "step": "Check your decks are hidden: open study-decks-public.wills-steven02.workers.dev/sets/manifest.json : it says Not found.",
+   "status": "open",
+   "created": "2026-12-10T18:15:30Z"
   }
  ],
  "guides": {
@@ -1080,6 +1135,17 @@
    "where": "Desk iPhone + Spotify playing",
    "mins": 6,
    "about": "Claude OS is now just what it's best at: the light-and-glass visuals and a Spotify remote that beats your phone (album-colored background, big album view, seek, shuffle, repeat, Up next)."
+  },
+  "flag-hub|Public copies go live": {
+   "order": 4,
+   "tags": [
+    "One-time setup",
+    "Wait for night shift"
+   ],
+   "where": "Phone, then a computer for Cloudflare",
+   "mins": 12,
+   "about": "Step 5 of your big list: public copies of your apps that anyone can use, with their own stuff saved in their own browser. Your private apps and data stay exactly as they are. Music Space and Study Decks go first.",
+   "waitFor": "Approve the two proposals first, then wait for the night shift to merge them."
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."
