@@ -84,3 +84,6 @@ A planted flag with `concept.helps` (or `helps`) is work for him, not app code. 
 - Re-read data/flags.json right before saving and merge your changes in, so you never overwrite flags or notes he added overnight.
 - status.json: keep `mode`; set `openFlags` (open flags, all lanes, not counting concepts), `waiting` (proposals "waiting"), `suggestions` (open concepts), `lastRun: {at, summary}`, `updated`.
 - No notifications, no email, no desk display post. The run entry is the report; the Hub shows it.
+
+## 8. To test list (data/tests.json)
+Whenever you ship something or a proposal gets merged, add the steps he should try to `data/tests.json` `tests`: one entry per step {id: "t" + short id, app (the app's id from apps.json), lane ("cloud" or "pc"), for (the feature, a few words, same text for every step of that feature), link (PR or page), step (one thing to do and what should happen, plain words), status: "open", created}. 2-5 steps per feature. Never edit or remove his checked-off steps. A step he marks "broken" already became an orange fix flag (source "test"): work it like any fix flag.

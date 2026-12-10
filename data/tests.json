@@ -1,0 +1,545 @@
+{
+ "version": 1,
+ "tests": [
+  {
+   "id": "t001",
+   "app": "jam-index",
+   "lane": "cloud",
+   "for": "Jam Index goes live",
+   "link": "https://github.com/Feirzen/Dance-index/pull/1",
+   "step": "Open https://dance-index.wills-steven02.workers.dev/ on your phone: four sticker tiles show song counts (Dance, Rock, Sing, Step).",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t002",
+   "app": "jam-index",
+   "lane": "cloud",
+   "for": "Jam Index goes live",
+   "link": "https://github.com/Feirzen/Dance-index/pull/1",
+   "step": "Type a song in the top search: results show grouped by room; tap one and it opens in that room.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t003",
+   "app": "jam-index",
+   "lane": "cloud",
+   "for": "Jam Index goes live",
+   "link": "https://github.com/Feirzen/Dance-index/pull/1",
+   "step": "Tap the QR card: a big QR shows; scan it with another phone and the same page opens.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t004",
+   "app": "jam-index",
+   "lane": "cloud",
+   "for": "Jam Index goes live",
+   "link": "https://github.com/Feirzen/Dance-index/pull/1",
+   "step": "Open each room: songs load, covers show, back arrow returns home.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t005",
+   "app": "jam-index",
+   "lane": "cloud",
+   "for": "Jam Index goes live",
+   "link": "https://github.com/Feirzen/Dance-index/pull/1",
+   "step": "Rock: open a song, each part shows a colored difficulty. Band night tab: turn a part off and the list changes.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t006",
+   "app": "jam-index",
+   "lane": "cloud",
+   "for": "Jam Index goes live",
+   "link": "https://github.com/Feirzen/Dance-index/pull/1",
+   "step": "Sing: dots show range (one dot = easy). Step: colored level numbers show on each song.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t007",
+   "app": "jam-index",
+   "lane": "cloud",
+   "for": "Jam Index goes live",
+   "link": "https://github.com/Feirzen/Dance-index/pull/1",
+   "step": "Light/dark button switches every room, and it remembers when you go back home.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t008",
+   "app": "jam-index",
+   "lane": "cloud",
+   "for": "Song requests",
+   "link": "https://github.com/Feirzen/flag-hub/pull/17",
+   "step": "In the Dance room tap the music-note button: the sheet starts on Dance. Send a test song with your name.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t009",
+   "app": "jam-index",
+   "lane": "cloud",
+   "for": "Song requests",
+   "link": "https://github.com/Feirzen/flag-hub/pull/17",
+   "step": "Search for a song that isn't there: a Request it button shows and fills in the name.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t010",
+   "app": "jam-index",
+   "lane": "cloud",
+   "for": "Song requests",
+   "link": "https://github.com/Feirzen/flag-hub/pull/17",
+   "step": "Open the Flag Hub: the music-note button shows a 1. Open it, the request is under its room tab; tap X to skip it.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t011",
+   "app": "jam-index",
+   "lane": "cloud",
+   "for": "Animations + TV mode",
+   "link": "https://github.com/Feirzen/Dance-index/pull/2",
+   "step": "Rooms: songs float in softly; Rock title sways a little, Step glows, Sing pulses. Nothing feels fast or busy.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t012",
+   "app": "jam-index",
+   "lane": "cloud",
+   "for": "Animations + TV mode",
+   "link": "https://github.com/Feirzen/Dance-index/pull/2",
+   "step": "On a computer, use arrow keys in a room: a big focus ring moves, Enter opens, Escape goes back (this is the TV/controller mode).",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t013",
+   "app": "music-space",
+   "lane": "cloud",
+   "for": "Update, sync, screen awake",
+   "link": "https://github.com/Feirzen/music-space/pull/6",
+   "step": "Open the app once and close it; next open shows \"New version ready · Refresh\". Tap it: it reloads and your songs and progress are still there.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t014",
+   "app": "music-space",
+   "lane": "cloud",
+   "for": "Update, sync, screen awake",
+   "link": "https://github.com/Feirzen/music-space/pull/6",
+   "step": "Tap the little sync dot: you see Last synced and a Retry button. In airplane mode, Retry gives a plain offline message.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t015",
+   "app": "music-space",
+   "lane": "cloud",
+   "for": "Update, sync, screen awake",
+   "link": "https://github.com/Feirzen/music-space/pull/6",
+   "step": "Open a song, start autoscroll, put the phone down: the screen stays on until you stop.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t016",
+   "app": "music-space",
+   "lane": "cloud",
+   "for": "Update, sync, screen awake",
+   "link": "https://github.com/Feirzen/music-space/pull/6",
+   "step": "Open the Tuner and deny the mic: a clear sentence and a Try again button show.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t017",
+   "app": "music-space",
+   "lane": "cloud",
+   "for": "Tap a word to add a note",
+   "link": "https://github.com/Feirzen/music-space/pull/7",
+   "step": "Open a song on guitar, uke or piano view and tap a lyric word: you can add a short note that shows above that word.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t018",
+   "app": "music-space",
+   "lane": "cloud",
+   "for": "Tap a word to add a note",
+   "link": "https://github.com/Feirzen/music-space/pull/7",
+   "step": "Close and reopen the song: your note is still there.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t019",
+   "app": "panicbutton",
+   "lane": "cloud",
+   "for": "Works on bad signal",
+   "link": "https://github.com/Feirzen/panicbutton/pull/3",
+   "step": "Airplane mode on, log something: home and Saved show a calm \"Not synced · retry\".",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t020",
+   "app": "panicbutton",
+   "lane": "cloud",
+   "for": "Works on bad signal",
+   "link": "https://github.com/Feirzen/panicbutton/pull/3",
+   "step": "Airplane off, tap retry: Syncing…, then Synced, and the note goes away.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t021",
+   "app": "panicbutton",
+   "lane": "cloud",
+   "for": "Works on bad signal",
+   "link": "https://github.com/Feirzen/panicbutton/pull/3",
+   "step": "On weak signal the app opens within a few seconds instead of a blank screen.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t022",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Offline + Battle fixes",
+   "link": "https://github.com/Feirzen/study-decks/pull/24",
+   "step": "Open Study Decks online, close it, airplane mode on, reopen and start a quiz: it still works.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t023",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Offline + Battle fixes",
+   "link": "https://github.com/Feirzen/study-decks/pull/24",
+   "step": "In Battle, the gold-framed story box has no colored line down the left side.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t024",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Offline + Battle fixes",
+   "link": "https://github.com/Feirzen/study-decks/pull/24",
+   "step": "Hall of Fame box is still at the bottom of the home screen and opens.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t025",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Offline + Battle fixes",
+   "link": "https://github.com/Feirzen/study-decks/pull/24",
+   "step": "Pinch with two fingers on the home page: it zooms.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t026",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Pick new hero art",
+   "link": "",
+   "step": "In the Hub, open the Study Decks suggestion with 6 new heroes and reply with a number for knight, wizard and ranger.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t027",
+   "app": "camp-map",
+   "lane": "cloud",
+   "for": "Offline + directions",
+   "link": "https://github.com/Feirzen/camp-map/pull/1",
+   "step": "Airplane mode, reopen Camp Map: the map opens; tap a spot and weather says \"Weather unavailable offline\".",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t028",
+   "app": "camp-map",
+   "lane": "cloud",
+   "for": "Offline + directions",
+   "link": "https://github.com/Feirzen/camp-map/pull/1",
+   "step": "If a \"Couldn't load…\" banner shows, reconnect and tap Retry: it loads and the banner goes away.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t029",
+   "app": "camp-map",
+   "lane": "cloud",
+   "for": "Offline + directions",
+   "link": "https://github.com/Feirzen/camp-map/pull/1",
+   "step": "Tap Directions on a spot: Apple Maps opens.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t030",
+   "app": "camp-map",
+   "lane": "cloud",
+   "for": "Offline + directions",
+   "link": "https://github.com/Feirzen/camp-map/pull/1",
+   "step": "Gear menu shows \"Data refreshed <date>\".",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t031",
+   "app": "camp-map",
+   "lane": "cloud",
+   "for": "Pins export + share (approve it first)",
+   "link": "https://github.com/Feirzen/camp-map/pull/2",
+   "step": "Save two pins, then gear > My pins > Export GPX. Open the file in Files or Apple Maps: both pins show.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t032",
+   "app": "camp-map",
+   "lane": "cloud",
+   "for": "Pins export + share (approve it first)",
+   "link": "https://github.com/Feirzen/camp-map/pull/2",
+   "step": "Import that same file: it says 0 added, 2 already saved. Import a random photo: you get a clear error.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t033",
+   "app": "camp-map",
+   "lane": "cloud",
+   "for": "Pins export + share (approve it first)",
+   "link": "https://github.com/Feirzen/camp-map/pull/2",
+   "step": "Tap Share on any spot and send it to yourself: the Apple Maps link and Camp Map link both open.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t034",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Cloudflare move",
+   "link": "",
+   "step": "Open https://flag-hub.wills-steven02.workers.dev/ , sign in, plant a test flag on any app: it saves.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t035",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Cloudflare move",
+   "link": "",
+   "step": "Study Decks: Settings > Transfer > Export on the old github.io address, then Import on the new address: your progress is there.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t036",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Cloudflare move",
+   "link": "",
+   "step": "Music Space and Panic Button: type your password once on the new address and your data syncs.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t037",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Cloudflare move",
+   "link": "",
+   "step": "Delete old home-screen icons and Add to Home Screen again from the new addresses.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t038",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Cloudflare move",
+   "link": "",
+   "step": "Re-copy the changed Scriptable widgets (Music Space Campfire, Flag Hub large, Night Shift, Bulk Manager, Interview Prep) and tap each: it opens the new address.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t039",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "This To test page",
+   "link": "",
+   "step": "Check this step off: it moves to Passed. Tap the flag button on another step to see how a failed test becomes a flag for Claude (then cancel).",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t040",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Doghouse builds 19-22",
+   "link": "",
+   "step": "Run Rebuild Doghouse on the desktop, then check the corner buttons work.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t041",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Doghouse builds 19-22",
+   "link": "",
+   "step": "Press Guide anywhere: the menu strip shows (face, volume slider, couch mouse list, red X).",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t042",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Doghouse builds 19-22",
+   "link": "",
+   "step": "Couch mouse: the paw animation works both ways and the controller stays on.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t043",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Doghouse builds 19-22",
+   "link": "",
+   "step": "JDMO tile: the QR screen shows, and the Guide QR panel too.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t044",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Doghouse builds 19-22",
+   "link": "",
+   "step": "Keyboard, light/dark and XP pop-ups all look right.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t045",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Doghouse builds 19-22",
+   "link": "",
+   "step": "Screen-time warning shows in front of a full-screen game.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t046",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Doghouse builds 19-22",
+   "link": "",
+   "step": "Restart the PC: the Doghouse opens right away.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t047",
+   "app": "retrobat-wizard",
+   "lane": "pc",
+   "for": "Wizard 3.5.1 Setup Pack",
+   "link": "",
+   "step": "Wizard window fits the screen.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t048",
+   "app": "retrobat-wizard",
+   "lane": "pc",
+   "for": "Wizard 3.5.1 Setup Pack",
+   "link": "",
+   "step": "All Games / Flash shelf: each series shows once; A opens the picker with every version.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t049",
+   "app": "retrobat-wizard",
+   "lane": "pc",
+   "for": "Wizard 3.5.1 Setup Pack",
+   "link": "",
+   "step": "On a fresh drive copy without the Owner folder: setup says \"getting the setup pack\", then your art, Browser Games tile and intros show.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t050",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "After the drive move",
+   "link": "",
+   "step": "Run Restart HomeBox.bat: every service says UP.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t051",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "After the drive move",
+   "link": "",
+   "step": "Open Ruby's Doghouse, a web tile (still signed in), and RetroBat from the wizard (PLAY).",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t052",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "After the drive move",
+   "link": "",
+   "step": "Steam: the R:\\HomeBox\\Arcade\\SteamLibrary library is still listed.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t053",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "After the drive move",
+   "link": "",
+   "step": "Open CrystalDiskInfo once: the new internal drive shows Good.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  },
+  {
+   "id": "t054",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "After the drive move",
+   "link": "",
+   "step": "On your phone off Wi-Fi, open https://books.naverogflix.duckdns.org : Audiobookshelf loads and plays.",
+   "status": "open",
+   "created": "2026-12-10T14:12:47Z"
+  }
+ ]
+}

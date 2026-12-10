@@ -30,10 +30,12 @@
    "id": "fbig1210",
    "project": "Flag Hub",
    "kind": "you",
-   "status": "open",
+   "status": "done",
    "source": "claude",
    "created": "2026-12-10T12:16:00Z",
-   "text": "Night shift big run is done. What to look at:\n1. Jam Index polish (waiting in the Hub): songs float in softly, Rock's title sways like a poster, Step glows like an arcade sign, Sing breathes soft neon. On the TV, arrow keys or a controller move a big focus ring (A opens, B goes back).\n2. Music Space sheet notes (waiting): tap any lyric word on a guitar, uke or piano sheet to drop a marker above it, like the vocals tab.\n3. Music Space version stamp (waiting): nothing changes in the app. It's a one-command way to make sure phones always get updates.\n4. Study Decks heroes: a suggestion card with 6 new Grim-style heroes and a boss look. Reply with a number for each class.\nNeeds you:\n5. Jam Index isn't in your app library yet, so the night shift can't merge its proposal when you approve. Add it in the Hub (repo Feirzen/Dance-index) or ask Claude to.\n6. Camp Map export and share wasn't built: this scheduled task can't reach the camp-map or study-decks repos. In a claude.ai chat, ask Claude to add every repo the night shift uses (including camp-map and study-decks) and recreate the task there.\n7. I couldn't open the live Jam Index or send the test request from the cloud, so try it on your phone:\n a. Open https://dance-index.wills-steven02.workers.dev/ and tap a room. Songs should load.\n b. In the Dance room, tap the music-note button. The request sheet should start on Dance (small fix shipped tonight). Send a test song with your name.\n c. Open the Hub: the music-note badge should show 1. If the app says requests open soon, the Flag Hub's GitHub key or the dance-index link isn't set yet. Then mark the test as skip.\n8. Heads up: Cloudflare's preview builds for branches fail on every PR, including Jam Index PR #1 that you already merged. Normal deploys from main work fine, so this doesn't block anything. If you want branch previews, open one of those failed builds in the Cloudflare dashboard and send Claude the error."
+   "text": "Night shift big run is done. What to look at:\n1. Jam Index polish (waiting in the Hub): songs float in softly, Rock's title sways like a poster, Step glows like an arcade sign, Sing breathes soft neon. On the TV, arrow keys or a controller move a big focus ring (A opens, B goes back).\n2. Music Space sheet notes (waiting): tap any lyric word on a guitar, uke or piano sheet to drop a marker above it, like the vocals tab.\n3. Music Space version stamp (waiting): nothing changes in the app. It's a one-command way to make sure phones always get updates.\n4. Study Decks heroes: a suggestion card with 6 new Grim-style heroes and a boss look. Reply with a number for each class.\nNeeds you:\n5. Jam Index isn't in your app library yet, so the night shift can't merge its proposal when you approve. Add it in the Hub (repo Feirzen/Dance-index) or ask Claude to.\n6. Camp Map export and share wasn't built: this scheduled task can't reach the camp-map or study-decks repos. In a claude.ai chat, ask Claude to add every repo the night shift uses (including camp-map and study-decks) and recreate the task there.\n7. I couldn't open the live Jam Index or send the test request from the cloud, so try it on your phone:\n a. Open https://dance-index.wills-steven02.workers.dev/ and tap a room. Songs should load.\n b. In the Dance room, tap the music-note button. The request sheet should start on Dance (small fix shipped tonight). Send a test song with your name.\n c. Open the Hub: the music-note badge should show 1. If the app says requests open soon, the Flag Hub's GitHub key or the dance-index link isn't set yet. Then mark the test as skip.\n8. Heads up: Cloudflare's preview builds for branches fail on every PR, including Jam Index PR #1 that you already merged. Normal deploys from main work fine, so this doesn't block anything. If you want branch previews, open one of those failed builds in the Cloudflare dashboard and send Claude the error.",
+   "resolvedAt": "2026-12-10T14:12:47Z",
+   "resolution": "Moved to the To test page."
   },
   {
    "id": "c1210grim",
@@ -56,7 +58,7 @@
    "status": "open",
    "source": "claude",
    "created": "2026-12-10T10:56:33.982Z",
-   "text": "Cloudflare move: your checklist\n(a) Open https://flag-hub.wills-steven02.workers.dev/ , sign in, and plant a test flag on any app to make sure flags save.\n(b) Study Decks: Settings > Transfer > Export on the old github.io address, then Import on the new one.\n(c) Music Space and Panic Button: type your password once on the new address.\n(d) Delete your old home-screen icons and Add to Home Screen again from the new addresses.\n(e) Re-copy these changed Scriptable widgets: Music Space Campfire Widget, Flag Hub large widget, Night Shift widget, Bulk Manager widget, Interview Prep widget.\n(f) Your \"Flag this\" Shortcut: in its Open URLs step, change https://feirzen.github.io/flag-hub/?shot= to https://flag-hub.wills-steven02.workers.dev/?shot=\n(g) BB Hub: plant a test flag on the example site, then check an issue shows up in BB-flag-hub. If none does, finish step 5 in the BB-flag-hub README (the GitHub key).\n(h) Both night shifts are off in the Hub right now. Flip them on when you want them running.\n(i) Around Dec 17 Claude will check in and ask before turning off GitHub Pages.\n(j) Review the RetroBat 3.6 proposal when the night shift posts it."
+   "text": "Cloudflare move: the test steps moved to the To test page. Left for you: in about a week, tell Claude to turn off GitHub Pages (mention the Music Space Campfire and Interview Prep widgets still load data from github.io)."
   },
   {
    "id": "frbw36cf",
@@ -1248,37 +1250,45 @@
    "id": "tst1210pb",
    "project": "Panic Button",
    "kind": "you",
-   "status": "open",
+   "status": "done",
    "source": "claude",
    "created": "2026-12-10T06:28:48.271Z",
-   "text": "Test the Panic Button update (merged Dec 10): 1) Open it once with signal, then reopen. 2) Airplane mode on, log something: home and Saved should say \"Not synced · retry\". 3) Airplane off, tap retry: Syncing…, then Synced and the note goes away. 4) On weak signal it should open within a few seconds, never hang."
+   "text": "Test the Panic Button update (merged Dec 10): 1) Open it once with signal, then reopen. 2) Airplane mode on, log something: home and Saved should say \"Not synced · retry\". 3) Airplane off, tap retry: Syncing…, then Synced and the note goes away. 4) On weak signal it should open within a few seconds, never hang.",
+   "resolvedAt": "2026-12-10T14:12:47Z",
+   "resolution": "Moved to the To test page."
   },
   {
    "id": "tst1210ms",
    "project": "Music Space",
    "kind": "you",
-   "status": "open",
+   "status": "done",
    "source": "claude",
    "created": "2026-12-10T06:28:48.271Z",
-   "text": "Test the Music Space update (merged Dec 10): 1) Open once and close; next open should show \"New version ready · Refresh\", tap it, your stuff is still there. 2) Tap the little sync dot: Last synced + Retry. 3) Start autoscroll on a song and leave the phone: screen stays on. 4) Tuner with mic blocked shows a clear message + Try again."
+   "text": "Test the Music Space update (merged Dec 10): 1) Open once and close; next open should show \"New version ready · Refresh\", tap it, your stuff is still there. 2) Tap the little sync dot: Last synced + Retry. 3) Start autoscroll on a song and leave the phone: screen stays on. 4) Tuner with mic blocked shows a clear message + Try again.",
+   "resolvedAt": "2026-12-10T14:12:47Z",
+   "resolution": "Moved to the To test page."
   },
   {
    "id": "tst1210sd",
    "project": "Study Decks",
    "kind": "you",
-   "status": "open",
+   "status": "done",
    "source": "claude",
    "created": "2026-12-10T06:28:48.271Z",
-   "text": "Test the Study Decks update (merged Dec 10): 1) Open online, close, airplane mode on, reopen and start a quiz: it should still work. 2) In Battle the gold-framed story box has no colored line on the left. 3) Hall of Fame box still at the bottom and opens. 4) Pinch to zoom works on the home page."
+   "text": "Test the Study Decks update (merged Dec 10): 1) Open online, close, airplane mode on, reopen and start a quiz: it should still work. 2) In Battle the gold-framed story box has no colored line on the left. 3) Hall of Fame box still at the bottom and opens. 4) Pinch to zoom works on the home page.",
+   "resolvedAt": "2026-12-10T14:12:47Z",
+   "resolution": "Moved to the To test page."
   },
   {
    "id": "tst1210cm",
    "project": "Camp Map",
    "kind": "you",
-   "status": "open",
+   "status": "done",
    "source": "claude",
    "created": "2026-12-10T06:28:48.271Z",
-   "text": "Test the Camp Map update (merged Dec 10): 1) Airplane mode, reopen: map opens; tap a spot, weather says \"Weather unavailable offline\". 2) If a \"Couldn't load…\" banner shows, reconnect and tap Retry. 3) Tap Directions on a spot: opens Apple Maps. 4) Gear menu shows \"Data refreshed <date>\"."
+   "text": "Test the Camp Map update (merged Dec 10): 1) Airplane mode, reopen: map opens; tap a spot, weather says \"Weather unavailable offline\". 2) If a \"Couldn't load…\" banner shows, reconnect and tap Retry. 3) Tap Directions on a spot: opens Apple Maps. 4) Gear menu shows \"Data refreshed <date>\".",
+   "resolvedAt": "2026-12-10T14:12:47Z",
+   "resolution": "Moved to the To test page."
   }
  ],
  "proposals": [
