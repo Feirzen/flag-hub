@@ -27,6 +27,43 @@
  ],
  "flags": [
   {
+   "id": "fh1210av1",
+   "project": "HomeBox",
+   "kind": "fix",
+   "status": "open",
+   "lane": "pc",
+   "source": "claude",
+   "created": "2026-12-10T17:36:15Z",
+   "text": "Tangled (2010) gives a \"fatal player error\" in Jellyfin. The file your brother ripped is AV1 video, and the Z240's Quadro P2200 can't hardware-decode AV1, so transcoding crashes. Fix: Jellyfin Dashboard > Playback > Transcoding, turn off AV1 under hardware decoding so it falls back to the CPU. Also check other new rips for AV1, and note in the rip steps to use H.264 or HEVC from now on."
+  },
+  {
+   "id": "fh1210usb",
+   "project": "HomeBox",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-10T17:36:15Z",
+   "text": "Try the drive on the front USB ports through the powered hub. Steps are on the To test page (HomeBox PC > Front USB + powered hub). If it drops, keep using the back ports or get a short USB extension from a back port."
+  },
+  {
+   "id": "fh1210drum",
+   "project": "HomeBox",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-10T17:36:15Z",
+   "text": "The gray Rock Band 1 Wii drums didn't seem to turn on. They have no power switch; they turn on from USB and stay dark until a game picks them up. Test them in YARG (steps on the To test page). If YARG doesn't see them, flag it and Claude will troubleshoot."
+  },
+  {
+   "id": "fh1210sched",
+   "project": "Scribe Scheduler",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-10T17:36:15Z",
+   "text": "Scribe schedule tool: your boss loved the mockups and leans toward the calendar grid (A) with the week board (B) as the review-before-locking view. Next step is building it into her Google Sheet. To start, share the sheet with your Google account (edit access) and open a chat saying \"build the scheduler\". Kept out of the night shift since it's work."
+  },
+  {
    "id": "frbw36pub",
    "project": "RetroBat Wizard",
    "kind": "fix",
@@ -108,10 +145,12 @@
    "id": "fcfmove1",
    "project": "Flag Hub",
    "kind": "you",
-   "status": "open",
+   "status": "done",
    "source": "claude",
    "created": "2026-12-08T00:17:31.139Z",
-   "text": "Cloudflare move is prepped and waiting on you. Nothing live changed. When ready, tell Claude \"go\". Checklist and notes: https://github.com/Feirzen/flag-hub/blob/cloudflare/MIGRATION.md"
+   "text": "Cloudflare move is prepped and waiting on you. Nothing live changed. When ready, tell Claude \"go\". Checklist and notes: https://github.com/Feirzen/flag-hub/blob/cloudflare/MIGRATION.md",
+   "resolvedAt": "2026-12-10T17:36:15Z",
+   "resolution": "The move happened Dec 10. Test steps are on the To test page under Cloudflare move."
   },
   {
    "id": "fmwzl4wqo",
@@ -441,12 +480,14 @@
    "project": "Flag Hub",
    "text": "I use Plant a Flag for brainstorming while driving or thinking. Long brain dumps need splitting into separate actionable flags across projects, with side notes sent where they belong. Does that need a new setup, or can the night shift just do it each night?",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "siri",
    "heard": "So also for this plant a flag thing I definitely feel like I use it a lot for just brainstorming like while I'm driving or thinking so I definitely feel like a current setup is great and also I think a lot of times I'll just be brainstorming so I might need you to on the Night Shift and dissect a lot of what they write into actual actionable flags and some of the content will just be like sidenote or things that belong in other places I don't know if that means I need to do a whole new set up or if that means that just every night shift you might be interacting with a lot of different projects trying to understand all of my thoughts but",
    "created": "2026-11-18T21:23:57Z",
    "note": "Right now each Siri note becomes one flag. To have the night shift split a brain dump into several flags, its cloud prompt needs one added line. Ask in a chat and it can be added; no new setup needed.\nClaude did a piece of this: notes/c1120dump.md",
-   "reviewedAt": "2026-11-27T22:56:38.468Z"
+   "reviewedAt": "2026-11-27T22:56:38.468Z",
+   "resolvedAt": "2026-12-10T17:36:15Z",
+   "resolution": "Added: the night shift now splits long Siri brain dumps into separate flags (one per to-do, side thoughts go to Ideas), each linked back to what you said."
   },
   {
    "id": "c1118deeplink",
@@ -753,10 +794,11 @@
    "project": "3DS Setup",
    "source": "reminders",
    "status": "open",
-   "text": "Make sure save states are backed up and don't get lost",
+   "text": "Make sure save states are backed up and don't get lost\n\nHow (from Claude): on the 2DS open Checkpoint, select all, Backup. Then copy the SD card's /3ds/Checkpoint/saves folder to R:\\Vault\\3DS saves on the PC (the Vault is already backed up to the laptop). Do it after any long play session or once a month. To check a backup works, restore one save in Checkpoint and load the game.",
    "id": "rem-05",
    "prevKind": "idea",
-   "reviewedAt": "2026-10-21T19:46:10.276Z"
+   "reviewedAt": "2026-10-21T19:46:10.276Z",
+   "editedAt": "2026-12-10T17:36:15Z"
   },
   {
    "created": "2026-10-19T16:10:00-06:00",
@@ -775,11 +817,11 @@
    "project": "Spotify",
    "source": "reminders",
    "status": "open",
-   "text": "Add all the concerts we've been to as playlists: OneRepublic, YSA Together in Christ, Yoke Lore, Owl City, Andy Grammer YSA. Claude on laptop has the chat with the setlists.",
+   "text": "Add all the concerts we've been to as playlists: OneRepublic, YSA Together in Christ, Yoke Lore, Owl City, Andy Grammer YSA. Claude on laptop has the chat with the setlists.\n\nClaude's notes on the clean way to do it (Setify app, about 2 minutes per show): notes/c1120concerts.md",
    "id": "rem-08",
    "reviewedAt": "2026-10-30T17:46:39.542Z",
    "note": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?\nClaude did a piece of this: notes/c1120concerts.md",
-   "editedAt": "2026-10-30T17:46:39.542Z"
+   "editedAt": "2026-12-10T17:36:15Z"
   },
   {
    "created": "2026-10-19T16:10:00-06:00",
@@ -1086,7 +1128,7 @@
    "id": "c1120saves",
    "project": "3DS Setup",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "text": "For your 3DS save backup flag: simple steps to back up every save with Checkpoint and copy them to your PC.\n\nIt includes how often to do it and a quick check that a backup actually restores.",
    "source": "concept",
    "created": "2026-11-20T21:51:56.290Z",
@@ -1101,7 +1143,9 @@
     "created": "2026-11-20T21:47:59Z"
    },
    "plantedAt": "2026-11-20T21:51:56.290Z",
-   "reviewedAt": "2026-11-20T21:51:56.290Z"
+   "reviewedAt": "2026-11-20T21:51:56.290Z",
+   "resolvedAt": "2026-12-10T17:36:15Z",
+   "resolution": "Steps are in the For me flag \"Make sure save states are backed up\" now, so they sit with the to-do they help."
   },
   {
    "id": "c1121sync",

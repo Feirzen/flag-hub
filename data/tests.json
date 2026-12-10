@@ -79,7 +79,8 @@
    "link": "https://github.com/Feirzen/flag-hub/pull/17",
    "step": "In the Dance room tap the music-note button: the sheet starts on Dance. Send a test song with your name.",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "tip": "Use the name Test so you know it's yours and can skip it after."
   },
   {
    "id": "t009",
@@ -159,7 +160,8 @@
    "link": "https://github.com/Feirzen/music-space/pull/6",
    "step": "Open the Tuner and deny the mic: a clear sentence and a Try again button show.",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "tip": "Afterward turn the mic back on: Settings > Safari > Microphone (or the app's own setting if it's on your Home Screen)."
   },
   {
    "id": "t017",
@@ -189,7 +191,8 @@
    "link": "https://github.com/Feirzen/panicbutton/pull/3",
    "step": "Airplane mode on, log something: home and Saved show a calm \"Not synced · retry\".",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "tip": "Panic Button is paused in the app library, but this fix already shipped, so it just needs a quick check."
   },
   {
    "id": "t020",
@@ -257,9 +260,10 @@
    "lane": "cloud",
    "for": "Pick new hero art",
    "link": "",
-   "step": "In the Hub, open the Study Decks suggestion with 6 new heroes and reply with a number for knight, wizard and ranger.",
+   "step": "Open the Hub, find the Study Decks suggestion \"New Grim-style heroes\" (purple, in Someday), and reply with your pick for the knight, wizard and ranger (numbers 1-6).",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "tip": "Not really a test, just a choice. Battle mode can't get the new art until you pick."
   },
   {
    "id": "t027",
@@ -339,7 +343,8 @@
    "link": "",
    "step": "Open https://flag-hub.wills-steven02.workers.dev/ , sign in, plant a test flag on any app: it saves.",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "tip": "Bookmark this address. It replaces feirzen.github.io/flag-hub."
   },
   {
    "id": "t035",
@@ -349,7 +354,8 @@
    "link": "",
    "step": "Study Decks: Settings > Transfer > Export on the old github.io address, then Import on the new address: your progress is there.",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "tip": "Do this before Dec 17. That's when Claude asks about turning off the old github.io pages, and your old progress lives there."
   },
   {
    "id": "t036",
@@ -359,7 +365,8 @@
    "link": "",
    "step": "Music Space and Panic Button: type your password once on the new address and your data syncs.",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "tip": "Same family password as before. Type it once per device."
   },
   {
    "id": "t037",
@@ -377,7 +384,7 @@
    "lane": "cloud",
    "for": "Cloudflare move",
    "link": "",
-   "step": "Re-copy the changed Scriptable widgets (Music Space Campfire, Flag Hub large, Night Shift, Bulk Manager, Interview Prep) and tap each: it opens the new address.",
+   "step": "Re-copy the changed Scriptable widgets from the repo's scriptable folder (Music Space Campfire, Flag Hub large, Night Shift, Bulk Manager, Interview Prep) and tap each: it opens the new address. The Night Shift widget now shows the PC switch too.",
    "status": "open",
    "created": "2026-12-10T14:12:47Z"
   },
@@ -489,7 +496,8 @@
    "link": "",
    "step": "On a fresh drive copy without the Owner folder: setup says \"getting the setup pack\", then your art, Browser Games tile and intros show.",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "tip": "Needs a spare drive or a friend's drive copy. Skip it until you're setting up someone's drive."
   },
   {
    "id": "t050",
@@ -527,9 +535,10 @@
    "lane": "pc",
    "for": "After the drive move",
    "link": "",
-   "step": "Open CrystalDiskInfo once: the new internal drive shows Good.",
+   "step": "Open Terminal (Admin) and run Get-PhysicalDisk | Select FriendlyName, HealthStatus : the HGST 10TB drive says Healthy.",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "tip": "Skip CrystalDiskInfo for this one. The Intel storage driver hides this drive from it, which is why it looked missing before."
   },
   {
    "id": "t054",
@@ -539,14 +548,15 @@
    "link": "",
    "step": "On your phone off Wi-Fi, open https://books.naverogflix.duckdns.org : Audiobookshelf loads and plays.",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "tip": "Turn Wi-Fi off on the phone so it goes through the internet, not your home network."
   },
   {
    "id": "t055",
    "app": "flag-hub",
    "lane": "cloud",
    "for": "Branch previews fixed",
-   "step": "Open a waiting proposal in the Hub (Music Space sheet notes or Jam Index polish) and tap its preview link: it asks you to sign in, then shows the proposed version.",
+   "step": "Next time a proposal shows under Needs You, tap its preview link: it asks you to sign in, then shows the proposed version.",
    "status": "open",
    "created": "2026-12-10T15:30:04Z"
   },
@@ -555,7 +565,7 @@
    "app": "flag-hub",
    "lane": "cloud",
    "for": "Branch previews fixed",
-   "step": "On that preview, open the gear and tap Flag: the sheet opens (flags from previews save to the same Hub).",
+   "step": "On that preview, open the gear and tap Flag: the sheet opens and the flag lands in the same Hub.",
    "status": "open",
    "created": "2026-12-10T15:30:04Z"
   },
@@ -584,7 +594,8 @@
    "for": "Laptop copy of the Vault",
    "step": "When the laptop's Syncthing says Up to Date, C:\\HomeBoxVault on the laptop is about the same size as R:\\Vault (about 27 GB).",
    "status": "open",
-   "created": "2026-12-10T15:53:12Z"
+   "created": "2026-12-10T15:53:12Z",
+   "tip": "On the laptop, open Syncthing from the tray icon to see the status."
   },
   {
    "id": "t060",
@@ -636,18 +647,10 @@
    "app": "homebox",
    "lane": "pc",
    "for": "PC night shift",
-   "step": "Set PC run to Light in the Hub, plant a small HomeBox or RetroBat fix flag; next morning there's a PC run entry with it fixed (with Undo) or a proposal.",
+   "step": "Plant a small HomeBox or RetroBat fix flag tonight (PC switch is already on Light). Next morning: the Hub shows a PC run entry with it fixed (with Undo) or a proposal.",
    "status": "open",
-   "created": "2026-12-10T15:53:12Z"
-  },
-  {
-   "id": "t066",
-   "app": "flag-hub",
-   "lane": "cloud",
-   "for": "Two night shift switches",
-   "step": "If you pasted the Scriptable widgets yourself: re-paste both from the repo's scriptable folder; the widget shows the PC run setting too.",
-   "status": "open",
-   "created": "2026-12-10T15:53:12Z"
+   "created": "2026-12-10T15:53:12Z",
+   "tip": "Leave the PC on overnight with the Claude desktop app open."
   },
   {
    "id": "t067",
@@ -655,19 +658,10 @@
    "lane": "pc",
    "for": "Wizard 3.6 private-repo prep",
    "link": "https://github.com/Feirzen/retrobat-wizard/pull/6",
-   "step": "On the PC, in a fresh copy of the repo (main), run pwsh tools/tests/test-repokey.ps1: it ends with 0 failed.",
+   "step": "Tomorrow morning, open the Hub's latest PC run: it says the 3.6 tests passed and 3.6 went to Dev, or it explains why it stopped.",
    "status": "open",
-   "created": "2026-12-10T16:44:14Z"
-  },
-  {
-   "id": "t068",
-   "app": "retrobat-wizard",
-   "lane": "pc",
-   "for": "Wizard 3.6 private-repo prep",
-   "link": "https://github.com/Feirzen/retrobat-wizard/pull/6",
-   "step": "Also run test-update.ps1, test-channels.ps1, test-games.ps1 and test-installer.ps1 on main: all 0 failed.",
-   "status": "open",
-   "created": "2026-12-10T16:44:14Z"
+   "created": "2026-12-10T16:44:14Z",
+   "tip": "The PC night shift runs the PowerShell tests for you tonight (priority flag), so you don't have to. If it stopped, just read why and tell Claude."
   },
   {
    "id": "t069",
@@ -675,7 +669,7 @@
    "lane": "pc",
    "for": "Wizard 3.6 private-repo prep",
    "link": "https://github.com/Feirzen/retrobat-wizard/pull/6",
-   "step": "Once those pass, publish 3.6 to Dev only and press Update now on your own drive: it updates, and the wizard log has no key in it.",
+   "step": "Once 3.6 is on Dev: in the wizard on your own drive, press Update now: it updates, and the wizard log has no key in it.",
    "status": "open",
    "created": "2026-12-10T16:44:14Z"
   },
@@ -688,6 +682,298 @@
    "step": "Still on Dev: open the online library and the Setup Pack button: the list, pictures and a small game download all work.",
    "status": "open",
    "created": "2026-12-10T16:44:14Z"
+  },
+  {
+   "id": "t071",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Tangled plays (AV1 fix)",
+   "step": "After the night shift fixes flag \"Tangled fatal player error\", play Tangled (2010) in Jellyfin on the TV: it plays past the first minute.",
+   "status": "open",
+   "created": "2026-12-10T17:36:15Z"
+  },
+  {
+   "id": "t074",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Front USB + powered hub",
+   "step": "Turn off USB sleep so Windows doesn't cut the drive: Control Panel > Power Options > Change plan settings > Change advanced power settings > USB settings > USB selective suspend > Disabled.",
+   "status": "open",
+   "created": "2026-12-10T17:36:15Z",
+   "tip": "Do this one first. It fixes a lot of random \"drive disconnected\" moments on its own."
+  },
+  {
+   "id": "t072",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Front USB + powered hub",
+   "step": "Plug the powered hub into a FRONT port and the drive into the hub. Copy a big folder (50 GB or more) to it, or play a movie off it for an hour: it never disconnects.",
+   "status": "open",
+   "created": "2026-12-10T17:36:15Z"
+  },
+  {
+   "id": "t073",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Front USB + powered hub",
+   "step": "Check the copy speed: if it's way slower than on the back ports, the front ports are USB 2.0, so keep the drive on the back.",
+   "status": "open",
+   "created": "2026-12-10T17:36:15Z"
+  },
+  {
+   "id": "t075",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Rock Band drums",
+   "step": "Plug the gray Rock Band 1 drums into a USB port on the PC, open YARG, and hit a pad on the profile screen: YARG lists them as drums and the pads light up.",
+   "status": "open",
+   "created": "2026-12-10T17:36:15Z",
+   "tip": "No power switch on these. They turn on from USB and stay dark until a game picks them up."
   }
- ]
+ ],
+ "guides": {
+  "flag-hub|Cloudflare move": {
+   "order": 1,
+   "tags": [
+    "Start here",
+    "One-time setup"
+   ],
+   "where": "iPhone, then iPad",
+   "mins": 15,
+   "about": "Your apps moved from feirzen.github.io to new Cloudflare addresses (…wills-steven02.workers.dev) with a real sign-in instead of the old soft locks. These steps move your saved stuff over and make sure everything still saves."
+  },
+  "flag-hub|This To test page": {
+   "order": 2,
+   "tags": [
+    "Quick"
+   ],
+   "where": "iPhone",
+   "mins": 1,
+   "about": "A one-minute practice run so you know how checking off and flagging work here."
+  },
+  "flag-hub|Branch previews fixed": {
+   "order": 90,
+   "tags": [
+    "Wait for night shift"
+   ],
+   "where": "iPhone",
+   "mins": 3,
+   "about": "Proposals (bigger changes that wait for your OK) now come with a live preview link behind your sign-in.",
+   "waitFor": "Nothing is waiting under Needs You right now. Do this the next time a proposal shows up."
+  },
+  "jam-index|Jam Index goes live": {
+   "order": 10,
+   "tags": [],
+   "where": "iPhone, plus a 2nd phone for the QR",
+   "mins": 8,
+   "about": "Dance Index grew into Jam Index: one song directory with four rooms, Dance (JDMO), Rock (YARG), Sing (Nightingale karaoke) and Step (ITGmania). This checks the live site."
+  },
+  "jam-index|Song requests": {
+   "order": 11,
+   "tags": [
+    "Quick"
+   ],
+   "where": "iPhone",
+   "mins": 3,
+   "about": "Guests can request a song that isn't in Jam Index. Requests land in the Flag Hub behind the music-note button."
+  },
+  "jam-index|Animations + TV mode": {
+   "order": 12,
+   "tags": [],
+   "where": "iPhone, then a computer",
+   "mins": 4,
+   "about": "Soft room animations, plus a TV mode so you can drive Jam Index with a keyboard, remote or controller on the Doghouse TV."
+  },
+  "music-space|Update, sync, screen awake": {
+   "order": 20,
+   "tags": [
+    "Airplane mode"
+   ],
+   "where": "iPhone",
+   "mins": 6,
+   "about": "Music Space now tells you when an update is ready, shows when it last synced, and keeps the screen on while autoscrolling."
+  },
+  "music-space|Tap a word to add a note": {
+   "order": 21,
+   "tags": [
+    "Quick"
+   ],
+   "where": "iPhone",
+   "mins": 2,
+   "about": "Like the vocals tab: tap a lyric word on a chord sheet to put a small marker above it (strum down, let ring, pedal and so on)."
+  },
+  "panicbutton|Works on bad signal": {
+   "order": 30,
+   "tags": [
+    "Airplane mode",
+    "Quick"
+   ],
+   "where": "iPhone",
+   "mins": 3,
+   "about": "Panic Button no longer hangs or loses entries on weak signal. It saves first and syncs when it can."
+  },
+  "study-decks|Offline + Battle fixes": {
+   "order": 25,
+   "tags": [
+    "Airplane mode"
+   ],
+   "where": "iPhone",
+   "mins": 5,
+   "about": "Study Decks works offline now, plus small Battle and home-screen fixes."
+  },
+  "study-decks|Pick new hero art": {
+   "order": 26,
+   "tags": [
+    "Quick",
+    "Your call"
+   ],
+   "where": "iPhone",
+   "mins": 2,
+   "about": "The Battle art revamp is waiting on you to pick three heroes from six new designs."
+  },
+  "camp-map|Offline + directions": {
+   "order": 40,
+   "tags": [
+    "Airplane mode"
+   ],
+   "where": "iPhone",
+   "mins": 4,
+   "about": "Camp Map opens with no signal (like at a campsite), and Directions hands off to Apple Maps."
+  },
+  "camp-map|Pins export + share": {
+   "order": 41,
+   "tags": [],
+   "where": "iPhone",
+   "mins": 5,
+   "about": "Save your pins as a GPX file, bring them back without duplicates, and share any spot (handy for sending to Ri)."
+  },
+  "blueprints|Bilingual Blueprints night shift": {
+   "order": 50,
+   "tags": [
+    "Takes 2 days"
+   ],
+   "where": "iPhone",
+   "mins": 3,
+   "about": "Bilingual Blueprints now has its own night shift (2:47am) that fixes flags on client sites. This is a small dry run on the example site."
+  },
+  "homebox|After the drive move": {
+   "order": 1,
+   "tags": [
+    "Start here",
+    "At the PC"
+   ],
+   "where": "Z240 desk + your phone",
+   "mins": 10,
+   "about": "Everything moved to the new 10TB internal drive. This makes sure every service, Steam library and remote link still works from the new spot."
+  },
+  "homebox|Front USB + powered hub": {
+   "order": 5,
+   "tags": [
+    "At the PC"
+   ],
+   "where": "Z240",
+   "mins": 20,
+   "about": "Can the drive live on the front USB ports through the powered hub? The hub fixes power, but a loose front cable can still drop data, so this checks it."
+  },
+  "homebox|Doghouse builds 19-22": {
+   "order": 10,
+   "tags": [
+    "At the TV",
+    "Controller"
+   ],
+   "where": "TV with a controller",
+   "mins": 10,
+   "about": "Doghouse (Ruby's Doghouse) is your couch launcher. Builds 19-22 added the Guide menu, couch mouse, JDMO QR screen, screen-time warning and auto-start."
+  },
+  "homebox|YARG launcher": {
+   "order": 11,
+   "tags": [
+    "At the TV"
+   ],
+   "where": "TV with the Wii guitars",
+   "mins": 10,
+   "about": "The YARG tile now handles the Wii guitars (WiitarThing) for you and brings the Doghouse back when you quit."
+  },
+  "homebox|Rock Band drums": {
+   "order": 12,
+   "tags": [
+    "At the TV",
+    "Quick"
+   ],
+   "where": "TV with the drums",
+   "mins": 3,
+   "about": "Checks the gray Rock Band 1 drums work on the PC in YARG."
+  },
+  "homebox|JDMO tile": {
+   "order": 13,
+   "tags": [
+    "At the TV",
+    "2 phones"
+   ],
+   "where": "TV plus phones",
+   "mins": 5,
+   "about": "The JDMO tile opens the Just Dance hub so phones can join as controllers."
+  },
+  "homebox|Tangled plays (AV1 fix)": {
+   "order": 14,
+   "tags": [
+    "Wait for night shift",
+    "At the TV"
+   ],
+   "where": "TV",
+   "mins": 2,
+   "about": "Tangled wouldn't play because it's AV1 video, which this PC's graphics card can't decode. The night shift has a flag to switch that off.",
+   "waitFor": "Wait until the flag \"Tangled fatal player error\" shows as fixed."
+  },
+  "homebox|Laptop copy of the Vault": {
+   "order": 20,
+   "tags": [
+    "Laptop"
+   ],
+   "where": "Laptop",
+   "mins": 3,
+   "about": "The Vault (R:\\Vault) holds the stuff you can't replace. Syncthing mirrors it to the laptop so there's always a second copy."
+  },
+  "homebox|Restore from Vault": {
+   "order": 21,
+   "tags": [
+    "Quick",
+    "At the PC"
+   ],
+   "where": "Z240",
+   "mins": 3,
+   "about": "Proves a backup actually comes back. Use a small file so it's quick."
+  },
+  "homebox|PC night shift": {
+   "order": 30,
+   "tags": [
+    "Takes 2 days",
+    "PC on overnight"
+   ],
+   "where": "Z240 + phone",
+   "mins": 3,
+   "about": "The PC night shift fixes HomeBox and RetroBat flags while you sleep, with Undo for anything it changes."
+  },
+  "retrobat-wizard|Wizard 3.5.1 Setup Pack": {
+   "order": 40,
+   "tags": [
+    "At the PC"
+   ],
+   "where": "Z240",
+   "mins": 10,
+   "about": "Wizard 3.5.1 fixed the window size and the Flash shelf, and new drives now download your art and intros as a Setup Pack."
+  },
+  "retrobat-wizard|Wizard 3.6 private-repo prep": {
+   "order": 41,
+   "tags": [
+    "Wait for night shift",
+    "PC on overnight"
+   ],
+   "where": "Z240",
+   "mins": 10,
+   "about": "3.6 lets the RetroBat Wizard repo go private without breaking friends' drives. The PC night shift tests and publishes it to Dev tonight, then you try it on your own drive before it goes to everyone.",
+   "waitFor": "Needs tonight's PC run. Leave the PC on with the Claude app open."
+  }
+ },
+ "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."
 }

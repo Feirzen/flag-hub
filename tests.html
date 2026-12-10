@@ -42,6 +42,22 @@ h1 { font-family: var(--fd); font-size: 28px; margin: 0; }
 .g-head .prog { margin-left: auto; font-size: 12px; font-weight: 700; color: var(--ink3); }
 .g-head a { color: var(--ink3); display: grid; place-items: center; }
 .g-head a svg { width: 16px; height: 16px; }
+.g-info { margin: -2px 2px 8px; }
+.g-info .about { color: var(--ink2); font-size: 13.5px; line-height: 1.45; margin: 0 0 6px; }
+.chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.chip { font-size: 11.5px; font-weight: 700; padding: 3px 8px; border-radius: 10px; background: var(--card2); color: var(--ink2); border: 1px solid var(--line); white-space: nowrap; }
+.chip.meta { font-weight: 600; color: var(--ink3); }
+.chip.t-start { background: color-mix(in srgb, var(--yes) 18%, transparent); color: var(--yes); border-color: transparent; }
+.chip.t-quick { background: color-mix(in srgb, var(--teal) 16%, transparent); color: var(--teal); border-color: transparent; }
+.chip.t-wait { background: color-mix(in srgb, var(--flag) 16%, transparent); color: var(--flag); border-color: transparent; }
+.wait { margin-top: 8px; font-size: 12.5px; color: var(--flag); display: flex; gap: 6px; align-items: flex-start; }
+.wait svg { width: 15px; height: 15px; flex: none; margin-top: 1px; }
+.group.waiting .steps { opacity: .62; }
+.step .tip { display: block; color: var(--ink3); font-size: 12.5px; margin-top: 4px; line-height: 1.4; }
+.step .tip::before { content: "Tip: "; font-weight: 700; color: var(--ink2); }
+.filters { display: flex; gap: 6px; margin: -4px 0 12px; }
+.filters button { height: 30px; padding: 0 11px; border-radius: 15px; border: 1px dashed var(--line); background: transparent; color: var(--ink3); font-size: 12.5px; font-weight: 600; }
+.filters button.on { border-style: solid; border-color: var(--ink); color: var(--ink); background: var(--card2); }
 .steps { border-radius: 16px; background: var(--card); border: 1px solid var(--line); overflow: hidden; }
 .step { display: flex; align-items: flex-start; gap: 10px; padding: 12px; border-top: 1px solid var(--line); transition: opacity .3s var(--ease), transform .3s var(--ease); }
 .step:first-child { border-top: 0; }
@@ -88,6 +104,7 @@ h1 { font-family: var(--fd); font-size: 28px; margin: 0; }
   </div>
   <div class="apps" id="apps" aria-label="Filter by app"></div>
   <div class="show" role="group" aria-label="Show"><button class="on" data-show="open">To do</button><button data-show="done">Passed</button><button data-show="broken">Sent back</button></div>
+  <div class="filters" id="filters" aria-label="Narrow down"><button data-f="ready">Ready now</button><button data-f="quick">Quick ones</button></div>
   <div id="list"><p class="note-msg">Loading…</p></div>
 </div>
 
@@ -105,7 +122,8 @@ h1 { font-family: var(--fd); font-size: 28px; margin: 0; }
   'use strict';
   /* data/tests.json: { version, tests: [ { id, app (an app id from data/apps.json), lane ("cloud"|"pc"),
        for (the feature it checks), link (PR or page), step (one thing to do and what should happen),
-       status ("open"|"done"|"broken"), created, doneAt?, note?, flagId? } ] }
+       status ("open"|"done"|"broken"), created, doneAt?, note?, tip?, flagId? } ],
+       guides: { "app|for": { order, tags[], where, mins, about, waitFor? } } } (see _about in the file)
      Claude adds steps whenever it ships something. A failed step becomes an orange fix flag. */
   const FILE = 'data/tests.json';
   const onCF = !/github\.io$/.test(location.hostname);
@@ -114,7 +132,7 @@ h1 { font-family: var(--fd); font-size: 28px; margin: 0; }
   const dec = (b64) => new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\n/g, '')), (c) => c.charCodeAt(0)));
   const enc = (txt) => btoa(Array.from(new TextEncoder().encode(txt), (b) => String.fromCharCode(b)).join(''));
   let data = { version: 1, tests: [] }, sha = null, apps = {}, labels = {};
-  let lane = localStorage.getItem('fh-tests-lane') || 'cloud', app = 'all', show = 'open', busy = false, pending = null;
+  let lane = localStorage.getItem('fh-tests-lane') || 'cloud', app = 'all', show = 'open', busy = false, pending = null, filt = '';
 
   function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('on'), 2400); }
   async function getFile(path) {
@@ -161,19 +179,31 @@ h1 { font-family: var(--fd); font-size: 28px; margin: 0; }
       .concat(appIds.map((id) => `<button data-app="${esc(id)}" class="${app === id ? 'on' : ''}">${appIcon(id)}${esc(appName(id))}</button>`)).join('') : '';
     const total = data.tests.filter((t) => t.status === 'open').length;
     $('#sub').textContent = total ? `${total} step${total === 1 ? '' : 's'} waiting for you` : 'All caught up';
-    const list = inLane.filter((t) => t.status === show && (app === 'all' || t.app === app));
+    const guides = data.guides || {};
+    const gOf = (t) => guides[t.app + '|' + t.for] || {};
+    document.querySelectorAll('[data-f]').forEach((b) => b.classList.toggle('on', b.dataset.f === filt));
+    $('#filters').hidden = show !== 'open';
+    const keep = (t) => { if (show !== 'open' || !filt) return true; const g = gOf(t);
+      if (filt === 'ready') return !g.waitFor && !(g.tags || []).includes('Wait for night shift');
+      if (filt === 'quick') return (g.tags || []).includes('Quick') || (g.mins && g.mins <= 5); return true; };
+    const list = inLane.filter((t) => t.status === show && (app === 'all' || t.app === app) && keep(t));
     if (!list.length) { $('#list').innerHTML = `<p class="empty">${show === 'open' ? 'Nothing to test here.' : 'Nothing here yet.'}</p>`; return; }
     const groups = {};
     list.forEach((t) => { const k = t.app + '|' + t.for; (groups[k] = groups[k] || []).push(t); });
-    $('#list').innerHTML = Object.values(groups).map((g) => {
-      const t0 = g[0];
+    const chipCls = (tg) => tg === 'Start here' ? 't-start' : tg === 'Quick' ? 't-quick' : /^Wait/.test(tg) ? 't-wait' : '';
+    const ordered = Object.values(groups).sort((a, b) => (gOf(a[0]).order ?? 500) - (gOf(b[0]).order ?? 500));
+    $('#list').innerHTML = ordered.map((g) => {
+      const t0 = g[0], gd = gOf(t0);
+      const chips = (gd.tags || []).map((tg) => `<span class="chip ${chipCls(tg)}">${esc(tg)}</span>`)
+        .concat(gd.where ? [`<span class="chip meta">${esc(gd.where)}</span>`] : [], gd.mins ? [`<span class="chip meta">~${esc(gd.mins)} min</span>`] : []).join('');
+      const info = (gd.about || chips || gd.waitFor) && show === 'open' ? `<div class="g-info">${gd.about ? `<p class="about">${esc(gd.about)}</p>` : ''}${chips ? `<div class="chips">${chips}</div>` : ''}${gd.waitFor ? `<div class="wait"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>${esc(gd.waitFor)}</span></div>` : ''}</div>` : '';
       const all = data.tests.filter((t) => t.app === t0.app && t.for === t0.for);
       const doneN = all.filter((t) => t.status === 'done').length;
-      return `<div class="group"><div class="g-head">${appIcon(t0.app)}<div><div class="t">${esc(t0.for)}</div><div class="app">${esc(appName(t0.app))}</div></div>
-        <span class="prog">${doneN}/${all.length}</span>${t0.link ? `<a href="${esc(t0.link)}" target="_blank" rel="noopener" aria-label="See what changed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>` : ''}</div>
+      return `<div class="group${gd.waitFor && show === 'open' ? ' waiting' : ''}"><div class="g-head">${appIcon(t0.app)}<div><div class="t">${esc(t0.for)}</div><div class="app">${esc(appName(t0.app))}</div></div>
+        <span class="prog">${doneN}/${all.length}</span>${t0.link ? `<a href="${esc(t0.link)}" target="_blank" rel="noopener" aria-label="See what changed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>` : ''}</div>${info}
         <div class="steps">${g.map((t) => `<div class="step st-${t.status}" data-id="${esc(t.id)}">
           <button class="chk" data-do="${t.status === 'open' ? 'done' : 'open'}" aria-label="${t.status === 'open' ? 'Mark passed' : 'Move back to To do'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>
-          <div class="txt">${linkify(t.step)}${t.note ? `<span class="note">${esc(t.note)}</span>` : ''}</div>
+          <div class="txt">${linkify(t.step)}${t.tip && t.status === 'open' ? `<span class="tip">${esc(t.tip)}</span>` : ''}${t.note ? `<span class="note">${esc(t.note)}</span>` : ''}</div>
           ${t.status === 'open' ? '<button class="bad" data-do="broken" aria-label="Didn\'t work"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></button>' : ''}
         </div>`).join('')}</div></div>`;
     }).join('');
@@ -226,6 +256,7 @@ h1 { font-family: var(--fd); font-size: 28px; margin: 0; }
     const l = e.target.closest('[data-lane]'); if (l) { lane = l.dataset.lane; app = 'all'; try { localStorage.setItem('fh-tests-lane', lane); } catch (x) {} render(); return; }
     const a = e.target.closest('[data-app]'); if (a) { app = a.dataset.app; render(); return; }
     const s = e.target.closest('[data-show]'); if (s) { show = s.dataset.show; render(); return; }
+    const f = e.target.closest('[data-f]'); if (f) { filt = filt === f.dataset.f ? '' : f.dataset.f; render(); return; }
     const d = e.target.closest('[data-do]'); if (d) { const row = d.closest('.step'); if (d.dataset.do === 'broken') openSheet(row.dataset.id, row); else save(row.dataset.id, d.dataset.do, undefined, row); }
   });
   load();
