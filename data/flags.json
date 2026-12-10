@@ -27,6 +27,20 @@
  ],
  "flags": [
   {
+   "id": "c1210grim",
+   "project": "Study Decks",
+   "kind": "concept",
+   "status": "open",
+   "text": "New Grim-style heroes: pick a knight, wizard and ranger from 6 cooler, less chibi pixel designs (plus a sample boss look)",
+   "detail": "Muted colors, black outline, real body proportions and more pixels than the old 8-bit look. Tell me a number per class (like 1, 3, 5) and I'll redraw them through the art pipeline so battles and the class cards match.",
+   "size": "M",
+   "cost": "about one Go Big night",
+   "why": "Battle mode polish: heroes you actually like looking at make studying feel more like a game.",
+   "mockup": "concepts/c1210grim.png",
+   "source": "night shift",
+   "created": "2026-12-10T13:00:00Z"
+  },
+  {
    "id": "fcfmorn1",
    "project": "Flag Hub",
    "kind": "you",
