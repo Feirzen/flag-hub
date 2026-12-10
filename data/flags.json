@@ -1409,11 +1409,12 @@
    "summary": "Anyone can use Study Decks at its own -public address: a sample deck, Battle mode, and Make your own deck (copy a prompt, paste it into their AI with a study guide, paste the deck back). Optional free accounts (no email, a recovery code instead) keep their decks on every device, and any deck can be shared by link. Your decks, audio and figures are blocked there, and nothing of yours changes.",
    "link": "https://github.com/Feirzen/study-decks/pull/25",
    "images": [],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-10T18:15:30Z",
    "flagIds": [
     "i1210big5"
-   ]
+   ],
+   "decidedAt": "2026-12-10T20:28:18.452Z"
   },
   {
    "id": "p1210mspub",
