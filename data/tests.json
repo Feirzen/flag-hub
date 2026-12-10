@@ -884,6 +884,34 @@
    "step": "Check your decks are hidden: open study-decks-public.wills-steven02.workers.dev/sets/manifest.json : it says Not found.",
    "status": "open",
    "created": "2026-12-10T18:15:30Z"
+  },
+  {
+   "id": "t090",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Public copies go live",
+   "step": "On study-decks-public, Make a deck > Account > New account: make a test account. A recovery code shows once. Tap I saved it.",
+   "status": "open",
+   "created": "2026-12-10T18:37:52Z",
+   "tip": "Use a throwaway name like test1. Accounts live in the study-decks-public database, separate from everything of yours."
+  },
+  {
+   "id": "t091",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Public copies go live",
+   "step": "Still signed in, tap Share on a deck: a link is copied (or the share sheet opens). Open that link on your phone in a private tab: it offers to add the deck, and Add puts it under My decks.",
+   "status": "open",
+   "created": "2026-12-10T18:37:52Z"
+  },
+  {
+   "id": "t092",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Public copies go live",
+   "step": "On another device, sign in with the test account: the same decks show up.",
+   "status": "open",
+   "created": "2026-12-10T18:37:52Z"
   }
  ],
  "guides": {
@@ -1143,7 +1171,7 @@
     "Wait for night shift"
    ],
    "where": "Phone, then a computer for Cloudflare",
-   "mins": 12,
+   "mins": 18,
    "about": "Step 5 of your big list: public copies of your apps that anyone can use, with their own stuff saved in their own browser. Your private apps and data stay exactly as they are. Music Space and Study Decks go first.",
    "waitFor": "Approve the two proposals first, then wait for the night shift to merge them."
   }

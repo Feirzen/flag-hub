@@ -95,10 +95,10 @@
    "area": "Apps",
    "stage": "building",
    "purpose": "Let anyone use your apps with their own space, while yours stays private.",
-   "status": "Music Space and Study Decks public copies are built and waiting for your OK. Study Decks gets real sign-ups and shared decks next.",
+   "status": "Built and waiting for your OK: public Music Space, and public Study Decks with make-your-own decks, free accounts and share links. Panic Button stays private.",
    "next": "Approve the two proposals, then add the two -public Workers in Cloudflare (steps on the To test page).",
    "who": "you",
-   "updated": "2026-12-10T18:15:30Z",
+   "updated": "2026-12-10T18:37:52Z",
    "labels": [],
    "testGroups": [
     "flag-hub|Public copies go live"
@@ -121,8 +121,8 @@
      "done": false
     },
     {
-     "t": "Study Decks sign-ups + shared decks",
-     "done": false
+     "t": "Study Decks accounts + shared decks",
+     "done": true
     },
     {
      "t": "Bulk Manager showcase (after its rebuild)",

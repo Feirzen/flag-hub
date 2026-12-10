@@ -111,8 +111,9 @@ Each app can have a second, public Worker built from the same repo: `<app>-publi
 - To add one: Workers & Pages > Create > Import a repository > the repo. Name `<app>-public`. Deploy command
   `npx wrangler deploy -c wrangler.public.jsonc`, non-production deploy command
   `npx wrangler versions upload -c wrangler.public.jsonc`. No Access.
-- Built so far: Music Space, Study Decks (PRs waiting). Not planned: Flag Hub, NoteMaker, Trip Board,
-  Interview Prep, GRE (archived or private by nature). Bulk Manager waits for its rebuild.
+- Built so far: Music Space, Study Decks (PRs waiting). Study Decks public also has accounts and share links
+  (`_cf/sd-public.js` + D1 database `study-decks-public`). Not planned: Panic Button (stays private, his call Dec 10),
+  Flag Hub, NoteMaker, Trip Board, Interview Prep, GRE. Bulk Manager waits for its rebuild.
 
 ## Bilingual Blueprints
 
