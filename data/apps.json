@@ -142,7 +142,9 @@
    "say": [
     "tastes",
     "my shows"
-   ]
+   ],
+   "archived": true,
+   "archivedNote": "Retired Dec 10, 2026: never became a real app. His tastes live in Claude's memory instead."
   },
   {
    "id": "flag-hub",

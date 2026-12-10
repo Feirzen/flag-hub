@@ -1189,6 +1189,42 @@
    "source": "night shift",
    "created": "2026-11-23T14:55:00Z",
    "deniedAt": "2026-11-23T15:49:55.782Z"
+  },
+  {
+   "id": "tst1210pb",
+   "project": "Panic Button",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-10T06:28:48.271Z",
+   "text": "Test the Panic Button update (merged Dec 10): 1) Open it once with signal, then reopen. 2) Airplane mode on, log something: home and Saved should say \"Not synced · retry\". 3) Airplane off, tap retry: Syncing…, then Synced and the note goes away. 4) On weak signal it should open within a few seconds, never hang."
+  },
+  {
+   "id": "tst1210ms",
+   "project": "Music Space",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-10T06:28:48.271Z",
+   "text": "Test the Music Space update (merged Dec 10): 1) Open once and close; next open should show \"New version ready · Refresh\", tap it, your stuff is still there. 2) Tap the little sync dot: Last synced + Retry. 3) Start autoscroll on a song and leave the phone: screen stays on. 4) Tuner with mic blocked shows a clear message + Try again."
+  },
+  {
+   "id": "tst1210sd",
+   "project": "Study Decks",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-10T06:28:48.271Z",
+   "text": "Test the Study Decks update (merged Dec 10): 1) Open online, close, airplane mode on, reopen and start a quiz: it should still work. 2) In Battle the gold-framed story box has no colored line on the left. 3) Hall of Fame box still at the bottom and opens. 4) Pinch to zoom works on the home page."
+  },
+  {
+   "id": "tst1210cm",
+   "project": "Camp Map",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-10T06:28:48.271Z",
+   "text": "Test the Camp Map update (merged Dec 10): 1) Airplane mode, reopen: map opens; tap a spot, weather says \"Weather unavailable offline\". 2) If a \"Couldn't load…\" banner shows, reconnect and tap Retry. 3) Tap Directions on a spot: opens Apple Maps. 4) Gear menu shows \"Data refreshed <date>\"."
   }
  ],
  "proposals": [
