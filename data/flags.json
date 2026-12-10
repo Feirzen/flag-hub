@@ -31,7 +31,7 @@
    "project": "Music Space",
    "text": "Claude test flag (Dec 10), sent through the gear after the cache fix. Safe to ignore.",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "app",
    "created": "2026-12-10T21:17:55.022Z",
    "where": {
@@ -41,7 +41,9 @@
     "says": null,
     "screen": "1036x524 computer",
     "look": "dark"
-   }
+   },
+   "resolvedAt": "2026-12-10T21:18:53Z",
+   "resolution": "Test flag from the To test list: saving from an app works."
   },
   {
    "id": "fmxi21td1",

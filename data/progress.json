@@ -93,12 +93,12 @@
    "id": "public-apps",
    "name": "Public copies of your apps",
    "area": "Apps",
-   "stage": "building",
+   "stage": "live",
    "purpose": "Let anyone use your apps with their own space, while yours stays private.",
-   "status": "Built and waiting for your OK: public Music Space, and public Study Decks with make-your-own decks, free accounts and share links. Panic Button stays private.",
-   "next": "Approve the two proposals, then add the two -public Workers in Cloudflare (steps on the To test page).",
-   "who": "you",
-   "updated": "2026-12-10T18:37:52Z",
+   "status": "Live: music-space-public and study-decks-public (make your own decks, free accounts, share links). Panic Button stays private.",
+   "next": "Share the links whenever you like. Bulk Manager waits for its rebuild.",
+   "who": "none",
+   "updated": "2026-12-10T21:18:53Z",
    "labels": [],
    "testGroups": [
     "flag-hub|Public copies go live"
@@ -118,7 +118,7 @@
     },
     {
      "t": "Live on Cloudflare",
-     "done": false
+     "done": true
     },
     {
      "t": "Study Decks accounts + shared decks",
@@ -127,6 +127,16 @@
     {
      "t": "Bulk Manager showcase (after its rebuild)",
      "done": false
+    }
+   ],
+   "links": [
+    {
+     "label": "Music Space public",
+     "url": "https://music-space-public.wills-steven02.workers.dev/"
+    },
+    {
+     "label": "Study Decks public",
+     "url": "https://study-decks-public.wills-steven02.workers.dev/"
     }
    ]
   },
