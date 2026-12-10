@@ -643,9 +643,11 @@
    "lane": "pc",
    "for": "Laptop copy of the Vault",
    "step": "When the laptop's Syncthing says Up to Date, C:\\HomeBoxVault on the laptop is about the same size as R:\\Vault (about 27 GB).",
-   "status": "open",
+   "status": "done",
    "created": "2026-12-10T15:53:12Z",
-   "tip": "On the laptop, open Syncthing from the tray icon to see the status."
+   "tip": "On the laptop, open Syncthing from the tray icon to see the status.",
+   "doneAt": "2026-12-10T22:45:00Z",
+   "note": "Checked by Claude on the laptop: C:\\HomeBoxVault is 27 GB in 1,605 files, no half-copied files, matches R:\\Vault."
   },
   {
    "id": "t060",
