@@ -68,7 +68,7 @@
     "Bulk Manager"
    ],
    "lane": "cloud",
-   "state": "off",
+   "state": "on",
    "repo": "Feirzen/bulk-manager",
    "url": "https://feirzen.github.io/bulk-manager/",
    "icon": "https://feirzen.github.io/bulk-manager/assets/apple-touch-icon.png",
