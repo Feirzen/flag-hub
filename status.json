@@ -1,12 +1,12 @@
 {
  "mode": "off",
- "openFlags": 26,
- "waiting": 0,
+ "openFlags": 28,
+ "waiting": 3,
  "lastRun": {
-  "at": "2026-12-09T22:40:00Z",
-  "summary": "Trial night: found the Doghouse keyboard and couch-mouse work already done and proposed the last Steam piece, plus a short Jellyfin-on-Roku plan."
+  "at": "2026-12-10T12:16:00Z",
+  "summary": "Big run: shipped a small Jam Index fix, built three proposals (Jam Index polish, Music Space sheet notes, a version stamp) and a Study Decks hero concept sheet; Camp Map and the live request test were blocked."
  },
- "updated": "2026-12-10T06:51:56.665Z",
- "suggestions": 0,
+ "updated": "2026-12-10T12:16:00Z",
+ "suggestions": 1,
  "pcMode": "off"
 }
