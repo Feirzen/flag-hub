@@ -65,12 +65,14 @@
    "id": "frbw36cf",
    "project": "RetroBat Wizard",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "claude",
    "created": "2026-12-10T06:48:00.163Z",
    "priority": true,
    "lane": "pc",
-   "text": "BIG CHANGE, PROPOSAL ONLY (never ship, never publish a release, never change latest.ini or latest-dev.ini, never make the repo private): build wizard 3.6 so the repo can go private later without breaking friends' drives. Why: the installer zip in the public repo has the friends key (GitHub key for retrobat-wizard-social) built in, so anyone can unpack it; and every drive downloads updates (UpdateEngine.ps1 Invoke-UpdFetch / Get-UpdRawUrl) and the library (GameLibrary.ps1 Get-LibCatalog / Invoke-LibFetch, raw.githubusercontent.com/Feirzen/retrobat-wizard) with no key, so going private today would break them. Build on a branch: (1) when a friends key exists (Get-SocialToken) and the URL is raw.githubusercontent.com/Feirzen/retrobat-wizard/..., add 'Authorization: token <key>' to those requests; with no key, behave exactly as today. Never send the key to any other host, and never log it. (2) Same for the installer (Install-Wizard.ps1, $RBI.Token) when it downloads package/wizard-package.zip. (3) Tests in tools/tests for: key present, key missing, other hosts get no header. Run the existing tests too. Then write the proposal for Naverog: what changed, test results, and the go-private order: release 3.6 to Dev, then Stable; wait until every drive reports 3.6; he edits the friends key so it can also read retrobat-wizard (or makes a new one) and sends it out; make the repo private; move the website to Cloudflare behind a Friends login; turn off GitHub Pages. Follow NIGHTSHIFT.md for proposals."
+   "text": "BIG CHANGE, PROPOSAL ONLY (never ship, never publish a release, never change latest.ini or latest-dev.ini, never make the repo private): build wizard 3.6 so the repo can go private later without breaking friends' drives. Why: the installer zip in the public repo has the friends key (GitHub key for retrobat-wizard-social) built in, so anyone can unpack it; and every drive downloads updates (UpdateEngine.ps1 Invoke-UpdFetch / Get-UpdRawUrl) and the library (GameLibrary.ps1 Get-LibCatalog / Invoke-LibFetch, raw.githubusercontent.com/Feirzen/retrobat-wizard) with no key, so going private today would break them. Build on a branch: (1) when a friends key exists (Get-SocialToken) and the URL is raw.githubusercontent.com/Feirzen/retrobat-wizard/..., add 'Authorization: token <key>' to those requests; with no key, behave exactly as today. Never send the key to any other host, and never log it. (2) Same for the installer (Install-Wizard.ps1, $RBI.Token) when it downloads package/wizard-package.zip. (3) Tests in tools/tests for: key present, key missing, other hosts get no header. Run the existing tests too. Then write the proposal for Naverog: what changed, test results, and the go-private order: release 3.6 to Dev, then Stable; wait until every drive reports 3.6; he edits the friends key so it can also read retrobat-wizard (or makes a new one) and sends it out; make the repo private; move the website to Cloudflare behind a Friends login; turn off GitHub Pages. Follow NIGHTSHIFT.md for proposals.",
+   "resolvedAt": "2026-12-10T16:54:45.217Z",
+   "resolution": "Merged (code only, nothing released): wizard 3.6 sends the friends key only to its own repo. Run the PC tests on the To test list before publishing 3.6."
   },
   {
    "id": "fmxh6jxit",
@@ -1302,11 +1304,13 @@
    "summary": "Nothing changes for players: drives with a friends key send it only to the wizard's own GitHub repo, and fall back to the old way if GitHub turns it down. Approving merges the code only; releasing 3.6 and making the repo private are separate steps after the PC tests pass.",
    "link": "https://github.com/Feirzen/retrobat-wizard/pull/6",
    "images": [],
-   "status": "waiting",
+   "status": "shipped",
    "created": "2026-12-10T16:44:14.650Z",
    "flagIds": [
     "frbw36cf"
-   ]
+   ],
+   "decidedAt": "2026-12-10T16:54:45.217Z",
+   "shippedAt": "2026-12-10T16:54:45.217Z"
   },
   {
    "id": "p1119longflag",
@@ -1822,9 +1826,11 @@
    "summary": "The gear menu gets My pins: save your pins as a GPX file that opens in Apple Maps, or bring them back in without duplicates. Every spot card gets a Share button that sends the name plus an Apple Maps link, great for Ri.",
    "link": "https://github.com/Feirzen/camp-map/pull/2",
    "images": [],
-   "status": "waiting",
+   "status": "shipped",
    "created": "2026-12-10T14:07:55Z",
-   "flagIds": []
+   "flagIds": [],
+   "decidedAt": "2026-12-10T16:54:45.217Z",
+   "shippedAt": "2026-12-10T16:54:45.217Z"
   }
  ],
  "runs": [
