@@ -758,6 +758,16 @@
    "created": "2026-12-10T17:43:13Z"
   },
   {
+   "id": "t083",
+   "app": "claude-os",
+   "lane": "cloud",
+   "for": "Claude OS 3.0 (visuals + music)",
+   "status": "open",
+   "created": "2026-12-10T17:43:28Z",
+   "step": "Make sure the desk iPhone is on the new address (flag-hub.wills-steven02.workers.dev/os/) and Spotify shows as connected in Settings > Music.",
+   "tip": "If Spotify says \"Invalid redirect URI\" when you connect: on developer.spotify.com open your app > Settings > Redirect URIs, add https://flag-hub.wills-steven02.workers.dev/os/ and Save, then connect again."
+  },
+  {
    "id": "t079",
    "app": "claude-os",
    "lane": "cloud",
