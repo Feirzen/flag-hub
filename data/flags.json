@@ -1716,6 +1716,33 @@
    "status": "waiting",
    "created": "2026-12-10T12:00:00Z",
    "flagIds": []
+  },
+  {
+   "id": "p1210msnotes",
+   "project": "Music Space",
+   "lane": "cloud",
+   "title": "Tap a word on guitar, uke or piano sheets to add a note",
+   "summary": "Like the vocals tab: tap any lyric word on a chord sheet to put a small marker above it, like strum down, let it ring, mute or change early (piano gets pedal, roll it and left hand). Each instrument keeps its own notes per song, and they sync with your other devices.",
+   "link": "https://github.com/Feirzen/music-space/pull/7",
+   "images": [
+    "previews/p1210msnotes/before.png",
+    "previews/p1210msnotes/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.33,
+     "y": 0.17,
+     "r": 0.1
+    },
+    {
+     "x": 0.27,
+     "y": 0.27,
+     "r": 0.1
+    }
+   ],
+   "status": "waiting",
+   "created": "2026-12-10T12:30:00Z",
+   "flagIds": []
   }
  ],
  "runs": [
