@@ -29,8 +29,10 @@
   const opt = k => (me && me.dataset[k]) || "";
   const LOOK = opt("look") !== "off";
   const GEAR = opt("gear") !== "off";
-  const FLOATBTN = !GEAR && opt("button") !== "off";
-  const LONGPRESS = opt("longpress") === "on";
+  /* Public copies of an app (<app>-public.….workers.dev) are for other people: Look only, never flags. */
+  const PUBLIC = /^[a-z0-9-]+-public\./i.test(location.hostname) || opt("flags") === "off";
+  const FLOATBTN = !GEAR && opt("button") !== "off" && !PUBLIC;
+  const LONGPRESS = opt("longpress") === "on" && !PUBLIC;
   /* window.KitConfig (set by the app before this file runs) lets an app wire the kit into itself:
        gear: "#gear"        use the app's own settings button instead of adding a second one
        look: { get, set, tone, lock, reroll }   the app paints its own looks; the kit is just the controls
@@ -321,7 +323,7 @@
   function trayItems() {
     const all = [
       ...(LOOK ? [{ id: "look", icon: IC.paint, label: "Look", onClick: () => openPanel("look") }] : []),
-      { id: "flag", icon: IC.flag, label: "Flag", onClick: () => openPanel("flag") },
+      ...(PUBLIC ? [] : [{ id: "flag", icon: IC.flag, label: "Flag", onClick: () => openPanel("flag") }]),
       ...(CFG.tray || []),
       ...extra,
     ].map((it, i) => it.slider ? { ...it, id: it.id || "s" + i, onClick: () => openPanel("slider", it) } : it);
@@ -670,7 +672,7 @@
     tray: { add: item => { extra.push(item); renderTray(); } },
     hide: () => setHidden("app", true),
     show: () => setHidden("app", false),
-    flag: { plant: startPlant, general: () => openSheet(null), menu: () => setTimeout(() => openPanel("flag"), 0) },
+    flag: PUBLIC ? { plant() {}, general() {}, menu() {}, off: true } : { plant: startPlant, general: () => openSheet(null), menu: () => setTimeout(() => openPanel("flag"), 0) },
   };
 
   if (document.body) buildBar(); else document.addEventListener("DOMContentLoaded", buildBar);
