@@ -1,12 +1,12 @@
 {
- "mode": "big",
- "openFlags": 25,
+ "mode": "off",
+ "openFlags": 26,
  "waiting": 0,
  "lastRun": {
   "at": "2026-12-09T22:40:00Z",
   "summary": "Trial night: found the Doghouse keyboard and couch-mouse work already done and proposed the last Steam piece, plus a short Jellyfin-on-Roku plan."
  },
- "updated": "2026-12-10T06:33:29.916Z",
+ "updated": "2026-12-10T06:51:55.093Z",
  "suggestions": 0,
  "pcMode": "big"
 }
