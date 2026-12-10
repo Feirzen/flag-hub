@@ -65,7 +65,7 @@
    "id": "frbw36cf",
    "project": "RetroBat Wizard",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "claude",
    "created": "2026-12-10T06:48:00.163Z",
    "priority": true,
@@ -1293,6 +1293,21 @@
   }
  ],
  "proposals": [
+  {
+   "id": "prbw36",
+   "project": "RetroBat Wizard",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Wizard 3.6: ready for a private repo",
+   "summary": "Nothing changes for players: drives with a friends key send it only to the wizard's own GitHub repo, and fall back to the old way if GitHub turns it down. Approving merges the code only; releasing 3.6 and making the repo private are separate steps after the PC tests pass.",
+   "link": "https://github.com/Feirzen/retrobat-wizard/pull/6",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-10T16:44:14.650Z",
+   "flagIds": [
+    "frbw36cf"
+   ]
+  },
   {
    "id": "p1119longflag",
    "project": "Flag Hub",

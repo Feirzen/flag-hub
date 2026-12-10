@@ -648,6 +648,46 @@
    "step": "If you pasted the Scriptable widgets yourself: re-paste both from the repo's scriptable folder; the widget shows the PC run setting too.",
    "status": "open",
    "created": "2026-12-10T15:53:12Z"
+  },
+  {
+   "id": "t067",
+   "app": "retrobat-wizard",
+   "lane": "pc",
+   "for": "Wizard 3.6 private-repo prep",
+   "link": "https://github.com/Feirzen/retrobat-wizard/pull/6",
+   "step": "On the PC, in a copy of the repo on the proposal/3.6-repo-key branch, run pwsh tools/tests/test-repokey.ps1: it ends with 0 failed.",
+   "status": "open",
+   "created": "2026-12-10T16:44:14Z"
+  },
+  {
+   "id": "t068",
+   "app": "retrobat-wizard",
+   "lane": "pc",
+   "for": "Wizard 3.6 private-repo prep",
+   "link": "https://github.com/Feirzen/retrobat-wizard/pull/6",
+   "step": "Also run test-update.ps1, test-channels.ps1, test-games.ps1 and test-installer.ps1 on that branch: all 0 failed, same as on main.",
+   "status": "open",
+   "created": "2026-12-10T16:44:14Z"
+  },
+  {
+   "id": "t069",
+   "app": "retrobat-wizard",
+   "lane": "pc",
+   "for": "Wizard 3.6 private-repo prep",
+   "link": "https://github.com/Feirzen/retrobat-wizard/pull/6",
+   "step": "After approving, publish 3.6 to Dev only and press Update now on your own drive: it updates, and the wizard log has no key in it.",
+   "status": "open",
+   "created": "2026-12-10T16:44:14Z"
+  },
+  {
+   "id": "t070",
+   "app": "retrobat-wizard",
+   "lane": "pc",
+   "for": "Wizard 3.6 private-repo prep",
+   "link": "https://github.com/Feirzen/retrobat-wizard/pull/6",
+   "step": "Still on Dev: open the online library and the Setup Pack button: the list, pictures and a small game download all work.",
+   "status": "open",
+   "created": "2026-12-10T16:44:14Z"
   }
  ]
 }

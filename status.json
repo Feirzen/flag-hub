@@ -1,12 +1,12 @@
 {
- "mode": "off",
+ "mode": "light",
  "openFlags": 28,
- "waiting": 1,
+ "waiting": 2,
  "lastRun": {
   "at": "2026-12-10T12:16:00Z",
   "summary": "Big run: shipped a small Jam Index fix, built three proposals (Jam Index polish, Music Space sheet notes, a version stamp) and a Study Decks hero concept sheet; Camp Map and the live request test were blocked."
  },
- "updated": "2026-12-10T14:07:55Z",
+ "updated": "2026-12-10T16:44:14.650Z",
  "suggestions": 1,
- "pcMode": "off"
+ "pcMode": "light"
 }
