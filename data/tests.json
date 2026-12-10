@@ -376,9 +376,10 @@
    "for": "Cloudflare move",
    "link": "",
    "step": "Open https://flag-hub.wills-steven02.workers.dev/ , sign in, plant a test flag on any app: it saves.",
-   "status": "open",
+   "status": "done",
    "created": "2026-12-10T14:12:47Z",
-   "tip": "Bookmark this address. It replaces feirzen.github.io/flag-hub."
+   "tip": "Bookmark this address. It replaces feirzen.github.io/flag-hub.",
+   "doneAt": "2026-12-10T21:18:16.007Z"
   },
   {
    "id": "t035",
