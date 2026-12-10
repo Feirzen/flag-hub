@@ -93,19 +93,23 @@
    "id": "i1210big2",
    "project": "HomeBox",
    "kind": "idea",
-   "status": "open",
+   "status": "done",
    "source": "chat",
    "created": "2026-12-10T17:51:05Z",
-   "text": "Doghouse: finish all the themes and idle screens, and add a new theme in Camp Map's hand-drawn style. Dec 10: concepts for the Camp Map theme (and the empty Prism slot) shown in chat first; Studio idle screens get real light versions, Gouache gets idle screens."
+   "text": "Doghouse: finish all the themes and idle screens, and add a new theme in Camp Map's hand-drawn style. Dec 10: concepts for the Camp Map theme (and the empty Prism slot) shown in chat first; Studio idle screens get real light versions, Gouache gets idle screens.",
+   "resolvedAt": "2026-12-10T22:20:00Z",
+   "resolution": "Built Dec 10: Field Journal look (his pick, light + dark), native light idle screens for Studio, new Gouache and Field Journal idle screens, Ruby's walk on every look. Prism slot left empty by his choice. Undo: .before-themes copies."
   },
   {
    "id": "i1210big1",
    "project": "HomeBox",
    "kind": "idea",
-   "status": "open",
+   "status": "done",
    "source": "chat",
    "created": "2026-12-10T17:51:05Z",
-   "text": "Doghouse: build or connect every app tile still marked \"coming\". Dec 10 picks: build Classics, Lyric maker and Storybook maker (next chat). Build challenge, Family recipes, Where in the world and 3D print stay coming soon."
+   "text": "Doghouse: build or connect every app tile still marked \"coming\". Dec 10 picks: build Classics, Lyric maker and Storybook maker (next chat). Build challenge, Family recipes, Where in the world and 3D print stay coming soon.",
+   "resolvedAt": "2026-12-10T22:20:00Z",
+   "resolution": "Built Dec 10: Classics, Lyric maker and Storybook maker open inside the Doghouse and save to Personal\\Creations. Build challenge, Recipes, Where in the world and 3D print stay coming soon by his pick. Undo: .before-minis copies."
   },
   {
    "id": "fh1210av1",

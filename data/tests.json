@@ -1066,6 +1066,136 @@
    "status": "open",
    "created": "2026-12-10T19:00:00Z",
    "tip": "If it can't connect, your router didn't open the ports by itself. Forward TCP 47984, 47989, 48010 and UDP 47998-48000 to the Hub in the router (never 47990, that's Apollo's settings page)."
+  },
+  {
+   "id": "t105",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Field Journal + idle screens",
+   "step": "Run Rebuild Doghouse. Settings > Look > Looks: Field Journal is in the list. Apply it: grid paper, Fraunces italic names, tiles like taped index cards, the chosen section underlined in clay.",
+   "status": "open",
+   "created": "2026-12-10T22:20:00Z"
+  },
+  {
+   "id": "t106",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Field Journal + idle screens",
+   "step": "Switch Field Journal to Dark: warm campfire glow in the corner, kraft-paper cards with dark writing. Sounds: Page turn (a soft paper flick).",
+   "status": "open",
+   "created": "2026-12-10T22:20:00Z"
+  },
+  {
+   "id": "t107",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Field Journal + idle screens",
+   "step": "Settings > Look > Home screen for each look: Studio Night (Aurora, Silk, Embers, Ruby's walk), Sunbeam, Gouache (Paint washes, Sketchbook stars, Ruby's walk) and Field Journal (Page doodles, Campfire, Ruby's walk). Press Y on each to preview it.",
+   "status": "open",
+   "created": "2026-12-10T22:20:00Z",
+   "tip": "Check each one in Light and in Dark. Studio's light backgrounds are new: soft watercolour light instead of a colour flip."
+  },
+  {
+   "id": "t108",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Field Journal + idle screens",
+   "step": "Leave the Doghouse alone for a few minutes in Gouache and in Field Journal: the home screen comes up with its own moving background, and Ruby trots across now and then.",
+   "status": "open",
+   "created": "2026-12-10T22:20:00Z"
+  },
+  {
+   "id": "t109",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Classics tile",
+   "step": "Games > Classics: four big cards (Snake, Minesweeper, Blocks, 2048). Pick one with A and choose a speed. Play with the controller; Start pauses.",
+   "status": "open",
+   "created": "2026-12-10T22:20:00Z"
+  },
+  {
+   "id": "t110",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Classics tile",
+   "step": "Turn on Family round, pick a game: it passes the controller to each person in turn, then shows the round results. Scores land on the high-score board.",
+   "status": "open",
+   "created": "2026-12-10T22:20:00Z",
+   "tip": "Names come from Settings > Family. With nobody set up it uses Player 1 and Player 2."
+  },
+  {
+   "id": "t111",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Classics tile",
+   "step": "Minesweeper: your first dig is always safe and opens an area. A on a number opens around it when its flags are placed. X flags.",
+   "status": "open",
+   "created": "2026-12-10T22:20:00Z"
+  },
+  {
+   "id": "t112",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Lyric maker tile",
+   "step": "Create > Lyric maker > New song > Verse, Chorus, Verse... Type a few lines: each line shows its beat count (green when it hits the aim) and a coloured letter for its rhyme sound.",
+   "status": "open",
+   "created": "2026-12-10T22:20:00Z",
+   "tip": "Press A on a line to type. With a controller the couch keyboard pops up; B leaves the line."
+  },
+  {
+   "id": "t113",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Lyric maker tile",
+   "step": "On a line press X: rhymes for its last word show on the right, grouped by beats. Pick one: it starts a new line ending in it. Try Similar and Stuck? too.",
+   "status": "open",
+   "created": "2026-12-10T22:20:00Z"
+  },
+  {
+   "id": "t114",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Lyric maker tile",
+   "step": "Back out to the song list, then check R:\\HomeBox\\Personal\\Creations\\lyrics: the song's .json file is there. Song > Read it to me reads it out.",
+   "status": "open",
+   "created": "2026-12-10T22:20:00Z"
+  },
+  {
+   "id": "t115",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Storybook maker tile",
+   "step": "Create > Storybook maker > New book. Give it a title on the cover, then page 1: Draw it (mouse, or stick + A for brush down/up) and write a sentence.",
+   "status": "open",
+   "created": "2026-12-10T22:20:00Z"
+  },
+  {
+   "id": "t116",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Storybook maker tile",
+   "step": "Add a picture: pick a phone photo of a real drawing; it fills the page. X (or Book menu > Read it to me): the pages turn while it reads, and the words light up.",
+   "status": "open",
+   "created": "2026-12-10T22:20:00Z"
+  },
+  {
+   "id": "t117",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Storybook maker tile",
+   "step": "Book menu > Print the book: one page per sheet, picture beside the words, cover first. The book saves to Personal\\Creations\\storybook.",
+   "status": "open",
+   "created": "2026-12-10T22:20:00Z"
+  },
+  {
+   "id": "t118",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Go-Box setup",
+   "step": "No drive yet? You can run setup 48 now anyway: it installs Apollo and sets up streaming, then says to run it again with the Seagate plugged in.",
+   "status": "open",
+   "created": "2026-12-10T22:20:00Z",
+   "tip": "This is the only part that installs something on C: (Apollo, the streaming host)."
   }
  ],
  "guides": {
@@ -1360,6 +1490,48 @@
    "mins": 5,
    "about": "You chose streaming from anywhere, like Jellyfin. This checks the Hub can be reached when you're not on home Wi-Fi.",
    "waitFor": "Pair Moonlight at home first (Go-Box on the laptop)."
+  },
+  "homebox|Field Journal + idle screens": {
+   "order": 9,
+   "tags": [
+    "At the TV",
+    "Controller"
+   ],
+   "where": "TV with a controller",
+   "mins": 10,
+   "about": "Your new Field Journal look (the camp sketchbook from the concepts), plus every look now has its own idle screens in light and dark, with Ruby's walk on all of them.",
+   "waitFor": "Run Rebuild Doghouse on the Desktop first."
+  },
+  "homebox|Classics tile": {
+   "order": 14,
+   "tags": [
+    "At the TV",
+    "Controller"
+   ],
+   "where": "TV, a controller, family nearby",
+   "mins": 10,
+   "about": "Classics opens right inside the Doghouse: four controller games with a pass-the-controller Family round and a high-score board.",
+   "waitFor": "Run Rebuild Doghouse first."
+  },
+  "homebox|Lyric maker tile": {
+   "order": 15,
+   "tags": [
+    "At the TV"
+   ],
+   "where": "TV with a keyboard or the couch keyboard",
+   "mins": 8,
+   "about": "Write songs together: parts, beat counts, rhyme colours, rhymes and sparks for when you're stuck. Saved with your personal files.",
+   "waitFor": "Run Rebuild Doghouse first."
+  },
+  "homebox|Storybook maker tile": {
+   "order": 16,
+   "tags": [
+    "At the TV"
+   ],
+   "where": "TV, mouse or controller, a phone photo of a drawing",
+   "mins": 10,
+   "about": "Make picture books with the kids: draw or add a photo of a drawing, write the words, have it read aloud, print it.",
+   "waitFor": "Run Rebuild Doghouse first."
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."

@@ -392,10 +392,10 @@
    "area": "Doghouse",
    "stage": "testing",
    "purpose": "Your couch entertainment center: games, movies, music games and karaoke, built to share with family.",
-   "status": "Moved to the new 10TB internal drive Dec 9. Doghouse builds 19-22, the YARG launcher and Vault backups are built.",
-   "next": "Go-Box: run setup 48 with the Seagate plugged in. Then the theme concepts are waiting for your pick in chat.",
+   "status": "Dec 10: Field Journal look, finished idle screens for every look (light + dark), and three new tiles built: Classics, Lyric maker, Storybook maker. Go-Box code is ready.",
+   "next": "Run Rebuild Doghouse, then the Field Journal, Classics, Lyric maker and Storybook steps on To test.",
    "who": "you",
-   "updated": "2026-12-10T19:00:00Z",
+   "updated": "2026-12-10T22:20:00Z",
    "labels": [
     "HomeBox"
    ],
@@ -423,6 +423,14 @@
     {
      "t": "Streaming away from home (Go-Box)",
      "done": false
+    },
+    {
+     "t": "All looks complete (light + dark + idle)",
+     "done": true
+    },
+    {
+     "t": "Coming tiles: Classics, Lyrics, Storybook",
+     "done": true
     }
    ],
    "testGroups": [
@@ -434,7 +442,11 @@
     "homebox|JDMO tile",
     "homebox|Laptop copy of the Vault",
     "homebox|Restore from Vault",
-    "homebox|PC night shift"
+    "homebox|PC night shift",
+    "homebox|Field Journal + idle screens",
+    "homebox|Classics tile",
+    "homebox|Lyric maker tile",
+    "homebox|Storybook maker tile"
    ]
   },
   {
@@ -443,10 +455,10 @@
    "area": "Doghouse",
    "stage": "testing",
    "purpose": "The Doghouse on the Seagate: plays on the laptop or a friend's PC, streams the heavy stuff from the Hub, and doubles as a backup.",
-   "status": "Built Dec 10: tiles show runs here / streams / plays here only, Moonlight streaming to Apollo, Sync now, and trip saves always come home first.",
-   "next": "Plug in the Seagate and run setup 48, then the Go-Box steps on the To test page.",
+   "status": "Code ready. Setup 48 can now do the streaming part (Apollo) without the drive; the Go-Box copy waits for the Seagate.",
+   "next": "Optional now: run setup 48 for Apollo. Later: plug in the Seagate and run it again.",
    "who": "you",
-   "updated": "2026-12-10T19:00:00Z",
+   "updated": "2026-12-10T22:20:00Z",
    "labels": [
     "HomeBox"
    ],
