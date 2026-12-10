@@ -684,15 +684,6 @@
    "created": "2026-12-10T16:44:14Z"
   },
   {
-   "id": "t071",
-   "app": "homebox",
-   "lane": "pc",
-   "for": "Tangled plays (AV1 fix)",
-   "step": "After the night shift fixes flag \"Tangled fatal player error\", play Tangled (2010) in Jellyfin on the TV: it plays past the first minute.",
-   "status": "open",
-   "created": "2026-12-10T17:36:15Z"
-  },
-  {
    "id": "t074",
    "app": "homebox",
    "lane": "pc",
@@ -988,17 +979,6 @@
    "where": "TV plus phones",
    "mins": 5,
    "about": "The JDMO tile opens the Just Dance hub so phones can join as controllers."
-  },
-  "homebox|Tangled plays (AV1 fix)": {
-   "order": 14,
-   "tags": [
-    "Wait for night shift",
-    "At the TV"
-   ],
-   "where": "TV",
-   "mins": 2,
-   "about": "Tangled wouldn't play because it's AV1 video, which this PC's graphics card can't decode. The night shift has a flag to switch that off.",
-   "waitFor": "Wait until the flag \"Tangled fatal player error\" shows as fixed."
   },
   "homebox|Laptop copy of the Vault": {
    "order": 20,

@@ -392,10 +392,10 @@
    "area": "Doghouse",
    "stage": "building",
    "purpose": "Your parents stream their movies on their Roku, no DVD player.",
-   "status": "Burning your parents' discs with the Burn List. Remote access and Audiobookshelf are live. Tangled won't play (AV1), flagged for the night shift.",
+   "status": "Burning your parents' discs with the Burn List. Remote access and Audiobookshelf are live, and new rips play fine (AV1 included).",
    "next": "Keep burning. The Roku plan is approved: Jellyfin Roku app plus Intro Skipper.",
    "who": "you",
-   "updated": "2026-12-10T18:00:00Z",
+   "updated": "2026-12-10T17:51:05Z",
    "labels": [
     "Jellyfin"
    ],
@@ -409,9 +409,7 @@
      "url": "https://claude.ai/artifact/H9Xv9kxS49BwLs53nMxW3Y"
     }
    ],
-   "testGroups": [
-    "homebox|Tangled plays (AV1 fix)"
-   ]
+   "testGroups": []
   },
   {
    "id": "retrobat-wizard",

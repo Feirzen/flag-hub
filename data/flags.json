@@ -27,14 +27,61 @@
  ],
  "flags": [
   {
+   "id": "i1210big5",
+   "project": "Flag Hub",
+   "kind": "idea",
+   "status": "open",
+   "source": "chat",
+   "created": "2026-12-10T17:51:05Z",
+   "text": "Build the public side of the Cloudflare apps as planned in the Cloudflare move chat (public copies with their own logins or fake data, your data stays private)."
+  },
+  {
+   "id": "i1210big4",
+   "project": "Bilingual Blueprints",
+   "kind": "idea",
+   "status": "open",
+   "source": "chat",
+   "created": "2026-12-10T17:51:05Z",
+   "text": "Try a hands-off BB growth run: Claude finds leads, builds sample sites and drafts outreach, checks in with you often. Maybe a second business Claude account later if usage runs out."
+  },
+  {
+   "id": "i1210big3",
+   "project": "HomeBox",
+   "kind": "idea",
+   "status": "open",
+   "source": "chat",
+   "created": "2026-12-10T17:51:05Z",
+   "text": "Go-Box: the Doghouse setup on the external drive. Runs everything that runs well locally; only streams Steam or heavy emulated games (no special controllers) from the Hub. Tie it into RetroBat or the Doghouse, whichever is cleaner."
+  },
+  {
+   "id": "i1210big2",
+   "project": "HomeBox",
+   "kind": "idea",
+   "status": "open",
+   "source": "chat",
+   "created": "2026-12-10T17:51:05Z",
+   "text": "Doghouse: finish all the themes and idle screens, and add a new theme in Camp Map's hand-drawn style."
+  },
+  {
+   "id": "i1210big1",
+   "project": "HomeBox",
+   "kind": "idea",
+   "status": "open",
+   "source": "chat",
+   "created": "2026-12-10T17:51:05Z",
+   "text": "Doghouse: build or connect every app tile still marked \"coming\"."
+  },
+  {
    "id": "fh1210av1",
    "project": "HomeBox",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "lane": "pc",
    "source": "claude",
    "created": "2026-12-10T17:36:15Z",
-   "text": "Tangled (2010) gives a \"fatal player error\" in Jellyfin. The file your brother ripped is AV1 video, and the Z240's Quadro P2200 can't hardware-decode AV1, so transcoding crashes. Fix: Jellyfin Dashboard > Playback > Transcoding, turn off AV1 under hardware decoding so it falls back to the CPU. Also check other new rips for AV1, and note in the rip steps to use H.264 or HEVC from now on."
+   "text": "Tangled (2010) gives a \"fatal player error\" in Jellyfin. The file your brother ripped is AV1 video, and the Z240's Quadro P2200 can't hardware-decode AV1, so transcoding crashes. Fix: Jellyfin Dashboard > Playback > Transcoding, turn off AV1 under hardware decoding so it falls back to the CPU. Also check other new rips for AV1, and note in the rip steps to use H.264 or HEVC from now on.",
+   "resolvedAt": "2026-12-10T17:51:05Z",
+   "resolution": "Not a problem: you checked and Tangled plays fine, AV1 works in Jellyfin."
   },
   {
    "id": "fh1210usb",
