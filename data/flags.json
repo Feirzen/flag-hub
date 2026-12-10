@@ -1736,9 +1736,11 @@
      "r": 0.12
     }
    ],
-   "status": "waiting",
+   "status": "shipped",
    "created": "2026-12-10T11:55:00Z",
-   "flagIds": []
+   "flagIds": [],
+   "shippedAt": "2026-12-10T14:05:16Z",
+   "decidedAt": "2026-12-10T14:05:16Z"
   },
   {
    "id": "p1210msnotes",
@@ -1763,9 +1765,11 @@
      "r": 0.1
     }
    ],
-   "status": "waiting",
+   "status": "shipped",
    "created": "2026-12-10T12:05:00Z",
-   "flagIds": []
+   "flagIds": [],
+   "shippedAt": "2026-12-10T14:05:16Z",
+   "decidedAt": "2026-12-10T14:05:16Z"
   },
   {
    "id": "p1210msstamp",
@@ -1778,9 +1782,11 @@
     "previews/p1210msstamp/before.png",
     "previews/p1210msstamp/after.png"
    ],
-   "status": "waiting",
+   "status": "shipped",
    "created": "2026-12-10T12:13:00Z",
-   "flagIds": []
+   "flagIds": [],
+   "shippedAt": "2026-12-10T14:05:16Z",
+   "decidedAt": "2026-12-10T14:05:16Z"
   }
  ],
  "runs": [
