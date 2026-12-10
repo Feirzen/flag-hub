@@ -8,8 +8,10 @@
    "for": "Jam Index goes live",
    "link": "https://github.com/Feirzen/Dance-index/pull/1",
    "step": "Open https://dance-index.wills-steven02.workers.dev/ on your phone: four sticker tiles show song counts (Dance, Rock, Sing, Step).",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-10T17:57:30Z",
+   "note": "Checked by Claude on a local copy (Dec 10)."
   },
   {
    "id": "t002",
@@ -18,8 +20,10 @@
    "for": "Jam Index goes live",
    "link": "https://github.com/Feirzen/Dance-index/pull/1",
    "step": "Type a song in the top search: results show grouped by room; tap one and it opens in that room.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-10T17:57:30Z",
+   "note": "Checked by Claude on a local copy (Dec 10)."
   },
   {
    "id": "t003",
@@ -29,7 +33,8 @@
    "link": "https://github.com/Feirzen/Dance-index/pull/1",
    "step": "Tap the QR card: a big QR shows; scan it with another phone and the same page opens.",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "tip": "Claude checked the QR works; this confirms it points at the real address."
   },
   {
    "id": "t004",
@@ -38,8 +43,10 @@
    "for": "Jam Index goes live",
    "link": "https://github.com/Feirzen/Dance-index/pull/1",
    "step": "Open each room: songs load, covers show, back arrow returns home.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-10T17:57:30Z",
+   "note": "Checked by Claude on a local copy (Dec 10)."
   },
   {
    "id": "t005",
@@ -48,8 +55,10 @@
    "for": "Jam Index goes live",
    "link": "https://github.com/Feirzen/Dance-index/pull/1",
    "step": "Rock: open a song, each part shows a colored difficulty. Band night tab: turn a part off and the list changes.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-10T17:57:30Z",
+   "note": "Checked by Claude on a local copy (Dec 10)."
   },
   {
    "id": "t006",
@@ -58,8 +67,10 @@
    "for": "Jam Index goes live",
    "link": "https://github.com/Feirzen/Dance-index/pull/1",
    "step": "Sing: dots show range (one dot = easy). Step: colored level numbers show on each song.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-10T17:57:30Z",
+   "note": "Checked by Claude on a local copy (Dec 10)."
   },
   {
    "id": "t007",
@@ -68,8 +79,10 @@
    "for": "Jam Index goes live",
    "link": "https://github.com/Feirzen/Dance-index/pull/1",
    "step": "Light/dark button switches every room, and it remembers when you go back home.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-10T17:57:30Z",
+   "note": "Checked by Claude on a local copy (Dec 10)."
   },
   {
    "id": "t008",
@@ -89,8 +102,10 @@
    "for": "Song requests",
    "link": "https://github.com/Feirzen/flag-hub/pull/17",
    "step": "Search for a song that isn't there: a Request it button shows and fills in the name.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-10T17:57:30Z",
+   "note": "Checked by Claude on a local copy (Dec 10)."
   },
   {
    "id": "t010",
@@ -120,7 +135,8 @@
    "link": "https://github.com/Feirzen/Dance-index/pull/2",
    "step": "On a computer, use arrow keys in a room: a big focus ring moves, Enter opens, Escape goes back (this is the TV/controller mode).",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "note": "Fixed Dec 10: Escape now goes back too (it only closed sheets before). Backspace still works."
   },
   {
    "id": "t013",
@@ -159,9 +175,11 @@
    "for": "Update, sync, screen awake",
    "link": "https://github.com/Feirzen/music-space/pull/6",
    "step": "Open the Tuner and deny the mic: a clear sentence and a Try again button show.",
-   "status": "open",
+   "status": "done",
    "created": "2026-12-10T14:12:47Z",
-   "tip": "Afterward turn the mic back on: Settings > Safari > Microphone (or the app's own setting if it's on your Home Screen)."
+   "tip": "Afterward turn the mic back on: Settings > Safari > Microphone (or the app's own setting if it's on your Home Screen).",
+   "doneAt": "2026-12-10T17:57:30Z",
+   "note": "Checked by Claude on a local copy (Dec 10)."
   },
   {
    "id": "t017",
@@ -170,8 +188,10 @@
    "for": "Tap a word to add a note",
    "link": "https://github.com/Feirzen/music-space/pull/7",
    "step": "Open a song on guitar, uke or piano view and tap a lyric word: you can add a short note that shows above that word.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-10T17:57:30Z",
+   "note": "Checked by Claude on a local copy (Dec 10)."
   },
   {
    "id": "t018",
@@ -180,8 +200,10 @@
    "for": "Tap a word to add a note",
    "link": "https://github.com/Feirzen/music-space/pull/7",
    "step": "Close and reopen the song: your note is still there.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-10T17:57:30Z",
+   "note": "Checked by Claude on a local copy (Dec 10)."
   },
   {
    "id": "t019",
@@ -231,8 +253,10 @@
    "for": "Offline + Battle fixes",
    "link": "https://github.com/Feirzen/study-decks/pull/24",
    "step": "In Battle, the gold-framed story box has no colored line down the left side.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-10T17:57:30Z",
+   "note": "Checked by Claude on a local copy (Dec 10)."
   },
   {
    "id": "t024",
@@ -241,8 +265,10 @@
    "for": "Offline + Battle fixes",
    "link": "https://github.com/Feirzen/study-decks/pull/24",
    "step": "Hall of Fame box is still at the bottom of the home screen and opens.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-10T17:57:30Z",
+   "note": "Checked by Claude on a local copy (Dec 10)."
   },
   {
    "id": "t025",
@@ -251,8 +277,10 @@
    "for": "Offline + Battle fixes",
    "link": "https://github.com/Feirzen/study-decks/pull/24",
    "step": "Pinch with two fingers on the home page: it zooms.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-10T17:57:30Z",
+   "note": "Checked by Claude on a local copy (Dec 10)."
   },
   {
    "id": "t026",
@@ -293,7 +321,8 @@
    "link": "https://github.com/Feirzen/camp-map/pull/1",
    "step": "Tap Directions on a spot: Apple Maps opens.",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "tip": "Claude checked the code; this just confirms it on your iPhone."
   },
   {
    "id": "t030",
@@ -302,8 +331,10 @@
    "for": "Offline + directions",
    "link": "https://github.com/Feirzen/camp-map/pull/1",
    "step": "Gear menu shows \"Data refreshed <date>\".",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-10T17:57:30Z",
+   "note": "Checked by Claude on a local copy (Dec 10)."
   },
   {
    "id": "t031",
@@ -322,8 +353,10 @@
    "for": "Pins export + share",
    "link": "https://github.com/Feirzen/camp-map/pull/2",
    "step": "Import that same file: it says 0 added, 2 already saved. Import a random photo: you get a clear error.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-10T17:57:30Z",
+   "note": "Checked by Claude on a local copy (Dec 10)."
   },
   {
    "id": "t033",
@@ -333,7 +366,8 @@
    "link": "https://github.com/Feirzen/camp-map/pull/2",
    "step": "Tap Share on any spot and send it to yourself: the Apple Maps link and Camp Map link both open.",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "created": "2026-12-10T14:12:47Z",
+   "tip": "Claude checked the code; this just confirms it on your iPhone."
   },
   {
    "id": "t034",
