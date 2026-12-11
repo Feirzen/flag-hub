@@ -27,6 +27,16 @@
  ],
  "flags": [
   {
+   "id": "tnmxjfcmba",
+   "project": "HomeBox",
+   "kind": "fix",
+   "status": "open",
+   "source": "test-note",
+   "created": "2026-12-11T20:14:27.574Z",
+   "text": "Noticed while testing (the test itself passed: After the drive move): Does apollo need to become part of the startup docket or whatever? If not resolve this flag for me.",
+   "lane": "pc"
+  },
+  {
    "id": "fmxjf797x",
    "project": "Bilingual Blueprints",
    "text": "my little gecko icon is missing his body lol. Also are there ay other options or menu items that belong in this little gear tray?",
