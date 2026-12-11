@@ -1,0 +1,105 @@
+{
+  "done": false,
+  "note": "From the PC night shift on 2026-12-11 (it can't write data/flags.json directly from that run). 1) Set proposals n1209steam and n1209jelly to status 'shipped' with shippedAt as given under 'proposals'. 2) On flags c1122dogkb and rem-19 set status, resolvedAt and resolution exactly as under 'flags'. 3) Append the entry under 'run' to runs (keep only the last 30). 4) Append the steps under 'tests' to data/tests.json tests (skip any id already there). Nothing else.",
+  "proposals": {
+    "n1209steam": {
+      "status": "shipped",
+      "shippedAt": "2026-12-11T10:18:00Z"
+    },
+    "n1209jelly": {
+      "status": "shipped",
+      "shippedAt": "2026-12-11T10:18:00Z"
+    }
+  },
+  "flags": {
+    "c1122dogkb": {
+      "status": "done",
+      "resolvedAt": "2026-12-11T10:18:00Z",
+      "resolution": "All three parts are in: the Doghouse controller keyboard and couch-mouse handoff were already built, and Steam now starts quietly in the tray at sign-in. Undo: a24a859"
+    },
+    "rem-19": {
+      "status": "done",
+      "resolvedAt": "2026-12-11T10:18:00Z",
+      "resolution": "Plan approved and left in R:\\HomeBox\\_nightshift\\proposals\\n1209jelly: Jellyfin Roku app, DVDs ripped to MKV, Intro Skipper for skip buttons, no IPTV. Nothing changed on the PC."
+    }
+  },
+  "run": {
+    "at": "2026-12-11T10:18:00Z",
+    "lane": "pc",
+    "mode": "light",
+    "summary": "Light run: Steam now waits quietly in the tray at sign-in and the Roku plan is closed out, but the Wizard 3.6 Dev publish is blocked because the night shift isn't allowed to run its tests or change the _Wizard folder.",
+    "items": [
+      {
+        "kind": "shipped",
+        "project": "HomeBox",
+        "text": "Steam starts quietly in the tray at sign-in, so Steam and Jackbox tiles open without pop-ups."
+      },
+      {
+        "kind": "shipped",
+        "project": "Jellyfin",
+        "text": "Roku plan approved and closed; the steps are on your To test list for when you're at the TV."
+      },
+      {
+        "kind": "failed",
+        "project": "RetroBat Wizard",
+        "text": "Didn't publish 3.6 to Dev: the night shift may only read _Wizard and can't run the PowerShell tests, so do it in a live chat."
+      }
+    ]
+  },
+  "tests": [
+    {
+      "id": "t1211s1",
+      "app": "homebox",
+      "lane": "pc",
+      "for": "Steam waits in the tray",
+      "step": "Restart the PC (or run Restart HomeBox on the desktop). After sign-in, the Steam icon sits in the tray by the clock, with no Steam window.",
+      "status": "open",
+      "created": "2026-12-11T10:18:00Z"
+    },
+    {
+      "id": "t1211s2",
+      "app": "homebox",
+      "lane": "pc",
+      "for": "Steam waits in the tray",
+      "step": "Open a Steam or Jackbox tile in the Doghouse. It starts straight away with no Steam pop-ups.",
+      "status": "open",
+      "created": "2026-12-11T10:18:00Z"
+    },
+    {
+      "id": "t1211s3",
+      "app": "homebox",
+      "lane": "pc",
+      "for": "Steam waits in the tray",
+      "step": "Play something from RetroBat's PLAY, then quit. Steam stays in the tray and isn't closed.",
+      "status": "open",
+      "created": "2026-12-11T10:18:00Z"
+    },
+    {
+      "id": "t1211j1",
+      "app": "homebox",
+      "lane": "pc",
+      "for": "Jellyfin on the Roku",
+      "step": "On the Roku: Streaming Channels, search Jellyfin, add it, and sign in as Wills Family. Your movies show up.",
+      "status": "open",
+      "created": "2026-12-11T10:18:00Z"
+    },
+    {
+      "id": "t1211j2",
+      "app": "homebox",
+      "lane": "pc",
+      "for": "Jellyfin on the Roku",
+      "step": "Play a movie for a minute on the Roku. It plays smoothly; if it stutters, turn on force transcoding for that movie in the app's Options.",
+      "status": "open",
+      "created": "2026-12-11T10:18:00Z"
+    },
+    {
+      "id": "t1211j3",
+      "app": "homebox",
+      "lane": "pc",
+      "for": "Jellyfin on the Roku",
+      "step": "If you want skip buttons: add Intro Skipper in Jellyfin's Dashboard, Plugins, restart Jellyfin once, then a show episode offers Skip Intro on the Roku.",
+      "status": "open",
+      "created": "2026-12-11T10:18:00Z"
+    }
+  ]
+}
