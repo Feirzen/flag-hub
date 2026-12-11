@@ -28,7 +28,7 @@
  "flags": [
   {
    "id": "fmxjf797x",
-   "project": "Flag Hub",
+   "project": "Bilingual Blueprints",
    "text": "my little gecko icon is missing his body lol. Also are there ay other options or menu items that belong in this little gear tray?",
    "kind": "fix",
    "status": "open",
@@ -41,7 +41,9 @@
     "says": "Settings gear menu (shared kit)",
     "screen": "1280x551 computer",
     "look": "chameleon"
-   }
+   },
+   "editedAt": "2026-12-11T20:11:37.449Z",
+   "reviewedAt": "2026-12-11T20:11:37.449Z"
   },
   {
    "id": "fmxjf69fl",
