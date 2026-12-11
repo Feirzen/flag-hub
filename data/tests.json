@@ -1332,9 +1332,10 @@
    "lane": "cloud",
    "for": "Flag card (Ctrl+Alt+F)",
    "step": "On this To test page, use the new speech-bubble button on any step you've actually tried: type a note and send. The step moves to Passed, and the note shows up in the Hub as its own flag.",
-   "status": "open",
+   "status": "done",
    "created": "2026-12-11T19:40:00Z",
-   "tip": "This is the one to use when your feedback is about something next to the thing being tested."
+   "tip": "This is the one to use when your feedback is about something next to the thing being tested.",
+   "doneAt": "2026-12-11T20:03:20.747Z"
   }
  ],
  "guides": {
