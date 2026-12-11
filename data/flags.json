@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxjf5dj1",
+   "project": "Bilingua Desk Hub",
+   "text": "I'd love to add a little BD Hub icon and a BD builder site icon, (btw the BD Hub might need a slightly different icon than the builder site, maybe just a different color or sum idk.) that function similarly to my personal flag hub's app pages, and allow me to add the falgs to specific apps. \nAlso, we'll want to have another system for dividing flags per client of mine, so that they are organized well on my screen, and you can limit the usage per client.",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-11T20:08:49.597Z",
+   "where": {
+    "app": "bb-flag-hub",
+    "page": "https://bb-flag-hub.wills-steven02.workers.dev/#flags",
+    "element": "main#view",
+    "says": "Flags Edit requests from client sites Check for updates Open Needs OK Fixed All All clients Nothing here.",
+    "screen": "1280x551 computer",
+    "look": "chameleon"
+   }
+  },
+  {
    "id": "fmxjf0qdt",
    "project": "Flag Hub",
    "text": "unsure, but is the ctl alt f setup working for every page including side pages? It's not showing when I so it on the jam index pages at all, or the to test page here on the flag hub",
