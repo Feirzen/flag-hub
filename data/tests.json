@@ -416,9 +416,10 @@
    "for": "Cloudflare move",
    "link": "",
    "step": "Music Space and Panic Button: type your password once on the new address and your data syncs.",
-   "status": "open",
+   "status": "done",
    "created": "2026-12-10T14:12:47Z",
-   "tip": "Same family password as before. Type it once per device."
+   "tip": "Same family password as before. Type it once per device.",
+   "doneAt": "2026-12-11T20:05:21.197Z"
   },
   {
    "id": "t037",
