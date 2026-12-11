@@ -27,6 +27,16 @@
  ],
  "flags": [
   {
+   "id": "fmxjdaytq",
+   "project": "Unsorted",
+   "text": "A lot of my cloudflare apps are taking a long tim eto load on my phone... any way to make them load faster? Also many bring up the THIS CONENCTUIION IS NOT PRIVATE when I try to load it, any way to deactivate that for my apps? Also my xfinity wifi filter even blocks them.",
+   "kind": "fix",
+   "status": "open",
+   "source": "hub",
+   "created": "2026-12-11T19:17:11.246Z",
+   "priority": true
+  },
+  {
    "id": "fmxi5g73k",
    "project": "Flag Hub",
    "text": "All the new icons on the top of flag hub are awesome but cover up the title at the top of the phone page. Would you move the title and page down for me?",
