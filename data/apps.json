@@ -464,6 +464,31 @@
    ],
    "denied": [],
    "icon": "icons/apps/camp-map.png"
+  },
+  {
+   "id": "scribe-scheduler",
+   "name": "Scribe Scheduler",
+   "labels": [
+    "Scribe Scheduler"
+   ],
+   "lane": "cloud",
+   "state": "off",
+   "glyph": "build",
+   "url": "https://claude.ai/artifact/W1xe5o4X1bEBrRNiY3xQAm",
+   "vision": {
+    "never": [
+     "Never change Casey's real Resilience Scribe Schedule sheet",
+     "The demo never sends real emails"
+    ],
+    "now": [
+     "Practice demo is a private claude.ai page, no repo yet"
+    ],
+    "for": "Work tool to auto-fill Casey's scribe schedule and email everyone their shifts."
+   },
+   "say": [
+    "scribe scheduler",
+    "scribe schedule"
+   ]
   }
  ],
  "otherSay": {

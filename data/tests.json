@@ -1198,6 +1198,81 @@
    "status": "open",
    "created": "2026-12-10T22:20:00Z",
    "tip": "This is the only part that installs something on C: (Apollo, the streaming host)."
+  },
+  {
+   "id": "t119",
+   "app": "scribe-scheduler",
+   "lane": "cloud",
+   "for": "Casey demo",
+   "step": "Open the Resilience Scribe Schedule (demo) page: it should look like Casey's January 2027 tab, same row colors, with a new green Scheduler menu.",
+   "status": "open",
+   "created": "2026-12-11T06:00:00Z",
+   "tip": "The link is on this task's card, or in Claude under Artifacts."
+  },
+  {
+   "id": "t120",
+   "app": "scribe-scheduler",
+   "lane": "cloud",
+   "for": "Casey demo",
+   "step": "Tap Scheduler, then Auto-fill January: empty cells fill in italics and nothing that was already typed changes.",
+   "status": "open",
+   "created": "2026-12-11T06:00:00Z"
+  },
+  {
+   "id": "t121",
+   "app": "scribe-scheduler",
+   "lane": "cloud",
+   "for": "Casey demo",
+   "step": "Tap an italic cell, type AGBH and press Enter: it turns regular, and stays put when you run Auto-fill again.",
+   "status": "open",
+   "created": "2026-12-11T06:00:00Z",
+   "tip": "On a phone, double-tap the cell to type in it."
+  },
+  {
+   "id": "t122",
+   "app": "scribe-scheduler",
+   "lane": "cloud",
+   "for": "Casey demo",
+   "step": "Scheduler, then Review weeks, then Jan 18-24: Tuesday shows a red Clinic 1/2 and the top shows Brigham's admin days.",
+   "status": "open",
+   "created": "2026-12-11T06:00:00Z"
+  },
+  {
+   "id": "t123",
+   "app": "scribe-scheduler",
+   "lane": "cloud",
+   "for": "Casey demo",
+   "step": "Open the Time off tab, type Jan 20 next to Lexi, go back to January 2027 and run Auto-fill: her Wed Jan 20 says Requested OFF in blue.",
+   "status": "open",
+   "created": "2026-12-11T06:00:00Z"
+  },
+  {
+   "id": "t124",
+   "app": "scribe-scheduler",
+   "lane": "cloud",
+   "for": "Casey demo",
+   "step": "Scheduler, then Finalize and email everyone: go Next, pick a few names in Preview, then Send (practice). Checkmarks roll down and nothing is really sent.",
+   "status": "open",
+   "created": "2026-12-11T06:00:00Z"
+  },
+  {
+   "id": "t125",
+   "app": "scribe-scheduler",
+   "lane": "cloud",
+   "for": "Casey demo",
+   "step": "Scheduler, then Add a person: add a test name and every week gets a new row. Tap Undo and it's gone.",
+   "status": "open",
+   "created": "2026-12-11T06:00:00Z"
+  },
+  {
+   "id": "t126",
+   "app": "scribe-scheduler",
+   "lane": "cloud",
+   "for": "Casey demo",
+   "step": "Your call: when you like it, share the page with Casey from its Share menu on claude.ai.",
+   "status": "open",
+   "created": "2026-12-11T06:00:00Z",
+   "tip": "It holds coworkers' first names and shifts, so share it only with Casey, not as a public link."
   }
  ],
  "guides": {
@@ -1534,6 +1609,16 @@
    "mins": 10,
    "about": "Make picture books with the kids: draw or add a photo of a drawing, write the words, have it read aloud, print it.",
    "waitFor": "Run Rebuild Doghouse first."
+  },
+  "scribe-scheduler|Casey demo": {
+   "order": 1,
+   "tags": [
+    "Start here",
+    "Quick"
+   ],
+   "where": "Phone or computer, in Claude",
+   "mins": 10,
+   "about": "A clickable practice copy of Casey's schedule sheet with the new Scheduler menu, so you can try it before showing her. Spring changes (Lily Tue/Thu, Sarah at front desk, more M/W/F) are already in."
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."

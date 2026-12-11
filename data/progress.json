@@ -374,16 +374,23 @@
   },
   {
    "id": "scribe-scheduler",
-   "name": "Scribe scheduler",
+   "name": "Scribe Scheduler",
    "area": "Work",
-   "stage": "building",
-   "purpose": "Builds the monthly scribe schedule inside her Google Sheet, one email per finished month.",
-   "status": "Mockups done. Your boss liked the calendar grid (A) with the week board (B) for review before locking.",
-   "next": "Share her Google Sheet with edit access, then say \"build the scheduler\".",
+   "stage": "testing",
+   "purpose": "Auto-fill Casey's scribe schedule and email everyone their shifts, in a sheet that feels like hers.",
+   "status": "Practice demo is live as a private page: auto-fill, week review, add a person and a practice send.",
+   "next": "Click through the Casey demo steps on To test, then share it with Casey.",
    "who": "you",
-   "updated": "2026-12-10T18:00:00Z",
+   "updated": "2026-12-11T06:00:00Z",
    "labels": [
     "Scribe Scheduler"
+   ],
+   "app": "scribe-scheduler",
+   "links": [
+    {
+     "label": "Open demo",
+     "url": "https://claude.ai/artifact/W1xe5o4X1bEBrRNiY3xQAm"
+    }
    ]
   },
   {
