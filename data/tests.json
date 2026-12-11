@@ -613,9 +613,10 @@
    "for": "After the drive move",
    "link": "",
    "step": "On your phone off Wi-Fi, open https://books.naverogflix.duckdns.org : Audiobookshelf loads and plays.",
-   "status": "open",
+   "status": "done",
    "created": "2026-12-10T14:12:47Z",
-   "tip": "Turn Wi-Fi off on the phone so it goes through the internet, not your home network."
+   "tip": "Turn Wi-Fi off on the phone so it goes through the internet, not your home network.",
+   "doneAt": "2026-12-11T20:20:55.291Z"
   },
   {
    "id": "t055",
