@@ -401,9 +401,10 @@
    "for": "Cloudflare move",
    "link": "",
    "step": "Study Decks: Settings > Transfer > Export on the old github.io address, then Import on the new address: your progress is there.",
-   "status": "open",
+   "status": "done",
    "created": "2026-12-10T14:12:47Z",
-   "tip": "Do this before Dec 17. That's when Claude asks about turning off the old github.io pages, and your old progress lives there."
+   "tip": "Do this before Dec 17. That's when Claude asks about turning off the old github.io pages, and your old progress lives there.",
+   "doneAt": "2026-12-11T19:48:41.533Z"
   },
   {
    "id": "t036",
