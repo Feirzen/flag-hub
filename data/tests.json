@@ -1301,8 +1301,9 @@
    "lane": "cloud",
    "for": "Flag card (Ctrl+Alt+F)",
    "step": "Drag the card by its dots to another corner, close it (X or Esc), reload, press Ctrl+Alt+F again: it comes back where you left it.",
-   "status": "open",
-   "created": "2026-12-11T19:40:00Z"
+   "status": "done",
+   "created": "2026-12-11T19:40:00Z",
+   "doneAt": "2026-12-11T20:03:47.249Z"
   },
   {
    "id": "t129",
