@@ -27,6 +27,15 @@
  ],
  "flags": [
   {
+   "id": "fmxjf0qdt",
+   "project": "Flag Hub",
+   "text": "unsure, but is the ctl alt f setup working for every page including side pages? It's not showing when I so it on the jam index pages at all, or the to test page here on the flag hub",
+   "kind": "fix",
+   "status": "open",
+   "source": "hub",
+   "created": "2026-12-11T20:05:12.977Z"
+  },
+  {
    "id": "tnmxjexroz",
    "project": "Jam Index",
    "kind": "fix",
