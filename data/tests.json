@@ -1020,8 +1020,9 @@
    "lane": "pc",
    "for": "Go-Box setup",
    "step": "Open P:\\GoBox: there's Mirror, Moonlight, Vault and Start Doghouse.bat. P:\\GoBox\\Mirror has no Downloads, Personal or SteamLibrary folders.",
-   "status": "open",
-   "created": "2026-12-10T19:00:00Z"
+   "status": "done",
+   "created": "2026-12-10T19:00:00Z",
+   "doneAt": "2026-12-11T20:34:38.865Z"
   },
   {
    "id": "t097",
