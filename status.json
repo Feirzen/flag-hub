@@ -1,12 +1,12 @@
 {
  "mode": "light",
- "openFlags": 25,
+ "openFlags": 24,
  "waiting": 1,
  "lastRun": {
   "at": "2026-12-11T10:18:00Z",
-  "summary": "Light run: Steam now waits quietly in the tray at sign-in and the Roku plan is closed out, but the Wizard 3.6 Dev publish is blocked because the night shift isn't allowed to run its tests or change the _Wizard folder."
+  "summary": "Light run: Steam now waits quietly in the tray at sign-in, the Roku plan is closed out, and (finished live with Steven) wizard 3.6 is on the Dev channel."
  },
- "updated": "2026-12-11T10:18:00Z",
+ "updated": "2026-12-11T17:05:00Z",
  "suggestions": 1,
  "pcMode": "light"
 }

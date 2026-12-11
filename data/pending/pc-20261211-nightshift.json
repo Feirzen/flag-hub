@@ -1,6 +1,6 @@
 {
   "done": false,
-  "note": "From the PC night shift on 2026-12-11 (it can't write data/flags.json directly from that run). 1) Set proposals n1209steam and n1209jelly to status 'shipped' with shippedAt as given under 'proposals'. 2) On flags c1122dogkb and rem-19 set status, resolvedAt and resolution exactly as under 'flags'. 3) Append the entry under 'run' to runs (keep only the last 30). 4) Append the steps under 'tests' to data/tests.json tests (skip any id already there). Nothing else.",
+  "note": "From the PC night shift on 2026-12-11 (it can't write data/flags.json directly from that run). 1) Set proposals n1209steam and n1209jelly to status 'shipped' with shippedAt as given under 'proposals'. 2) On flags c1122dogkb, rem-19 and frbw36pub set status, resolvedAt and resolution exactly as under 'flags'. 3) Append the entry under 'run' to runs (keep only the last 30). 4) Append the steps under 'tests' to data/tests.json tests (skip any id already there). Nothing else.",
   "proposals": {
     "n1209steam": {
       "status": "shipped",
@@ -21,13 +21,18 @@
       "status": "done",
       "resolvedAt": "2026-12-11T10:18:00Z",
       "resolution": "Plan approved and left in R:\\HomeBox\\_nightshift\\proposals\\n1209jelly: Jellyfin Roku app, DVDs ripped to MKV, Intro Skipper for skip buttons, no IPTV. Nothing changed on the PC."
+    },
+    "frbw36pub": {
+      "status": "done",
+      "resolvedAt": "2026-12-11T17:05:00Z",
+      "resolution": "Wizard 3.6.0 is on the Dev channel (build commit 4d3f5e7 on branch 3.6-dev, latest-dev.ini on main 7eff893); Stable stays 3.5.1. Repo key tests 65/65, every other suite identical to 3.5.1. Undo: point latest-dev.ini back at 911400b."
     }
   },
   "run": {
     "at": "2026-12-11T10:18:00Z",
     "lane": "pc",
     "mode": "light",
-    "summary": "Light run: Steam now waits quietly in the tray at sign-in and the Roku plan is closed out, but the Wizard 3.6 Dev publish is blocked because the night shift isn't allowed to run its tests or change the _Wizard folder.",
+    "summary": "Light run: Steam now waits quietly in the tray at sign-in, the Roku plan is closed out, and (finished live with Steven) wizard 3.6 is on the Dev channel.",
     "items": [
       {
         "kind": "shipped",
@@ -40,9 +45,9 @@
         "text": "Roku plan approved and closed; the steps are on your To test list for when you're at the TV."
       },
       {
-        "kind": "failed",
+        "kind": "shipped",
         "project": "RetroBat Wizard",
-        "text": "Didn't publish 3.6 to Dev: the night shift may only read _Wizard and can't run the PowerShell tests, so do it in a live chat."
+        "text": "Wizard 3.6 is on the Dev channel; Stable stays 3.5.1 until you try it."
       }
     ]
   },
@@ -100,6 +105,42 @@
       "step": "If you want skip buttons: add Intro Skipper in Jellyfin's Dashboard, Plugins, restart Jellyfin once, then a show episode offers Skip Intro on the Roku.",
       "status": "open",
       "created": "2026-12-11T10:18:00Z"
+    },
+    {
+      "id": "t1211w1",
+      "app": "retrobat-wizard",
+      "lane": "pc",
+      "for": "Wizard 3.6 on Dev",
+      "step": "On a drive set to Dev (Admin tab), open the wizard and check for updates. It offers 3.6.0; install it and the wizard reopens fine.",
+      "status": "open",
+      "created": "2026-12-11T17:05:00Z"
+    },
+    {
+      "id": "t1211w2",
+      "app": "retrobat-wizard",
+      "lane": "pc",
+      "for": "Wizard 3.6 on Dev",
+      "step": "On the Games tab, download one small free game. It downloads and shows up like before.",
+      "status": "open",
+      "created": "2026-12-11T17:05:00Z"
+    },
+    {
+      "id": "t1211w3",
+      "app": "retrobat-wizard",
+      "lane": "pc",
+      "for": "Wizard 3.6 on Dev",
+      "step": "Try Go back one update. It returns to 3.5.1, then update again to land back on 3.6.0.",
+      "status": "open",
+      "created": "2026-12-11T17:05:00Z"
+    },
+    {
+      "id": "t1211w4",
+      "app": "retrobat-wizard",
+      "lane": "pc",
+      "for": "Wizard 3.6 on Dev",
+      "step": "Your call: when it all works, tell Claude to move 3.6 to Stable (that also rebuilds the installer zip).",
+      "status": "open",
+      "created": "2026-12-11T17:05:00Z"
     }
   ]
 }
