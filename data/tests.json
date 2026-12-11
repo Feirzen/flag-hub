@@ -1226,9 +1226,10 @@
    "lane": "pc",
    "for": "Go-Box setup",
    "step": "No drive yet? You can run setup 48 now anyway: it installs Apollo and sets up streaming, then says to run it again with the Seagate plugged in.",
-   "status": "open",
+   "status": "done",
    "created": "2026-12-10T22:20:00Z",
-   "tip": "This is the only part that installs something on C: (Apollo, the streaming host)."
+   "tip": "This is the only part that installs something on C: (Apollo, the streaming host).",
+   "doneAt": "2026-12-11T20:34:42.475Z"
   },
   {
    "id": "t119",
