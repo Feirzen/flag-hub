@@ -785,8 +785,9 @@
    "lane": "pc",
    "for": "Front USB + powered hub",
    "step": "Check the copy speed: if it's way slower than on the back ports, the front ports are USB 2.0, so keep the drive on the back.",
-   "status": "open",
-   "created": "2026-12-10T17:36:15Z"
+   "status": "done",
+   "created": "2026-12-10T17:36:15Z",
+   "doneAt": "2026-12-11T20:30:39.502Z"
   },
   {
    "id": "t075",
