@@ -352,6 +352,8 @@ body.v3 .lanes{display:none}
 .topbtn.fk-open svg{transform:rotate(180deg)}
 .topbtn .badge{position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--clIdea);color:#2a1300;font:700 11px/18px var(--fm)}
 header{padding-right:120px}
+/* phones: the icon row is fixed at the top, so start the page just below it */
+@media (max-width:760px){body{padding-top:calc(74px + env(safe-area-inset-top,0px))}header{padding-left:0;padding-right:0}}
 .view{display:flex;flex-direction:column;gap:18px;animation:vin .32s cubic-bezier(.2,.8,.2,1)}
 @keyframes vin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .back{align-self:flex-start;min-height:46px;margin-left:58px;display:inline-flex;align-items:center;gap:6px;border:0;background:none;color:var(--ink2);font:600 15px var(--fb);cursor:pointer;padding:6px 0}
