@@ -27,6 +27,16 @@
  ],
  "flags": [
   {
+   "id": "tfmxjg4bhu",
+   "project": "HomeBox",
+   "kind": "fix",
+   "status": "open",
+   "source": "test",
+   "created": "2026-12-11T20:35:59.922Z",
+   "text": "Test didn't pass (Doghouse builds 19-22): \"Couch mouse: the paw animation works both ways and the controller stays on.\" What happened: yes this worked great, but it also happens when there is no xbox controller connected. I do have a mouse and keyboard obviously, but is there a way to keep the animatino from happening if I dont even have any controllers that could use couch mouse? Like I dont want to see the controller stuff if the controllers not there",
+   "lane": "pc"
+  },
+  {
    "id": "tnmxjfwg05",
    "project": "RetroBat Wizard",
    "kind": "fix",
