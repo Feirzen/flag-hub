@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxjf69fl",
+   "project": "Bilingua Desk Hub",
+   "text": "check for updates says github nnot reachable? Is that a real error or a one off?",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-11T20:09:30.945Z",
+   "where": {
+    "app": "bb-flag-hub",
+    "page": "https://bb-flag-hub.wills-steven02.workers.dev/#flags",
+    "element": "main#view > div.view > div.head:nth-of-type(1) > button.btn.ghost",
+    "says": "Check for updates",
+    "screen": "1280x551 computer",
+    "look": "chameleon"
+   }
+  },
+  {
    "id": "fmxjf5dj1",
    "project": "Bilingua Desk Hub",
    "text": "I'd love to add a little BD Hub icon and a BD builder site icon, (btw the BD Hub might need a slightly different icon than the builder site, maybe just a different color or sum idk.) that function similarly to my personal flag hub's app pages, and allow me to add the falgs to specific apps. \nAlso, we'll want to have another system for dividing flags per client of mine, so that they are organized well on my screen, and you can limit the usage per client.",
