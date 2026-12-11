@@ -722,8 +722,9 @@
    "lane": "pc",
    "for": "JDMO tile",
    "step": "Doghouse JDMO tile opens the JDMO Hub; press Play there and the phones connect.",
-   "status": "open",
-   "created": "2026-12-10T15:53:12Z"
+   "status": "done",
+   "created": "2026-12-10T15:53:12Z",
+   "doneAt": "2026-12-11T21:48:48.003Z"
   },
   {
    "id": "t065",
