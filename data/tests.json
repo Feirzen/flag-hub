@@ -1285,9 +1285,12 @@
    "lane": "cloud",
    "for": "Flag card (Ctrl+Alt+F)",
    "step": "On a computer, open any of your Cloudflare apps (Music Space, Study Decks, Camp Map...) and press Ctrl+Alt+F: a small flag card pops up bottom right. The gear no longer has a Flag button.",
-   "status": "open",
+   "status": "broken",
    "created": "2026-12-11T19:40:00Z",
-   "tip": "If nothing happens, the app may still have the old kit cached: reload once."
+   "tip": "If nothing happens, the app may still have the old kit cached: reload once.",
+   "doneAt": "2026-12-11T19:59:22.439Z",
+   "note": "worked on all that I tested except for the jam index wont work.",
+   "flagId": "tfmxjet8i9"
   },
   {
    "id": "t128",
