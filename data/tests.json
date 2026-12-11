@@ -578,8 +578,11 @@
    "for": "After the drive move",
    "link": "",
    "step": "Open Ruby's Doghouse, a web tile (still signed in), and RetroBat from the wizard (PLAY).",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-11T20:27:15.775Z",
+   "note": "Retrobat wizard takes quite a while to load. I dont mind too much, but if there's anything we can do to make it load faster that would be a win. I know the PLAY button also does the same stuff so it needs to be things that could also run while retrobat starts in the background if theres anything that could be moved. otherwise ig it stays long lol.",
+   "flagId": "tnmxjft3rv"
   },
   {
    "id": "t052",
