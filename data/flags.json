@@ -48,7 +48,7 @@
   {
    "id": "fmxjf69fl",
    "project": "Bilingua Desk Hub",
-   "text": "check for updates says github nnot reachable? Is that a real error or a one off?",
+   "text": "check for updates says github nnot reachable? Is that a real error or a one off? \n\nedit: woah, all these flags reached here rather than the BD flag hub. I'd like to separate them if we can. Like youre the same AI, there wont be claude seperation, but the BD flag setup should send flags to the BD flag hub, and the personal one goes here. Then the night shifts should run separatly as well- I intend to eventually maybe open a claude business account for BD that can run totally separately, so keep that seperation in mind.",
    "kind": "fix",
    "status": "open",
    "source": "app",
@@ -60,7 +60,9 @@
     "says": "Check for updates",
     "screen": "1280x551 computer",
     "look": "chameleon"
-   }
+   },
+   "editedAt": "2026-12-11T20:13:25.847Z",
+   "reviewedAt": "2026-12-11T20:13:25.847Z"
   },
   {
    "id": "fmxjf5dj1",
