@@ -464,8 +464,9 @@
    "for": "Doghouse builds 19-22",
    "link": "",
    "step": "Run Rebuild Doghouse on the desktop, then check the corner buttons work.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-11T20:28:24.122Z"
   },
   {
    "id": "t041",
