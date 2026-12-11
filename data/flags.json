@@ -41,7 +41,9 @@
     "says": "Camp Map",
     "screen": "1280x551 computer",
     "look": "dark"
-   }
+   },
+   "priority": true,
+   "reviewedAt": "2026-12-11T19:48:26.647Z"
   },
   {
    "id": "fmxjearvg",
