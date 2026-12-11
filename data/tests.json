@@ -423,8 +423,9 @@
    "for": "Cloudflare move",
    "link": "",
    "step": "Delete old home-screen icons and Add to Home Screen again from the new addresses.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-11T19:23:48.664Z"
   },
   {
    "id": "t038",
