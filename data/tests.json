@@ -535,8 +535,11 @@
    "for": "Wizard 3.5.1 Setup Pack",
    "link": "",
    "step": "Wizard window fits the screen.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-11T20:29:51.773Z",
+   "note": "btw, when I playon retrobat, and then I close retrobat, and the wizard is still open? I'd like for the wizard to be the next app underneath or there when I close retrobat. Does that make sense? I dont want to just forget it's open, like close retrobat and boom, wizard's there. Then I can close the wizard if I want to, wahtever.",
+   "flagId": "tnmxjfwg05"
   },
   {
    "id": "t048",
