@@ -27,6 +27,15 @@
  ],
  "flags": [
   {
+   "id": "tnmxjexroz",
+   "project": "Jam Index",
+   "kind": "fix",
+   "status": "open",
+   "source": "test-note",
+   "created": "2026-12-11T20:02:54.707Z",
+   "text": "Noticed while testing (the test itself passed: Animations + TV mode): The rock icon looks like a test vial with somtheing in it. Make the guitar look better?"
+  },
+  {
    "id": "tfmxjewjca",
    "project": "Flag Hub",
    "kind": "fix",
