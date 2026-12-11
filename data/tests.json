@@ -765,9 +765,10 @@
    "lane": "pc",
    "for": "Front USB + powered hub",
    "step": "Turn off USB sleep so Windows doesn't cut the drive: Control Panel > Power Options > Change plan settings > Change advanced power settings > USB settings > USB selective suspend > Disabled.",
-   "status": "open",
+   "status": "done",
    "created": "2026-12-10T17:36:15Z",
-   "tip": "Do this one first. It fixes a lot of random \"drive disconnected\" moments on its own."
+   "tip": "Do this one first. It fixes a lot of random \"drive disconnected\" moments on its own.",
+   "doneAt": "2026-12-11T20:31:35.901Z"
   },
   {
    "id": "t072",
