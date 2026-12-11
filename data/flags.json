@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxjearvg",
+   "project": "Flag Hub",
+   "text": "Can you make this and the code on github links bigger or use cooler icons up near the top of this page? Like instead of what they are at now, move them up to the right side up by the title with a little website symbol and a cat icon for github?",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-11T19:45:01.852Z",
+   "where": {
+    "app": "flag-hub",
+    "page": "https://flag-hub.wills-steven02.workers.dev/#app/music-space",
+    "element": "main#view > div.view > section.vis:nth-of-type(1) > div.links > a:nth-of-type(1)",
+    "says": "Open the app",
+    "screen": "1280x551 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxjdzbm2",
    "project": "Flag Hub",
    "text": "BB has its own app and flag hub, this can go away",
