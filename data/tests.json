@@ -1317,8 +1317,11 @@
    "lane": "cloud",
    "for": "Flag card (Ctrl+Alt+F)",
    "step": "On your iPhone, open one of the apps and tap the screen with three fingers at once: the same card opens. Three fingers again closes it.",
-   "status": "open",
-   "created": "2026-12-11T19:40:00Z"
+   "status": "broken",
+   "created": "2026-12-11T19:40:00Z",
+   "doneAt": "2026-12-11T20:01:56.335Z",
+   "note": "I cant get it to work :/ I checked with the camp map, but this might be realted to some of the issues loading any of my cloudflare sites lol.",
+   "flagId": "tfmxjewjca"
   },
   {
    "id": "t131",
