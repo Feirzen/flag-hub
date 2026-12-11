@@ -23,7 +23,8 @@ One line before `</body>` in any app:
 
 It adds the settings gear (top right) with:
 - **Look:** Light, Dark, Sepia, Chameleon. When Chameleon is on, the gecko token sits next to the gear: tap it for new colors, tap its lock to freeze.
-- **Flag:** plant a flag on anything (also long-press on phone, right-click on computer) or send general feedback.
+- **Flags (no button on the page, since Dec 11 2026):** press **Ctrl+Alt+F** (computer) or tap with **three fingers** (phone, iPad) to open a small flag card. Drag it anywhere; it remembers its spot for each app. It has Flag (tap the exact thing), Feedback (about the app as a whole), a list of this app's open and recently done flags, and X (or Esc). `Kit.flag.menu()` / `Kit.flag.card()` open it from an app's own button. Public copies never show it.
+- **Shared hotkey with the HomeBox PC tray tool (planned):** the tray flag planter also uses Ctrl+Alt+F, but it must let the key through when Chrome or Edge is in front, so a web app's own card handles it (it knows the exact element). Outside the browser, the tray tool takes it.
 
 Apps color themselves with these CSS variables:
 `--bg --surface --surface2 --border --border2 --text --dim --muted --accent --accBg --ok --bad --star --scrim --shadow`

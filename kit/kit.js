@@ -3,7 +3,8 @@
    - Settings gear (top right) that rolls out a tray
    - Look panel: Light / Dark / Sepia / Chameleon
    - Gecko token (top bar) when Chameleon is on: tap = new colors, lock = freeze
-   - Flags: plant a flag on anything, or send general feedback
+   - Flags: Ctrl+Alt+F (or a three-finger tap on a phone or iPad) opens a small flag card you can drag
+     anywhere: plant a flag, send general feedback, or see this app's flags. No buttons on the page.
 
    Add to any app, right before </body>:
    <script src="https://cdn.jsdelivr.net/gh/Feirzen/flag-hub@main/kit/kit.js"
@@ -31,7 +32,7 @@
   const GEAR = opt("gear") !== "off";
   /* Public copies of an app (<app>-public.….workers.dev) are for other people: Look only, never flags. */
   const PUBLIC = /^[a-z0-9-]+-public\./i.test(location.hostname) || opt("flags") === "off";
-  const FLOATBTN = !GEAR && opt("button") !== "off" && !PUBLIC;
+  const FLOATBTN = false;   /* (2026-12-11) flags open with Ctrl+Alt+F or a three-finger tap; no flag button on the page */
   const LONGPRESS = opt("longpress") === "on" && !PUBLIC;
   /* window.KitConfig (set by the app before this file runs) lets an app wire the kit into itself:
        gear: "#gear"        use the app's own settings button instead of adding a second one
@@ -171,6 +172,8 @@
     shuffle: SV('<path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/>', 15),
     pin: SV('<path d="M12 21s-6-5.3-6-10a6 6 0 0 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2"/>', 16),
     chat: SV('<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.4A8 8 0 1 1 21 12z"/>', 16),
+    list: SV('<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1" fill="currentColor"/><circle cx="4.5" cy="12" r="1" fill="currentColor"/><circle cx="4.5" cy="18" r="1" fill="currentColor"/>', 16),
+    grip: SV('<circle cx="9" cy="7" r="1.1" fill="currentColor"/><circle cx="15" cy="7" r="1.1" fill="currentColor"/><circle cx="9" cy="12" r="1.1" fill="currentColor"/><circle cx="15" cy="12" r="1.1" fill="currentColor"/><circle cx="9" cy="17" r="1.1" fill="currentColor"/><circle cx="15" cy="17" r="1.1" fill="currentColor"/>', 14),
   };
   const GECKO = w => `<svg width="${w}" height="${w}" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(-38 12 12) translate(0 -.4)"><path stroke="none" d="M12 .6c1.4.3 2.4 2 2.4 3.6 0 1-.4 1.8-.9 2.4.7 1.1 1.1 2.6 1.1 4.3 0 1.9-.4 3.4-1 4.5h-3.2c-.6-1.1-1-2.6-1-4.5 0-1.7.4-3.2 1.1-4.3-.5-.6-.9-1.4-.9-2.4 0-1.6 1-3.3 2.4-3.6z"/><path fill="none" stroke-width="2.6" d="M12 14.8c0 1.6 0 2.8.3 3.9"/><path fill="none" stroke-width="1.9" d="M12.3 18.7c.4 1.3 1.2 2.3 2.4 2.6"/><path fill="none" stroke-width="1.3" d="M14.7 21.3c1.4.3 2.6-.6 2.5-1.8-.1-.9-.9-1.4-1.6-1.1"/><path fill="none" stroke-width="1.7" d="M10.8 8.8L8.2 8.2 7.4 6.2M13.2 8.8l2.6-.6.8-2M10.7 13.4l-2.4 1.1-.5 2.1M13.3 13.4l2.4 1.1.5 2.1"/><g stroke="none"><circle cx="7.3" cy="5.8" r="1.15"/><circle cx="16.7" cy="5.8" r="1.15"/><circle cx="7.7" cy="17" r="1.15"/><circle cx="16.3" cy="17" r="1.15"/></g></g></svg>`;
 
@@ -253,7 +256,26 @@
 .fk-err{color:var(--bad);font-size:12px;margin:6px 2px 0;min-height:1em}
 .fk-go{width:100%;margin-top:8px;border:0;background:var(--accent);color:var(--bg);border-radius:12px;padding:12px;font-size:15px;font-weight:600;cursor:pointer}
 .fk-note{font-size:11px;color:var(--muted);margin:8px 2px 0;text-align:center}
-@media (prefers-reduced-motion:reduce){.fk *,.fk-ti,.fk-panel,.fk-sheet,.fk-pin{animation:none!important;transition:none!important}}
+.fk-dock{position:fixed;z-index:2147483004;display:flex;align-items:center;gap:4px;padding:5px;border-radius:16px;background:var(--surface);color:var(--text);border:1px solid var(--border);box-shadow:0 10px 34px var(--shadow);animation:fk-in .3s cubic-bezier(.175,.885,.32,1.275);touch-action:none;user-select:none;-webkit-user-select:none}
+.fk-dock.drag{cursor:grabbing;box-shadow:0 16px 44px var(--shadow);transition:none}
+.fk-dock .fk-grip{width:22px;height:38px;display:flex;align-items:center;justify-content:center;color:var(--muted);cursor:grab;border-radius:10px}
+.fk-dock button{position:relative;height:38px;min-width:38px;padding:0 10px;display:flex;align-items:center;gap:6px;border:0;border-radius:11px;background:transparent;color:var(--dim);font-size:13px;cursor:pointer;transition:background .18s,color .18s,transform .12s}
+.fk-dock button:hover,.fk-dock button:focus-visible{background:var(--surface2);color:var(--text);outline:none}
+.fk-dock button:active{transform:scale(.94)}
+.fk-dock .fk-dx{padding:0;min-width:32px;color:var(--muted)}
+.fk-dock .fk-n{position:absolute;top:3px;right:3px;min-width:15px;height:15px;padding:0 3px;border-radius:8px;background:var(--accent);color:var(--bg);font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.fk-list{position:fixed;z-index:2147483004;width:min(360px,calc(100vw - 20px));max-height:min(60vh,520px);display:flex;flex-direction:column;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:16px;box-shadow:0 14px 44px var(--shadow);animation:fk-in .26s cubic-bezier(.175,.885,.32,1.275)}
+.fk-list .fk-h{padding:12px 14px 0}
+.fk-list .fk-lb{overflow-y:auto;padding:4px 10px 12px}
+.fk-li{padding:9px 6px;border-bottom:1px solid var(--border);font-size:13px;line-height:1.4}
+.fk-li:last-child{border-bottom:0}
+.fk-li .fk-lm{display:flex;gap:6px;align-items:center;font-size:11px;color:var(--muted);margin-top:3px}
+.fk-li .fk-lt{display:inline-block;padding:0 6px;border-radius:6px;border:1px solid var(--border);font-size:10.5px}
+.fk-li.done{opacity:.55}
+.fk-lseg{display:flex;gap:6px;padding:8px 14px 4px}
+.fk-lseg button{border:1px solid var(--border);background:transparent;color:var(--dim);border-radius:9px;padding:4px 10px;font-size:12px;cursor:pointer}
+.fk-lseg button.on{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.fk *,.fk-ti,.fk-panel,.fk-sheet,.fk-pin,.fk-dock,.fk-list{animation:none!important;transition:none!important}}
 `;
 
   /* ---------- tray + UI ---------- */
@@ -323,7 +345,6 @@
   function trayItems() {
     const all = [
       ...(LOOK ? [{ id: "look", icon: IC.paint, label: "Look", onClick: () => openPanel("look") }] : []),
-      ...(PUBLIC ? [] : [{ id: "flag", icon: IC.flag, label: "Flag", onClick: () => openPanel("flag") }]),
       ...(CFG.tray || []),
       ...extra,
     ].map((it, i) => it.slider ? { ...it, id: it.id || "s" + i, onClick: () => openPanel("slider", it) } : it);
@@ -493,7 +514,7 @@
     const t = e.target.closest && e.target.closest(".fk-bar button,.fk-float");
     if (t) box(t);
   }
-  function clearFlagUI() { document.removeEventListener("click", plantKitClick, true); document.removeEventListener("mousemove", plantKitHover, true); planting = false; [dim, hl, tip, pin, sheet].forEach(n => n && n.remove()); dim = hl = tip = pin = sheet = null; document.removeEventListener("keydown", onEsc); }
+  function clearFlagUI() { setTimeout(() => { if (!planting && !sheet) showDock(); }, 0); document.removeEventListener("click", plantKitClick, true); document.removeEventListener("mousemove", plantKitHover, true); planting = false; [dim, hl, tip, pin, sheet].forEach(n => n && n.remove()); dim = hl = tip = pin = sheet = null; document.removeEventListener("keydown", onEsc); }
   function onEsc(e) { if (e.key === "Escape") clearFlagUI(); }
 
   function under(x, y) {
@@ -629,6 +650,91 @@
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 
+  /* ---------- the flag card (2026-12-11): Ctrl+Alt+F, or a three-finger tap on touch screens ----------
+     A small card you can drag anywhere (it remembers its spot for each app): plant a flag, general feedback,
+     this app's flags, close. Hidden until asked for, so it never sits on top of an app's own look. */
+  let dock = null, list = null;
+  const DKEY = "fk.dock." + APP;
+  function dockPos() { try { return JSON.parse(localStorage.getItem(DKEY) || "null"); } catch (e) { return null; } }
+  function placeDock(x, y) {
+    const w = dock.offsetWidth, h = dock.offsetHeight, vw = document.documentElement.clientWidth || innerWidth, vh = innerHeight;   /* offset sizes: unaffected by the pop-in animation */
+    x = Math.max(8, Math.min(vw - w - 8, x)); y = Math.max(8, Math.min(vh - h - 8, y));
+    dock.style.left = x + "px"; dock.style.top = y + "px"; if (list) placeList();
+    return [x, y];
+  }
+  function openDock() {
+    if (PUBLIC) return;
+    if (dock) { closeDock(); return; }
+    clearFlagUI();
+    dock = el(`<div class="fk fk-dock" role="toolbar" aria-label="Flags for ${esc(NAME)}">
+      <span class="fk-grip" title="Drag me anywhere" aria-hidden="true">${IC.grip}</span>
+      <button data-d="plant" title="Plant a flag on something">${IC.pin}<span>Flag</span></button>
+      <button data-d="general" title="General feedback">${IC.chat}<span>Feedback</span></button>
+      <button data-d="list" title="This app's flags" aria-label="This app's flags">${IC.list}</button>
+      <button class="fk-dx" data-d="x" title="Close (Esc)" aria-label="Close">${IC.x}</button></div>`);
+    document.body.appendChild(dock);
+    const p = dockPos();
+    placeDock(p ? p[0] : innerWidth - dock.offsetWidth - 16, p ? p[1] : innerHeight - dock.offsetHeight - 16 - (parseInt(opt("offset"), 10) || 0));
+    dock.querySelector('[data-d="plant"]').onclick = () => { dock.style.visibility = "hidden"; closeList(); startAim(); };
+    dock.querySelector('[data-d="general"]').onclick = () => { closeList(); openSheet(null); };
+    dock.querySelector('[data-d="list"]').onclick = () => list ? closeList() : openList();
+    dock.querySelector('[data-d="x"]').onclick = closeDock;
+    // drag by the grip (or anywhere on the card that isn't a button)
+    let start = null;
+    dock.addEventListener("pointerdown", e => { if (e.target.closest("button")) return; const r0 = dock.getBoundingClientRect(); start = [e.clientX - r0.left, e.clientY - r0.top]; dock.setPointerCapture(e.pointerId); dock.classList.add("drag"); });
+    dock.addEventListener("pointermove", e => { if (start) placeDock(e.clientX - start[0], e.clientY - start[1]); });
+    const end = () => { if (!start) return; start = null; dock.classList.remove("drag"); const r1 = dock.getBoundingClientRect(); try { localStorage.setItem(DKEY, JSON.stringify([Math.round(r1.left), Math.round(r1.top)])); } catch (e) {} };
+    dock.addEventListener("pointerup", end); dock.addEventListener("pointercancel", end);
+    countFlags();
+    setTimeout(() => { const b = dock && dock.querySelector('[data-d="plant"]'); if (b) b.focus({ preventScroll: true }); }, 30);
+  }
+  function closeDock() { closeList(); if (dock) { dock.remove(); dock = null; } }
+  function showDock() { if (dock) dock.style.visibility = ""; }
+  function mine(f) { return (f.where && f.where.app === APP) || f.project === NAME; }
+  async function countFlags() {
+    try { const { data } = await store.read("data/flags.json"); const n = (data.flags || []).filter(f => mine(f) && f.status !== "done").length;
+      const b = dock && dock.querySelector('[data-d="list"]'); if (b && n) b.insertAdjacentHTML("beforeend", `<span class="fk-n">${n > 99 ? "99+" : n}</span>`); } catch (e) {}
+  }
+  function placeList() {
+    const r = dock.getBoundingClientRect(), lr = { width: list.offsetWidth, height: list.offsetHeight }, vw = document.documentElement.clientWidth || innerWidth;
+    const below = r.top < innerHeight / 2, x = Math.max(10, Math.min(vw - lr.width - 10, r.right - lr.width));
+    list.style.left = x + "px"; list.style.top = (below ? r.bottom + 8 : Math.max(10, r.top - lr.height - 8)) + "px";
+  }
+  let listShow = "open";
+  async function openList() {
+    closeList();
+    list = el(`<div class="fk fk-list" role="dialog" aria-label="${esc(NAME)} flags"><div class="fk-h"><span>${esc(NAME)} flags</span><button class="fk-x" aria-label="Close">${IC.x}</button></div>
+      <div class="fk-lseg"><button data-s="open">Open</button><button data-s="done">Done lately</button></div><div class="fk-lb"><p class="fk-hint">Loading…</p></div></div>`);
+    document.body.appendChild(list); placeList();
+    list.querySelector(".fk-x").onclick = closeList;
+    let all = null;
+    const paint = () => {
+      list.querySelectorAll("[data-s]").forEach(b => b.classList.toggle("on", b.dataset.s === listShow));
+      const box = list.querySelector(".fk-lb");
+      if (!all) return;
+      const rows = all.filter(f => listShow === "open" ? f.status !== "done" : f.status === "done").sort((a, b) => String(b.resolvedAt || b.created || "").localeCompare(String(a.resolvedAt || a.created || ""))).slice(0, listShow === "open" ? 60 : 15);
+      const KIND = { fix: "Fix", idea: "Idea", concept: "Concept", you: "For you" };
+      box.innerHTML = rows.length ? rows.map(f => `<div class="fk-li ${f.status === "done" ? "done" : ""}">${esc(f.text || "")}<div class="fk-lm"><span class="fk-lt">${esc(KIND[f.kind] || f.kind || "Flag")}</span><span>${esc(f.status === "done" ? "done " + new Date(f.resolvedAt || f.created).toLocaleDateString() : f.status === "proposed" ? "waiting on your OK" : new Date(f.created).toLocaleDateString())}</span>${f.where && f.where.says ? `<span>· “${esc(String(f.where.says).slice(0, 40))}”</span>` : ""}</div></div>`).join("")
+        : `<p class="fk-hint">${listShow === "open" ? "No open flags here. Nice." : "Nothing finished lately."}</p>`;
+      placeList();
+    };
+    list.querySelectorAll("[data-s]").forEach(b => b.onclick = () => { listShow = b.dataset.s; paint(); });
+    paint();
+    try { const { data } = await store.read("data/flags.json"); all = (data.flags || []).filter(mine); paint(); }
+    catch (e) { const box = list && list.querySelector(".fk-lb"); if (box) box.innerHTML = `<p class="fk-hint">Can't load the list here. Open it in the Flag Hub, or sign in on this app's Cloudflare address.</p>`; }
+  }
+  function closeList() { if (list) { list.remove(); list = null; } }
+  document.addEventListener("keydown", e => {
+    if (PUBLIC) return;
+    if (e.ctrlKey && e.altKey && !e.shiftKey && !e.metaKey && (e.code === "KeyF" || (e.key || "").toLowerCase() === "f")) { e.preventDefault(); e.stopPropagation(); openDock(); return; }
+    if (e.key === "Escape" && dock && !sheet && !planting) { list ? closeList() : closeDock(); }
+  }, true);
+  /* three fingers tapping together (and lifting quickly, without moving) opens or closes the card on a phone or iPad */
+  let tri = null;
+  document.addEventListener("touchstart", e => { if (e.touches.length === 3) tri = { t: Date.now(), xy: [...e.touches].map(p => [p.clientX, p.clientY]) }; else if (e.touches.length > 3) tri = null; }, { passive: true });
+  document.addEventListener("touchmove", e => { if (tri && [...e.touches].some((p, i) => tri.xy[i] && Math.hypot(p.clientX - tri.xy[i][0], p.clientY - tri.xy[i][1]) > 24)) tri = null; }, { passive: true });
+  document.addEventListener("touchend", e => { if (tri && e.touches.length === 0) { const ok = Date.now() - tri.t < 450; tri = null; if (ok) openDock(); } }, { passive: true });
+
   /* long-press (phone) and right-click (computer) plant a flag right there */
   let lp = null, lpXY = null;
   function cancelLP() { clearTimeout(lp); lp = null; }
@@ -672,7 +778,7 @@
     tray: { add: item => { extra.push(item); renderTray(); } },
     hide: () => setHidden("app", true),
     show: () => setHidden("app", false),
-    flag: PUBLIC ? { plant() {}, general() {}, menu() {}, off: true } : { plant: startPlant, general: () => openSheet(null), menu: () => setTimeout(() => openPanel("flag"), 0) },
+    flag: PUBLIC ? { plant() {}, general() {}, menu() {}, off: true } : { plant: startAim, general: () => openSheet(null), menu: () => setTimeout(openDock, 0), card: () => setTimeout(openDock, 0) },
   };
 
   if (document.body) buildBar(); else document.addEventListener("DOMContentLoaded", buildBar);

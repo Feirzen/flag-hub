@@ -1274,6 +1274,54 @@
    "status": "open",
    "created": "2026-12-11T06:00:00Z",
    "tip": "It holds coworkers' first names and shifts, so share it only with Casey, not as a public link."
+  },
+  {
+   "id": "t127",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Flag card (Ctrl+Alt+F)",
+   "step": "On a computer, open any of your Cloudflare apps (Music Space, Study Decks, Camp Map...) and press Ctrl+Alt+F: a small flag card pops up bottom right. The gear no longer has a Flag button.",
+   "status": "open",
+   "created": "2026-12-11T19:40:00Z",
+   "tip": "If nothing happens, the app may still have the old kit cached: reload once."
+  },
+  {
+   "id": "t128",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Flag card (Ctrl+Alt+F)",
+   "step": "Drag the card by its dots to another corner, close it (X or Esc), reload, press Ctrl+Alt+F again: it comes back where you left it.",
+   "status": "open",
+   "created": "2026-12-11T19:40:00Z"
+  },
+  {
+   "id": "t129",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Flag card (Ctrl+Alt+F)",
+   "step": "Tap Flag on the card, then tap something on the page: write a quick test note and send it. Then tap the list icon: your flag shows under Open.",
+   "status": "open",
+   "created": "2026-12-11T19:40:00Z",
+   "tip": "Use the word Test so you can skip it later in the Hub."
+  },
+  {
+   "id": "t130",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Flag card (Ctrl+Alt+F)",
+   "step": "On your iPhone, open one of the apps and tap the screen with three fingers at once: the same card opens. Three fingers again closes it.",
+   "status": "open",
+   "created": "2026-12-11T19:40:00Z"
+  },
+  {
+   "id": "t131",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Flag card (Ctrl+Alt+F)",
+   "step": "On this To test page, use the new speech-bubble button on any step you've actually tried: type a note and send. The step moves to Passed, and the note shows up in the Hub as its own flag.",
+   "status": "open",
+   "created": "2026-12-11T19:40:00Z",
+   "tip": "This is the one to use when your feedback is about something next to the thing being tested."
   }
  ],
  "guides": {
@@ -1620,6 +1668,15 @@
    "where": "Phone or computer, in Claude",
    "mins": 10,
    "about": "A clickable practice copy of Casey's schedule sheet with the new Scheduler menu, so you can try it before showing her. Spring changes (Lily Tue/Thu, Sarah at front desk, more M/W/F) are already in."
+  },
+  "flag-hub|Flag card (Ctrl+Alt+F)": {
+   "order": 2,
+   "tags": [
+    "Quick"
+   ],
+   "where": "Computer, then iPhone",
+   "mins": 5,
+   "about": "Flags no longer need a button on the page: Ctrl+Alt+F or a three-finger tap opens a small card you can drag anywhere, with your app's flag list built in. Plus a 'Passed, with a note' button on this page for feedback that's about something next to the test."
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."

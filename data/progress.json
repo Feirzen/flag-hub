@@ -7,10 +7,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "One place for every fix, idea and test across your projects, so small stuff gets handled overnight.",
-   "status": "Moved to Cloudflare Dec 10. A fix for the title hiding under the top icons on phones is waiting for you.",
-   "next": "Approve the phone title fix in Needs you, then run the Cloudflare move checks on the To test page.",
+   "status": "Dec 11: flags open with Ctrl+Alt+F (three-finger tap on phone) as a small draggable card in every Cloudflare app, with a flag list. To test has a 'Passed, with a note' button.",
+   "next": "Try the Flag card steps on To test.",
    "who": "you",
-   "updated": "2026-12-11T09:05:00Z",
+   "updated": "2026-12-11T19:40:00Z",
    "app": "flag-hub",
    "labels": [
     "Flag Hub"
