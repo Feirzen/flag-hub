@@ -130,9 +130,12 @@
    "for": "Animations + TV mode",
    "link": "https://github.com/Feirzen/Dance-index/pull/2",
    "step": "Rooms: songs float in softly; Rock title sways a little, Step glows, Sing pulses. Nothing feels fast or busy.",
-   "status": "open",
+   "status": "done",
    "created": "2026-12-10T14:12:47Z",
-   "tip": "Claude checked the timing: the loops take 4 to 26 seconds and entrances under a second, and it calms down if your phone has Reduce Motion on. This is just your eye test."
+   "tip": "Claude checked the timing: the loops take 4 to 26 seconds and entrances under a second, and it calms down if your phone has Reduce Motion on. This is just your eye test.",
+   "doneAt": "2026-12-11T20:02:54.067Z",
+   "note": "The rock icon looks like a test vial with somtheing in it. Make the guitar look better?",
+   "flagId": "tnmxjexroz"
   },
   {
    "id": "t012",
