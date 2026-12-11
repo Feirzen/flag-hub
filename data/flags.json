@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxjf797x",
+   "project": "Flag Hub",
+   "text": "my little gecko icon is missing his body lol. Also are there ay other options or menu items that belong in this little gear tray?",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-11T20:10:17.325Z",
+   "where": {
+    "app": "bb-flag-hub",
+    "page": "https://bb-flag-hub.wills-steven02.workers.dev/#flags",
+    "element": "kit: New colors",
+    "says": "Settings gear menu (shared kit)",
+    "screen": "1280x551 computer",
+    "look": "chameleon"
+   }
+  },
+  {
    "id": "fmxjf69fl",
    "project": "Bilingua Desk Hub",
    "text": "check for updates says github nnot reachable? Is that a real error or a one off?",
