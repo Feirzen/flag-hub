@@ -27,6 +27,15 @@
  ],
  "flags": [
   {
+   "id": "tfmxjekavn",
+   "project": "Flag Hub",
+   "kind": "fix",
+   "status": "open",
+   "source": "test",
+   "created": "2026-12-11T19:52:26.387Z",
+   "text": "Test didn't pass (Cloudflare move): \"Re-copy the changed Scriptable widgets from the repo's scriptable folder (Music Space Campfire, Flag Hub large, Night Shift, Bulk Manager, Interview Prep) and tap each: it opens the new address. The Night Shift widget now shows the PC switch too.\" What happened: Ok, I havent done this yet so once you do my next ask move it back to \"to test\" \n\nThis is the perfect thing to include in the flag hub's app page, if it has a widget add a little menu saying it's size and displaying the widget, and then add a little copy button to copy the scripteable code so I can paste it. That should always show the most updated widgets and stuff."
+  },
+  {
    "id": "fmxjeby8b",
    "project": "Flag Hub",
    "text": "camp map's button to open it here is broken and wont load?",
