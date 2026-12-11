@@ -1310,9 +1310,10 @@
    "lane": "cloud",
    "for": "Flag card (Ctrl+Alt+F)",
    "step": "Tap Flag on the card, then tap something on the page: write a quick test note and send it. Then tap the list icon: your flag shows under Open.",
-   "status": "open",
+   "status": "done",
    "created": "2026-12-11T19:40:00Z",
-   "tip": "Use the word Test so you can skip it later in the Hub."
+   "tip": "Use the word Test so you can skip it later in the Hub.",
+   "doneAt": "2026-12-11T20:03:42.299Z"
   },
   {
    "id": "t130",
