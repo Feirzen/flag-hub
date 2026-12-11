@@ -47,7 +47,7 @@
   {
    "id": "fmxjeby8b",
    "project": "Flag Hub",
-   "text": "camp map's button to open it here is broken and wont load?",
+   "text": "camp map's button to open it here is broken and wont load? Also jam hub? Help me out with those?",
    "kind": "fix",
    "status": "open",
    "source": "app",
@@ -61,7 +61,8 @@
     "look": "dark"
    },
    "priority": true,
-   "reviewedAt": "2026-12-11T19:48:26.647Z"
+   "reviewedAt": "2026-12-11T19:56:05.851Z",
+   "editedAt": "2026-12-11T19:56:05.851Z"
   },
   {
    "id": "fmxjearvg",
