@@ -27,6 +27,15 @@
  ],
  "flags": [
   {
+   "id": "fmxjenys1",
+   "project": "Flag Hub",
+   "text": "So there are lots of apps that have different systems for saving data and such, I'd like to make a much more uniform system- for example some use passwrods for personal data (I dont mind it, but a login is already being used elsewhere and is way better.) So like music space and the panic button could use my cloudflare logins instead. I'd love that. And then other apps have a private data repo and a public page repo, I dont need two now that we can close it off to the public with cloudflare right? Maybe make a plan for the best setup for all my apps and their needs so we dont have wild and random setups across the board?",
+   "kind": "fix",
+   "status": "open",
+   "source": "hub",
+   "created": "2026-12-11T19:55:17.329Z"
+  },
+  {
    "id": "tfmxjekavn",
    "project": "Flag Hub",
    "kind": "fix",
