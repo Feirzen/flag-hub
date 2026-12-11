@@ -999,9 +999,10 @@
    "lane": "pc",
    "for": "Go-Box setup",
    "step": "On the Hub open https://localhost:47990 (Apollo's page). Make a username and password the first time. Under Applications you see RetroBat and Jackbox next to Desktop and Steam Big Picture.",
-   "status": "open",
+   "status": "done",
    "created": "2026-12-10T19:00:00Z",
-   "tip": "If RetroBat or Jackbox is missing, add it there: name + the program path from the 48 log."
+   "tip": "If RetroBat or Jackbox is missing, add it there: name + the program path from the 48 log.",
+   "doneAt": "2026-12-11T20:33:28.555Z"
   },
   {
    "id": "t095",
