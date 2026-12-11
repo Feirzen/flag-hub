@@ -803,9 +803,10 @@
    "lane": "pc",
    "for": "Rock Band drums",
    "step": "Plug the gray Rock Band 1 drums into a USB port on the PC, open YARG, and hit a pad on the profile screen: YARG lists them as drums and the pads light up.",
-   "status": "open",
+   "status": "done",
    "created": "2026-12-10T17:36:15Z",
-   "tip": "No power switch on these. They turn on from USB and stay dark until a game picks them up."
+   "tip": "No power switch on these. They turn on from USB and stay dark until a game picks them up.",
+   "doneAt": "2026-12-11T21:45:34.557Z"
   },
   {
    "id": "t076",
