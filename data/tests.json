@@ -529,8 +529,9 @@
    "for": "Doghouse builds 19-22",
    "link": "",
    "step": "Restart the PC: the Doghouse opens right away.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-11T21:45:00.999Z"
   },
   {
    "id": "t047",
