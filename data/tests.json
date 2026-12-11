@@ -435,8 +435,11 @@
    "for": "Cloudflare move",
    "link": "",
    "step": "Re-copy the changed Scriptable widgets from the repo's scriptable folder (Music Space Campfire, Flag Hub large, Night Shift, Bulk Manager, Interview Prep) and tap each: it opens the new address. The Night Shift widget now shows the PC switch too.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "broken",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-11T19:52:25.909Z",
+   "note": "Ok, I havent done this yet so once you do my next ask move it back to \"to test\" \n\nThis is the perfect thing to include in the flag hub's app page, if it has a widget add a little menu saying it's size and displaying the widget, and then add a little copy button to copy the scripteable code so I can paste it. That should always show the most updated widgets and stuff.",
+   "flagId": "tfmxjekavn"
   },
   {
    "id": "t039",
