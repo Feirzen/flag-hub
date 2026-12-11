@@ -565,8 +565,11 @@
    "for": "After the drive move",
    "link": "",
    "step": "Run Restart HomeBox.bat: every service says UP.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-11T20:14:26.443Z",
+   "note": "Does apollo need to become part of the startup docket or whatever? If not resolve this flag for me.",
+   "flagId": "tnmxjfcmba"
   },
   {
    "id": "t051",
