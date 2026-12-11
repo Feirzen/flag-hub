@@ -588,8 +588,11 @@
    "for": "After the drive move",
    "link": "",
    "step": "Steam: the R:\\HomeBox\\Arcade\\SteamLibrary library is still listed.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "done",
+   "created": "2026-12-10T14:12:47Z",
+   "doneAt": "2026-12-11T20:18:26.421Z",
+   "note": "Opening steam from the homebox is horribleee. It opens completely black and wont work. Only after I close the steam big picture mode thing will steam load in a normal window not big picture. take a look, it's been frustrating. I dont mind launching big picture mode, but if that doesnt work I'm fine using couch mouse and regular window.",
+   "flagId": "tnmxjfhrie"
   },
   {
    "id": "t053",
