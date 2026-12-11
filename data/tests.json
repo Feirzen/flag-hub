@@ -1010,8 +1010,9 @@
    "lane": "pc",
    "for": "Go-Box setup",
    "step": "Doghouse > Settings > Health > Go-Box: it says Syncing now. Later (first sync can take hours) it shows Last sync with a fresh time, and Sync Go-Box now works when you press it.",
-   "status": "open",
-   "created": "2026-12-10T19:00:00Z"
+   "status": "done",
+   "created": "2026-12-10T19:00:00Z",
+   "doneAt": "2026-12-11T20:34:03.672Z"
   },
   {
    "id": "t096",
