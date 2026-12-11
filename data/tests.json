@@ -988,9 +988,10 @@
    "lane": "pc",
    "for": "Go-Box setup",
    "step": "Plug the Seagate into the Hub. Run Rebuild Doghouse on the desktop, then double-click R:\\HomeBox\\Apps\\HomeBox\\setup\\48_make_gobox.bat and say Yes to Windows. It ends with \"done\"; the log says Moonlight ready and Apollo is at C:\\Program Files\\Apollo.",
-   "status": "open",
+   "status": "done",
    "created": "2026-12-10T19:00:00Z",
-   "tip": "Takes a few minutes. Nothing gets deleted: leftovers from the old copy move to P:\\_old-safety-copy."
+   "tip": "Takes a few minutes. Nothing gets deleted: leftovers from the old copy move to P:\\_old-safety-copy.",
+   "doneAt": "2026-12-11T20:32:48.999Z"
   },
   {
    "id": "t094",
