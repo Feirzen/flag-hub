@@ -27,6 +27,16 @@
  ],
  "flags": [
   {
+   "id": "tnmxjfhrie",
+   "project": "HomeBox",
+   "kind": "fix",
+   "status": "open",
+   "source": "test-note",
+   "created": "2026-12-11T20:18:27.590Z",
+   "text": "Noticed while testing (the test itself passed: After the drive move): Opening steam from the homebox is horribleee. It opens completely black and wont work. Only after I close the steam big picture mode thing will steam load in a normal window not big picture. take a look, it's been frustrating. I dont mind launching big picture mode, but if that doesnt work I'm fine using couch mouse and regular window.",
+   "lane": "pc"
+  },
+  {
    "id": "tnmxjfcmba",
    "project": "HomeBox",
    "kind": "fix",
