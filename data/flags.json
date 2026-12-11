@@ -27,6 +27,15 @@
  ],
  "flags": [
   {
+   "id": "fmxjij8tq",
+   "project": "HomeBox",
+   "text": "The snow anuimation is very silly, just too layers of sliding dots. I don't mind it being dots but it's too linear, I'm going to need some more movement and motion, and maybe a couple snowflakes up close to give away that it's snow. Maybe some snow collecting on a couple places too? like across the bottom or on the apps or stuff? I havent seen any of the other weather stuff will you look at that too and see if its any good?",
+   "kind": "fix",
+   "status": "open",
+   "source": "hub",
+   "created": "2026-12-11T21:43:35.534Z"
+  },
+  {
    "id": "tfmxjg4bhu",
    "project": "HomeBox",
    "kind": "fix",
