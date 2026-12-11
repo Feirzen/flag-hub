@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxjdzbm2",
+   "project": "Flag Hub",
+   "text": "BB has its own app and flag hub, this can go away",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-11T19:36:07.562Z",
+   "where": {
+    "app": "flag-hub",
+    "page": "https://flag-hub.wills-steven02.workers.dev/#apps",
+    "element": "div.view > section:nth-of-type(1) > div.lib:nth-of-type(1) > button.app.off:nth-of-type(10) > span.wrapi:nth-of-type(1) > span.ico",
+    "says": "",
+    "screen": "1280x551 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxjdy88s",
    "project": "Flag Hub",
    "text": "ok so about this PC apps page: I love having all of PC on one page, but I think we should split it into sections so I can actually understand what's going on better- for example Doghouse needs it's own section, Retrobat needs another, and HomeBox needs another. Any apps built for Doghouse or the doghouse itself can get tiles there, Retrobat wizard and the website each get separate tiles, and then all the other spaces still get separate tiles outsied of those sections you know? Just so I can make sense of all this- doghouse has a lot of custom apps built in it already and I'd love for them all to get icons and places in this menu so I can leave flags for them specifically. \n\nDown below, you can hide the share and siri inbox parts, maybe throw them all under a dropdown down there or sum. I did them and they can go away now.",
