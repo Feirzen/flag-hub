@@ -46,7 +46,7 @@
   {
    "id": "fmxjearvg",
    "project": "Flag Hub",
-   "text": "Can you make this and the code on github links bigger or use cooler icons up near the top of this page? Like instead of what they are at now, move them up to the right side up by the title with a little website symbol and a cat icon for github?",
+   "text": "Can you make this and the code on github links bigger or use cooler icons up near the top of this page? Like instead of what they are at now, move them up to the right side up by the title with a little website symbol and a cat icon for github? oh and a cloud icon for the repo on cloudflare if it has one or whatever.",
    "kind": "fix",
    "status": "open",
    "source": "app",
@@ -58,7 +58,9 @@
     "says": "Open the app",
     "screen": "1280x551 computer",
     "look": "dark"
-   }
+   },
+   "editedAt": "2026-12-11T19:48:21.697Z",
+   "reviewedAt": "2026-12-11T19:48:21.697Z"
   },
   {
    "id": "fmxjdzbm2",
