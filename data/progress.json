@@ -7,10 +7,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "One place for every fix, idea and test across your projects, so small stuff gets handled overnight.",
-   "status": "Moved to Cloudflare Dec 10. The To test page now explains every test, and this Progress board is new.",
-   "next": "Run the Cloudflare move checks on the To test page. Dec 17: Claude asks before turning off the old github.io pages.",
+   "status": "Moved to Cloudflare Dec 10. A fix for the title hiding under the top icons on phones is waiting for you.",
+   "next": "Approve the phone title fix in Needs you, then run the Cloudflare move checks on the To test page.",
    "who": "you",
-   "updated": "2026-12-10T18:00:00Z",
+   "updated": "2026-12-11T09:05:00Z",
    "app": "flag-hub",
    "labels": [
     "Flag Hub"

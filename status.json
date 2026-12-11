@@ -1,12 +1,12 @@
 {
  "mode": "light",
- "openFlags": 28,
- "waiting": 0,
+ "openFlags": 24,
+ "waiting": 1,
  "lastRun": {
-  "at": "2026-12-10T12:16:00Z",
-  "summary": "Big run: shipped a small Jam Index fix, built three proposals (Jam Index polish, Music Space sheet notes, a version stamp) and a Study Decks hero concept sheet; Camp Map and the live request test were blocked."
+  "at": "2026-12-11T09:05:00Z",
+  "summary": "Light run: marked the two public copies shipped and built a proposal that moves the Hub title out from under the top icons on phones."
  },
- "updated": "2026-12-10T16:54:45.217Z",
+ "updated": "2026-12-11T09:05:00Z",
  "suggestions": 1,
  "pcMode": "light"
 }

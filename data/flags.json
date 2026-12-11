@@ -31,7 +31,7 @@
    "project": "Flag Hub",
    "text": "All the new icons on the top of flag hub are awesome but cover up the title at the top of the phone page. Would you move the title and page down for me?",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "hub",
    "created": "2026-12-10T22:49:32.144Z",
    "priority": true
@@ -1468,12 +1468,13 @@
    "summary": "Anyone can use Study Decks at its own -public address: a sample deck, Battle mode, and Make your own deck (copy a prompt, paste it into their AI with a study guide, paste the deck back). Optional free accounts (no email, a recovery code instead) keep their decks on every device, and any deck can be shared by link. Your decks, audio and figures are blocked there, and nothing of yours changes.",
    "link": "https://github.com/Feirzen/study-decks/pull/25",
    "images": [],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-10T18:15:30Z",
    "flagIds": [
     "i1210big5"
    ],
-   "decidedAt": "2026-12-10T20:28:18.452Z"
+   "decidedAt": "2026-12-10T20:28:18.452Z",
+   "shippedAt": "2026-12-10T20:46:43Z"
   },
   {
    "id": "p1210mspub",
@@ -1483,12 +1484,13 @@
    "summary": "Anyone can use Music Space at its own -public address: built-in songs, lessons and tools, with their stuff saved in their browser. No sync, no Spotify, no family password, and the lessons say \"your duet partner\" instead of Ri. Your private app doesn't change.",
    "link": "https://github.com/Feirzen/music-space/pull/9",
    "images": [],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-10T18:15:30Z",
    "flagIds": [
     "i1210big5"
    ],
-   "decidedAt": "2026-12-10T20:28:23.485Z"
+   "decidedAt": "2026-12-10T20:28:23.485Z",
+   "shippedAt": "2026-12-10T20:46:39Z"
   },
   {
    "id": "prbw36",
@@ -2026,16 +2028,33 @@
    "flagIds": [],
    "decidedAt": "2026-12-10T16:54:45.217Z",
    "shippedAt": "2026-12-10T16:54:45.217Z"
+  },
+  {
+   "id": "n1211title",
+   "project": "Flag Hub",
+   "lane": "cloud",
+   "title": "Title no longer hidden under the top icons on phones",
+   "summary": "On your phone, the Flag Hub title and counts now sit just below the row of round icons instead of underneath them. Wide screens look the same; made as a proposal because you edited the Hub in the last day.",
+   "link": "https://github.com/Feirzen/flag-hub/pull/18",
+   "images": [
+    "previews/n1211title/before.png",
+    "previews/n1211title/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.3,
+     "y": 0.11,
+     "r": 0.12
+    }
+   ],
+   "status": "waiting",
+   "created": "2026-12-11T09:05:00Z",
+   "flagIds": [
+    "fmxi5g73k"
+   ]
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-13T08:53:11Z",
-   "lane": "cloud",
-   "mode": "off",
-   "summary": "Skipped: night shift is off",
-   "items": []
-  },
   {
    "at": "2026-11-14T08:53:25Z",
    "lane": "cloud",
@@ -2552,6 +2571,29 @@
      "kind": "failed",
      "project": "Camp Map",
      "text": "Pins export and share not built: this run has no access to the camp-map repo."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-11T09:05:00Z",
+   "lane": "cloud",
+   "mode": "light",
+   "summary": "Light run: marked the two public copies shipped and built a proposal that moves the Hub title out from under the top icons on phones.",
+   "items": [
+    {
+     "kind": "merged",
+     "project": "Study Decks",
+     "text": "Public Study Decks was already merged; marked shipped."
+    },
+    {
+     "kind": "merged",
+     "project": "Music Space",
+     "text": "Public Music Space was already merged; marked shipped."
+    },
+    {
+     "kind": "proposed",
+     "project": "Flag Hub",
+     "text": "On phones the Hub title now sits below the top icon row instead of under it."
     }
    ]
   }
