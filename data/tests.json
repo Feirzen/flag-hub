@@ -775,8 +775,9 @@
    "lane": "pc",
    "for": "Front USB + powered hub",
    "step": "Plug the powered hub into a FRONT port and the drive into the hub. Copy a big folder (50 GB or more) to it, or play a movie off it for an hour: it never disconnects.",
-   "status": "open",
-   "created": "2026-12-10T17:36:15Z"
+   "status": "done",
+   "created": "2026-12-10T17:36:15Z",
+   "doneAt": "2026-12-11T20:30:35.815Z"
   },
   {
    "id": "t073",
