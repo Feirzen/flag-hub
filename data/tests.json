@@ -703,8 +703,9 @@
    "lane": "pc",
    "for": "YARG launcher",
    "step": "Quit YARG: WiitarThing closes and the Doghouse comes back by itself within a few seconds (no clicking back).",
-   "status": "open",
-   "created": "2026-12-10T15:53:12Z"
+   "status": "done",
+   "created": "2026-12-10T15:53:12Z",
+   "doneAt": "2026-12-11T21:45:24.217Z"
   },
   {
    "id": "t063",
