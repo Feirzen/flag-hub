@@ -601,9 +601,10 @@
    "for": "After the drive move",
    "link": "",
    "step": "Open Terminal (Admin) and run Get-PhysicalDisk | Select FriendlyName, HealthStatus : the HGST 10TB drive says Healthy.",
-   "status": "open",
+   "status": "done",
    "created": "2026-12-10T14:12:47Z",
-   "tip": "Skip CrystalDiskInfo for this one. The Intel storage driver hides this drive from it, which is why it looked missing before."
+   "tip": "Skip CrystalDiskInfo for this one. The Intel storage driver hides this drive from it, which is why it looked missing before.",
+   "doneAt": "2026-12-11T20:19:25.493Z"
   },
   {
    "id": "t054",
