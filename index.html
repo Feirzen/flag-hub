@@ -887,7 +887,7 @@ function appView(id) {
   const ideas = [...S.concepts.filter(c => c.status === "open" && own(c)), ...S.flags.filter(f => isOpen(f) && isIdea(f) && own(f))];
   const shipped = [...S.props.filter(p => p.status === "shipped" && own(p)).map(p => ({ t: p.title, at: p.shippedAt || p.decidedAt || p.created })),
     ...S.flags.filter(f => f.status === "done" && tabOf(f) === "claude" && own(f)).map(f => ({ t: f.text, at: f.resolvedAt }))].sort((x, y) => (y.at || "").localeCompare(x.at || "")).slice(0, 5);
-  const list = arr => (arr || []).filter(Boolean);
+  const list = arr => (Array.isArray(arr) ? arr : arr ? [arr] : []).filter(Boolean);   /* a vision field can be one line of text instead of a list */
   return `<div class="view" data-appd="${esc(a.id)}">
     <button class="back" data-go="apps">${ICON.back}Apps</button>
     <div class="ahead"><span class="app ${st}" style="pointer-events:none"><span class="ico">${appIcon(a)}</span></span><div><h1>${esc(a.name)}</h1><div class="sub">${a.lane === "pc" ? "PC run" : "Cloud run"}${a.space ? " · no code for Claude to change" : ""}</div></div></div>
