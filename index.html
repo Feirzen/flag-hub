@@ -426,6 +426,13 @@ header{padding-right:120px}
 .ahead .ico{width:64px;height:64px;border-radius:17px;flex:none}
 .ahead h1{font-size:28px}
 .ahead .sub{font:500 12px var(--fm);color:var(--ink3);margin-top:4px}
+/* app page: open / code / Cloudflare as round icon buttons by the title */
+.alinks{margin-left:auto;display:flex;gap:8px;flex:none}
+.alink{width:44px;height:44px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink2);display:grid;place-items:center;transition:transform .18s cubic-bezier(.2,.8,.2,1),color .2s,background .2s}
+.alink:hover,.alink:focus-visible{color:var(--ink);background:var(--card2);transform:translateY(-2px)}
+.alink:active{transform:scale(.94)}
+.alink svg{width:21px;height:21px}
+@media (max-width:420px){.ahead{flex-wrap:wrap}.alinks{margin-left:78px;width:100%}}
 .sec{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
 .sec>h2 .n{font:500 12px var(--fm);color:var(--ink3);text-transform:none;letter-spacing:0}
 .someday{display:flex;flex-direction:column;gap:10px}
@@ -592,6 +599,19 @@ const GLYPH = {
   build: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6M2 20h20"/></svg>',
   plane: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 13.5 3 11l1.5-1.5 8 .5 4-4a2 2 0 0 1 3 3l-4 4 .5 8L14.5 22 12 14.5"/></svg>',
 };
+/* Round link buttons on an app's page: the live app, its code, and its Cloudflare worker. */
+const LINKI = {
+  web: SV('<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3z"/>', 21),
+  cat: SV('<path d="M5 20v-9.5L4 4l4.6 3.2a9 9 0 0 1 6.8 0L20 4l-1 6.5V20"/><path d="M5 20h14"/><circle cx="9.5" cy="13" r=".9" fill="currentColor"/><circle cx="14.5" cy="13" r=".9" fill="currentColor"/><path d="M11 16.2 12 17l1-.8"/>', 21),
+  cf: SV('<path d="M7 18h10a4 4 0 0 0 .5-8A5.5 5.5 0 0 0 7.6 9 4.5 4.5 0 0 0 7 18z"/>', 21),
+};
+function appLinks(a) {
+  const worker = /^https:\/\/([a-z0-9-]+)\.[a-z0-9-]+\.workers\.dev/i.exec(a.url || "");
+  const b = (href, label, ic) => `<a class="alink" href="${esc(href)}" target="_blank" rel="noopener" title="${label}" aria-label="${label}">${ic}</a>`;
+  const out = (a.url ? b(a.url, "Open the app", LINKI.web) : "") + (a.repo ? b("https://github.com/" + a.repo, "Code on GitHub", LINKI.cat) : "")
+    + (worker ? b(`https://dash.cloudflare.com/?to=/:account/workers/services/view/${worker[1]}/production`, "On Cloudflare", LINKI.cf) : "");
+  return out ? `<div class="alinks">${out}</div>` : "";
+}
 function appIcon(a) {
   const c = colorOf(labelsOf(a)[0]);
   const fallback = GLYPH[a.glyph] || `<b style="font:700 22px var(--fd)">${esc((a.name || "?")[0])}</b>`;
@@ -890,7 +910,7 @@ function appView(id) {
   const list = arr => (Array.isArray(arr) ? arr : arr ? [arr] : []).filter(Boolean);   /* a vision field can be one line of text instead of a list */
   return `<div class="view" data-appd="${esc(a.id)}">
     <button class="back" data-go="apps">${ICON.back}Apps</button>
-    <div class="ahead"><span class="app ${st}" style="pointer-events:none"><span class="ico">${appIcon(a)}</span></span><div><h1>${esc(a.name)}</h1><div class="sub">${a.lane === "pc" ? "PC run" : "Cloud run"}${a.space ? " · no code for Claude to change" : ""}</div></div></div>
+    <div class="ahead"><span class="app ${st}" style="pointer-events:none"><span class="ico">${appIcon(a)}</span></span><div><h1>${esc(a.name)}</h1><div class="sub">${a.lane === "pc" ? "PC run" : "Cloud run"}${a.space ? " · no code for Claude to change" : ""}</div></div>${appLinks(a)}</div>
     ${a.space ? "" : `<div class="seg3" role="group" aria-label="Night shift for ${esc(a.name)}">
       <button data-st="off" aria-pressed="${st === "off"}">Paused<small>Skip it</small></button><button data-st="on" aria-pressed="${st === "on"}">On<small>Normal</small></button><button data-st="focus" aria-pressed="${st === "focus"}">Focus<small>Look here first</small></button></div>`}
     ${a.space ? "" : `<section class="vis"><details ${ve ? "open" : ""}><summary>North star${v.for ? `: <span style="color:var(--ink2)">${esc(v.for.length > 70 ? v.for.slice(0, 68) + "…" : v.for)}</span>` : ""}</summary><div style="margin-top:10px">
@@ -899,7 +919,7 @@ function appView(id) {
       : `<h4>What it's for</h4><p>${esc(v.for || "Not written yet.")}</p>${list(v.never).length ? `<h4>Never</h4><ul>${list(v.never).map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${list(v.now).length ? `<h4>Right now</h4><ul>${list(v.now).map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
         <div class="row" style="justify-content:space-between"><span class="note">${(a.denied || []).length ? `${a.denied.length} turned-down idea${a.denied.length > 1 ? "s" : ""} won't come back.` : ""}</span><button class="btn sm ghost" data-a="vedit">${ICON.pen} Edit</button></div>`}
       </div></details>
-      <div class="links" style="display:flex;gap:14px;font-size:13px">${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener" style="color:var(--ink2)">Open the app</a>` : ""}${a.repo ? `<a href="https://github.com/${esc(a.repo)}" target="_blank" rel="noopener" style="color:var(--ink2)">Code on GitHub</a>` : ""}${a.roadmap ? `<a href="${esc(a.roadmap)}" target="_blank" rel="noopener" style="color:var(--ink2)">Roadmap</a>` : ""}</div></section>`}
+      ${a.roadmap ? `<div class="links" style="display:flex;gap:14px;font-size:13px"><a href="${esc(a.roadmap)}" target="_blank" rel="noopener" style="color:var(--ink2)">Roadmap</a></div>` : ""}</section>`}
     ${wait.length + asks.length ? `<section><h2><span class="ht"><i class="hd" style="--c:var(--warn)"></i>Needs you</span><span class="n">${wait.length + asks.length}</span></h2>${wait.map(needCard).join("")}${asks.map(askCard).join("")}</section>` : ""}
     <section><h2><span class="ht"><i class="hd" style="--c:var(--flag)"></i>Claude's working on</span><span class="n">${work.length + theirs.length || ""}</span></h2>
       <div class="list">${work.map(f => flagRow(f, { noLabel: labelsOf(a).length === 1 })).join("")}${theirs.map(claudeCard).join("")}</div>${work.length + theirs.length ? "" : `<p class="empty">Nothing right now.</p>`}</section>
