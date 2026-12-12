@@ -1,12 +1,12 @@
 {
  "mode": "light",
- "openFlags": 24,
- "waiting": 1,
+ "openFlags": 23,
+ "waiting": 2,
  "lastRun": {
-  "at": "2026-12-12T09:00:38Z",
-  "summary": "Light run: merged the phone title fix, got the Camp Map and Jam Index pages in the Hub opening again, and built round link buttons for app pages as a proposal."
+  "at": "2026-12-12T10:30:00Z",
+  "summary": "Light run: answered the Apollo startup question (it starts on its own) and built a fix plan for the black Steam screen as a proposal."
  },
- "updated": "2026-12-12T09:00:38Z",
+ "updated": "2026-12-12T10:30:00Z",
  "suggestions": 0,
  "pcMode": "light"
 }
