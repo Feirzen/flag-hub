@@ -121,7 +121,8 @@
     "look": "chameleon"
    },
    "editedAt": "2026-12-11T20:13:25.847Z",
-   "reviewedAt": "2026-12-11T20:13:25.847Z"
+   "reviewedAt": "2026-12-11T20:13:25.847Z",
+   "note": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?"
   },
   {
    "id": "fmxjf5dj1",
@@ -138,7 +139,8 @@
     "says": "Flags Edit requests from client sites Check for updates Open Needs OK Fixed All All clients Nothing here.",
     "screen": "1280x551 computer",
     "look": "chameleon"
-   }
+   },
+   "note": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?"
   },
   {
    "id": "fmxjf0qdt",
@@ -208,7 +210,7 @@
    "project": "Flag Hub",
    "text": "camp map's button to open it here is broken and wont load? Also jam hub? Help me out with those?",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "app",
    "created": "2026-12-11T19:45:56.747Z",
    "where": {
@@ -221,14 +223,16 @@
    },
    "priority": true,
    "reviewedAt": "2026-12-11T19:56:05.851Z",
-   "editedAt": "2026-12-11T19:56:05.851Z"
+   "editedAt": "2026-12-11T19:56:05.851Z",
+   "resolvedAt": "2026-12-12T09:00:38Z",
+   "resolution": "Camp Map's and Jam Index's pages in the Hub crashed because their 'Right now' goal is one line instead of a list; they open again. The apps themselves were fine."
   },
   {
    "id": "fmxjearvg",
    "project": "Flag Hub",
    "text": "Can you make this and the code on github links bigger or use cooler icons up near the top of this page? Like instead of what they are at now, move them up to the right side up by the title with a little website symbol and a cat icon for github? oh and a cloud icon for the repo on cloudflare if it has one or whatever.",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-11T19:45:01.852Z",
    "where": {
@@ -284,17 +288,20 @@
    "status": "open",
    "source": "hub",
    "created": "2026-12-11T19:17:11.246Z",
-   "priority": true
+   "priority": true,
+   "note": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?"
   },
   {
    "id": "fmxi5g73k",
    "project": "Flag Hub",
    "text": "All the new icons on the top of flag hub are awesome but cover up the title at the top of the phone page. Would you move the title and page down for me?",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "hub",
    "created": "2026-12-10T22:49:32.144Z",
-   "priority": true
+   "priority": true,
+   "resolvedAt": "2026-12-12T09:00:38Z",
+   "resolution": "On phones the Hub title and counts now start just below the round icon row instead of under it."
   },
   {
    "id": "fmxi4csdd",
@@ -435,12 +442,14 @@
    "id": "frbw36pub",
    "project": "RetroBat Wizard",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "claude",
    "created": "2026-12-10T17:20:23.928Z",
    "priority": true,
    "lane": "pc",
-   "text": "Publish wizard 3.6 to DEV only, following NIGHTSHIFT.md and tools/PUBLISHING.md. Naverog asked for 3.6 to be published once it's ready. The code is already merged on retrobat-wizard main (PR #6: the friends key goes only to the wizard's own repo, with a no-key fallback). Steps: (1) bring the changed files (Program/scripts/UpdateEngine.ps1, GameLibrary.ps1, SetupPack.ps1) from repo main onto the drive's _Wizard folder, since the drive is the source of truth; (2) run tools/tests/test-repokey.ps1 plus test-update, test-channels, test-games and test-installer; ANY failure: stop, publish nothing, and report it; (3) if all pass, bump version to 3.6.0, build and publish to the DEV channel only (latest-dev.ini), and rebuild installer/RetroBat-Wizard-Installer.zip since Install-Wizard.ps1 changed; (4) never touch latest.ini (Stable): that waits for Naverog to try Dev on his own drive. Report in the run log and leave To test steps."
+   "text": "Publish wizard 3.6 to DEV only, following NIGHTSHIFT.md and tools/PUBLISHING.md. Naverog asked for 3.6 to be published once it's ready. The code is already merged on retrobat-wizard main (PR #6: the friends key goes only to the wizard's own repo, with a no-key fallback). Steps: (1) bring the changed files (Program/scripts/UpdateEngine.ps1, GameLibrary.ps1, SetupPack.ps1) from repo main onto the drive's _Wizard folder, since the drive is the source of truth; (2) run tools/tests/test-repokey.ps1 plus test-update, test-channels, test-games and test-installer; ANY failure: stop, publish nothing, and report it; (3) if all pass, bump version to 3.6.0, build and publish to the DEV channel only (latest-dev.ini), and rebuild installer/RetroBat-Wizard-Installer.zip since Install-Wizard.ps1 changed; (4) never touch latest.ini (Stable): that waits for Naverog to try Dev on his own drive. Report in the run log and leave To test steps.",
+   "resolvedAt": "2026-12-11T17:05:00Z",
+   "resolution": "Wizard 3.6.0 is on the Dev channel (build commit 4d3f5e7 on branch 3.6-dev, latest-dev.ini on main 7eff893); Stable stays 3.5.1. Repo key tests 65/65, every other suite identical to 3.5.1. Undo: point latest-dev.ini back at 911400b."
   },
   {
    "id": "fbig1210",
@@ -1281,10 +1290,12 @@
    "kind": "fix",
    "project": "Jellyfin",
    "source": "reminders",
-   "status": "proposed",
+   "status": "done",
    "text": "Jellyfin (ARR stack?): stream ripped DVDs to Roku. Ideas: FAST channels (Pluto, Tubi), IPTV m3u live TV, plugins for live TV, intro/credit skipping, trailers.",
    "id": "rem-19",
-   "reviewedAt": "2026-10-25T05:24:17.688Z"
+   "reviewedAt": "2026-10-25T05:24:17.688Z",
+   "resolvedAt": "2026-12-11T10:18:00Z",
+   "resolution": "Plan approved and left in R:\\HomeBox\\_nightshift\\proposals\\n1209jelly: Jellyfin Roku app, DVDs ripped to MKV, Intro Skipper for skip buttons, no IPTV. Nothing changed on the PC."
   },
   {
    "created": "2026-10-19T16:10:00-06:00",
@@ -1564,12 +1575,14 @@
    "project": "HomeBox",
    "kind": "fix",
    "lane": "pc",
-   "status": "proposed",
+   "status": "done",
    "source": "claude",
    "created": "2026-11-22T07:30:00Z",
    "text": "Ruby's Doghouse: same keyboard and couch-mouse update RetroBat just got (Steven asked for both to match).\n\n1) Swap the Windows touch keyboard (TabTip) for the new controller keyboard: R:\\HomeBox\\Arcade\\RetroBat\\_Wizard\\Program\\scripts\\PadKeyboard.cs. It is one C# 5 class (WinForms, no focus stealing, types through SendInput as Unicode), so copy it into Apps\\HomeBoxHome\\src and compile it in with HomeBox.cs. Its API: Open, Dismiss, IsOpen, Nav(dx,dy), Press, Backspace, Space, TypeEnter, CursorLeft, CursorRight, ToggleShift, Tick (call every ~16 ms). Map it Xbox style from XInput: D-pad or a left-stick flick moves (repeat after 380 ms, then every 90), A types, X deletes, Y space, LB/RB move the text cursor, LT shift, Menu = Enter and close, B close. Keep Menu opening it and the auto-open when a text box gets focus.\n2) Two mice fight in RetroBat browser/Flash games: skip the Doghouse couch mouse (and its L3+R3 toggle) while the named mutex Local\\RetroBatCouchMouse exists. RetroBat's own couch mouse already steps aside for Steam and Jackbox games whenever HomeBox.exe is running.\n3) Start Steam with -silent at sign-in, after the R: drive shows up (homebox-startup.ps1), so Steam games never cold-start Steam (the pop-ups) and RetroBat never kills Steam mid cloud-save.",
    "priority": true,
-   "note": "Steven 2026-11-25: definitely wants this. The Doghouse still uses TabTip (checked HomeBox.cs build 8). PadKeyboard.cs now also has soft built-in sounds (Sounds = true/false), so copying the file brings them along."
+   "note": "Steven 2026-11-25: definitely wants this. The Doghouse still uses TabTip (checked HomeBox.cs build 8). PadKeyboard.cs now also has soft built-in sounds (Sounds = true/false), so copying the file brings them along.",
+   "resolvedAt": "2026-12-11T10:18:00Z",
+   "resolution": "All three parts are in: the Doghouse controller keyboard and couch-mouse handoff were already built, and Steam now starts quietly in the tray at sign-in. Undo: a24a859"
   },
   {
    "id": "c1122fill",
@@ -2183,12 +2196,13 @@
    "summary": "The Doghouse keyboard and couch-mouse parts of this flag were already built, so only the Steam part was left. At sign-in, HomeBox now starts Steam silently in the tray (same rules as RetroBat's PLAY), so Steam and Jackbox tiles open without pop-ups and cloud saves always finish.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1209steam",
    "images": [],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-09T22:40:00Z",
    "flagIds": [
     "c1122dogkb"
    ],
-   "decidedAt": "2026-12-10T06:33:12.061Z"
+   "decidedAt": "2026-12-10T06:33:12.061Z",
+   "shippedAt": "2026-12-11T10:18:00Z"
   },
   {
    "id": "n1209jelly",
@@ -2199,12 +2213,13 @@
    "summary": "Add the free Jellyfin Roku app, rip DVDs to MKV, and add Intro Skipper so the Roku shows Skip Intro and Skip Credits buttons. Skip the FAST and IPTV playlists in Jellyfin (the popular ones were shut down and the rest are shaky); use Pluto or Tubi's own Roku apps instead.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1209jelly",
    "images": [],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-09T22:40:00Z",
    "flagIds": [
     "rem-19"
    ],
-   "decidedAt": "2026-12-10T06:03:53.416Z"
+   "decidedAt": "2026-12-10T06:03:53.416Z",
+   "shippedAt": "2026-12-11T10:18:00Z"
   },
   {
    "id": "p1210jamfx",
@@ -2313,29 +2328,40 @@
      "r": 0.12
     }
    ],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-11T09:05:00Z",
    "flagIds": [
     "fmxi5g73k"
    ],
-   "decidedAt": "2026-12-11T19:11:30.548Z"
+   "decidedAt": "2026-12-11T19:11:30.548Z",
+   "shippedAt": "2026-12-12T09:00:38Z"
+  },
+  {
+   "id": "n1212links",
+   "project": "Flag Hub",
+   "lane": "cloud",
+   "title": "Round link buttons by each app's name",
+   "summary": "On every app page, a globe, a cat and a cloud button now sit to the right of the app's name and open the app, its code on GitHub, and its Cloudflare worker. The small text links under the North star are gone (Roadmap stays), and on phones the buttons sit just under the name.",
+   "link": "https://github.com/Feirzen/flag-hub/pull/20",
+   "images": [
+    "previews/n1212links/before.png",
+    "previews/n1212links/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.42,
+     "y": 0.29,
+     "r": 0.2
+    }
+   ],
+   "status": "waiting",
+   "created": "2026-12-12T09:00:38Z",
+   "flagIds": [
+    "fmxjearvg"
+   ]
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-14T08:53:25Z",
-   "lane": "cloud",
-   "mode": "off",
-   "summary": "Skipped: night shift is off",
-   "items": []
-  },
-  {
-   "at": "2026-11-15T08:22:39Z",
-   "lane": "cloud",
-   "mode": "off",
-   "summary": "Weekly polish skipped: night shift is off",
-   "items": []
-  },
   {
    "at": "2026-11-15T08:53:03Z",
    "lane": "cloud",
@@ -2861,6 +2887,52 @@
      "kind": "proposed",
      "project": "Flag Hub",
      "text": "On phones the Hub title now sits below the top icon row instead of under it."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-11T10:18:00Z",
+   "lane": "pc",
+   "mode": "light",
+   "summary": "Light run: Steam now waits quietly in the tray at sign-in, the Roku plan is closed out, and (finished live with Steven) wizard 3.6 is on the Dev channel.",
+   "items": [
+    {
+     "kind": "shipped",
+     "project": "HomeBox",
+     "text": "Steam starts quietly in the tray at sign-in, so Steam and Jackbox tiles open without pop-ups."
+    },
+    {
+     "kind": "shipped",
+     "project": "Jellyfin",
+     "text": "Roku plan approved and closed; the steps are on your To test list for when you're at the TV."
+    },
+    {
+     "kind": "shipped",
+     "project": "RetroBat Wizard",
+     "text": "Wizard 3.6 is on the Dev channel; Stable stays 3.5.1 until you try it."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-12T09:00:38Z",
+   "lane": "cloud",
+   "mode": "light",
+   "summary": "Light run: merged the phone title fix, got the Camp Map and Jam Index pages in the Hub opening again, and built round link buttons for app pages as a proposal.",
+   "items": [
+    {
+     "kind": "merged",
+     "project": "Flag Hub",
+     "text": "On phones the Hub title now sits below the top icons."
+    },
+    {
+     "kind": "fixed",
+     "project": "Flag Hub",
+     "text": "Camp Map and Jam Index pages in the Hub open again."
+    },
+    {
+     "kind": "proposed",
+     "project": "Flag Hub",
+     "text": "Globe, cat and cloud buttons by each app's name for the app, its code and Cloudflare."
     }
    ]
   }

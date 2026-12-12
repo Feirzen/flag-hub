@@ -1371,6 +1371,136 @@
    "created": "2026-12-11T19:40:00Z",
    "tip": "This is the one to use when your feedback is about something next to the thing being tested.",
    "doneAt": "2026-12-11T20:03:20.747Z"
+  },
+  {
+   "id": "t1211s1",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Steam waits in the tray",
+   "step": "Restart the PC (or run Restart HomeBox on the desktop). After sign-in, the Steam icon sits in the tray by the clock, with no Steam window.",
+   "status": "open",
+   "created": "2026-12-11T10:18:00Z"
+  },
+  {
+   "id": "t1211s2",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Steam waits in the tray",
+   "step": "Open a Steam or Jackbox tile in the Doghouse. It starts straight away with no Steam pop-ups.",
+   "status": "open",
+   "created": "2026-12-11T10:18:00Z"
+  },
+  {
+   "id": "t1211s3",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Steam waits in the tray",
+   "step": "Play something from RetroBat's PLAY, then quit. Steam stays in the tray and isn't closed.",
+   "status": "open",
+   "created": "2026-12-11T10:18:00Z"
+  },
+  {
+   "id": "t1211j1",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Jellyfin on the Roku",
+   "step": "On the Roku: Streaming Channels, search Jellyfin, add it, and sign in as Wills Family. Your movies show up.",
+   "status": "open",
+   "created": "2026-12-11T10:18:00Z"
+  },
+  {
+   "id": "t1211j2",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Jellyfin on the Roku",
+   "step": "Play a movie for a minute on the Roku. It plays smoothly; if it stutters, turn on force transcoding for that movie in the app's Options.",
+   "status": "open",
+   "created": "2026-12-11T10:18:00Z"
+  },
+  {
+   "id": "t1211j3",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Jellyfin on the Roku",
+   "step": "If you want skip buttons: add Intro Skipper in Jellyfin's Dashboard, Plugins, restart Jellyfin once, then a show episode offers Skip Intro on the Roku.",
+   "status": "open",
+   "created": "2026-12-11T10:18:00Z"
+  },
+  {
+   "id": "t1211w1",
+   "app": "retrobat-wizard",
+   "lane": "pc",
+   "for": "Wizard 3.6 on Dev",
+   "step": "On a drive set to Dev (Admin tab), open the wizard and check for updates. It offers 3.6.0; install it and the wizard reopens fine.",
+   "status": "open",
+   "created": "2026-12-11T17:05:00Z"
+  },
+  {
+   "id": "t1211w2",
+   "app": "retrobat-wizard",
+   "lane": "pc",
+   "for": "Wizard 3.6 on Dev",
+   "step": "On the Games tab, download one small free game. It downloads and shows up like before.",
+   "status": "open",
+   "created": "2026-12-11T17:05:00Z"
+  },
+  {
+   "id": "t1211w3",
+   "app": "retrobat-wizard",
+   "lane": "pc",
+   "for": "Wizard 3.6 on Dev",
+   "step": "Try Go back one update. It returns to 3.5.1, then update again to land back on 3.6.0.",
+   "status": "open",
+   "created": "2026-12-11T17:05:00Z"
+  },
+  {
+   "id": "t1211w4",
+   "app": "retrobat-wizard",
+   "lane": "pc",
+   "for": "Wizard 3.6 on Dev",
+   "step": "Your call: when it all works, tell Claude to move 3.6 to Stable (that also rebuilds the installer zip).",
+   "status": "open",
+   "created": "2026-12-11T17:05:00Z"
+  },
+  {
+   "id": "t1212c1",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "App pages open",
+   "link": "https://flag-hub.wills-steven02.workers.dev/#apps",
+   "step": "In the Hub, tap Apps, then Camp Map: its page opens with the North star and lists.",
+   "status": "open",
+   "created": "2026-12-12T09:00:38Z"
+  },
+  {
+   "id": "t1212c2",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "App pages open",
+   "link": "https://flag-hub.wills-steven02.workers.dev/#apps",
+   "step": "Back in Apps, tap Jam Index: its page opens too, with your guitar icon flag under Claude's working on.",
+   "status": "open",
+   "created": "2026-12-12T09:00:38Z"
+  },
+  {
+   "id": "t1212h1",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Title below the icons",
+   "link": "https://flag-hub.wills-steven02.workers.dev/",
+   "step": "On your iPhone, open the Hub: the Flag Hub title and counts sit just below the round icons, nothing covered.",
+   "status": "open",
+   "created": "2026-12-12T09:00:38Z"
+  },
+  {
+   "id": "t1212h2",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Title below the icons",
+   "link": "https://flag-hub.wills-steven02.workers.dev/",
+   "step": "On the computer, the Hub looks the same as before at the top.",
+   "status": "open",
+   "created": "2026-12-12T09:00:38Z"
   }
  ],
  "guides": {
@@ -1726,6 +1856,24 @@
    "where": "Computer, then iPhone",
    "mins": 5,
    "about": "Flags no longer need a button on the page: Ctrl+Alt+F or a three-finger tap opens a small card you can drag anywhere, with your app's flag list built in. Plus a 'Passed, with a note' button on this page for feedback that's about something next to the test."
+  },
+  "flag-hub|App pages open": {
+   "order": 5,
+   "tags": [
+    "Quick"
+   ],
+   "where": "Any device",
+   "mins": 1,
+   "about": "Camp Map's and Jam Index's pages in the Hub were crashing. This checks they open now."
+  },
+  "flag-hub|Title below the icons": {
+   "order": 6,
+   "tags": [
+    "Quick"
+   ],
+   "where": "iPhone, then computer",
+   "mins": 1,
+   "about": "The phone fix you approved: the Hub's title no longer hides under the round icons at the top."
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."

@@ -7,10 +7,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "One place for every fix, idea and test across your projects, so small stuff gets handled overnight.",
-   "status": "Dec 11: flags open with Ctrl+Alt+F (three-finger tap on phone) as a small draggable card in every Cloudflare app, with a flag list. To test has a 'Passed, with a note' button.",
-   "next": "Try the Flag card steps on To test.",
+   "status": "Dec 12: phone title fix merged, Camp Map and Jam Index pages open again, and round link buttons on app pages are waiting for your OK.",
+   "next": "Approve or send back the link buttons proposal, then try the new To test steps.",
    "who": "you",
-   "updated": "2026-12-11T19:40:00Z",
+   "updated": "2026-12-12T09:00:38Z",
    "app": "flag-hub",
    "labels": [
     "Flag Hub"
