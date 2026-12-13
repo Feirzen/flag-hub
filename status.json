@@ -1,12 +1,12 @@
 {
  "mode": "light",
  "openFlags": 22,
- "waiting": 2,
+ "waiting": 4,
  "lastRun": {
-  "at": "2026-12-13T08:58:00Z",
-  "summary": "Light run: built the flag card for the Hub's side pages as a proposal and wrote up how to stop the GitHub PR emails."
+  "at": "2026-12-13T10:25:00Z",
+  "summary": "PC light run: the paw now hides when no controller is on (built and running, one check left) and a proposal to stop the night shift helper freezing after rebuilds; the last two PC runs are saved in R:\\HomeBox\\_nightshift\\hub-unsaved until they can be merged into the Hub."
  },
- "updated": "2026-12-13T08:58:00Z",
+ "updated": "2026-12-13T10:25:00Z",
  "suggestions": 0,
  "pcMode": "light"
 }
