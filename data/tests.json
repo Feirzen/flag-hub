@@ -1518,7 +1518,7 @@
    "lane": "cloud",
    "for": "Timing Slider first look",
    "link": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
-   "step": "Tap the date buttons under the slider (Feb 1, Mar 21, Jun 20, Jul 6): the slider jumps there, that button lights up, and the timeline bars slide to match.",
+   "step": "Drag the slider: it clicks between only four stops (Jan, Feb, Mar, Apr), and the month labels under it light up to match.",
    "status": "open",
    "created": "2026-12-13T06:45:00Z"
   },
@@ -1528,7 +1528,7 @@
    "lane": "cloud",
    "for": "Timing Slider first look",
    "link": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
-   "step": "Tap the Zika wait button: a striped band shows after the cruise, and a small orange note appears when the start date is before Jun 20.",
+   "step": "Look at the first column: dots and short bars show each month's estimated dates, and the striped band after the cruise is easy to read.",
    "status": "open",
    "created": "2026-12-13T06:45:00Z"
   },
@@ -1538,7 +1538,7 @@
    "lane": "cloud",
    "for": "Timing Slider first look",
    "link": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
-   "step": "Drag the slider slowly: the plan labels on the left update their weeks along and never overlap each other.",
+   "step": "Look at the middle column: each plan is a thin line between two dots with its label beside it, and no labels overlap.",
    "status": "open",
    "created": "2026-12-13T06:45:00Z"
   },
@@ -1558,7 +1558,7 @@
    "lane": "cloud",
    "for": "Timing Slider first look",
    "link": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
-   "step": "Open How the numbers work and change the Latest conception date: the cutoff line and the chance number update.",
+   "step": "Scroll down to the three-month table and tap a month at its top: the slider jumps to it and that column lights up.",
    "status": "open",
    "created": "2026-12-13T06:45:00Z"
   }
