@@ -1501,6 +1501,67 @@
    "step": "On the computer, the Hub looks the same as before at the top.",
    "status": "open",
    "created": "2026-12-12T09:00:38Z"
+  },
+  {
+   "id": "t1213ts1",
+   "app": "timing-slider",
+   "lane": "cloud",
+   "for": "Timing Slider first look",
+   "link": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
+   "step": "On your iPhone, open the Timing Slider page and drag the start date slider: the big date, the stats and the timeline bars all move together smoothly.",
+   "status": "open",
+   "created": "2026-12-13T06:45:00Z"
+  },
+  {
+   "id": "t1213ts2",
+   "app": "timing-slider",
+   "lane": "cloud",
+   "for": "Timing Slider first look",
+   "link": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
+   "step": "Tap each quick button under the slider (Feb 1, After the cruise, and so on): the slider jumps to that date and that button lights up.",
+   "status": "open",
+   "created": "2026-12-13T06:45:00Z"
+  },
+  {
+   "id": "t1213ts3",
+   "app": "timing-slider",
+   "lane": "cloud",
+   "for": "Timing Slider first look",
+   "link": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
+   "step": "Turn on the Zika switch: a striped band shows after the cruise, and a note appears when the start date is before about Jun 20.",
+   "status": "open",
+   "created": "2026-12-13T06:45:00Z"
+  },
+  {
+   "id": "t1213ts4",
+   "app": "timing-slider",
+   "lane": "cloud",
+   "for": "Timing Slider first look",
+   "link": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
+   "step": "Swipe the timeline sideways: the lane names stay pinned on the left and 2028 comes into view.",
+   "status": "open",
+   "created": "2026-12-13T06:45:00Z",
+   "tip": "On a phone the timeline is wider than the screen on purpose, so the bars stay readable."
+  },
+  {
+   "id": "t1213ts5",
+   "app": "timing-slider",
+   "lane": "cloud",
+   "for": "Timing Slider first look",
+   "link": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
+   "step": "Tap the sun or moon button at the top right: the page switches between light and dark, and stays that way when you reopen it.",
+   "status": "open",
+   "created": "2026-12-13T06:45:00Z"
+  },
+  {
+   "id": "t1213ts6",
+   "app": "timing-slider",
+   "lane": "cloud",
+   "for": "Timing Slider first look",
+   "link": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
+   "step": "Open How the numbers work and change the Latest conception date: the cutoff line and the chance number update.",
+   "status": "open",
+   "created": "2026-12-13T06:45:00Z"
   }
  ],
  "guides": {
@@ -1874,6 +1935,15 @@
    "where": "iPhone, then computer",
    "mins": 1,
    "about": "The phone fix you approved: the Hub's title no longer hides under the round icons at the top."
+  },
+  "timing-slider|Timing Slider first look": {
+   "order": 91,
+   "tags": [
+    "Quick"
+   ],
+   "where": "iPhone",
+   "mins": 3,
+   "about": "A private page that shows how different start dates line up with the 2027 plans. Check that it works and reads well on your phone."
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."
