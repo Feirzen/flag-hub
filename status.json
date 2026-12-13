@@ -1,12 +1,12 @@
 {
  "mode": "light",
- "openFlags": 23,
+ "openFlags": 22,
  "waiting": 2,
  "lastRun": {
-  "at": "2026-12-12T10:30:00Z",
-  "summary": "Light run: answered the Apollo startup question (it starts on its own) and built a fix plan for the black Steam screen as a proposal."
+  "at": "2026-12-13T08:58:00Z",
+  "summary": "Light run: built the flag card for the Hub's side pages as a proposal and wrote up how to stop the GitHub PR emails."
  },
- "updated": "2026-12-12T10:30:00Z",
+ "updated": "2026-12-13T08:58:00Z",
  "suggestions": 0,
  "pcMode": "light"
 }

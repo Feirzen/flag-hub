@@ -7,10 +7,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "One place for every fix, idea and test across your projects, so small stuff gets handled overnight.",
-   "status": "Dec 12: phone title fix merged, Camp Map and Jam Index pages open again, and round link buttons on app pages are waiting for your OK.",
-   "next": "Approve or send back the link buttons proposal, then try the new To test steps.",
+   "status": "Dec 13: flag card for the To test, Progress and Requests pages is waiting for your OK, and the GitHub email fix is written up.",
+   "next": "Approve or send back the link buttons and side page flag card proposals, and do the 2-minute GitHub email setting (notes/fmxjeroav.md).",
    "who": "you",
-   "updated": "2026-12-12T09:00:38Z",
+   "updated": "2026-12-13T08:58:00Z",
    "app": "flag-hub",
    "labels": [
     "Flag Hub"

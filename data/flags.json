@@ -147,9 +147,10 @@
    "project": "Flag Hub",
    "text": "unsure, but is the ctl alt f setup working for every page including side pages? It's not showing when I so it on the jam index pages at all, or the to test page here on the flag hub",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "hub",
-   "created": "2026-12-11T20:05:12.977Z"
+   "created": "2026-12-11T20:05:12.977Z",
+   "note": "The Hub's To test page part is built (PR 21). The Jam Index part lives in Feirzen/Dance-index, which the night shift's GitHub access can't reach yet."
   },
   {
    "id": "tnmxjexroz",
@@ -176,16 +177,19 @@
    "status": "open",
    "source": "test",
    "created": "2026-12-11T19:59:23.217Z",
-   "text": "Test didn't pass (Flag card (Ctrl+Alt+F)): \"On a computer, open any of your Cloudflare apps (Music Space, Study Decks, Camp Map...) and press Ctrl+Alt+F: a small flag card pops up bottom right. The gear no longer has a Flag button.\" What happened: worked on all that I tested except for the jam index wont work."
+   "text": "Test didn't pass (Flag card (Ctrl+Alt+F)): \"On a computer, open any of your Cloudflare apps (Music Space, Study Decks, Camp Map...) and press Ctrl+Alt+F: a small flag card pops up bottom right. The gear no longer has a Flag button.\" What happened: worked on all that I tested except for the jam index wont work.",
+   "note": "Jam Index lives in Feirzen/Dance-index, which the night shift's GitHub access doesn't include, so it can't check why Ctrl+Alt+F misses there. Add that repo to the night shift, or move this to For me."
   },
   {
    "id": "fmxjeroav",
    "project": "Flag Hub",
    "text": "please make it so I stop getting emails about every single PR on gtihub? Also for BD. I want emails for if something is wrong, but otherwise idc.",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "hub",
-   "created": "2026-12-11T19:58:10.375Z"
+   "created": "2026-12-11T19:58:10.375Z",
+   "resolvedAt": "2026-12-13T08:58:00Z",
+   "resolution": "Ready: notes/fmxjeroav.md (the 2-minute GitHub settings change that stops the PR emails but keeps the failure ones)."
   },
   {
    "id": "fmxjenys1",
@@ -480,7 +484,8 @@
     "created": "2026-12-10T12:10:00Z"
    },
    "plantedAt": "2026-12-11T19:12:59.196Z",
-   "reviewedAt": "2026-12-11T19:12:59.196Z"
+   "reviewedAt": "2026-12-11T19:12:59.196Z",
+   "note": "Sized for a Go Big night (a full hero redraw plus per-character picks and colors), so light nights leave it for then."
   },
   {
    "id": "fcfmorn1",
@@ -1736,6 +1741,16 @@
    "text": "Test the Camp Map update (merged Dec 10): 1) Airplane mode, reopen: map opens; tap a spot, weather says \"Weather unavailable offline\". 2) If a \"Couldn't load…\" banner shows, reconnect and tap Retry. 3) Tap Directions on a spot: opens Apple Maps. 4) Gear menu shows \"Data refreshed <date>\".",
    "resolvedAt": "2026-12-10T14:12:47Z",
    "resolution": "Moved to the To test page."
+  },
+  {
+   "id": "s20261212103259",
+   "project": "RetroBat",
+   "text": "Ads showed up all over Tropical when I opened its window. Make sure the ad blocker works on all the web browser games.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "On Retrobat I realized when I opened up tropical and opened the window and they were ads all over it so I would love to figure out how to get rid of the ads I know that there's an ad blocker but for some reason I guess it didn't work on that one or that occasion so I wanna make sure the ad blocker works all of the web browser games",
+   "created": "2026-12-12T17:32:59Z"
   }
  ],
  "proposals": [
@@ -2359,16 +2374,33 @@
    "flagIds": [
     "fmxjearvg"
    ]
+  },
+  {
+   "id": "n1213flagcard",
+   "project": "Flag Hub",
+   "lane": "cloud",
+   "title": "Flag card on the To test, Progress and Requests pages",
+   "summary": "Ctrl+Alt+F and the three-finger tap now open the flag card on the Hub's side pages too, not just the main page. Those pages keep their own look: no gear, no color changes.",
+   "link": "https://github.com/Feirzen/flag-hub/pull/21",
+   "images": [
+    "previews/n1213flagcard/before.png",
+    "previews/n1213flagcard/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.58,
+     "y": 0.95,
+     "r": 0.06
+    }
+   ],
+   "status": "waiting",
+   "created": "2026-12-13T08:58:00Z",
+   "flagIds": [
+    "fmxjf0qdt"
+   ]
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-15T08:53:03Z",
-   "lane": "cloud",
-   "mode": "off",
-   "summary": "Skipped: night shift is off",
-   "items": []
-  },
   {
    "at": "2026-11-16T08:53:27Z",
    "lane": "cloud",
@@ -2933,6 +2965,24 @@
      "kind": "proposed",
      "project": "Flag Hub",
      "text": "Globe, cat and cloud buttons by each app's name for the app, its code and Cloudflare."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-13T08:58:00Z",
+   "lane": "cloud",
+   "mode": "light",
+   "summary": "Light run: built the flag card for the Hub's side pages as a proposal and wrote up how to stop the GitHub PR emails.",
+   "items": [
+    {
+     "kind": "proposed",
+     "project": "Flag Hub",
+     "text": "Ctrl+Alt+F flag card on the To test, Progress and Requests pages."
+    },
+    {
+     "kind": "fixed",
+     "project": "Flag Hub",
+     "text": "Steps to stop GitHub PR emails but keep failure alerts: notes/fmxjeroav.md."
     }
    ]
   }
