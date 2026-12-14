@@ -2405,10 +2405,19 @@
      "r": 0.2
     }
    ],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-12T09:00:38Z",
    "flagIds": [
     "fmxjearvg"
+   ],
+   "decidedAt": "2026-12-14T20:16:06.806Z",
+   "feedback": "Close! I’d say yes except the cat for GitHub is square. Honestly find a GitHub logo online and make it look similar but not the exact same. A sillhouette of their existing logo. This is just for my use, and meant to point to their company",
+   "history": [
+    {
+     "at": "2026-12-14T20:16:06.806Z",
+     "status": "approved",
+     "feedback": "Close! I’d say yes except the cat for GitHub is square. Honestly find a GitHub logo online and make it look similar but not the exact same. A sillhouette of their existing logo. This is just for my use, and meant to point to their company"
+    }
    ]
   },
   {
