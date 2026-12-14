@@ -2446,11 +2446,12 @@
     "previews/n1214widgets/before.png",
     "previews/n1214widgets/after.png"
    ],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-14T09:20:00Z",
    "flagIds": [
     "tfmxjekavn"
-   ]
+   ],
+   "decidedAt": "2026-12-14T20:14:54.178Z"
   }
  ],
  "runs": [
