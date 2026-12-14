@@ -129,7 +129,7 @@
    "project": "Bilingua Desk Hub",
    "text": "I'd love to add a little BD Hub icon and a BD builder site icon, (btw the BD Hub might need a slightly different icon than the builder site, maybe just a different color or sum idk.) that function similarly to my personal flag hub's app pages, and allow me to add the falgs to specific apps. \nAlso, we'll want to have another system for dividing flags per client of mine, so that they are organized well on my screen, and you can limit the usage per client.",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "app",
    "created": "2026-12-11T20:08:49.597Z",
    "where": {
@@ -140,7 +140,11 @@
     "screen": "1280x551 computer",
     "look": "chameleon"
    },
-   "note": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?"
+   "note": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?",
+   "resolvedAt": "2026-12-14T20:17:25.797Z",
+   "resolution": "marked done by you",
+   "askKept": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?",
+   "reviewedAt": "2026-12-14T20:17:25.797Z"
   },
   {
    "id": "fmxjf0qdt",
