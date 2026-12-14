@@ -1769,13 +1769,17 @@
   {
    "id": "s20261213192859",
    "project": "Jam Index",
-   "text": "Make the QR code pop up in front of every game we play on the Doghouse (YARG, karaoke, all of them), not just Just Dance, and have it point to that song so people can listen to it.",
+   "text": "Make the QR code pop up in front of every game we play on the Doghouse (YARG, karaoke, all of them), not just Just Dance, and have it point to that song so people can listen to it.\n\nMy answer: Love it. Move it to PC doghouse. Great.",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "siri",
    "heard": "For jam index I want to make it so that it shows up in front of every game that we played on doghouse so that the QR code pops up for every single one including yard and karaoke and all of them because right now it's only happening on the just dance so I want to happen to all of them and also the jam deck directing it to the song so you can listen to it I also want the last one to change from YouTube music to YouTube",
    "created": "2026-12-14T02:28:59Z",
-   "note": "Night shift: the pop-up in front of games probably runs on the Doghouse PC, not the Jam Index site. Move it to PC if so. Also, the night shift can't reach the Dance-index repo yet."
+   "note": "Night shift: the pop-up in front of games probably runs on the Doghouse PC, not the Jam Index site. Move it to PC if so. Also, the night shift can't reach the Dance-index repo yet.",
+   "resolvedAt": "2026-12-14T20:18:26.584Z",
+   "resolution": "marked done by you",
+   "askKept": "Night shift: the pop-up in front of games probably runs on the Doghouse PC, not the Jam Index site. Move it to PC if so. Also, the night shift can't reach the Dance-index repo yet.",
+   "reviewedAt": "2026-12-14T20:18:26.584Z"
   },
   {
    "id": "s20261213192859b",
