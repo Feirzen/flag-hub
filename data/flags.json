@@ -290,13 +290,17 @@
   {
    "id": "fmxjdaytq",
    "project": "Unsorted",
-   "text": "A lot of my cloudflare apps are taking a long tim eto load on my phone... any way to make them load faster? Also many bring up the THIS CONENCTUIION IS NOT PRIVATE when I try to load it, any way to deactivate that for my apps? Also my xfinity wifi filter even blocks them.",
+   "text": "A lot of my cloudflare apps are taking a long tim eto load on my phone... any way to make them load faster? Also many bring up the THIS CONENCTUIION IS NOT PRIVATE when I try to load it, any way to deactivate that for my apps? Also my xfinity wifi filter even blocks them.\n\nMy answer: Ok but it belongs to ALL Cloudflare, and it’s still for you. All of the cloud flare apps have just been taking a long time to load and I’d love to know if you can figure out how to fix it.",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "hub",
    "created": "2026-12-11T19:17:11.246Z",
    "priority": true,
-   "note": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?"
+   "note": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?",
+   "resolvedAt": "2026-12-14T20:17:09.073Z",
+   "resolution": "marked done by you",
+   "askKept": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?",
+   "reviewedAt": "2026-12-14T20:17:09.073Z"
   },
   {
    "id": "fmxi5g73k",
