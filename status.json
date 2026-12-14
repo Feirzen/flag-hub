@@ -1,12 +1,12 @@
 {
- "mode": "light",
+ "mode": "big",
  "openFlags": 44,
  "waiting": 3,
  "lastRun": {
   "at": "2026-12-14T09:20:00Z",
   "summary": "Light run: built a Widgets section with Copy code buttons for the Hub's app pages as a proposal and filed tonight's two Siri notes."
  },
- "updated": "2026-12-14T20:14:06.841Z",
+ "updated": "2026-12-14T20:14:08.581Z",
  "suggestions": 0,
  "pcMode": "big"
 }
