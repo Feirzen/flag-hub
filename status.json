@@ -1,12 +1,12 @@
 {
  "mode": "light",
- "openFlags": 22,
- "waiting": 4,
+ "openFlags": 44,
+ "waiting": 3,
  "lastRun": {
-  "at": "2026-12-13T10:25:00Z",
-  "summary": "PC light run: the paw now hides when no controller is on (built and running, one check left) and a proposal to stop the night shift helper freezing after rebuilds; the last two PC runs are saved in R:\\HomeBox\\_nightshift\\hub-unsaved until they can be merged into the Hub."
+  "at": "2026-12-14T09:20:00Z",
+  "summary": "Light run: built a Widgets section with Copy code buttons for the Hub's app pages as a proposal and filed tonight's two Siri notes."
  },
- "updated": "2026-12-13T10:25:00Z",
+ "updated": "2026-12-14T09:20:00Z",
  "suggestions": 0,
  "pcMode": "light"
 }

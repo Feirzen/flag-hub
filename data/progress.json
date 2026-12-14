@@ -7,10 +7,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "One place for every fix, idea and test across your projects, so small stuff gets handled overnight.",
-   "status": "Dec 13: flag card for the To test, Progress and Requests pages is waiting for your OK, and the GitHub email fix is written up.",
-   "next": "Approve or send back the link buttons and side page flag card proposals, and do the 2-minute GitHub email setting (notes/fmxjeroav.md).",
+   "status": "Dec 14: Widgets section with Copy code buttons for app pages is waiting for your OK.",
+   "next": "Approve or send back the widgets, link buttons and side page flag card proposals.",
    "who": "you",
-   "updated": "2026-12-13T08:58:00Z",
+   "updated": "2026-12-14T09:20:00Z",
    "app": "flag-hub",
    "labels": [
     "Flag Hub"

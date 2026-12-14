@@ -168,7 +168,8 @@
    "status": "open",
    "source": "test",
    "created": "2026-12-11T20:01:57.226Z",
-   "text": "Test didn't pass (Flag card (Ctrl+Alt+F)): \"On your iPhone, open one of the apps and tap the screen with three fingers at once: the same card opens. Three fingers again closes it.\" What happened: I cant get it to work :/ I checked with the camp map, but this might be realted to some of the issues loading any of my cloudflare sites lol."
+   "text": "Test didn't pass (Flag card (Ctrl+Alt+F)): \"On your iPhone, open one of the apps and tap the screen with three fingers at once: the same card opens. Three fingers again closes it.\" What happened: I cant get it to work :/ I checked with the camp map, but this might be realted to some of the issues loading any of my cloudflare sites lol.",
+   "note": "Night shift: likely iPhone grabbing three-finger taps for its own Undo/Paste bar, so the page never hears it. The fix needs an iPhone to confirm, so it isn't pushed blind. Ctrl+Alt+F still works on a computer."
   },
   {
    "id": "tfmxjet8i9",
@@ -204,7 +205,7 @@
    "id": "tfmxjekavn",
    "project": "Flag Hub",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "test",
    "created": "2026-12-11T19:52:26.387Z",
    "text": "Test didn't pass (Cloudflare move): \"Re-copy the changed Scriptable widgets from the repo's scriptable folder (Music Space Campfire, Flag Hub large, Night Shift, Bulk Manager, Interview Prep) and tap each: it opens the new address. The Night Shift widget now shows the PC switch too.\" What happened: Ok, I havent done this yet so once you do my next ask move it back to \"to test\" \n\nThis is the perfect thing to include in the flag hub's app page, if it has a widget add a little menu saying it's size and displaying the widget, and then add a little copy button to copy the scripteable code so I can paste it. That should always show the most updated widgets and stuff."
@@ -265,7 +266,8 @@
     "says": "",
     "screen": "1280x551 computer",
     "look": "dark"
-   }
+   },
+   "note": "Night shift: taking an app out of the library means editing apps.json, which the night shift isn't allowed to touch. Ask Claude in a chat to remove Bilingual Blueprints, or move this to For me."
   },
   {
    "id": "fmxjdy88s",
@@ -282,7 +284,8 @@
     "says": "RetroBat Wizard RetroBat HomeBox OTHER SPACES 3 3DS Setup H Home Assistant Orange ring: Focus, worked on first. Greyed o",
     "screen": "1280x551 computer",
     "look": "dark"
-   }
+   },
+   "note": "Night shift: the Doghouse apps aren't in the app library yet and the cloud run can't add them. Once the PC run or a chat adds them, the sections become a quick proposal."
   },
   {
    "id": "fmxjdaytq",
@@ -1751,6 +1754,39 @@
    "source": "siri",
    "heard": "On Retrobat I realized when I opened up tropical and opened the window and they were ads all over it so I would love to figure out how to get rid of the ads I know that there's an ad blocker but for some reason I guess it didn't work on that one or that occasion so I wanna make sure the ad blocker works all of the web browser games",
    "created": "2026-12-12T17:32:59Z"
+  },
+  {
+   "id": "s20261213192859",
+   "project": "Jam Index",
+   "text": "Make the QR code pop up in front of every game we play on the Doghouse (YARG, karaoke, all of them), not just Just Dance, and have it point to that song so people can listen to it.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "For jam index I want to make it so that it shows up in front of every game that we played on doghouse so that the QR code pops up for every single one including yard and karaoke and all of them because right now it's only happening on the just dance so I want to happen to all of them and also the jam deck directing it to the song so you can listen to it I also want the last one to change from YouTube music to YouTube",
+   "created": "2026-12-14T02:28:59Z",
+   "note": "Night shift: the pop-up in front of games probably runs on the Doghouse PC, not the Jam Index site. Move it to PC if so. Also, the night shift can't reach the Dance-index repo yet."
+  },
+  {
+   "id": "s20261213192859b",
+   "project": "Jam Index",
+   "text": "Change the last listen button on each song from YouTube Music to plain YouTube.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "For jam index I want to make it so that it shows up in front of every game that we played on doghouse so that the QR code pops up for every single one including yard and karaoke and all of them because right now it's only happening on the just dance so I want to happen to all of them and also the jam deck directing it to the song so you can listen to it I also want the last one to change from YouTube music to YouTube",
+   "from": "s20261213192859",
+   "created": "2026-12-14T02:28:59Z",
+   "note": "Night shift: easy change, but this run has no access to the Dance-index repo, so it waits until that repo is added."
+  },
+  {
+   "id": "s20261213205116",
+   "project": "RetroBat",
+   "text": "Find a whole bunch of Disney songs to put into Rock Band / YARG on the Doghouse.",
+   "kind": "you",
+   "status": "open",
+   "source": "siri",
+   "heard": "For me for rock band or yard on the doghouse I want to find a whole bunch of Disney songs that I could put into the system",
+   "created": "2026-12-14T03:51:16Z"
   }
  ],
  "proposals": [
@@ -2398,16 +2434,26 @@
    "flagIds": [
     "fmxjf0qdt"
    ]
+  },
+  {
+   "id": "n1214widgets",
+   "project": "Flag Hub",
+   "lane": "cloud",
+   "title": "Widgets on app pages, with a Copy code button",
+   "summary": "Each app page in the Hub now has a Widgets section with a size preview, a Copy code button that grabs the newest Scriptable code, and the setup steps. Flag Hub, Music Space, Bulk Manager and Interview Prep widgets are wired up.",
+   "link": "https://github.com/Feirzen/flag-hub/pull/22",
+   "images": [
+    "previews/n1214widgets/before.png",
+    "previews/n1214widgets/after.png"
+   ],
+   "status": "waiting",
+   "created": "2026-12-14T09:20:00Z",
+   "flagIds": [
+    "tfmxjekavn"
+   ]
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-16T08:53:27Z",
-   "lane": "cloud",
-   "mode": "off",
-   "summary": "Skipped: night shift is off",
-   "items": []
-  },
   {
    "at": "2026-11-18T08:54:18Z",
    "lane": "cloud",
@@ -2983,6 +3029,24 @@
      "kind": "fixed",
      "project": "Flag Hub",
      "text": "Steps to stop GitHub PR emails but keep failure alerts: notes/fmxjeroav.md."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-14T09:20:00Z",
+   "lane": "cloud",
+   "mode": "light",
+   "summary": "Light run: built a Widgets section with Copy code buttons for the Hub's app pages as a proposal and filed tonight's two Siri notes.",
+   "items": [
+    {
+     "kind": "proposed",
+     "project": "Flag Hub",
+     "text": "Widgets section on app pages: size preview, Copy code (always newest) and setup steps."
+    },
+    {
+     "kind": "failed",
+     "project": "Jam Index",
+     "text": "YouTube Music to YouTube button not changed: this run has no access to the Dance-index repo."
     }
    ]
   }
