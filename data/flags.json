@@ -2429,11 +2429,12 @@
      "r": 0.06
     }
    ],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-13T08:58:00Z",
    "flagIds": [
     "fmxjf0qdt"
-   ]
+   ],
+   "decidedAt": "2026-12-14T20:15:11.558Z"
   },
   {
    "id": "n1214widgets",
