@@ -1,12 +1,12 @@
 {
- "mode": "heavy",
- "openFlags": 44,
- "waiting": 3,
+ "mode": "big",
+ "openFlags": 46,
+ "waiting": 0,
  "lastRun": {
   "at": "2026-12-14T20:55:00Z",
   "summary": "Proposals-only night because the vault backup is 36 hours old: built new snow, rain and clouds for the Doghouse, made the wizard come back when RetroBat closes, and found why the wizard opens slowly."
  },
- "updated": "2026-12-14T23:10:00Z",
+ "updated": "2026-12-15T05:47:26.368Z",
  "suggestions": 0,
  "pcMode": "heavy"
 }
