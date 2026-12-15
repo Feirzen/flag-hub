@@ -1617,6 +1617,44 @@
    "step": "Start a Battle on the Final deck: questions come from Ch 6 first and lessons pop up as Scrolls of Wisdom.",
    "status": "open",
    "created": "2026-12-15T01:03:52Z"
+  },
+  {
+   "id": "t138",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "CHEM 481 Exam 4 deck",
+   "step": "Open Study Decks → CHEM 481 → Exam 4 (Final): 7 chapters, a Readiness checklist button and a Practice Exam 4 card show up.",
+   "status": "open",
+   "created": "2026-12-15T02:25:24Z"
+  },
+  {
+   "id": "t139",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "CHEM 481 Exam 4 deck",
+   "step": "Open Ch 2: TCA Cycle → tap L1: the lesson shows the TCA wheel diagram, and tapping the diagram zooms it.",
+   "status": "open",
+   "created": "2026-12-15T02:25:24Z"
+  },
+  {
+   "id": "t140",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "CHEM 481 Exam 4 deck",
+   "step": "Answer question 2 in Ch 2: the hidden-label TCA picture shows letters A to D and the answer choices line up with it.",
+   "status": "open",
+   "created": "2026-12-15T02:25:24Z",
+   "tip": "Tap the picture to zoom if the labels look small on your phone."
+  },
+  {
+   "id": "t141",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "CHEM 481 Exam 4 deck",
+   "step": "Open any lesson page: a narration player sits at the top and plays. The deck home has a 🎧 Listen list with 2 overview tracks.",
+   "status": "open",
+   "created": "2026-12-15T02:25:24Z",
+   "tip": "If there's no player yet, the audio push hasn't gone out. Check back later."
   }
  ],
  "guides": {
@@ -2009,6 +2047,16 @@
    "where": "iPhone or computer",
    "mins": 5,
    "about": "The new study deck for your EXSC 362 final (lessons 6-14), built around the problem sets. Quick check that everything opens before you study with it."
+  },
+  "study-decks|CHEM 481 Exam 4 deck": {
+   "order": 1,
+   "tags": [
+    "Start here",
+    "Quick"
+   ],
+   "where": "iPhone or computer",
+   "mins": 5,
+   "about": "Your new deck for the CHEM 481 final: PDH, TCA, ETC, ATP synthase, amino acids and urea cycle, with lessons, diagrams, a checklist and a practice exam. Quick check that it all opens before you grind it."
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."
