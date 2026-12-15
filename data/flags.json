@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxo8of3m",
+   "project": "Study Decks",
+   "text": "I would love a little button maybe for a calculator maybe whenevr I'm doing a question? Or on the settings gear? idk wherver is best, It doesnt have to bring up a custom made one, but maybe it could bring up the computer's calculator? Can you do that? If not feel free to make a custom simple calculator. I would need trig functions and e x 10 or whatever those are and log, but nothing bigger than that. Simple but intuitive and easy to work, and dragable to different parts of the screen. Hopefully you dont even need to make one though.",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-15T05:06:31.666Z",
+   "where": {
+    "app": "study-decks",
+    "page": "https://study-decks.wills-steven02.workers.dev/",
+    "element": null,
+    "says": null,
+    "screen": "1536x695 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxo7ueyk",
    "project": "Study Decks",
    "text": "Whenever I get asked a confidence check AND discover a new scroll at the same time, ask the confidence check first, and AFTER do the new scroll. I just erad about a new concept for 5 min, and then got asked about the last question which I already forgot lol",
