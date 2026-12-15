@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxo70m4f",
+   "project": "Study Decks",
+   "text": "for some reason I have no progress here? I brought it over though. I'd love to get that back if you have any idea",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-15T04:20:01.407Z",
+   "where": {
+    "app": "study-decks",
+    "page": "https://study-decks.wills-steven02.workers.dev/",
+    "element": null,
+    "says": null,
+    "screen": "1536x695 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxjij8tq",
    "project": "HomeBox",
    "text": "The snow anuimation is very silly, just too layers of sliding dots. I don't mind it being dots but it's too linear, I'm going to need some more movement and motion, and maybe a couple snowflakes up close to give away that it's snow. Maybe some snow collecting on a couple places too? like across the bottom or on the apps or stuff? I havent seen any of the other weather stuff will you look at that too and see if its any good?",
