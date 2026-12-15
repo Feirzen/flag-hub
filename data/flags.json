@@ -27,6 +27,16 @@
  ],
  "flags": [
   {
+   "id": "s20261214211203",
+   "project": "HomeBox",
+   "text": "Audio bookshelf on my computer under doghouse or I guess under the home box just had an update so maybe go in and doublecheck that it didn't screw anything up and that everything is working OK it says the server started so I don't know that that would need to be doublecheck if nothing needs to be double checked then we're all good I just got updated so if there is anything to worry about please check it out and if not don't worry about it",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "Audio bookshelf on my computer under doghouse or I guess under the home box just had an update so maybe go in and doublecheck that it didn't screw anything up and that everything is working OK it says the server started so I don't know that that would need to be doublecheck if nothing needs to be double checked then we're all good I just got updated so if there is anything to worry about please check it out and if not don't worry about it",
+   "created": "2026-12-15T05:47:13.622Z"
+  },
+  {
    "id": "fmxo8of3m",
    "project": "Study Decks",
    "text": "I would love a little button maybe for a calculator maybe whenevr I'm doing a question? Or on the settings gear? idk wherver is best, It doesnt have to bring up a custom made one, but maybe it could bring up the computer's calculator? Can you do that? If not feel free to make a custom simple calculator. I would need trig functions and e x 10 or whatever those are and log, but nothing bigger than that. Simple but intuitive and easy to work, and dragable to different parts of the screen. Hopefully you dont even need to make one though.",
