@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxpcs9s8",
+   "project": "Study Decks",
+   "text": "half of this is behind the edge of the view. I can only see the ghost of christmas",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-15T23:49:16.040Z",
+   "where": {
+    "app": "study-decks",
+    "page": "https://study-decks.wills-steven02.workers.dev/",
+    "element": "div#enemySlot > div.act:nth-of-type(1) > div.nameplate.boss:nth-of-type(1)",
+    "says": "THE GHOST OF CHRISTMAS PAST",
+    "screen": "1536x695 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxpcr9qw",
    "project": "Study Decks",
    "text": "ok I would like for it to track the boons you get, and if you roll enough commons or uncommons, you might get a higher chance a a higher rarity. When you get one, then it can drop to normal. Maybe, idk maybe I'm just impatient lol. Also a cool feature would be a hard trial or sum that gives you a tome of magic something that let's you get back a boon youve had before or something like that.",
