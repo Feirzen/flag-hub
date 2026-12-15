@@ -98,7 +98,7 @@
    "project": "Study Decks",
    "text": "Whenever I get asked a confidence check AND discover a new scroll at the same time, ask the confidence check first, and AFTER do the new scroll. I just erad about a new concept for 5 min, and then got asked about the last question which I already forgot lol",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-15T04:43:11.804Z",
    "where": {
@@ -132,7 +132,7 @@
    "project": "Study Decks",
    "text": "the snow in the background is awesome, however I'd love for it to go behind the text boxes if possible. When it glides over the front of the text its a little distracting",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-15T04:22:43.587Z",
    "where": {
@@ -159,7 +159,8 @@
     "says": null,
     "screen": "1536x695 computer",
     "look": "dark"
-   }
+   },
+   "note": "Night shift: Study Decks keeps progress in the browser only, and the new Cloudflare address counts as a brand new browser, so it starts empty. On the old feirzen.github.io/study-decks site: Settings > Transfer > Export, then Import it here. Which deck was empty, and did you already use Transfer? (The plan in notes/fmxjenys1.md would make progress follow you automatically.)"
   },
   {
    "id": "fmxjij8tq",
@@ -297,10 +298,12 @@
    "project": "Flag Hub",
    "text": "unsure, but is the ctl alt f setup working for every page including side pages? It's not showing when I so it on the jam index pages at all, or the to test page here on the flag hub",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "hub",
    "created": "2026-12-11T20:05:12.977Z",
-   "note": "The Hub's To test page part is built (PR 21). The Jam Index part lives in Feirzen/Dance-index, which the night shift's GitHub access can't reach yet."
+   "note": "The Hub's To test page part is built (PR 21). The Jam Index part lives in Feirzen/Dance-index, which the night shift's GitHub access can't reach yet.",
+   "resolvedAt": "2026-12-15T09:12:00Z",
+   "resolution": "Ctrl+Alt+F and the three-finger tap now open the flag card on the To test, Progress and Requests pages."
   },
   {
    "id": "tnmxjexroz",
@@ -347,18 +350,22 @@
    "project": "Flag Hub",
    "text": "So there are lots of apps that have different systems for saving data and such, I'd like to make a much more uniform system- for example some use passwrods for personal data (I dont mind it, but a login is already being used elsewhere and is way better.) So like music space and the panic button could use my cloudflare logins instead. I'd love that. And then other apps have a private data repo and a public page repo, I dont need two now that we can close it off to the public with cloudflare right? Maybe make a plan for the best setup for all my apps and their needs so we dont have wild and random setups across the board?",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "hub",
-   "created": "2026-12-11T19:55:17.329Z"
+   "created": "2026-12-11T19:55:17.329Z",
+   "resolvedAt": "2026-12-15T09:12:00Z",
+   "resolution": "Plan written: notes/fmxjenys1.md (Cloudflare login as the only login, keys on each worker, data in each app's own private repo, in 5 small steps)."
   },
   {
    "id": "tfmxjekavn",
    "project": "Flag Hub",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "test",
    "created": "2026-12-11T19:52:26.387Z",
-   "text": "Test didn't pass (Cloudflare move): \"Re-copy the changed Scriptable widgets from the repo's scriptable folder (Music Space Campfire, Flag Hub large, Night Shift, Bulk Manager, Interview Prep) and tap each: it opens the new address. The Night Shift widget now shows the PC switch too.\" What happened: Ok, I havent done this yet so once you do my next ask move it back to \"to test\" \n\nThis is the perfect thing to include in the flag hub's app page, if it has a widget add a little menu saying it's size and displaying the widget, and then add a little copy button to copy the scripteable code so I can paste it. That should always show the most updated widgets and stuff."
+   "text": "Test didn't pass (Cloudflare move): \"Re-copy the changed Scriptable widgets from the repo's scriptable folder (Music Space Campfire, Flag Hub large, Night Shift, Bulk Manager, Interview Prep) and tap each: it opens the new address. The Night Shift widget now shows the PC switch too.\" What happened: Ok, I havent done this yet so once you do my next ask move it back to \"to test\" \n\nThis is the perfect thing to include in the flag hub's app page, if it has a widget add a little menu saying it's size and displaying the widget, and then add a little copy button to copy the scripteable code so I can paste it. That should always show the most updated widgets and stuff.",
+   "resolvedAt": "2026-12-15T09:12:00Z",
+   "resolution": "App pages in the Hub now have a Widgets section with a Copy code button and setup steps."
   },
   {
    "id": "fmxjeby8b",
@@ -627,7 +634,7 @@
    "id": "c1210grim",
    "project": "Study Decks",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "text": "New Grim-style heroes: pick a knight, wizard and ranger from 6 cooler, less chibi pixel designs (plus a sample boss look)\n\nMuted colors, black outline, real body proportions and more pixels than the old 8-bit look. Tell me a number per class (like 1, 3, 5) and I'll redraw them through the art pipeline so battles and the class cards match.\n\nMy notes: Yeah I like them all, maybe make it so I can choose one per new character I make. Remember their sprite over time. Also, maybe add art for trophies carried, and customize with colors and such. Not overkill but some fun little customizations?",
    "source": "concept",
    "created": "2026-12-11T19:12:59.196Z",
@@ -1385,7 +1392,7 @@
    "project": "Flag Hub",
    "lane": "cloud",
    "title": "Round link buttons by each app's name",
-   "summary": "On every app page, a globe, a cat and a cloud button now sit to the right of the app's name and open the app, its code on GitHub, and its Cloudflare worker. The small text links under the North star are gone (Roadmap stays), and on phones the buttons sit just under the name.",
+   "summary": "The GitHub button's cat is round now instead of square (an original cat, not a copy of GitHub's logo), and on phones the row of buttons no longer pushes the page wider than the screen. Everything else is the same: globe, cat and cloud buttons by each app's name open the app, its code and its Cloudflare worker.",
    "link": "https://github.com/Feirzen/flag-hub/pull/20",
    "images": [
     "previews/n1212links/before.png",
@@ -1398,20 +1405,25 @@
      "r": 0.2
     }
    ],
-   "status": "approved",
+   "status": "waiting",
    "created": "2026-12-12T09:00:38Z",
    "flagIds": [
     "fmxjearvg"
    ],
    "decidedAt": "2026-12-14T20:16:06.806Z",
-   "feedback": "Close! I’d say yes except the cat for GitHub is square. Honestly find a GitHub logo online and make it look similar but not the exact same. A sillhouette of their existing logo. This is just for my use, and meant to point to their company",
    "history": [
     {
      "at": "2026-12-14T20:16:06.806Z",
      "status": "approved",
      "feedback": "Close! I’d say yes except the cat for GitHub is square. Honestly find a GitHub logo online and make it look similar but not the exact same. A sillhouette of their existing logo. This is just for my use, and meant to point to their company"
+    },
+    {
+     "at": "2026-12-15T09:12:00Z",
+     "status": "waiting",
+     "note": "Night shift rework: round cat head, buttons fit on phones."
     }
-   ]
+   ],
+   "revision": 2
   },
   {
    "id": "n1213flagcard",
@@ -1431,12 +1443,13 @@
      "r": 0.06
     }
    ],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-13T08:58:00Z",
    "flagIds": [
     "fmxjf0qdt"
    ],
-   "decidedAt": "2026-12-14T20:15:11.558Z"
+   "decidedAt": "2026-12-14T20:15:11.558Z",
+   "shippedAt": "2026-12-15T09:12:00Z"
   },
   {
    "id": "n1214widgets",
@@ -1449,12 +1462,13 @@
     "previews/n1214widgets/before.png",
     "previews/n1214widgets/after.png"
    ],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-14T09:20:00Z",
    "flagIds": [
     "tfmxjekavn"
    ],
-   "decidedAt": "2026-12-14T20:14:54.178Z"
+   "decidedAt": "2026-12-14T20:14:54.178Z",
+   "shippedAt": "2026-12-15T09:12:00Z"
   },
   {
    "id": "n1214wizspeed",
@@ -1568,42 +1582,51 @@
     "f1214planter"
    ],
    "feedback": "Approved by Steven in chat. Files already in place (snapshot 1c4f5da); NIGHTSHIFT.md has the one-time steps: rebuild-doghouse last, check, then shipped."
+  },
+  {
+   "id": "n1215looks",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "Pick one of two looks for each new hero",
+   "summary": "When you make a new hero, the name screen shows two looks for that class (Crusader or Iron Warden, Star Wizard or Grey Sage, Hooded Warden or Fur Scout), and that hero keeps it everywhere. Old heroes keep their look; trophy art and colors can come next.",
+   "link": "https://github.com/Feirzen/study-decks/pull/26",
+   "images": [
+    "previews/n1215looks/before.png",
+    "previews/n1215looks/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.5,
+     "y": 0.3,
+     "r": 0.12
+    }
+   ],
+   "status": "waiting",
+   "created": "2026-12-15T09:12:00Z",
+   "flagIds": [
+    "c1210grim"
+   ]
+  },
+  {
+   "id": "n1215sdfix",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "Snow behind the cards, confidence check before new scrolls",
+   "summary": "The Christmas snow now drifts behind cards and text instead of over them. When a confidence check and a new scroll show up at the same time, the check comes first and the scroll right after.",
+   "link": "https://github.com/Feirzen/study-decks/pull/27",
+   "images": [
+    "previews/n1215sdfix/before.png",
+    "previews/n1215sdfix/after.png"
+   ],
+   "status": "waiting",
+   "created": "2026-12-15T09:12:00Z",
+   "flagIds": [
+    "fmxo7439f",
+    "fmxo7ueyk"
+   ]
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-22T09:25:00Z",
-   "lane": "cloud",
-   "mode": "big",
-   "summary": "Merged your two approved proposals, built your lift trend line idea as a proposal, and left two suggestions.",
-   "items": [
-    {
-     "kind": "merged",
-     "project": "Music Space",
-     "text": "Short on time? 5-minute warm-up button is live."
-    },
-    {
-     "kind": "merged",
-     "project": "Study Decks",
-     "text": "Echo Hall trial room is live in the Tower."
-    },
-    {
-     "kind": "proposed",
-     "project": "Bulk Manager",
-     "text": "Tiny 8-week trend line beside each lift, ready for a look."
-    },
-    {
-     "kind": "suggested",
-     "project": "Bulk Manager",
-     "text": "A Same as last time button to fill a lift's sets in one tap."
-    },
-    {
-     "kind": "suggested",
-     "project": "3DS Setup",
-     "text": "Step-by-step TWiLight Menu++ setup for DS games on your 3DS."
-    }
-   ]
-  },
   {
    "at": "2026-11-23T08:58:29Z",
    "lane": "cloud",
@@ -2181,6 +2204,54 @@
      "kind": "proposed",
      "project": "HomeBox",
      "text": "Ctrl+Alt+F flag dock with Flag and Shot (draw on the screenshot); switches on in tonight's rebuild."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-15T09:12:00Z",
+   "lane": "cloud",
+   "mode": "medium",
+   "summary": "Switched the Hub to Off / Light / Medium / Heavy, shipped the side page flag card and widgets, reworked the link buttons, and built hero looks plus two Study Decks fixes as proposals.",
+   "items": [
+    {
+     "kind": "fixed",
+     "project": "Flag Hub",
+     "text": "Night shift switch is now Off, Light, Medium and Heavy with signal bars, and the Hub folds in the PC run's inbox notes."
+    },
+    {
+     "kind": "merged",
+     "project": "Flag Hub",
+     "text": "Flag card on the To test, Progress and Requests pages."
+    },
+    {
+     "kind": "merged",
+     "project": "Flag Hub",
+     "text": "Widgets section with Copy code on app pages."
+    },
+    {
+     "kind": "fixed",
+     "project": "Flag Hub",
+     "text": "Both home screen widgets show the new Medium and Heavy modes."
+    },
+    {
+     "kind": "proposed",
+     "project": "Flag Hub",
+     "text": "Reworked: round cat for the GitHub button, buttons fit on phones."
+    },
+    {
+     "kind": "proposed",
+     "project": "Study Decks",
+     "text": "Pick one of two Grim looks for each new hero."
+    },
+    {
+     "kind": "proposed",
+     "project": "Study Decks",
+     "text": "Snow behind the cards, and confidence checks before new scrolls."
+    },
+    {
+     "kind": "fixed",
+     "project": "Flag Hub",
+     "text": "Plan for one login and data setup across all apps: notes/fmxjenys1.md."
     }
    ]
   }

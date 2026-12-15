@@ -7,10 +7,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "One place for every fix, idea and test across your projects, so small stuff gets handled overnight.",
-   "status": "Dec 14: Widgets section with Copy code buttons for app pages is waiting for your OK.",
-   "next": "Approve or send back the widgets, link buttons and side page flag card proposals.",
+   "status": "Dec 15: four-step night shift switch, side page flag card and widgets are live. Link buttons reworked with a round cat.",
+   "next": "Try the new To test steps, then approve or send back the link buttons.",
    "who": "you",
-   "updated": "2026-12-14T09:20:00Z",
+   "updated": "2026-12-15T09:12:00Z",
    "app": "flag-hub",
    "labels": [
     "Flag Hub"
@@ -146,10 +146,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "CHEM 481 Exam 4 (Final) deck is live: 122 questions, 17 lessons, diagrams, checklist, and a 22-question practice exam. All 17 lessons narrated, plus 2 overview tracks.",
-   "next": "Grind the Exam 4 deck. Hero art still waits on your knight, wizard and ranger picks.",
+   "status": "Dec 15: two proposals waiting: hero looks, and snow behind cards plus confidence checks before scrolls.",
+   "next": "Approve or send back the two Study Decks proposals.",
    "who": "you",
-   "updated": "2026-12-15T03:46:29Z",
+   "updated": "2026-12-15T09:12:00Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"

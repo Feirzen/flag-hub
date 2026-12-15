@@ -1700,6 +1700,56 @@
    "step": "Double-click R:\\HomeBox\\_nightshift\\proposals\\n1214adblock\\Add ad blocker to browser games.bat, click Add to Chrome, then open Poptropica from RetroBat. The ads are gone or mostly gone.",
    "status": "open",
    "created": "2026-12-15T03:30:00Z"
+  },
+  {
+   "id": "t1215tsp1",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Flag card on side pages",
+   "link": "https://flag-hub.wills-steven02.workers.dev/",
+   "step": "On a computer, open the Hub's To test page and press Ctrl+Alt+F: the flag card pops up bottom right, and the page keeps its own look (no gear).",
+   "status": "open",
+   "created": "2026-12-15T09:12:00Z"
+  },
+  {
+   "id": "t1215tsp2",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Flag card on side pages",
+   "link": "https://flag-hub.wills-steven02.workers.dev/",
+   "step": "Do the same on the Progress page and the Requests page: the card opens on each.",
+   "status": "open",
+   "created": "2026-12-15T09:12:00Z"
+  },
+  {
+   "id": "t1215twg1",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Widgets on app pages",
+   "link": "https://flag-hub.wills-steven02.workers.dev/",
+   "step": "Open an app page in the Hub (Flag Hub or Music Space) and scroll down: there's a Widgets section with a size preview.",
+   "status": "open",
+   "created": "2026-12-15T09:12:00Z"
+  },
+  {
+   "id": "t1215twg2",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Widgets on app pages",
+   "link": "https://flag-hub.wills-steven02.workers.dev/",
+   "step": "Tap Copy code: the button turns green and says Copied. Paste it into your Scriptable widget's script: it runs like before.",
+   "status": "open",
+   "created": "2026-12-15T09:12:00Z"
+  },
+  {
+   "id": "t1215twg3",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Widgets on app pages",
+   "link": "https://flag-hub.wills-steven02.workers.dev/",
+   "step": "Switch the night shift to Heavy in the Hub, then look at the Night Shift widget: it says Heavy in red.",
+   "status": "open",
+   "created": "2026-12-15T09:12:00Z"
   }
  ],
  "guides": {
@@ -2102,6 +2152,25 @@
    "where": "iPhone or computer",
    "mins": 5,
    "about": "Your new deck for the CHEM 481 final: PDH, TCA, ETC, ATP synthase, amino acids and urea cycle, with lessons, diagrams, a checklist and a practice exam. Quick check that it all opens before you grind it."
+  },
+  "flag-hub|Flag card on side pages": {
+   "order": 20,
+   "tags": [
+    "Quick",
+    "Laptop"
+   ],
+   "where": "Computer",
+   "mins": 2,
+   "about": "The Ctrl+Alt+F flag card now works on the Hub's side pages too, so you can flag something right where you see it."
+  },
+  "flag-hub|Widgets on app pages": {
+   "order": 21,
+   "tags": [
+    "Quick"
+   ],
+   "where": "iPhone",
+   "mins": 4,
+   "about": "App pages in the Hub now hand you the newest widget code with one tap, so updating a home screen widget is copy and paste."
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."

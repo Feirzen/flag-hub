@@ -1,12 +1,12 @@
 {
  "mode": "big",
- "openFlags": 46,
- "waiting": 0,
+ "openFlags": 39,
+ "waiting": 3,
  "lastRun": {
-  "at": "2026-12-14T20:55:00Z",
-  "summary": "Proposals-only night because the vault backup is 36 hours old: built new snow, rain and clouds for the Doghouse, made the wizard come back when RetroBat closes, and found why the wizard opens slowly."
+  "at": "2026-12-15T09:12:00Z",
+  "summary": "Switched the Hub to Off / Light / Medium / Heavy, shipped the side page flag card and widgets, reworked the link buttons, and built hero looks plus two Study Decks fixes as proposals."
  },
- "updated": "2026-12-15T05:47:28.311Z",
+ "updated": "2026-12-15T09:12:00Z",
  "suggestions": 0,
  "pcMode": "big"
 }
