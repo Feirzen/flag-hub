@@ -27,6 +27,16 @@
  ],
  "flags": [
   {
+   "id": "f1214planter",
+   "project": "HomeBox",
+   "text": "Ctrl+Alt+F anywhere on the PC plants a flag about whatever's on screen (a tray tool, like the web apps' flag card).",
+   "kind": "fix",
+   "status": "proposed",
+   "source": "claude",
+   "lane": "pc",
+   "created": "2026-12-15T03:10:00Z"
+  },
+  {
    "id": "s20261214211203",
    "project": "HomeBox",
    "text": "Audio bookshelf on my computer under doghouse or I guess under the home box just had an update so maybe go in and doublecheck that it didn't screw anything up and that everything is working OK it says the server started so I don't know that that would need to be doublecheck if nothing needs to be double checked then we're all good I just got updated so if there is anything to worry about please check it out and if not don't worry about it",
@@ -126,9 +136,11 @@
    "project": "HomeBox",
    "text": "The snow anuimation is very silly, just too layers of sliding dots. I don't mind it being dots but it's too linear, I'm going to need some more movement and motion, and maybe a couple snowflakes up close to give away that it's snow. Maybe some snow collecting on a couple places too? like across the bottom or on the apps or stuff? I havent seen any of the other weather stuff will you look at that too and see if its any good?",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "hub",
-   "created": "2026-12-11T21:43:35.534Z"
+   "created": "2026-12-11T21:43:35.534Z",
+   "resolvedAt": "2026-12-15T03:20:00Z",
+   "resolution": "New Doghouse weather is in: drifting snow with piles and tile caps, leaning rain, drifting clouds, plus Try the weather in Settings > Behavior. It shows after the Doghouse next restarts (tonight's rebuild). Undo: 1d4a05a"
   },
   {
    "id": "tfmxjg4bhu",
@@ -138,13 +150,14 @@
    "source": "test",
    "created": "2026-12-11T20:35:59.922Z",
    "text": "Test didn't pass (Doghouse builds 19-22): \"Couch mouse: the paw animation works both ways and the controller stays on.\" What happened: yes this worked great, but it also happens when there is no xbox controller connected. I do have a mouse and keyboard obviously, but is there a way to keep the animatino from happening if I dont even have any controllers that could use couch mouse? Like I dont want to see the controller stuff if the controllers not there",
-   "lane": "pc"
+   "lane": "pc",
+   "nightNote": "Dec 14: the helper answers again (test servers passed: Jellyfin, Audiobookshelf, Dashboard all up), and build 23 with the paw fix is live. Not marked done yet: tonight was proposals-only because the vault backup is 36 hours old. Next normal night: snapshot 'flag tfmxjg4bhu: paw hides with no controller (b23)', mark done, add the 3 To test steps from 2026-12-13-pc-run.json."
   },
   {
    "id": "tnmxjfwg05",
    "project": "RetroBat Wizard",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "test-note",
    "created": "2026-12-11T20:29:52.517Z",
    "text": "Noticed while testing (the test itself passed: Wizard 3.5.1 Setup Pack): btw, when I playon retrobat, and then I close retrobat, and the wizard is still open? I'd like for the wizard to be the next app underneath or there when I close retrobat. Does that make sense? I dont want to just forget it's open, like close retrobat and boom, wizard's there. Then I can close the wizard if I want to, wahtever.",
@@ -154,31 +167,36 @@
    "id": "tnmxjft3rv",
    "project": "HomeBox",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "test-note",
    "created": "2026-12-11T20:27:16.699Z",
    "text": "Noticed while testing (the test itself passed: After the drive move): Retrobat wizard takes quite a while to load. I dont mind too much, but if there's anything we can do to make it load faster that would be a win. I know the PLAY button also does the same stuff so it needs to be things that could also run while retrobat starts in the background if theres anything that could be moved. otherwise ig it stays long lol.",
-   "lane": "pc"
+   "lane": "pc",
+   "nightNote": "Found why the wizard opens slowly (wizard.log, Dec 7-11): the window waits for the Saves tab. Working out game names ('rebuilt the found-names list') took 3-35 s on 3 of 5 opens, because it rebuilds whenever any gamelist.xml changed, and PLAY's game prep touches gamelists, so the open after a play session is the slow one. The cache check also walks every file under roms\\ looking for gamelist.xml. Reading the saves list adds ~5 s, the health check 4-11 s, and the Admin tab ~4-7 s. Fix to build next: show the window first and fill the Saves tab right after, only check roms\\*\\gamelist.xml (one level), and refresh the names cache in the background after game prep. Needs a live chat to land (SetupWizard.ps1 is 775 KB, too big for the night shift's GitHub write)."
   },
   {
    "id": "tnmxjfhrie",
    "project": "HomeBox",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "test-note",
    "created": "2026-12-11T20:18:27.590Z",
    "text": "Noticed while testing (the test itself passed: After the drive move): Opening steam from the homebox is horribleee. It opens completely black and wont work. Only after I close the steam big picture mode thing will steam load in a normal window not big picture. take a look, it's been frustrating. I dont mind launching big picture mode, but if that doesnt work I'm fine using couch mouse and regular window.",
-   "lane": "pc"
+   "lane": "pc",
+   "resolvedAt": "2026-12-15T03:20:00Z",
+   "resolution": "The Steam tile now opens Steam's normal library window instead of the black Big Picture screen; drive it with couch mouse. Undo: 1d4a05a"
   },
   {
    "id": "tnmxjfcmba",
    "project": "HomeBox",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "test-note",
    "created": "2026-12-11T20:14:27.574Z",
    "text": "Noticed while testing (the test itself passed: After the drive move): Does apollo need to become part of the startup docket or whatever? If not resolve this flag for me.",
-   "lane": "pc"
+   "lane": "pc",
+   "resolvedAt": "2026-12-12T10:30:00Z",
+   "resolution": "No: Apollo runs as its own Windows service (ApolloService), which Windows starts by itself at boot, so it doesn't need to be in the HomeBox startup. Nothing changed. Undo: nothing to undo."
   },
   {
    "id": "fmxjf797x",
@@ -1235,7 +1253,8 @@
     "look": "light"
    },
    "reviewedAt": "2026-11-23T15:54:36.017Z",
-   "reviewEvery": 21
+   "reviewEvery": 21,
+   "note": "Plan for the Wizard video: record 3 short clips with OBS (it's already in Apps\\OBS): 1) pressing PLAY from the Doghouse and RetroBat opening, 2) the Wizard's Play and Saves tabs driven with a controller, 3) a game starting with the start video. About 60 to 90 seconds total with soft music, then Claude cuts it together for the site's \"Video coming soon\" spot. Two quick questions before you record: voiceover or just text captions, and should it show the Go-Box at a friend's house too?"
   },
   {
    "created": "2026-10-19T16:10:00-06:00",
@@ -1856,7 +1875,7 @@
    "project": "RetroBat",
    "text": "Ads showed up all over Tropical when I opened its window. Make sure the ad blocker works on all the web browser games.",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "siri",
    "heard": "On Retrobat I realized when I opened up tropical and opened the window and they were ads all over it so I would love to figure out how to get rid of the ads I know that there's an ad blocker but for some reason I guess it didn't work on that one or that occasion so I wanna make sure the ad blocker works all of the web browser games",
    "created": "2026-12-12T17:32:59Z"
@@ -2572,120 +2591,122 @@
     "tfmxjekavn"
    ],
    "decidedAt": "2026-12-14T20:14:54.178Z"
+  },
+  {
+   "id": "n1214wizspeed",
+   "project": "RetroBat Wizard",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Wizard opens faster after you've played",
+   "summary": "The wizard waited up to 35 seconds rebuilding its game names list on the first open after a play session; now it uses the list it has and updates it in the background, and the quick check looks at one game list per console instead of every file. Built on top of the comes-back-after-RetroBat change, and like that one it needs a live chat to land.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1214wizspeed",
+   "images": [],
+   "status": "approved",
+   "created": "2026-12-14T23:30:00Z",
+   "flagIds": [
+    "tnmxjft3rv"
+   ],
+   "feedback": "Approved by Steven in chat. Lands together with n1214wizback in a live chat with git access. Night shift: leave it approved, don't retry."
+  },
+  {
+   "id": "n1214adblock",
+   "project": "RetroBat",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Ad blocker for RetroBat's browser games",
+   "summary": "Poptropica and the other browser games open in their own Chrome on the drive, which never got the ad blocker the Doghouse web tiles have. Double-click the file in the proposal folder and press Add to Chrome once, and it's on for every browser game wherever the drive goes.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1214adblock",
+   "images": [],
+   "status": "approved",
+   "created": "2026-12-14T23:30:00Z",
+   "flagIds": [
+    "s20261212103259"
+   ],
+   "feedback": "Approved by Steven in chat. Nothing for the night shift to apply: Steven double-clicks the .bat in the proposal folder once. Set shipped when a To test step for it is checked off."
+  },
+  {
+   "id": "n1212steam",
+   "project": "HomeBox",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Steam tile: fix the black Big Picture screen",
+   "summary": "Big Picture goes black when one Steam setting (GPU accelerated rendering in web views) is off, so the README has a 1-minute check to try first. If it's still black, approving this makes the Steam tile open Steam's normal library window instead, driven with couch mouse.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1212steam",
+   "images": [],
+   "status": "shipped",
+   "created": "2026-12-12T10:30:00Z",
+   "flagIds": [
+    "tnmxjfhrie"
+   ],
+   "shippedAt": "2026-12-15T03:20:00Z",
+   "feedback": "Approved by Steven in chat; applied live (snapshot 1d4a05a)."
+  },
+  {
+   "id": "n1213helper",
+   "project": "HomeBox",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Night shift helper: stop freezing after a Doghouse rebuild",
+   "summary": "The helper waits for every app a rebuild opens, and the Doghouse never closes, so it froze for the rest of the night after a rebuild. This makes it wait only for the rebuild script itself (1 file); until it's applied, a PC restart unfreezes it.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1213helper",
+   "images": [],
+   "status": "shipped",
+   "created": "2026-12-13T10:25:00Z",
+   "flagIds": [],
+   "shippedAt": "2026-12-15T03:20:00Z",
+   "feedback": "Approved by Steven in chat; applied live (snapshot 1d4a05a). Takes effect when the helper restarts (PC restart or sign-in)."
+  },
+  {
+   "id": "n1214weather",
+   "project": "HomeBox",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Doghouse weather: real snow, better rain, actual clouds",
+   "summary": "Snow now falls at three depths with sway, gusts and a few big crystals, piles up along the bottom and caps some tiles; rain leans with the wind and clouds drift across the top. Settings gets a Try the weather button so you can see each one without waiting for a storm. The link opens a preview with before and after pictures.",
+   "link": "https://claude.ai/artifact/GJAmZNngKJNMwjHzBm4E9K",
+   "images": [],
+   "status": "shipped",
+   "created": "2026-12-14T20:55:00Z",
+   "flagIds": [
+    "fmxjij8tq"
+   ],
+   "shippedAt": "2026-12-15T03:20:00Z",
+   "feedback": "Approved by Steven in chat; applied live (snapshot 1d4a05a)."
+  },
+  {
+   "id": "n1214wizback",
+   "project": "RetroBat Wizard",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Wizard comes back when RetroBat closes",
+   "summary": "After PLAY, the wizard waits in the taskbar like now, and pops back up in front (same size) once you quit RetroBat. It's one small addition to SetupWizard.ps1, but that file is too big for the night shift to push, so applying it takes a live chat.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1214wizback",
+   "images": [],
+   "status": "approved",
+   "created": "2026-12-14T20:55:00Z",
+   "flagIds": [
+    "tnmxjfwg05"
+   ],
+   "feedback": "Approved by Steven in chat. SetupWizard.ps1 is too big for the night shift's GitHub write, so this lands in a live chat that has git access to Feirzen/retrobat-wizard (as 3.5.2 or in 3.6). Night shift: leave it approved, don't retry."
+  },
+  {
+   "id": "n1214planter",
+   "project": "HomeBox",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Ctrl+Alt+F flag dock from anywhere on the PC",
+   "summary": "Reworked with Steven: Ctrl+Alt+F shows a small movable flag dock in the corner with Flag (quick text flag) and Shot (takes the screenshot only then, lets you draw marker, boxes and arrows, then add text). The source is already in place; tonight's Doghouse rebuild turns it on.",
+   "link": "https://claude.ai/artifact/PpWU22WNSJabvFuNAFpjFF",
+   "images": [],
+   "status": "approved",
+   "created": "2026-12-15T03:10:00Z",
+   "flagIds": [
+    "f1214planter"
+   ],
+   "feedback": "Approved by Steven in chat. Files already in place (snapshot 1c4f5da); NIGHTSHIFT.md has the one-time steps: rebuild-doghouse last, check, then shipped."
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-18T08:54:18Z",
-   "lane": "cloud",
-   "mode": "off",
-   "summary": "Skipped: night shift is off",
-   "items": []
-  },
-  {
-   "at": "2026-11-19T08:56:50Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Filed 5 Siri notes and built one proposal: longer flags for brain dumps.",
-   "items": [
-    {
-     "kind": "proposed",
-     "project": "Flag Hub",
-     "text": "Longer flags: 8,000 characters, long ones fold with Show all."
-    }
-   ]
-  },
-  {
-   "at": "2026-11-20T08:57:18Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Merged longer flags into the Hub and built one proposal: a calmer battle idle animation.",
-   "items": [
-    {
-     "kind": "merged",
-     "project": "Flag Hub",
-     "text": "Longer flags with Show all are live (the live-site check couldn't load from the cloud; tested locally)."
-    },
-    {
-     "kind": "proposed",
-     "project": "Study Decks",
-     "text": "Slower breathe and pose swap so fighters stop fidgeting."
-    },
-    {
-     "kind": "fixed",
-     "project": "Study Decks",
-     "text": "Noted your love of diagram questions for future decks."
-    }
-   ]
-  },
-  {
-   "at": "2026-11-20T21:23:23Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Quiet night: nothing approved or sent back, and no cloud flags or ideas ready to work.",
-   "items": []
-  },
-  {
-   "at": "2026-11-20T21:33:34Z",
-   "lane": "cloud",
-   "mode": "big",
-   "summary": "Shipped the calmer battle idle you approved and left two suggestions.",
-   "items": [
-    {
-     "kind": "merged",
-     "project": "Study Decks",
-     "text": "Calmer battle idle is live (tested locally; the live site can't load from the cloud)."
-    },
-    {
-     "kind": "suggested",
-     "project": "Music Space",
-     "text": "A 5-minute keep-it-warm session for busy days."
-    },
-    {
-     "kind": "suggested",
-     "project": "Spotify",
-     "text": "Build your concert playlists from the real setlists."
-    }
-   ]
-  },
-  {
-   "at": "2026-11-21T09:00:05Z",
-   "lane": "cloud",
-   "mode": "big",
-   "summary": "Built two of your planted ideas as proposals, did two helper write-ups, and left two suggestions.",
-   "items": [
-    {
-     "kind": "proposed",
-     "project": "Music Space",
-     "text": "Short on time? 5-minute warm-up button, ready for a look."
-    },
-    {
-     "kind": "proposed",
-     "project": "Study Decks",
-     "text": "Echo Hall trial room built from your misses, ready for a look."
-    },
-    {
-     "kind": "fixed",
-     "project": "Flag Hub",
-     "text": "Brain dump splitter plan and drop-in step: notes/c1120dump.md."
-    },
-    {
-     "kind": "fixed",
-     "project": "Spotify",
-     "text": "Concert playlists: the exact-setlist way, in notes/c1120concerts.md."
-    },
-    {
-     "kind": "suggested",
-     "project": "Bulk Manager",
-     "text": "Show when Health Sync last ran."
-    },
-    {
-     "kind": "suggested",
-     "project": "Unsorted",
-     "text": "Help pick a backup for all your repos."
-    }
-   ]
-  },
   {
    "at": "2026-11-22T09:25:00Z",
    "lane": "cloud",
@@ -3136,6 +3157,24 @@
    ]
   },
   {
+   "at": "2026-12-12T10:30:00Z",
+   "lane": "pc",
+   "mode": "light",
+   "summary": "Light run: answered the Apollo startup question (it starts on its own) and built a fix plan for the black Steam screen as a proposal.",
+   "items": [
+    {
+     "kind": "fixed",
+     "project": "HomeBox",
+     "text": "Apollo doesn't need to join the startup: Windows already starts it as a service at boot."
+    },
+    {
+     "kind": "proposed",
+     "project": "HomeBox",
+     "text": "Steam tile black screen: a 1-minute Steam setting to try, plus a ready switch to Steam's normal window if that fails."
+    }
+   ]
+  },
+  {
    "at": "2026-12-13T08:58:00Z",
    "lane": "cloud",
    "mode": "light",
@@ -3154,6 +3193,24 @@
    ]
   },
   {
+   "at": "2026-12-13T10:25:00Z",
+   "lane": "pc",
+   "mode": "light",
+   "summary": "Light run: built the hide-the-paw-without-a-controller fix (live, waiting on one last check) and a proposal to stop the helper freezing after rebuilds.",
+   "items": [
+    {
+     "kind": "failed",
+     "project": "HomeBox",
+     "text": "Paw now hides when no controller is on; it's built and running, but the final check didn't run because the helper froze."
+    },
+    {
+     "kind": "proposed",
+     "project": "HomeBox",
+     "text": "Night shift helper: stop it freezing after a Doghouse rebuild (a PC restart unfreezes it for now)."
+    }
+   ]
+  },
+  {
    "at": "2026-12-14T09:20:00Z",
    "lane": "cloud",
    "mode": "light",
@@ -3168,6 +3225,98 @@
      "kind": "failed",
      "project": "Jam Index",
      "text": "YouTube Music to YouTube button not changed: this run has no access to the Dance-index repo."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-14T20:55:00Z",
+   "lane": "pc",
+   "mode": "big",
+   "summary": "Proposals-only night because the vault backup is 36 hours old: built new snow, rain and clouds for the Doghouse, made the wizard come back when RetroBat closes, and found why the wizard opens slowly.",
+   "items": [
+    {
+     "kind": "failed",
+     "project": "HomeBox",
+     "text": "The vault backup last ran Dec 13 at 1:31 AM, so nothing on the PC was changed tonight."
+    },
+    {
+     "kind": "proposed",
+     "project": "HomeBox",
+     "text": "Real snow with drifts and tile caps, better rain and drifting clouds, plus a Try the weather button."
+    },
+    {
+     "kind": "proposed",
+     "project": "RetroBat Wizard",
+     "text": "The wizard pops back up in front when you quit RetroBat."
+    },
+    {
+     "kind": "failed",
+     "project": "HomeBox",
+     "text": "Hub notes from Dec 12-14 (including the Steam and helper proposals) were stuck on the PC; they come in through the new night shift inbox."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-14T23:30:00Z",
+   "lane": "pc",
+   "mode": "heavy",
+   "summary": "Extra proposals-only run while the backup catches up: found why the Wizard opens slowly and built the fix, found why Poptropica had ads, and planned the Wizard video.",
+   "items": [
+    {
+     "kind": "proposed",
+     "project": "RetroBat Wizard",
+     "text": "The Wizard opens up to 35 seconds faster after a play session."
+    },
+    {
+     "kind": "proposed",
+     "project": "RetroBat",
+     "text": "Browser games get the uBlock Origin Lite ad blocker with one click from you."
+    },
+    {
+     "kind": "proposed",
+     "project": "RetroBat Wizard",
+     "text": "Wizard video: a 3-clip recording plan, with two quick questions for you on the flag."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-15T03:10:00Z",
+   "lane": "pc",
+   "mode": "heavy",
+   "summary": "Built the Ctrl+Alt+F flag planter for the whole PC as a proposal (it compiles with the real Doghouse code), ready to go in right after the helper fix.",
+   "items": [
+    {
+     "kind": "proposed",
+     "project": "HomeBox",
+     "text": "Ctrl+Alt+F anywhere on the PC opens a flag card with a screenshot; flags reach the Hub each night."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-15T03:30:00Z",
+   "lane": "pc",
+   "mode": "heavy",
+   "summary": "Live with Steven: applied the helper fix, the new weather and the Steam tile fix, reworked the flag planter into a movable Ctrl+Alt+F dock with screenshot markup, and set it to switch on in tonight's rebuild.",
+   "items": [
+    {
+     "kind": "shipped",
+     "project": "HomeBox",
+     "text": "Night shift helper no longer freezes after a Doghouse rebuild (once the helper restarts)."
+    },
+    {
+     "kind": "shipped",
+     "project": "HomeBox",
+     "text": "New snow, rain and clouds in the Doghouse, with Try the weather in Settings."
+    },
+    {
+     "kind": "shipped",
+     "project": "HomeBox",
+     "text": "Steam tile opens the library window instead of a black Big Picture screen."
+    },
+    {
+     "kind": "proposed",
+     "project": "HomeBox",
+     "text": "Ctrl+Alt+F flag dock with Flag and Shot (draw on the screenshot); switches on in tonight's rebuild."
     }
    ]
   }

@@ -1655,6 +1655,51 @@
    "status": "open",
    "created": "2026-12-15T02:25:24Z",
    "tip": "If there's no player yet, the audio push hasn't gone out. Check back later."
+  },
+  {
+   "id": "t1215w1",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "New Doghouse weather",
+   "step": "After tonight's rebuild, open the Doghouse > Settings > Behavior > Try the weather. Snow falls at different depths and sways, a big snowflake drifts by now and then, and snow piles up along the bottom over a few minutes.",
+   "status": "open",
+   "created": "2026-12-15T03:30:00Z"
+  },
+  {
+   "id": "t1215w2",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "New Doghouse weather",
+   "step": "Press Try the weather again: rain leans and splashes at the bottom. Again: soft clouds drift across the top. Again: back to the real weather.",
+   "status": "open",
+   "created": "2026-12-15T03:30:00Z"
+  },
+  {
+   "id": "t1215w3",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "New Doghouse weather",
+   "step": "Switch the look to a light one (and Gouache). The snow is still easy to see, in slate blue or paint colors.",
+   "status": "open",
+   "created": "2026-12-15T03:30:00Z"
+  },
+  {
+   "id": "t1215s1",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Steam tile library window",
+   "step": "Open the Steam tile in the Doghouse. Steam opens on your game list (no black screen). Pick a game with couch mouse; closing Steam's window brings you back to the Doghouse.",
+   "status": "open",
+   "created": "2026-12-15T03:30:00Z"
+  },
+  {
+   "id": "t1215a1",
+   "app": "retrobat",
+   "lane": "pc",
+   "for": "Ad blocker for browser games",
+   "step": "Double-click R:\\HomeBox\\_nightshift\\proposals\\n1214adblock\\Add ad blocker to browser games.bat, click Add to Chrome, then open Poptropica from RetroBat. The ads are gone or mostly gone.",
+   "status": "open",
+   "created": "2026-12-15T03:30:00Z"
   }
  ],
  "guides": {
