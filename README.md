@@ -36,9 +36,13 @@ Optional hooks: `Kit.tray.add({id, icon, label, onClick})`, `Kit.theme.reroll()`
 
 | Mode | What runs |
 |---|---|
-| Off | Nothing (the runs stop without writing anything) |
-| Light | Cloud: up to 2 items a night. PC: 1 |
-| Go Big | Cloud: up to 5, PC: up to 3, plus a few suggestions when there's room |
+| Off (grey, no bars) | Nothing (the runs stop without writing anything) |
+| Light (green, 1 bar) | Cloud: up to 2 items a night. PC: 2 |
+| Medium (yellow, 2 bars) | Cloud: up to 5, PC: up to 4, plus a few suggestions when there's room |
+| Heavy (red, 3 bars) | Cloud: up to 8, PC: up to 8 (up to 4 new proposals each). For clearing a backlog |
+
+Each run has its own switch: `mode` (cloud) and `pcMode` (PC) in status.json. The old value "big" means Medium.
+The PC run can't rewrite the big data/flags.json, so it drops one small JSON note per run in `data/inbox/`. The Hub folds those in (and deletes them) the moment it opens; the cloud run does the same each night as a backup.
 
 - Order every night: his decisions (approved, sent back) → priority flags → normal flags → suggestions. Focus apps go first inside every step; paused apps are skipped.
 - Small, low-risk fixes ship directly. Anything bigger becomes a proposal in the Hub.
