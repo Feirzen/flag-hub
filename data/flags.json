@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxo7ueyk",
+   "project": "Study Decks",
+   "text": "Whenever I get asked a confidence check AND discover a new scroll at the same time, ask the confidence check first, and AFTER do the new scroll. I just erad about a new concept for 5 min, and then got asked about the last question which I already forgot lol",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-15T04:43:11.804Z",
+   "where": {
+    "app": "study-decks",
+    "page": "https://study-decks.wills-steven02.workers.dev/",
+    "element": null,
+    "says": null,
+    "screen": "1536x864 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxo78q7z",
    "project": "Study Decks",
    "text": "For any audio that plays, I'd love to get a button next to the speed for CC (captions) and then get one line at a time of captions at the bottom of the screen if enabled. Then, if I scroll and the player goes to the bottom, the player goes under the captions and they keep going along with what I'm hearing at the same time. Maybe also add a Aa button to size up or down the captions, making them take more or less of the screen.",
