@@ -489,6 +489,29 @@
     "scribe scheduler",
     "scribe schedule"
    ]
+  },
+  {
+   "id": "timing-slider",
+   "name": "Timing Slider",
+   "labels": [
+    "Timing Slider"
+   ],
+   "lane": "cloud",
+   "state": "off",
+   "glyph": "build",
+   "url": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
+   "vision": {
+    "never": [
+     "Stays a private claude.ai page, never shared or public"
+    ],
+    "now": [
+     "One-off planning page, done unless you want changes"
+    ],
+    "for": "Private page with a start date slider that shows how a start date lines up with the 2027 plans."
+   },
+   "say": [
+    "timing slider"
+   ]
   }
  ],
  "otherSay": {

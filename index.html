@@ -25,7 +25,7 @@
   --flag:#ff5a3c; --flagInk:#ffffff; --flagBg:color-mix(in srgb,#ff5a3c 15%,var(--card));
   --okc:var(--ok,#4fd1a0); --okBg:color-mix(in srgb,var(--okc) 15%,var(--card)); --warn:var(--star,#f2b544); --warnBg:color-mix(in srgb,var(--warn) 15%,var(--card));
   --teal:#2bb5a0; --tealInk:color-mix(in srgb,#2bb5a0 78%,var(--ink)); --tealBg:color-mix(in srgb,#2bb5a0 16%,var(--card));
-  --off:var(--muted,#7d7d89); --big:#8b6cff; --bigBg:color-mix(in srgb,#8b6cff 16%,var(--card));
+  --off:var(--muted,#7d7d89); --hot:var(--bad,#ef5b5b); --big:#8b6cff; --bigBg:color-mix(in srgb,#8b6cff 16%,var(--card));
   --fd:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif; --fb:"Instrument Sans",ui-sans-serif,system-ui,sans-serif; --fm:"JetBrains Mono",ui-monospace,Menlo,monospace;
 }
 *{box-sizing:border-box}
@@ -44,13 +44,17 @@ h2 span.n{font:500 12px var(--fm);letter-spacing:0;color:var(--ink3);text-transf
 .mode{border:1.5px solid var(--line);background:var(--card2);color:var(--ink);border-radius:14px;padding:12px 8px 10px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;font:600 15px var(--fd);transition:transform .15s,border-color .2s,background .2s}
 .mode small{font:400 11.5px/1.3 var(--fb);color:var(--ink3);text-align:center}
 .mode:active{transform:scale(.97)}
-.mode[aria-pressed="true"][data-m="off"]{border-color:var(--off);background:var(--card)}
-.mode[aria-pressed="true"][data-m="light"]{border-color:var(--okc);background:var(--okBg)}
-.mode[aria-pressed="true"][data-m="big"]{border-color:var(--big);background:var(--bigBg)}
-.dot{width:10px;height:10px;border-radius:50%;background:var(--line)}
-.mode[aria-pressed="true"][data-m="off"] .dot{background:var(--off)}
-.mode[aria-pressed="true"][data-m="light"] .dot{background:var(--okc)}
-.mode[aria-pressed="true"][data-m="big"] .dot{background:var(--big)}
+/* night shift switch (2026-12-14): Off, Light, Medium, Heavy. Grey, green, yellow, red, with signal bars like cell service */
+.mode{--mc:var(--off)}
+.mode[data-m="light"]{--mc:var(--okc)}
+.mode[data-m="medium"]{--mc:var(--warn)}
+.mode[data-m="heavy"]{--mc:var(--hot)}
+.mode[aria-pressed="true"]{border-color:var(--mc);background:color-mix(in srgb,var(--mc) 15%,var(--card))}
+.bars{display:inline-flex;align-items:flex-end;gap:2px;height:13px;flex:none}
+.bars i{display:block;width:4px;border-radius:1.5px;background:var(--line);transition:background .25s,opacity .25s}
+.bars i:nth-child(1){height:5px}.bars i:nth-child(2){height:9px}.bars i:nth-child(3){height:13px}
+.bars i.lit{background:var(--mc);opacity:.45}
+.mode[aria-pressed="true"] .bars i.lit{opacity:1}
 .lastrun{font-size:13px;color:var(--ink2);margin:0}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{border:1px solid var(--line);background:var(--card2);color:var(--ink2);border-radius:999px;padding:6px 11px;font:500 13px var(--fb);cursor:pointer;transition:background .15s,color .15s,border-color .15s}
@@ -401,9 +405,10 @@ header{padding-right:120px}
 .fy .ic{background:var(--card);width:34px;height:34px}
 .fy .more{font-size:12.5px;color:var(--tealInk);font-weight:600}
 /* tonight */
-.modes.compact{grid-template-columns:repeat(3,1fr)}
+.modes.compact{grid-template-columns:repeat(4,1fr);gap:6px}
 .modelane{display:flex;align-items:center;gap:10px;margin:0 0 8px}.modelane .mlab{flex:0 0 86px;display:flex;align-items:center;gap:6px;font:600 13px var(--fb);color:var(--ink2)}.modelane .modes{flex:1;margin:0}
-.modes.compact .mode{padding:9px 6px;font-size:14px;flex-direction:row;justify-content:center;gap:7px}
+.modes.compact .mode{padding:9px 4px;font-size:13.5px;flex-direction:row;justify-content:center;gap:6px;min-width:0}
+@media (max-width:560px){.modelane{flex-wrap:wrap;gap:6px}.modelane .mlab{flex:1 0 100%}.modelane .modes{flex:1 0 100%}}
 .tonight{margin-top:0}
 .tl .ln{display:inline-flex;color:var(--ink3);margin-right:4px;vertical-align:-2px}
 .tl .ln svg{width:14px;height:14px}
@@ -485,6 +490,30 @@ header{padding-right:120px}
 .setup ol li{margin:6px 0}
 .setup code{font:12.5px var(--fm);background:var(--card2);border:1px solid var(--line);border-radius:6px;padding:1px 5px;word-break:break-all}
 @media (prefers-reduced-motion:reduce){.fy .slide{transition:none}.view{animation:none}}
+/* widgets on app pages (2026-12-14) */
+.wg{display:flex;gap:14px;align-items:flex-start;padding:12px;background:var(--card2);border:1px solid var(--line);border-radius:14px;animation:in .3s ease}
+.wgv{flex:none;width:146px;display:flex;justify-content:center}
+.wgm{--c:var(--teal);position:relative;border-radius:18px;padding:9px;display:flex;flex-direction:column;gap:6px;overflow:hidden;background:linear-gradient(150deg,color-mix(in srgb,var(--c) 30%,var(--card)) 0%,var(--card) 70%);border:1px solid color-mix(in srgb,var(--c) 35%,var(--line));box-shadow:0 8px 22px -12px color-mix(in srgb,var(--c) 60%,transparent),inset 0 1px 0 rgba(255,255,255,.12)}
+.wgm::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.10) 45%,transparent 60%);transform:translateX(-100%);animation:wgsheen 5s ease-in-out 1s infinite;pointer-events:none}
+@keyframes wgsheen{0%,70%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+.wgm.small{width:68px;height:68px}.wgm.medium{width:146px;height:68px}.wgm.large{width:146px;height:153px}
+.wgm .wgt{display:flex;align-items:center;gap:6px;font:600 10px/1.1 var(--fb);color:var(--ink)}
+.wgm .wgt i{flex:none;width:16px;height:16px;border-radius:5px;overflow:hidden;display:grid;place-items:center}
+.wgm .wgt i img,.wgm .wgt i>span{width:100%;height:100%;object-fit:cover}
+.wgm .wgt b{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:600}
+.wgm .ln{height:5px;border-radius:3px;background:color-mix(in srgb,var(--ink) 18%,transparent)}
+.wgm .ln.c{background:color-mix(in srgb,var(--c) 70%,transparent)}
+.wgi{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
+.wgi h3{margin:0;font:600 15px var(--fd);color:var(--ink);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.wgi h3 .tag{font:500 11.5px var(--fb)}
+.wgi p{margin:0;font-size:13px;color:var(--ink2)}
+.wgi .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.wgi details{font-size:13px;color:var(--ink2)}
+.wgi summary{cursor:pointer;color:var(--ink3);font-size:12.5px}
+.wgi ol{margin:6px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+.btn.wgok{background:var(--okc);color:#0b1410}
+@media (max-width:420px){.wg{flex-direction:column}.wgv{width:100%;justify-content:flex-start}}
+@media (prefers-reduced-motion:reduce){.wgm::after{animation:none;display:none}}
 </style>
 </head>
 <body class="v3">
@@ -721,8 +750,11 @@ function openShots(p, start) {
 }
 
 /* ================= tonight's plan ================= */
-const BUDGET = { cloud: { light: 2, big: 5 }, pc: { light: 1, big: 3 } };
-const MODE_NAME = { off: "Off", light: "Light", big: "Heavy" };
+const BUDGET = { cloud: { light: 2, medium: 5, heavy: 8 }, pc: { light: 2, medium: 4, heavy: 8 } };
+const MODES = ["off", "light", "medium", "heavy"];
+const MODE_NAME = { off: "Off", light: "Light", medium: "Medium", heavy: "Heavy" };
+const normMode = m => (m === "big" ? "medium" : MODES.includes(m) ? m : null);   /* "big" was the old name for Medium */
+const bars = m => `<span class="bars" aria-hidden="true">${[1, 2, 3].map(n => `<i${n <= MODES.indexOf(m) ? ' class="lit"' : ""}></i>`).join("")}</span>`;
 const modeOf = lane => (lane === "pc" ? S.pcMode : S.mode);   /* two switches: cloud run (status.mode) and PC run (status.pcMode) */
 const skipped = f => f.skipUntil && new Date(f.skipUntil) > new Date();
 function tonightLines(lane) {
@@ -755,11 +787,11 @@ function tonightBox() {
     if (S.mode === "off") lines.push(`<div class="tl more"><span class="ln">${ICON.cloudS}</span><span>Cloud run is off tonight</span></div>`);
     if (S.pcMode === "off") lines.push(`<div class="tl more"><span class="ln">${ICON.pcS}</span><span>PC run is off tonight</span></div>`);
     if (later) lines.push(`<div class="tl more"><span></span><span>${later} more wait${later === 1 ? "s" : ""} for another night</span></div>`);
-    if (S.mode === "big") lines.push(`<div class="tl more"><span class="k" style="color:var(--clIdea)">✦</span><span>Plus a few ideas from Claude if there's room</span></div>`);
+    if (["medium", "heavy"].includes(S.mode)) lines.push(`<div class="tl more"><span class="k" style="color:var(--clIdea)">✦</span><span>Plus a few ideas from Claude if there's room</span></div>`);
     body = lines.length ? lines.join("") : `<p class="note" style="margin:0">Nothing to do tonight.</p>`;
   }
   return `<section aria-labelledby="ns"><h2 id="ns"><span class="ht"><i class="hd" style="--c:var(--big)"></i>Tonight</span><span class="n" id="modeSaved"></span></h2>
-    ${[["cloud", "Cloud run"], ["pc", "PC run"]].map(([ln, nm]) => `<div class="modelane"><span class="mlab"><span class="ln">${ln === "pc" ? ICON.pcS : ICON.cloudS}</span>${nm}</span><div class="modes compact" role="group" aria-label="${nm}">${["off", "light", "big"].map(m => `<button class="mode" data-lane="${ln}" data-m="${m}" aria-pressed="${modeOf(ln) === m}"><span class="dot"></span>${MODE_NAME[m]}</button>`).join("")}</div></div>`).join("")}
+    ${[["cloud", "Cloud run"], ["pc", "PC run"]].map(([ln, nm]) => `<div class="modelane"><span class="mlab"><span class="ln">${ln === "pc" ? ICON.pcS : ICON.cloudS}</span>${nm}</span><div class="modes compact" role="group" aria-label="${nm}">${MODES.map(m => `<button class="mode" data-lane="${ln}" data-m="${m}" aria-pressed="${modeOf(ln) === m}">${bars(m)}${MODE_NAME[m]}</button>`).join("")}</div></div>`).join("")}
     <div class="tonight" id="tonight">${body}</div>
     ${last ? `<details><summary>Last run ${ago(last.at)}: ${esc(last.summary || "")}</summary><div class="digest">${items.map(i => `<div class="dl"><span class="dk ${esc(i.kind)}">${esc(i.kind)}</span><span><b style="font-weight:600;color:var(--ink)">${esc(i.project)}</b> ${esc(i.text)}</span></div>`).join("") || '<p class="note">Nothing in the last day.</p>'}</div></details>` : ""}
   </section>`;
@@ -879,6 +911,70 @@ function labelRows() {
     return `<div class="lab" data-lab="${esc(p)}"><input type="color" value="${colorOf(p)}" aria-label="Color for ${esc(p)}"><input type="text" value="${esc(p)}" maxlength="40" aria-label="Name"><span class="ln" title="open flags">${n[p] || 0}</span>${p === "Unsorted" ? `<span class="ic" style="visibility:hidden"></span>` : `<button class="ic ${sure ? "sure" : ""}" data-lab-del aria-label="${sure ? "Tap again to delete" : "Delete label"}">${ICON.del}</button>`}</div>`; }).join("");
 }
 
+/* ================= WIDGETS (Scriptable) on app pages =================
+   Each one is read straight from its repo's main branch when you tap Copy, so it's always the newest code.
+   To add one: put it here under the app's id. size: small | medium | large. script: the name to give it in Scriptable. */
+const WIDGETS = {
+  "flag-hub": [
+    { name: "Flag Hub Large", size: "large", script: "Flag Hub Large", src: "Feirzen/flag-hub/main/scriptable/flag-hub-large-widget.js", about: "Night shift setting, proposals waiting on you, and your open flags." },
+    { name: "Night Shift", size: "medium", script: "Night Shift", src: "Feirzen/flag-hub/main/scriptable/night-shift-widget.js", about: "The night shift switch (cloud and PC) and any proposals waiting on you." },
+  ],
+  "music-space": [
+    { name: "Campfire", size: "medium", script: "Campfire", src: "Feirzen/music-space/main/widgets/Campfire Widget.js", about: "How campfire-ready you are, your 3-a-week sessions, and your next lesson. Small works too." },
+  ],
+  "bulk-manager": [
+    { name: "Bulk", size: "medium", script: "Bulk", src: "Feirzen/bulk-manager/main/widget/widget.js", about: "Today's numbers at a glance; tap it to open the dashboard.", tap: true },
+  ],
+  "interview-prep": [
+    { name: "Interview Prep", size: "medium", script: "Interview Prep", src: "Feirzen/interview-prep/main/widget/interview-prep-widget.js", about: "Today's track, with Heard / Aloud / Shaky / Okay / Solid marks." },
+  ],
+};
+const W_CODE = {};
+const wRaw = w => "https://raw.githubusercontent.com/" + w.src.split("/").map(encodeURIComponent).join("/");
+const wGit = w => { const [o, r, br, ...rest] = w.src.split("/"); return `https://github.com/${o}/${r}/blob/${br}/${rest.map(encodeURIComponent).join("/")}`; };
+function wFetch(w) {
+  if (!W_CODE[w.src]) W_CODE[w.src] = fetch(wRaw(w) + "?t=" + Date.now(), { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(t => (W_CODE[w.src] = { text: t }, t)).catch(e => { delete W_CODE[w.src]; throw e; });
+  return W_CODE[w.src].text != null ? Promise.resolve(W_CODE[w.src].text) : W_CODE[w.src];
+}
+function widgetCard(a, w, i) {
+  const c = colorOf(labelsOf(a)[0]), big = w.size === "large", sm = w.size === "small";
+  const lines = big ? ["c", "", "", "c", "", ""] : sm ? ["c", ""] : ["c", ""];
+  const SZ = { small: "Small", medium: "Medium", large: "Large" }[w.size] || w.size;
+  return `<div class="wg" data-wg="${esc(a.id)}:${i}">
+    <div class="wgv" aria-hidden="true"><div class="wgm ${esc(w.size)}" style="--c:${c}"><div class="wgt"><i>${appIcon(a)}</i>${sm ? "" : `<b>${esc(w.name)}</b>`}</div>${lines.map((k, j) => `<span class="ln ${k}" style="width:${[78, 56, 90, 64, 82, 48][j]}%"></span>`).join("")}</div></div>
+    <div class="wgi"><h3>${esc(w.name)} <span class="tag">${SZ}</span></h3>${w.about ? `<p>${esc(w.about)}</p>` : ""}
+      <div class="row"><button class="btn sm" data-wcopy="${esc(a.id)}:${i}">Copy code</button><a class="btn sm ghost" href="${esc(wGit(w))}" target="_blank" rel="noopener">See it on GitHub</a></div>
+      <details><summary>How to add or update it</summary><ol>
+        <li>Tap <b>Copy code</b>, then open Scriptable.</li>
+        <li>Already have it? Open your “${esc(w.script)}” script, select all, paste, Done.</li>
+        <li>New? Tap + (top right), paste, name it “${esc(w.script)}”, Done.</li>
+        <li>Long-press the home screen, +, Scriptable, pick <b>${SZ}</b>, Add Widget.</li>
+        <li>Long-press the widget, Edit Widget, set Script to “${esc(w.script)}”${w.tap ? " and When Interacting to Run Script" : ""}.</li>
+      </ol></details></div></div>`;
+}
+function widgetSection(a) {
+  const ws = WIDGETS[a.id] || []; if (!ws.length) return "";
+  ws.forEach(w => { if (!W_CODE[w.src]) wFetch(w).catch(() => {}); });   /* ready before the tap, so iPhone lets the copy through */
+  return `<section class="wgs"><h2><span class="ht"><i class="hd" style="--c:var(--big)"></i>Widgets</span><span class="n">${ws.length}</span></h2>
+    <p class="note">Scriptable widgets for your home screen. Copy always grabs the newest code.</p>${ws.map((w, i) => widgetCard(a, w, i)).join("")}</section>`;
+}
+async function wCopy(btn) {
+  const [id, i] = btn.dataset.wcopy.split(":"), w = (WIDGETS[id] || [])[+i]; if (!w) return;
+  const done = ok => { btn.textContent = ok ? "Copied ✓" : "Couldn't copy"; btn.classList.toggle("wgok", ok); setTimeout(() => { btn.textContent = "Copy code"; btn.classList.remove("wgok"); }, 2200); };
+  const ready = W_CODE[w.src] && W_CODE[w.src].text;
+  try {
+    if (ready != null) await navigator.clipboard.writeText(ready);
+    else if (window.ClipboardItem) await navigator.clipboard.write([new ClipboardItem({ "text/plain": wFetch(w).then(t => new Blob([t], { type: "text/plain" })) })]);
+    else await navigator.clipboard.writeText(await wFetch(w));
+    done(true);
+  } catch (e) {
+    try { const t = ready != null ? ready : await wFetch(w), ta = Object.assign(document.createElement("textarea"), { value: t }); ta.setAttribute("readonly", ""); ta.style.cssText = "position:fixed;top:0;left:0;opacity:0";
+      document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, t.length); const ok = document.execCommand("copy"); ta.remove(); done(ok); } catch (e2) { done(false); }
+  }
+}
+document.addEventListener("click", e => { const b = e.target.closest("[data-wcopy]"); if (b) { e.preventDefault(); wCopy(b); } });
+
 /* ================= APP PAGE ================= */
 function somedayCard(f) {
   if (isConcept(f)) {
@@ -929,6 +1025,7 @@ function appView(id) {
       <p class="note"><span style="color:var(--mineIdea)">Blue</span> ideas are yours. <span style="color:var(--clIdea)">Orange</span> ones are Claude's: plant one and it becomes a real flag, or turn it down for good.</p>
       <div class="someday">${ideas.map(somedayCard).join("") || '<p class="empty">No ideas yet.</p>'}</div></section>
     ${shipped.length ? `<section><h2><span class="ht"><i class="hd" style="--c:var(--okc)"></i>Shipped lately</span></h2><div>${shipped.map(s => `<div class="ship"><i>✓</i><span>${esc(s.t)}</span><span class="note" style="margin-left:auto;flex:none">${ago(s.at)}</span></div>`).join("")}</div></section>` : ""}
+    ${widgetSection(a)}
     <button class="addbtn" data-raise="${esc(labelsOf(a)[0])}">+ Raise a flag for ${esc(a.name)}</button>
   </div>`;
 }
@@ -1294,6 +1391,47 @@ async function pullSiri() {
   for (const g of sure) await delSiri(g);
   S.siri = unsure; if (route().v === "apps") render();
 }
+/* ================= night shift inbox (2026-12-14) =================
+   The PC night shift can't rewrite the big data/flags.json, so it drops small notes in data/inbox/
+   (one JSON file per run). The Hub folds them in the moment it opens, then deletes them; the cloud
+   run does the same each night as a backup. Folding twice changes nothing. A note looks like:
+   { flags: {<id>: {fields to set}}, newFlags: [flag], proposals: {<id>: {proposal or fields}}, runs: [run], tests: [step] } */
+let inboxBusy = false;
+async function pullInbox() {
+  if (!store.token() || inboxBusy) return;
+  inboxBusy = true;
+  try {
+    let files;
+    try { const r = await fetch(API_C + "data/inbox?ref=main&t=" + Date.now(), { headers: ghHead(), cache: "no-store" }); if (!r.ok) return; files = (await r.json()).filter(f => f.type === "file" && /\.json$/.test(f.name)); } catch (e) { return; }
+    const got = [];
+    for (const f of files) { try { const r = await fetch(API_C + f.path + "?ref=main&t=" + Date.now(), { headers: ghHead(), cache: "no-store" }); const j = await r.json(); const u = JSON.parse(b64dec(j.content)); if (u && typeof u === "object") got.push({ path: f.path, name: f.name, sha: j.sha, u }); } catch (e) {} }
+    if (!got.length) return;
+    if (!await save(d => { got.forEach(g => foldInbox(d, g.u)); }, "Night shift inbox: " + got.map(g => g.name).join(", "))) return;
+    const tests = got.flatMap(g => Array.isArray(g.u.tests) ? g.u.tests : []);
+    if (tests.length) {
+      try { await store.change("data/tests.json", t => { t.tests = t.tests || []; const have = new Set(t.tests.map(x => x.id)); tests.forEach(x => { if (x && x.id && !have.has(x.id)) { t.tests.push(x); have.add(x.id); } }); }, "Night shift inbox: To test steps"); }
+      catch (e) { return; }   /* keep the notes, so the steps are folded in next time */
+    }
+    for (const g of got) { try { await fetch(API_C + g.path, { method: "DELETE", headers: { ...ghHead(), "Content-Type": "application/json" }, body: JSON.stringify({ message: "Night shift inbox: folded in " + g.name, sha: g.sha, branch: "main" }) }); } catch (e) {} }
+  } finally { inboxBusy = false; }
+}
+function foldInbox(d, u) {
+  d.flags = d.flags || []; d.proposals = d.proposals || []; d.runs = d.runs || [];
+  const flag = id => d.flags.find(x => x.id === id);
+  Object.entries(u.flags || {}).forEach(([id, ch]) => { const f = flag(id); if (f && ch && typeof ch === "object") Object.assign(f, ch); });
+  (Array.isArray(u.newFlags) ? u.newFlags : []).forEach(f => { if (f && f.id && !flag(f.id)) d.flags.unshift(f); });
+  Object.entries(u.proposals || {}).forEach(([id, p]) => {
+    if (!p || typeof p !== "object") return;
+    const have = d.proposals.find(x => x.id === id);
+    if (!have) { if (p.title) d.proposals.push({ ...p, id }); return; }
+    const ch = { ...p };
+    if (ch.status === "waiting" && have.status && have.status !== "waiting") delete ch.status;   /* never undo his decision */
+    Object.assign(have, ch);
+  });
+  (Array.isArray(u.runs) ? u.runs : u.run ? [u.run] : []).forEach(r => { if (r && r.at && !d.runs.some(x => x.at === r.at && (x.lane || "") === (r.lane || ""))) d.runs.push(r); });
+  d.runs.sort((a, b) => (a.at || "").localeCompare(b.at || "")); if (d.runs.length > 30) d.runs = d.runs.slice(-30);
+  return d;
+}
 async function delSiri(g) { try { await fetch(API_C + g.path, { method: "DELETE", headers: { ...ghHead(), "Content-Type": "application/json" }, body: JSON.stringify({ message: "Siri inbox: sorted " + g.name, sha: g.sha, branch: "main" }) }); } catch (e) {} }
 function siriBox() {
   return `<section class="setup"><h2><span class="ht"><i class="hd" style="--c:var(--clIdea)"></i>Siri inbox</span><span class="n">${S.siri.length || ""}</span></h2>
@@ -1338,10 +1476,10 @@ function showConnect(msg) { const c = $("#connect"); c.hidden = false; if (msg) 
 async function load() {
   if (busy) return;
   try { const { data } = await store.read("data/apps.json"); S.apps = data.apps || []; S.otherSay = data.otherSay || {}; } catch (e) {}
-  try { const { data } = await store.read("status.json"); S.mode = data.mode || "light"; S.pcMode = data.pcMode || "off"; } catch (e) {}
+  try { const { data } = await store.read("status.json"); S.mode = normMode(data.mode) || "light"; S.pcMode = normMode(data.pcMode) || "off"; } catch (e) {}
   try { const { data } = await store.read("data/flags.json"); apply(data); }
   catch (e) { if (e.code === "token") showConnect("That key stopped working. Make a new one below."); else $("#syncNote").textContent = "Couldn't reach GitHub. Showing last view."; render(); }
-  if (!busy) pullSiri();
+  if (!busy) pullSiri().then(pullInbox, pullInbox);
 }
 $("#tokenSave").onclick = async () => {
   const t = $("#tokenIn").value.trim(), err = $("#tokenErr");

@@ -12,7 +12,9 @@ const HUB = "https://flag-hub.wills-steven02.workers.dev/";
 const MODES = {
   off:   { label: "Off",    color: "#8a948e", note: "Skipping tonight" },
   light: { label: "Light",  color: "#2fbf7a", note: "Small fixes tonight" },
-  big:   { label: "Go Big", color: "#9b7bff", note: "Bigger builds tonight" },
+  medium: { label: "Medium", color: "#f2b544", note: "Bigger builds tonight" },
+  heavy: { label: "Heavy",  color: "#ef5b5b", note: "Clearing the backlog tonight" },
+  big:   { label: "Medium", color: "#f2b544", note: "Bigger builds tonight" },   // "big" is the old name for Medium
 };
 const FLAG = "#ff5a3c";
 

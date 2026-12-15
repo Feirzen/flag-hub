@@ -7,10 +7,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "One place for every fix, idea and test across your projects, so small stuff gets handled overnight.",
-   "status": "Dec 11: flags open with Ctrl+Alt+F (three-finger tap on phone) as a small draggable card in every Cloudflare app, with a flag list. To test has a 'Passed, with a note' button.",
-   "next": "Try the Flag card steps on To test.",
+   "status": "Dec 14: Widgets section with Copy code buttons for app pages is waiting for your OK.",
+   "next": "Approve or send back the widgets, link buttons and side page flag card proposals.",
    "who": "you",
-   "updated": "2026-12-11T19:40:00Z",
+   "updated": "2026-12-14T09:20:00Z",
    "app": "flag-hub",
    "labels": [
     "Flag Hub"
@@ -146,10 +146,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "Offline mode and Battle fixes shipped. The Battle art revamp is waiting on your hero picks.",
-   "next": "Pick a knight, wizard and ranger from the 6 new designs.",
+   "status": "CHEM 481 Exam 4 (Final) deck is live: 122 questions, 17 lessons, diagrams, checklist, and a 22-question practice exam. All 17 lessons narrated, plus 2 overview tracks.",
+   "next": "Grind the Exam 4 deck. Hero art still waits on your knight, wizard and ranger picks.",
    "who": "you",
-   "updated": "2026-12-10T18:00:00Z",
+   "updated": "2026-12-15T03:46:29Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"
@@ -180,7 +180,18 @@
     {
      "t": "Public version with logins",
      "done": false
+    },
+    {
+     "t": "EXSC 362 Final deck",
+     "done": true
+    },
+    {
+     "t": "CHEM 481 Exam 4 deck",
+     "done": true
     }
+   ],
+   "testGroups": [
+    "study-decks|CHEM 481 Exam 4 deck"
    ]
   },
   {

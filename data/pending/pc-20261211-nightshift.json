@@ -1,5 +1,5 @@
 {
-  "done": false,
+  "done": true,
   "note": "From the PC night shift on 2026-12-11 (it can't write data/flags.json directly from that run). 1) Set proposals n1209steam and n1209jelly to status 'shipped' with shippedAt as given under 'proposals'. 2) On flags c1122dogkb, rem-19 and frbw36pub set status, resolvedAt and resolution exactly as under 'flags'. 3) Append the entry under 'run' to runs (keep only the last 30). 4) Append the steps under 'tests' to data/tests.json tests (skip any id already there). Nothing else.",
   "proposals": {
     "n1209steam": {

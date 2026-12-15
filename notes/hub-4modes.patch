@@ -1,0 +1,161 @@
+diff --git a/README.md b/README.md
+index 13a45f6..cff2d65 100644
+--- a/README.md
++++ b/README.md
+@@ -36,9 +36,13 @@ Optional hooks: `Kit.tray.add({id, icon, label, onClick})`, `Kit.theme.reroll()`
+ 
+ | Mode | What runs |
+ |---|---|
+-| Off | Nothing (the runs stop without writing anything) |
+-| Light | Cloud: up to 2 items a night. PC: 1 |
+-| Go Big | Cloud: up to 5, PC: up to 3, plus a few suggestions when there's room |
++| Off (grey, no bars) | Nothing (the runs stop without writing anything) |
++| Light (green, 1 bar) | Cloud: up to 2 items a night. PC: 2 |
++| Medium (yellow, 2 bars) | Cloud: up to 5, PC: up to 4, plus a few suggestions when there's room |
++| Heavy (red, 3 bars) | Cloud: up to 8, PC: up to 8 (up to 4 new proposals each). For clearing a backlog |
++
++Each run has its own switch: `mode` (cloud) and `pcMode` (PC) in status.json. The old value "big" means Medium.
++The PC run can't rewrite the big data/flags.json, so it drops one small JSON note per run in `data/inbox/`. The Hub folds those in (and deletes them) the moment it opens; the cloud run does the same each night as a backup.
+ 
+ - Order every night: his decisions (approved, sent back) → priority flags → normal flags → suggestions. Focus apps go first inside every step; paused apps are skipped.
+ - Small, low-risk fixes ship directly. Anything bigger becomes a proposal in the Hub.
+diff --git a/index.html b/index.html
+index 122091d..1b4f12a 100644
+--- a/index.html
++++ b/index.html
+@@ -25,7 +25,7 @@
+   --flag:#ff5a3c; --flagInk:#ffffff; --flagBg:color-mix(in srgb,#ff5a3c 15%,var(--card));
+   --okc:var(--ok,#4fd1a0); --okBg:color-mix(in srgb,var(--okc) 15%,var(--card)); --warn:var(--star,#f2b544); --warnBg:color-mix(in srgb,var(--warn) 15%,var(--card));
+   --teal:#2bb5a0; --tealInk:color-mix(in srgb,#2bb5a0 78%,var(--ink)); --tealBg:color-mix(in srgb,#2bb5a0 16%,var(--card));
+-  --off:var(--muted,#7d7d89); --big:#8b6cff; --bigBg:color-mix(in srgb,#8b6cff 16%,var(--card));
++  --off:var(--muted,#7d7d89); --hot:var(--bad,#ef5b5b); --big:#8b6cff; --bigBg:color-mix(in srgb,#8b6cff 16%,var(--card));
+   --fd:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif; --fb:"Instrument Sans",ui-sans-serif,system-ui,sans-serif; --fm:"JetBrains Mono",ui-monospace,Menlo,monospace;
+ }
+ *{box-sizing:border-box}
+@@ -44,13 +44,17 @@ h2 span.n{font:500 12px var(--fm);letter-spacing:0;color:var(--ink3);text-transf
+ .mode{border:1.5px solid var(--line);background:var(--card2);color:var(--ink);border-radius:14px;padding:12px 8px 10px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;font:600 15px var(--fd);transition:transform .15s,border-color .2s,background .2s}
+ .mode small{font:400 11.5px/1.3 var(--fb);color:var(--ink3);text-align:center}
+ .mode:active{transform:scale(.97)}
+-.mode[aria-pressed="true"][data-m="off"]{border-color:var(--off);background:var(--card)}
+-.mode[aria-pressed="true"][data-m="light"]{border-color:var(--okc);background:var(--okBg)}
+-.mode[aria-pressed="true"][data-m="big"]{border-color:var(--big);background:var(--bigBg)}
+-.dot{width:10px;height:10px;border-radius:50%;background:var(--line)}
+-.mode[aria-pressed="true"][data-m="off"] .dot{background:var(--off)}
+-.mode[aria-pressed="true"][data-m="light"] .dot{background:var(--okc)}
+-.mode[aria-pressed="true"][data-m="big"] .dot{background:var(--big)}
++/* night shift switch (2026-12-14): Off, Light, Medium, Heavy. Grey, green, yellow, red, with signal bars like cell service */
++.mode{--mc:var(--off)}
++.mode[data-m="light"]{--mc:var(--okc)}
++.mode[data-m="medium"]{--mc:var(--warn)}
++.mode[data-m="heavy"]{--mc:var(--hot)}
++.mode[aria-pressed="true"]{border-color:var(--mc);background:color-mix(in srgb,var(--mc) 15%,var(--card))}
++.bars{display:inline-flex;align-items:flex-end;gap:2px;height:13px;flex:none}
++.bars i{display:block;width:4px;border-radius:1.5px;background:var(--line);transition:background .25s,opacity .25s}
++.bars i:nth-child(1){height:5px}.bars i:nth-child(2){height:9px}.bars i:nth-child(3){height:13px}
++.bars i.lit{background:var(--mc);opacity:.45}
++.mode[aria-pressed="true"] .bars i.lit{opacity:1}
+ .lastrun{font-size:13px;color:var(--ink2);margin:0}
+ .chips{display:flex;flex-wrap:wrap;gap:6px}
+ .chip{border:1px solid var(--line);background:var(--card2);color:var(--ink2);border-radius:999px;padding:6px 11px;font:500 13px var(--fb);cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+@@ -401,9 +405,10 @@ header{padding-right:120px}
+ .fy .ic{background:var(--card);width:34px;height:34px}
+ .fy .more{font-size:12.5px;color:var(--tealInk);font-weight:600}
+ /* tonight */
+-.modes.compact{grid-template-columns:repeat(3,1fr)}
++.modes.compact{grid-template-columns:repeat(4,1fr);gap:6px}
+ .modelane{display:flex;align-items:center;gap:10px;margin:0 0 8px}.modelane .mlab{flex:0 0 86px;display:flex;align-items:center;gap:6px;font:600 13px var(--fb);color:var(--ink2)}.modelane .modes{flex:1;margin:0}
+-.modes.compact .mode{padding:9px 6px;font-size:14px;flex-direction:row;justify-content:center;gap:7px}
++.modes.compact .mode{padding:9px 4px;font-size:13.5px;flex-direction:row;justify-content:center;gap:6px;min-width:0}
++@media (max-width:560px){.modelane{flex-wrap:wrap;gap:6px}.modelane .mlab{flex:1 0 100%}.modelane .modes{flex:1 0 100%}}
+ .tonight{margin-top:0}
+ .tl .ln{display:inline-flex;color:var(--ink3);margin-right:4px;vertical-align:-2px}
+ .tl .ln svg{width:14px;height:14px}
+@@ -701,8 +706,11 @@ function openShots(p, start) {
+ }
+ 
+ /* ================= tonight's plan ================= */
+-const BUDGET = { cloud: { light: 2, big: 5 }, pc: { light: 1, big: 3 } };
+-const MODE_NAME = { off: "Off", light: "Light", big: "Heavy" };
++const BUDGET = { cloud: { light: 2, medium: 5, heavy: 8 }, pc: { light: 2, medium: 4, heavy: 8 } };
++const MODES = ["off", "light", "medium", "heavy"];
++const MODE_NAME = { off: "Off", light: "Light", medium: "Medium", heavy: "Heavy" };
++const normMode = m => (m === "big" ? "medium" : MODES.includes(m) ? m : null);   /* "big" was the old name for Medium */
++const bars = m => `<span class="bars" aria-hidden="true">${[1, 2, 3].map(n => `<i${n <= MODES.indexOf(m) ? ' class="lit"' : ""}></i>`).join("")}</span>`;
+ const modeOf = lane => (lane === "pc" ? S.pcMode : S.mode);   /* two switches: cloud run (status.mode) and PC run (status.pcMode) */
+ const skipped = f => f.skipUntil && new Date(f.skipUntil) > new Date();
+ function tonightLines(lane) {
+@@ -735,11 +743,11 @@ function tonightBox() {
+     if (S.mode === "off") lines.push(`<div class="tl more"><span class="ln">${ICON.cloudS}</span><span>Cloud run is off tonight</span></div>`);
+     if (S.pcMode === "off") lines.push(`<div class="tl more"><span class="ln">${ICON.pcS}</span><span>PC run is off tonight</span></div>`);
+     if (later) lines.push(`<div class="tl more"><span></span><span>${later} more wait${later === 1 ? "s" : ""} for another night</span></div>`);
+-    if (S.mode === "big") lines.push(`<div class="tl more"><span class="k" style="color:var(--clIdea)">✦</span><span>Plus a few ideas from Claude if there's room</span></div>`);
++    if (["medium", "heavy"].includes(S.mode)) lines.push(`<div class="tl more"><span class="k" style="color:var(--clIdea)">✦</span><span>Plus a few ideas from Claude if there's room</span></div>`);
+     body = lines.length ? lines.join("") : `<p class="note" style="margin:0">Nothing to do tonight.</p>`;
+   }
+   return `<section aria-labelledby="ns"><h2 id="ns"><span class="ht"><i class="hd" style="--c:var(--big)"></i>Tonight</span><span class="n" id="modeSaved"></span></h2>
+-    ${[["cloud", "Cloud run"], ["pc", "PC run"]].map(([ln, nm]) => `<div class="modelane"><span class="mlab"><span class="ln">${ln === "pc" ? ICON.pcS : ICON.cloudS}</span>${nm}</span><div class="modes compact" role="group" aria-label="${nm}">${["off", "light", "big"].map(m => `<button class="mode" data-lane="${ln}" data-m="${m}" aria-pressed="${modeOf(ln) === m}"><span class="dot"></span>${MODE_NAME[m]}</button>`).join("")}</div></div>`).join("")}
++    ${[["cloud", "Cloud run"], ["pc", "PC run"]].map(([ln, nm]) => `<div class="modelane"><span class="mlab"><span class="ln">${ln === "pc" ? ICON.pcS : ICON.cloudS}</span>${nm}</span><div class="modes compact" role="group" aria-label="${nm}">${MODES.map(m => `<button class="mode" data-lane="${ln}" data-m="${m}" aria-pressed="${modeOf(ln) === m}">${bars(m)}${MODE_NAME[m]}</button>`).join("")}</div></div>`).join("")}
+     <div class="tonight" id="tonight">${body}</div>
+     ${last ? `<details><summary>Last run ${ago(last.at)}: ${esc(last.summary || "")}</summary><div class="digest">${items.map(i => `<div class="dl"><span class="dk ${esc(i.kind)}">${esc(i.kind)}</span><span><b style="font-weight:600;color:var(--ink)">${esc(i.project)}</b> ${esc(i.text)}</span></div>`).join("") || '<p class="note">Nothing in the last day.</p>'}</div></details>` : ""}
+   </section>`;
+@@ -1274,6 +1282,47 @@ async function pullSiri() {
+   for (const g of sure) await delSiri(g);
+   S.siri = unsure; if (route().v === "apps") render();
+ }
++/* ================= night shift inbox (2026-12-14) =================
++   The PC night shift can't rewrite the big data/flags.json, so it drops small notes in data/inbox/
++   (one JSON file per run). The Hub folds them in the moment it opens, then deletes them; the cloud
++   run does the same each night as a backup. Folding twice changes nothing. A note looks like:
++   { flags: {<id>: {fields to set}}, newFlags: [flag], proposals: {<id>: {proposal or fields}}, runs: [run], tests: [step] } */
++let inboxBusy = false;
++async function pullInbox() {
++  if (!store.token() || inboxBusy) return;
++  inboxBusy = true;
++  try {
++    let files;
++    try { const r = await fetch(API_C + "data/inbox?ref=main&t=" + Date.now(), { headers: ghHead(), cache: "no-store" }); if (!r.ok) return; files = (await r.json()).filter(f => f.type === "file" && /\.json$/.test(f.name)); } catch (e) { return; }
++    const got = [];
++    for (const f of files) { try { const r = await fetch(API_C + f.path + "?ref=main&t=" + Date.now(), { headers: ghHead(), cache: "no-store" }); const j = await r.json(); const u = JSON.parse(b64dec(j.content)); if (u && typeof u === "object") got.push({ path: f.path, name: f.name, sha: j.sha, u }); } catch (e) {} }
++    if (!got.length) return;
++    if (!await save(d => { got.forEach(g => foldInbox(d, g.u)); }, "Night shift inbox: " + got.map(g => g.name).join(", "))) return;
++    const tests = got.flatMap(g => Array.isArray(g.u.tests) ? g.u.tests : []);
++    if (tests.length) {
++      try { await store.change("data/tests.json", t => { t.tests = t.tests || []; const have = new Set(t.tests.map(x => x.id)); tests.forEach(x => { if (x && x.id && !have.has(x.id)) { t.tests.push(x); have.add(x.id); } }); }, "Night shift inbox: To test steps"); }
++      catch (e) { return; }   /* keep the notes, so the steps are folded in next time */
++    }
++    for (const g of got) { try { await fetch(API_C + g.path, { method: "DELETE", headers: { ...ghHead(), "Content-Type": "application/json" }, body: JSON.stringify({ message: "Night shift inbox: folded in " + g.name, sha: g.sha, branch: "main" }) }); } catch (e) {} }
++  } finally { inboxBusy = false; }
++}
++function foldInbox(d, u) {
++  d.flags = d.flags || []; d.proposals = d.proposals || []; d.runs = d.runs || [];
++  const flag = id => d.flags.find(x => x.id === id);
++  Object.entries(u.flags || {}).forEach(([id, ch]) => { const f = flag(id); if (f && ch && typeof ch === "object") Object.assign(f, ch); });
++  (Array.isArray(u.newFlags) ? u.newFlags : []).forEach(f => { if (f && f.id && !flag(f.id)) d.flags.unshift(f); });
++  Object.entries(u.proposals || {}).forEach(([id, p]) => {
++    if (!p || typeof p !== "object") return;
++    const have = d.proposals.find(x => x.id === id);
++    if (!have) { if (p.title) d.proposals.push({ ...p, id }); return; }
++    const ch = { ...p };
++    if (ch.status === "waiting" && have.status && have.status !== "waiting") delete ch.status;   /* never undo his decision */
++    Object.assign(have, ch);
++  });
++  (Array.isArray(u.runs) ? u.runs : u.run ? [u.run] : []).forEach(r => { if (r && r.at && !d.runs.some(x => x.at === r.at && (x.lane || "") === (r.lane || ""))) d.runs.push(r); });
++  d.runs.sort((a, b) => (a.at || "").localeCompare(b.at || "")); if (d.runs.length > 30) d.runs = d.runs.slice(-30);
++  return d;
++}
+ async function delSiri(g) { try { await fetch(API_C + g.path, { method: "DELETE", headers: { ...ghHead(), "Content-Type": "application/json" }, body: JSON.stringify({ message: "Siri inbox: sorted " + g.name, sha: g.sha, branch: "main" }) }); } catch (e) {} }
+ function siriBox() {
+   return `<section class="setup"><h2><span class="ht"><i class="hd" style="--c:var(--clIdea)"></i>Siri inbox</span><span class="n">${S.siri.length || ""}</span></h2>
+@@ -1318,10 +1367,10 @@ function showConnect(msg) { const c = $("#connect"); c.hidden = false; if (msg)
+ async function load() {
+   if (busy) return;
+   try { const { data } = await store.read("data/apps.json"); S.apps = data.apps || []; S.otherSay = data.otherSay || {}; } catch (e) {}
+-  try { const { data } = await store.read("status.json"); S.mode = data.mode || "light"; S.pcMode = data.pcMode || "off"; } catch (e) {}
++  try { const { data } = await store.read("status.json"); S.mode = normMode(data.mode) || "light"; S.pcMode = normMode(data.pcMode) || "off"; } catch (e) {}
+   try { const { data } = await store.read("data/flags.json"); apply(data); }
+   catch (e) { if (e.code === "token") showConnect("That key stopped working. Make a new one below."); else $("#syncNote").textContent = "Couldn't reach GitHub. Showing last view."; render(); }
+-  if (!busy) pullSiri();
++  if (!busy) pullSiri().then(pullInbox, pullInbox);
+ }
+ $("#tokenSave").onclick = async () => {
+   const t = $("#tokenIn").value.trim(), err = $("#tokenErr");
