@@ -15,7 +15,9 @@ const HUB = "https://flag-hub.wills-steven02.workers.dev/";
 const MODES = {
   off:   { label: "Off",    color: "#8a948e" },
   light: { label: "Light",  color: "#2fbf7a" },
-  big:   { label: "Go Big", color: "#9b7bff" },
+  medium: { label: "Medium", color: "#f2b544" },
+  heavy: { label: "Heavy",  color: "#ef5b5b" },
+  big:   { label: "Medium", color: "#f2b544" },   // "big" is the old name for Medium
 };
 const RED = "#ff3b30";
 const ORANGE = "#ff5a3c";
