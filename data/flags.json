@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxo7439f",
+   "project": "Study Decks",
+   "text": "the snow in the background is awesome, however I'd love for it to go behind the text boxes if possible. When it glides over the front of the text its a little distracting",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-15T04:22:43.587Z",
+   "where": {
+    "app": "study-decks",
+    "page": "https://study-decks.wills-steven02.workers.dev/",
+    "element": null,
+    "says": null,
+    "screen": "1536x864 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxo70m4f",
    "project": "Study Decks",
    "text": "for some reason I have no progress here? I brought it over though. I'd love to get that back if you have any idea",
