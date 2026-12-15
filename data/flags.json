@@ -27,6 +27,36 @@
  ],
  "flags": [
   {
+   "id": "s20261214164357",
+   "project": "RetroBat",
+   "text": "Song request: Golden, and the rest of the KPop Demon Hunters songs.",
+   "kind": "you",
+   "status": "open",
+   "source": "siri",
+   "heard": "A song request would be golden and the rest of the K-pop Demon Hunter songs",
+   "created": "2026-12-14T23:43:57Z"
+  },
+  {
+   "id": "s20261214132958",
+   "project": "RetroBat",
+   "text": "Go through my whole YARG songs folder and give me a list of songs that aren't family-friendly (and aren't iconic enough to keep) plus totally obscure ones nobody knows, so I can delete them.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "I would love for you to go through my entire YARG folder of songs and look through all of my songs and find any totally inappropriate song or not family-friendly songs that really need to come over there that aren't even iconic or look through any songs that are totally obscure and just don't belong on a popular list because no one knows them and then just tell me the whole list so I can delete them",
+   "created": "2026-12-14T20:29:58Z"
+  },
+  {
+   "id": "s20261214130642",
+   "project": "RetroBat",
+   "text": "Get YARG on the Doghouse running smoothly: it lagged a ton, probably from the venues loading in the background, and it's still lagging a little since. The instruments have been working great.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "4 yard on the doghouse set up and get another rhythm game I think it was lagging a ton because of the venues loaded in the background I don't know the background because after that it has been low-key lagging just a little bit but the instruments have been working awesome so that's awesome",
+   "created": "2026-12-14T20:06:42Z"
+  },
+  {
    "id": "f1214planter",
    "project": "HomeBox",
    "text": "Ctrl+Alt+F anywhere on the PC plants a flag about whatever's on screen (a tray tool, like the web apps' flag card).",
@@ -681,293 +711,6 @@
    "resolution": "Flags now move the instant you tap and save to GitHub in the background; if a save fails, the flag pops back."
   },
   {
-   "id": "fmwtrfge3",
-   "project": "Study Decks",
-   "text": "On the colleseum level, the foes walk a little too slow, and actually glitch out as they move, showing further ahead and then glitching back, and sliding over, then again and again.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-11-23T21:10:34.683Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://feirzen.github.io/study-decks/",
-    "element": null,
-    "says": null,
-    "screen": "1745x828 computer",
-    "look": "chameleon"
-   },
-   "resolvedAt": "2026-11-25T08:57:03Z",
-   "resolution": "Arena foes now slide smoothly from tile to tile (no more jumping ahead and snapping back) and walk about 20% faster."
-  },
-  {
-   "id": "fmwt1g8gg",
-   "project": "Study Decks",
-   "text": "soooo what does the rune in the dark labrynth do now? I got the key for the torches, did it give me XP or sum? It didnt seem to do anything.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-11-23T09:03:21.040Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://feirzen.github.io/study-decks/",
-    "element": null,
-    "says": null,
-    "screen": "2133x1012 computer",
-    "look": "sepia"
-   },
-   "resolvedAt": "2026-11-23T09:40:00Z",
-   "resolution": "The rune is what opens the labyrinth's doors (+15 XP). Since it no longer lights the room, you couldn't see that happen, so it now says so clearly when you touch it."
-  },
-  {
-   "id": "fmwszy80p",
-   "project": "Study Decks",
-   "text": "If I've already said (on the readiness tracker popups) that I'm green good to go no a section, dont ask me about it again even if I finish the questions in that section again. If it's green, its good to go. Misses and stars will still function like normal, but if I marked it green before, I dont want to mark it green again later.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-11-23T08:21:21.049Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://feirzen.github.io/study-decks/",
-    "element": null,
-    "says": null,
-    "screen": "2133x1012 computer",
-    "look": "sepia"
-   },
-   "resolvedAt": "2026-11-23T09:40:00Z",
-   "resolution": "Once you mark a section green on a confidence check, it won't ask about that section again, even after you finish its questions again. Misses and stars still work like normal."
-  },
-  {
-   "id": "fmwss8lnw",
-   "project": "Study Decks",
-   "text": "When I got locked into a question room it started asking me questions from the new chatper, without a scroll of wisdom, so I have no idea what to answer lol",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-11-23T04:45:28.364Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://feirzen.github.io/study-decks/",
-    "element": null,
-    "says": null,
-    "screen": "2133x1012 computer",
-    "look": "sepia"
-   },
-   "resolvedAt": "2026-11-23T09:40:00Z",
-   "resolution": "The Answer Stones room now shows the new chapter's Scroll of Wisdom before its questions, like fights and riddle gates already did."
-  },
-  {
-   "id": "fmwsrz2tv",
-   "project": "Study Decks",
-   "text": "Iwas thinkning on battle mode we could make the map a toggle? Like it stays small in the corner like it is now, but we could just make tab or sum move the map to take up the whole screen, and move back when you let go, you know? \nAnother one, Maybe there could be a couple rooms where monsters move, and try to come after you? Or like a room you get locked in that looks like a colloseum, and they add one monster to the other end 2-3 times til you beat them all and it opens unlocked. idk. \nAlso maybe a room with a trick door like the legend of zelda, where going through thetop door makes you walk back into the same room from below. idk sum like that could be fun. Zelda tricks and little puzzles and stuff fit perfectly into our game so feel free to look for more like that.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-11-23T04:38:04.051Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://feirzen.github.io/study-decks/",
-    "element": null,
-    "says": null,
-    "screen": "1920x911 computer",
-    "look": "sepia"
-   },
-   "resolvedAt": "2026-11-23T14:55:00Z",
-   "resolution": "The Arena and Winding Hall rooms are in, and holding Tab now shows a big map."
-  },
-  {
-   "id": "fmwsqnpth",
-   "project": "Study Decks",
-   "text": "Maybe add a highlight feature to the learning pages- highlight could show up on the right side of the main menu of the study deck in a list until 3 or more, in wihich case youd have to open the highlights window to see them all. It is just all the highlights of each learning page, all sitting on one entry (only one per learning page). Maybe include the choater and subject, as well as the entire setence in which a highlight is included for context. The I can highlight important things, and go back and review them again for practice.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-11-23T04:01:14.357Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://feirzen.github.io/study-decks/",
-    "element": null,
-    "says": null,
-    "screen": "1920x911 computer",
-    "look": "sepia"
-   },
-   "resolvedAt": "2026-11-23T14:55:00Z",
-   "resolution": "Lesson pages now have highlights, listed on the deck home."
-  },
-  {
-   "id": "fmwsqhbtw",
-   "project": "Study Decks",
-   "text": "I love this dark labrynth part, really cool fr! I do think however that I would rather only have one light source, so the key wouldve made the torches light but I got to the rune that lit the whole room first, which is cool but the key sounds way cooler. Maybe kill the rune that lights the whole room and maybe add something else to the room? Like a chest or sum idk?",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-11-23T03:56:16.292Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://feirzen.github.io/study-decks/",
-    "element": null,
-    "says": null,
-    "screen": "1920x911 computer",
-    "look": "sepia"
-   },
-   "resolvedAt": "2026-11-23T04:45:00Z",
-   "resolution": "Shipped: the rune still breaks the seal but no longer lights the room, so the torch key is the only light. Each labyrinth now has a riddle chest in a far dead end."
-  },
-  {
-   "id": "fmwspfcon",
-   "project": "Study Decks",
-   "text": "Maybe we could have a tied up NPC at some point as poart of the game. Either as a trap and a monster pops out and then you can save the person, or maybe the person then follows you til you take them to the exit and kill the boss on your way out? Then they give you a gift for helping them out? Idk. Plenty of ideas.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-11-23T03:26:44.471Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://feirzen.github.io/study-decks/",
-    "element": null,
-    "says": null,
-    "screen": "1920x911 computer",
-    "look": "sepia"
-   },
-   "resolvedAt": "2026-11-23T14:55:00Z",
-   "resolution": "A tied-up captive can now show up on a floor: untie them (sometimes it is a trap) and they follow you for a gift."
-  },
-  {
-   "id": "fmwspduk7",
-   "project": "Study Decks",
-   "text": "The little npc guy on the map- his icon looks so funky lets change him for sure. Also, he shows a ! always, even after I've already talked with him. Maybe make it dissapear until the quest is done and I can return to him? \nAlso the same is true of chests, they still have the ! even after I open them.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-11-23T03:25:34.327Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://feirzen.github.io/study-decks/",
-    "element": "canvas#mapcv",
-    "says": "",
-    "screen": "1920x911 computer",
-    "look": "sepia"
-   },
-   "resolvedAt": "2026-11-23T04:45:00Z",
-   "resolution": "Shipped: new hooded traveler sprite with a walking staff. The ! over him only shows when he has something new (a quest to give or a reward ready), and the ! hint no longer pops over opened chests or a used shrine."
-  },
-  {
-   "id": "fmwsosqvz",
-   "project": "Study Decks",
-   "text": "The moves for each class I feel are skewed toward the lower ones- like using the most expensive one NEVER makes sense cause no mobs have that much health, it costs so much to charge up, and the lower ones do similar amounts of damage but with bigger buffs. I think there need to be buffs or effects that make the bigger ones worth it, or cheaper energy expense. Also a boon or magic items that could be collected to increase mana stores would be cool. Also I think XP needs to be blue lol, it just makes sense, the knights mana can change colors to not confuse. \nOn that note, the damage system feels strange to me- its hard to grind through enemies at the start, but after a couple boons, levelling up my damage after learning all the techniques, and using techniques and boons later, I shred through enemies SO fast. It's I think a steeper curve than the enemies imo. idk how to fix that lol.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-11-23T03:09:09.791Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://feirzen.github.io/study-decks/",
-    "element": "div#app > div.wrap.battle > div.bgrid:nth-of-type(2) > div.bleft:nth-of-type(1) > div.specbar.tex:nth-of-type(3)",
-    "says": "3/9 Shield Bash 3 Whirlwind 4 Holy Strike 6 Judgment 9",
-    "screen": "1920x911 computer",
-    "look": "sepia"
-   },
-   "note": "Partly shipped: the XP bar is blue now and the Knight's charge bar is gold so they don't clash. Still open: making the expensive techniques worth it, mana items/boons, and the damage curve.",
-   "resolvedAt": "2026-11-23T14:55:00Z",
-   "resolution": "Techniques are rebalanced so the top ones are worth saving for, with steadier fights and more mana."
-  },
-  {
-   "id": "fmwsoobyl",
-   "project": "Study Decks",
-   "text": "There are different points at which I'm frustrated by a mechanic, for example rn I edited the game with claude and now I have to redo chapter 1. Sometimes the boons dont work right, or something happens, I mark a question wrong on accident, even though I knew the answer. I'd love an editor for that, like a God mode that allows me to just edit things to allow me to study more efficiently. I often am cramming last second, so it would make a big difference to have more control over my game in a pinch.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-11-23T03:05:43.821Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://feirzen.github.io/study-decks/",
-    "element": null,
-    "says": null,
-    "screen": "1920x911 computer",
-    "look": "sepia"
-   },
-   "resolvedAt": "2026-11-23T14:55:00Z",
-   "resolution": "God mode is in: you can edit your own adventure save."
-  },
-  {
-   "id": "fmwsoj53t",
-   "project": "Study Decks",
-   "text": "At some random screen when I hit Enter on the keyboard (which I usually use to select my answer) it just takes me out of the game. Also when I come back in, if I was partway through a battle it resets the battle. I'd like for it to resume the battle where I left off unless I come back much much later like another day.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-11-23T03:01:41.657Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://feirzen.github.io/study-decks/",
-    "element": null,
-    "says": null,
-    "screen": "1920x911 computer",
-    "look": "sepia"
-   },
-   "resolvedAt": "2026-11-23T04:45:00Z",
-   "resolution": "Shipped: Enter can't throw you out of the game anymore (after a screen change it presses the main button, never the back arrow), and leaving mid-fight brings you back into the same fight with the foe's health where you left it, unless it's been 12+ hours."
-  },
-  {
-   "id": "fmwsohnoz",
-   "project": "Study Decks",
-   "text": "The audio tracks on lots of the pop ups dont follow me as I scroll down, or show on the page behind the pop up, so I cant pause or rewind as I follow along. Also,  so many of the acronyms and scientific words and chimicals are prnounced wrong and it makes it harder for me, make extra care that those sound right in the future",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-11-23T03:00:32.435Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://feirzen.github.io/study-decks/",
-    "element": null,
-    "says": null,
-    "screen": "1920x911 computer",
-    "look": "sepia"
-   },
-   "note": "Audio part shipped: the mini player now shows at the bottom on every screen and on top of pop-ups whenever the full player is scrolled out of view. Still open: pronunciation of acronyms and chemical names (needs a pass when the narration is regenerated).",
-   "resolvedAt": "2026-11-23T14:55:00Z",
-   "resolution": "Exam 3 narration is re-recorded with acronyms and chemistry words said right, and future biochem decks get the same fix."
-  },
-  {
-   "id": "fmwofiiyt",
-   "project": "Study Decks",
-   "text": "This question here is AWESOME. With the pic and everything, such a fan. If I'm ever studying and the resources I give you have diagrams that are helpful to learn, PLEASE keep giving me questions like that.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-11-20T03:38:11.717Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://feirzen.github.io/study-decks/",
-    "element": "div#app > div.wrap.battle > div.bgrid:nth-of-type(2) > div.bright:nth-of-type(2) > div.card.qcard:nth-of-type(1)",
-    "says": "MULTIPLE CHOICE · CH 1: FAT TRANSPORT & Β-OXIDATION The diagram has four parts hidden. Which choice correctly names A, B",
-    "screen": "1229x691 computer",
-    "look": "chameleon"
-   },
-   "resolvedAt": "2026-11-20T08:57:18Z",
-   "resolution": "Noted for future decks: when your materials have helpful diagrams, they get hidden-label picture questions like this one."
-  },
-  {
-   "id": "fmwofdx8e",
-   "project": "Study Decks",
-   "text": "The movement here is a bit much for me, like he wont sit still. I dont mind the idle movement, but it's a little much with both the shrink and grow + the 2 animations going both pretty quickly at once. I'm down to keep both going, just slow them both down.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-11-20T03:34:36.926Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://feirzen.github.io/study-decks/",
-    "element": "div#heroSlot > div.act.a-hurtHero:nth-of-type(1) > div.body.idle-breathe > canvas",
-    "says": "",
-    "screen": "1536x864 computer",
-    "look": "chameleon"
-   },
-   "resolvedAt": "2026-11-20T21:30:33Z",
-   "resolution": "Battle idle slowed: breathe takes 3.6s and the pose swap is about once a second."
-  },
-  {
    "id": "s20261118160834",
    "project": "RetroBat",
    "text": "For RetroBat: I'd be down to get into Xbox Kinect and other games that use cameras.",
@@ -978,19 +721,6 @@
    "created": "2026-11-18T23:08:34Z",
    "resolvedAt": "2026-12-09T21:33:04.221Z",
    "resolution": "marked done by you"
-  },
-  {
-   "id": "s20261118150244",
-   "project": "Flag Hub",
-   "text": "Brain dumps can run long: make flags hold longer text (or handle long ones from other sources) so nothing gets cut off. Also: does the cloud run read the Siri notes, or does its prompt need editing?",
-   "kind": "fix",
-   "status": "done",
-   "source": "siri",
-   "heard": "OK so now I'm just testing out the planter flag shortcut I changed it because it kept cutting me off early so I changed it so now I have to tap it to finish so as soon as you see this you can definitely delete it also one other thought that I had about it actually because now that I'm gonna be using this for brain dumping I think I'm curious about how long of a brain dump I can dictate before it runs out of characters either via the shortcut running out of characters or my flag running out of characters I know that the flags currently have a character limit and I would love to be able to either makes those longer or make it so that I can adapt for when I have longer flags they come in other sources or I don't know and also is the scheduled cloud run also like the prompt does it look at these Siri prompts or is that just assumed do we need to edit that prompt",
-   "created": "2026-11-18T22:02:44Z",
-   "note": "Yes, the cloud run reads data/siri every night, no prompt edit needed. Siri notes have no length limit on the Hub side; the typed box was capped at 1,500 characters. The longer-flags proposal raises that. If dictation still stops early, that limit is in the Shortcut itself.",
-   "resolvedAt": "2026-11-20T08:57:18Z",
-   "resolution": "Flags now take up to 8,000 characters and long ones fold with a Show all link."
   },
   {
    "id": "s20261118142357",
@@ -1005,66 +735,6 @@
    "reviewedAt": "2026-11-27T22:56:38.468Z",
    "resolvedAt": "2026-12-10T17:36:15Z",
    "resolution": "Added: the night shift now splits long Siri brain dumps into separate flags (one per to-do, side thoughts go to Ideas), each linked back to what you said."
-  },
-  {
-   "id": "c1118deeplink",
-   "project": "Flag Hub",
-   "kind": "concept",
-   "status": "denied",
-   "text": "Tap the morning notification and land right on the thing that needs you, with Approve and Deny ready",
-   "detail": "The push links to the Hub with the proposal opened and scrolled into view, instead of the top of the page.",
-   "size": "S",
-   "cost": "a small piece of a light night",
-   "why": "One-tap answers from the phone.",
-   "source": "claude",
-   "created": "2026-11-18T17:30:00Z",
-   "deniedAt": "2026-11-18T17:20:00Z",
-   "denyNote": "Doesn't want notifications."
-  },
-  {
-   "id": "c1118archive",
-   "project": "Flag Hub",
-   "kind": "concept",
-   "status": "done",
-   "text": "Keep the flag file small: move finished flags, shipped proposals, and old runs into a separate archive file automatically each month",
-   "detail": "The Hub would load faster and saves from chats and the PC run would stop failing on the file being too big (it already happened twice). Archive still opens from the Hub.",
-   "size": "M",
-   "cost": "about one light night",
-   "why": "Never break data/flags.json; this is the fix for the saves that got stuck in data/pending.",
-   "source": "claude",
-   "created": "2026-11-18T17:30:00Z",
-   "resolvedAt": "2026-11-18T17:20:00Z",
-   "resolution": "Built in chat on Nov 18."
-  },
-  {
-   "id": "c1118siri",
-   "project": "Flag Hub",
-   "kind": "concept",
-   "status": "done",
-   "text": "Raise a flag from anywhere on your iPhone: a Shortcut for the share sheet and Siri (\"Hey Siri, flag it\") that saves straight to the Hub",
-   "detail": "Pick the app, say or type the note, done. Uses the same key the Hub already has, kept in the Shortcut on your phone only.",
-   "size": "S",
-   "cost": "a small piece of a light night",
-   "why": "Raise a flag anywhere, not just inside an app.",
-   "source": "claude",
-   "created": "2026-11-18T17:30:00Z",
-   "resolvedAt": "2026-11-18T17:20:00Z",
-   "resolution": "Built in chat on Nov 18."
-  },
-  {
-   "id": "c1118tonight",
-   "project": "Flag Hub",
-   "kind": "concept",
-   "status": "done",
-   "text": "Tonight's plan: a preview of what the night shift will work on tonight, in order, so you can bump or skip things before it runs",
-   "detail": "Same order rules the run uses (priority, focus apps, then the rest), shown at the top of the night shift box. Each line gets a skip-tonight button.",
-   "size": "M",
-   "cost": "about one light night",
-   "why": "Fewer taps from flag to shipped, and always clear whose turn it is.",
-   "source": "claude",
-   "created": "2026-11-18T17:30:00Z",
-   "resolvedAt": "2026-11-18T17:20:00Z",
-   "resolution": "Built in chat on Nov 18."
   },
   {
    "id": "fmw16steamrb",
@@ -1100,28 +770,6 @@
    "resolution": "marked done by you"
   },
   {
-   "id": "fmvzugs7y",
-   "project": "Study Decks",
-   "text": "Another idea after all the other flags with ideas have been applied, would be a party mode, where 1-4 players can connect. We use either QR codes to connect people's phones (ideal) or connect xbox controllers directly and have each control a player. The map would probably go away, but the unique challenges I mentioned in another flag like mazes or whatevs, or battle mode, could all be worked into a party mode. That would be so fun in AA school!",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-11-02T22:42:30.238Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://feirzen.github.io/study-decks/",
-    "element": null,
-    "says": null,
-    "screen": "1396x785 computer",
-    "look": "chameleon"
-   },
-   "note": "Party mode (Raid and Duel, phones as controllers) landed Nov 19 in PR #15. Mark this done if that covers it, or tell me what's still missing.",
-   "resolvedAt": "2026-11-27T22:55:59.675Z",
-   "resolution": "marked done by you",
-   "askKept": "Party mode (Raid and Duel, phones as controllers) landed Nov 19 in PR #15. Mark this done if that covers it, or tell me what's still missing.",
-   "reviewedAt": "2026-11-27T22:55:59.675Z"
-  },
-  {
    "id": "fmvzovk96",
    "project": "Bilingual Blueprints",
    "text": "“Do-it-yourself website builders\nabout $17 to $29/mo + your time”\n\nThis is in a funky spot and doesn’t make sense at all glance. Make it easier to understand (Our competitors price or whatever like that)\n\nAlso just above, let’s cut the prices  of each add on. Lots of numbers and looks like I’m looking to take money wherever possible.",
@@ -1133,18 +781,6 @@
    "prevKind": "fix",
    "askKept": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?",
    "reviewedAt": "2026-11-27T22:55:40.650Z"
-  },
-  {
-   "id": "fmvv9xqib",
-   "project": "RetroBat",
-   "text": "For some reason, my PC and my laptop, keep popping up that different games Have a cloud sync error on steam. I imagine it’s because the saved data and begin and everything is saved onto my external hard drive, which I unplugged and plug back in all the time. Do I have to re add the library every time I probably get back in? Or how do I keep the cloud sync errors from happening?",
-   "kind": "fix",
-   "status": "done",
-   "source": "hub",
-   "created": "2026-10-30T17:56:44.533Z",
-   "note": "Found the cause 2026-11-22: when RetroBat started Steam itself, it killed Steam the second the game closed (emulatorLauncher.log: 'Steam will be killed if not running before'), often mid cloud upload. PLAY now starts Steam ahead of time so it is never killed. Test: play a Steam game from RetroBat, quit, check the Library shows the cloud as up to date.",
-   "resolvedAt": "2026-11-23T15:55:35.213Z",
-   "resolution": "marked done by you"
   },
   {
    "id": "fmvv9uimg",
@@ -1170,60 +806,6 @@
    "created": "2026-10-30T03:56:22.679Z",
    "reviewedAt": "2026-11-23T15:55:16.816Z",
    "reviewEvery": 21
-  },
-  {
-   "id": "fmvufw4mq",
-   "project": "RetroBat Wizard",
-   "text": "I need to use the Check missing games button to find any games that aren't actually listed under Retro Bat and figure out why they aren't showing",
-   "kind": "you",
-   "status": "done",
-   "source": "hub",
-   "created": "2026-10-30T03:55:41.042Z",
-   "reviewedAt": "2026-11-23T15:55:09.432Z",
-   "reviewEvery": 21,
-   "resolvedAt": "2026-11-27T22:56:56.050Z",
-   "resolution": "marked done by you"
-  },
-  {
-   "id": "fmvufvkd4",
-   "project": "RetroBat Wizard",
-   "text": "When we published 3.2 we were working on separate saves per person however it was unfinished and was presenting some issues because it almost caused damage. It didn't actually come up it just moved all of my saves somewhere else and gave us a mini heart attack. The idea is that if I want to allow someone else to play on my computer without sharing my saves with them when I select a different person on the login page it allows me completely new fresh saves per device and then tracks per that person on that device specifically.",
-   "kind": "fix",
-   "status": "done",
-   "source": "hub",
-   "created": "2026-10-30T03:55:14.776Z",
-   "resolvedAt": "2026-11-23T15:54:57.382Z",
-   "resolution": "marked done by you"
-  },
-  {
-   "id": "fmvsrnlgf",
-   "project": "RetroBat Wizard",
-   "text": "On my profile on the social, it says the time played- does Retrobat track time played on steam games? I want them listed as most played if they can be tracked too. I also want playtime tracker per account- it’s something we’ve mentioned before, is there any existing infrastructure for that? Would you make it so the playtime is tracked per account and ALL the games there tracked and potentially listed as recent or most played? Also make sure if I log in somewhere else it displays all that info still, not just my favorites or profile pic.",
-   "kind": "fix",
-   "status": "done",
-   "source": "hub",
-   "created": "2026-10-28T23:49:25.984Z",
-   "resolvedAt": "2026-11-23T15:54:51.153Z",
-   "resolution": "marked done by you"
-  },
-  {
-   "id": "fmvpl8yqi",
-   "project": "RetroBat Wizard",
-   "text": "Both this start icon and the Games icon are gone! Although I would be down to replace the Start icon with the spinning globe from the wizard, and also include it on the page. Then update the chest icon to match the chest from the wizard for the games tab?",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-10-26T18:26:47.130Z",
-   "where": {
-    "app": "retrobat-wizard",
-    "page": "https://feirzen.github.io/retrobat-wizard/#start",
-    "element": "div#site > nav.rail > a.on:nth-of-type(2) > img",
-    "says": "",
-    "screen": "1536x695 computer",
-    "look": "sepia"
-   },
-   "resolvedAt": "2026-11-23T15:54:43.633Z",
-   "resolution": "marked done by you"
   },
   {
    "id": "fmvoxf8cx",
@@ -1346,28 +928,6 @@
    "kind": "idea",
    "project": "Big ideas",
    "source": "reminders",
-   "status": "done",
-   "text": "Touchscreen table for games, drawing, homework, covered when not in use",
-   "id": "rem-10",
-   "resolvedAt": "2026-11-23T15:53:53.996Z",
-   "resolution": "marked done by you"
-  },
-  {
-   "created": "2026-10-19T16:10:00-06:00",
-   "kind": "idea",
-   "project": "Big ideas",
-   "source": "reminders",
-   "status": "done",
-   "text": "3D printer + AI",
-   "id": "rem-11",
-   "resolvedAt": "2026-11-23T15:53:58.169Z",
-   "resolution": "marked done by you"
-  },
-  {
-   "created": "2026-10-19T16:10:00-06:00",
-   "kind": "idea",
-   "project": "Big ideas",
-   "source": "reminders",
    "status": "open",
    "text": "Live workout form coach",
    "id": "rem-12",
@@ -1435,62 +995,11 @@
    "kind": "you",
    "project": "RetroBat",
    "source": "reminders",
-   "status": "done",
-   "text": "Pokemon fan games: Tectonic, Reloaded, Reborn (passwords?), Reminiscencia, Infinite Fusion, Infinity, Awakening",
-   "id": "rem-27",
-   "reviewedAt": "2026-11-10T04:51:42.458Z",
-   "reviewEvery": 21,
-   "resolvedAt": "2026-11-27T23:02:45.822Z",
-   "resolution": "marked done by you"
-  },
-  {
-   "created": "2026-10-19T16:10:00-06:00",
-   "kind": "you",
-   "project": "RetroBat",
-   "source": "reminders",
-   "status": "done",
-   "text": "Get 2 more real Wii remotes? Laggy nunchucks, one didn't work",
-   "id": "rem-28",
-   "reviewedAt": "2026-11-10T04:51:50.593Z",
-   "reviewEvery": 45,
-   "resolvedAt": "2026-11-27T23:03:04.199Z",
-   "resolution": "marked done by you"
-  },
-  {
-   "created": "2026-10-19T16:10:00-06:00",
-   "kind": "you",
-   "project": "RetroBat",
-   "source": "reminders",
-   "status": "done",
-   "text": "Streaming online: Sunshine + Moonlight plus Tailscale, maybe a custom ping that gives people access. Wii remotes won't work.",
-   "id": "rem-30",
-   "prevKind": "idea",
-   "reviewedAt": "2026-10-21T19:45:14.221Z",
-   "resolvedAt": "2026-11-27T23:02:34.073Z",
-   "resolution": "marked done by you"
-  },
-  {
-   "created": "2026-10-19T16:10:00-06:00",
-   "kind": "you",
-   "project": "RetroBat",
-   "source": "reminders",
    "status": "open",
    "text": "Make a video?",
    "id": "rem-31",
    "reviewedAt": "2026-11-10T04:52:01.237Z",
    "reviewEvery": 21
-  },
-  {
-   "created": "2026-10-19T16:10:00-06:00",
-   "kind": "fix",
-   "project": "RetroBat",
-   "source": "reminders",
-   "status": "done",
-   "text": "Flash games: some use the keyboard. Custom key bindings per game?",
-   "id": "rem-32",
-   "reviewedAt": "2026-10-25T05:24:35.115Z",
-   "resolvedAt": "2026-11-22T06:21:59.633Z",
-   "resolution": "marked done by you"
   },
   {
    "created": "2026-10-19T16:10:00-06:00",
@@ -1504,145 +1013,6 @@
    "reviewedAt": "2026-10-21T19:44:52.476Z",
    "resolvedAt": "2026-12-09T21:32:58.197Z",
    "resolution": "marked done by you"
-  },
-  {
-   "id": "c1120quick",
-   "project": "Music Space",
-   "kind": "fix",
-   "status": "done",
-   "text": "A \"Short on time? 5 minutes\" button under Start that keeps your chords warm without starting a new lesson.\n\nIt runs Land It on your two weakest chords with the lesson timer, then counts toward your 3 this week. Busy days still keep the ring and streak moving.",
-   "source": "concept",
-   "created": "2026-11-20T21:45:06.303Z",
-   "concept": {
-    "pitch": "A \"Short on time? 5 minutes\" button under Start that keeps your chords warm without starting a new lesson.",
-    "detail": "It runs Land It on your two weakest chords with the lesson timer, then counts toward your 3 this week. Busy days still keep the ring and streak moving.",
-    "size": "M",
-    "cost": "about half a light night",
-    "why": "Keeps the Path and streak rewarding on busy weeks, one phone screen, no new sounds.",
-    "created": "2026-11-20T21:33:34Z"
-   },
-   "plantedAt": "2026-11-20T21:45:06.303Z",
-   "reviewedAt": "2026-11-20T21:45:06.303Z",
-   "resolvedAt": "2026-11-22T09:25:00Z",
-   "resolution": "Shipped: a quiet \"Short on time? 5 minutes\" button under Start runs Land It on your two weakest chords and counts toward your 3 this week."
-  },
-  {
-   "id": "c1120concerts",
-   "project": "Spotify",
-   "kind": "fix",
-   "status": "done",
-   "helps": "rem-08",
-   "text": "For your concert playlists flag: I pull each show's real setlist and build one Spotify playlist per concert.\n\nOneRepublic, Yoke Lore, Owl City, and the two YSA shows. Spotify is already connected, so it's just your OK and which dates or cities each show was.\n\nMy notes: Yeah totally! Although I think therer are a couple issues- #1 spotify might not allow you to choose specific songs, and will make a scrmabled bad version. #2 you actually already started this project once before on my laptop, I think it was ran on my laptop, but you already got all the setlists and started on a couple playlists. It's been a long time since then though lol.",
-   "source": "concept",
-   "created": "2026-11-20T21:46:40.713Z",
-   "concept": {
-    "pitch": "For your concert playlists flag: I pull each show's real setlist and build one Spotify playlist per concert.",
-    "detail": "OneRepublic, Yoke Lore, Owl City, and the two YSA shows. Spotify is already connected, so it's just your OK and which dates or cities each show was.",
-    "size": "S",
-    "cost": "a small piece of a light night",
-    "why": "That flag has sat since October and it's almost all lookup work Claude can do.",
-    "helps": "rem-08",
-    "created": "2026-11-20T21:33:34Z"
-   },
-   "plantedAt": "2026-11-20T21:46:40.713Z",
-   "reviewedAt": "2026-11-20T21:46:40.713Z",
-   "resolvedAt": "2026-11-21T09:00:05Z",
-   "resolution": "Ready: notes/c1120concerts.md"
-  },
-  {
-   "id": "c1120dump",
-   "project": "Flag Hub",
-   "kind": "fix",
-   "status": "done",
-   "text": "Brain dump splitter: a long Siri ramble becomes several clean flags, each filed under the right project.\n\nSide thoughts land in Ideas, and every piece links back to what you actually said. It's one added step for the night shift, no new setup.",
-   "source": "concept",
-   "created": "2026-11-20T21:49:46.643Z",
-   "helps": "s20261118142357",
-   "concept": {
-    "pitch": "Brain dump splitter: a long Siri ramble becomes several clean flags, each filed under the right project.",
-    "detail": "Side thoughts land in Ideas, and every piece links back to what you actually said. It's one added step for the night shift, no new setup.",
-    "size": "S",
-    "cost": "a small piece of a light night",
-    "why": "Fewer taps from flag to shipped, and it answers your Plant a Flag brainstorming question.",
-    "helps": "s20261118142357",
-    "created": "2026-11-20T21:47:59Z"
-   },
-   "plantedAt": "2026-11-20T21:49:46.643Z",
-   "reviewedAt": "2026-11-20T21:49:46.643Z",
-   "resolvedAt": "2026-11-21T09:00:05Z",
-   "resolution": "Ready: notes/c1120dump.md"
-  },
-  {
-   "id": "c1120echo",
-   "project": "Study Decks",
-   "kind": "fix",
-   "status": "done",
-   "text": "Echo Hall: a new Tower trial room whose gates only open with questions you've missed before.\n\nThe room is built from your weak spots, so clearing it is real review right before a test. It's dark and torchlit like the Labyrinth.",
-   "source": "concept",
-   "created": "2026-11-20T21:49:09.260Z",
-   "concept": {
-    "pitch": "Echo Hall: a new Tower trial room whose gates only open with questions you've missed before.",
-    "detail": "The room is built from your weak spots, so clearing it is real review right before a test. It's dark and torchlit like the Labyrinth.",
-    "size": "M",
-    "cost": "about one Go Big night",
-    "why": "More Tower trial rooms, and it makes studying the part that feels like a game.",
-    "created": "2026-11-20T21:47:59Z"
-   },
-   "plantedAt": "2026-11-20T21:49:09.260Z",
-   "reviewedAt": "2026-11-20T21:49:09.260Z",
-   "resolvedAt": "2026-11-22T09:25:00Z",
-   "resolution": "Shipped: the Echo Hall trial room, where three dark mirrors ask questions you've missed, now shows up in the Tower on new floors."
-  },
-  {
-   "id": "c1120spark",
-   "project": "Bulk Manager",
-   "kind": "fix",
-   "status": "done",
-   "text": "A tiny 8-week trend line next to each lift, so you see if it's climbing without opening anything.\n\nIt's drawn from your logs and read only, nothing gets edited. Flat stretches show plain, never red or guilt-trippy.",
-   "source": "concept",
-   "created": "2026-11-20T21:49:25.685Z",
-   "concept": {
-    "pitch": "A tiny 8-week trend line next to each lift, so you see if it's climbing without opening anything.",
-    "detail": "It's drawn from your logs and read only, nothing gets edited. Flat stretches show plain, never red or guilt-trippy.",
-    "size": "S",
-    "cost": "a small piece of a light night",
-    "why": "Clear progress on lifts at a glance.",
-    "created": "2026-11-20T21:47:59Z"
-   },
-   "plantedAt": "2026-11-20T21:49:25.685Z",
-   "reviewedAt": "2026-11-20T21:49:25.685Z",
-   "resolvedAt": "2026-11-23T08:58:29Z",
-   "resolution": "The 8-week trend line beside each lift is live on the Workout page."
-  },
-  {
-   "id": "c1120exam",
-   "project": "Claude OS",
-   "kind": "concept",
-   "status": "denied",
-   "text": "A big test countdown card on the desk display, like \"Bio exam in 3 days\", with one tap to open that Study Deck.",
-   "detail": "It reads from your calendar mirror. It's big enough to read from across the room and shows up only in the week before a test.",
-   "size": "M",
-   "cost": "about half a Go Big night",
-   "why": "Study helpers for the desk display.",
-   "source": "night shift",
-   "created": "2026-11-20T21:47:59Z",
-   "deniedAt": "2026-11-20T21:50:14.011Z"
-  },
-  {
-   "id": "c1120ri",
-   "project": "Big ideas",
-   "kind": "concept",
-   "status": "denied",
-   "text": "For your Spanish course for Ri: I draft lesson 1 (full script plus review plan) and a quick 4-question intake for her.",
-   "detail": "The intake covers her level, accent, goal, and minutes a day, so the real course fits her before any audio gets made.",
-   "size": "S",
-   "cost": "a small piece of a light night",
-   "why": "That idea is stuck on exactly those four questions.",
-   "source": "night shift",
-   "created": "2026-11-20T21:47:59Z",
-   "helps": "fmw16spanish",
-   "deniedAt": "2026-11-23T15:52:53.554Z",
-   "denyNote": "I like the idea, but for now I think we'll pause on it. I think she's not as motivated for the concept, but I'd be down to make the app eventually just in general. I feel like the Pimsleur style is an awesome concept with a really low barrier to help people start speaking, so why not you know?"
   },
   {
    "id": "c1120saves",
@@ -1668,42 +1038,6 @@
    "resolution": "Steps are in the For me flag \"Make sure save states are backed up\" now, so they sit with the to-do they help."
   },
   {
-   "id": "c1121sync",
-   "project": "Bulk Manager",
-   "kind": "fix",
-   "status": "done",
-   "text": "A small \"Health Sync last ran Nov 10\" line at the top whenever it's been more than 2 days, so a stalled sync is obvious instead of silent.\n\nPlain gray text with the date, no red and no warnings. It disappears the moment a sync lands, and it never touches your data.",
-   "source": "concept",
-   "created": "2026-11-22T09:04:02.140Z",
-   "concept": {
-    "pitch": "A small \"Health Sync last ran Nov 10\" line at the top whenever it's been more than 2 days, so a stalled sync is obvious instead of silent.",
-    "detail": "Plain gray text with the date, no red and no warnings. It disappears the moment a sync lands, and it never touches your data.",
-    "size": "S",
-    "cost": "a small piece of a light night",
-    "why": "Makes the health sync gaps obvious. The last sync was 11 days ago and nothing on the page says so.",
-    "created": "2026-11-21T09:00:05Z"
-   },
-   "plantedAt": "2026-11-22T09:04:02.140Z",
-   "reviewedAt": "2026-11-22T09:04:02.140Z",
-   "resolvedAt": "2026-11-23T14:41:31Z",
-   "resolution": "The quiet Health Sync last ran line is live on the Review page."
-  },
-  {
-   "id": "c1121backup",
-   "project": "Unsorted",
-   "kind": "concept",
-   "status": "denied",
-   "helps": "fmvoyxbj2",
-   "text": "For your repo backup idea: I compare the simple ways to back up all your GitHub repos (second account, PC script, cloud copy) and write exact steps for the best one.",
-   "detail": "Short pros and cons, what it costs (likely free), and how it runs on its own so you never think about it.",
-   "size": "S",
-   "cost": "a small piece of a light night",
-   "why": "Protects all your app work, and that idea has been sitting since October.",
-   "source": "night shift",
-   "created": "2026-11-21T09:00:05Z",
-   "deniedAt": "2026-11-22T09:04:42.496Z"
-  },
-  {
    "id": "c1122dogkb",
    "project": "HomeBox",
    "kind": "fix",
@@ -1716,43 +1050,6 @@
    "note": "Steven 2026-11-25: definitely wants this. The Doghouse still uses TabTip (checked HomeBox.cs build 8). PadKeyboard.cs now also has soft built-in sounds (Sounds = true/false), so copying the file brings them along.",
    "resolvedAt": "2026-12-11T10:18:00Z",
    "resolution": "All three parts are in: the Doghouse controller keyboard and couch-mouse handoff were already built, and Steam now starts quietly in the tray at sign-in. Undo: a24a859"
-  },
-  {
-   "id": "c1122fill",
-   "project": "Bulk Manager",
-   "kind": "fix",
-   "status": "done",
-   "text": "A \"Same as last time\" button on each lift that fills every set with last session's weight and reps in one tap.\n\nYou just tweak the one set that changed and save. It only fills the boxes on your phone, so nothing gets written until you save like normal.",
-   "source": "concept",
-   "created": "2026-11-22T09:04:15.278Z",
-   "concept": {
-    "pitch": "A \"Same as last time\" button on each lift that fills every set with last session's weight and reps in one tap.",
-    "detail": "You just tweak the one set that changed and save. It only fills the boxes on your phone, so nothing gets written until you save like normal.",
-    "size": "S",
-    "cost": "a small piece of a light night",
-    "why": "Makes logging a workout faster: most sets repeat last time's numbers.",
-    "created": "2026-11-22T09:25:00Z"
-   },
-   "plantedAt": "2026-11-22T09:04:15.278Z",
-   "reviewedAt": "2026-11-22T09:04:15.278Z",
-   "resolvedAt": "2026-11-23T14:41:31Z",
-   "resolution": "The Same as last time button is live on each lift."
-  },
-  {
-   "id": "c1122twl",
-   "project": "3DS Setup",
-   "kind": "concept",
-   "status": "denied",
-   "helps": "rem-03",
-   "text": "For your DS emulator flag: I write exact, numbered steps to install TWiLight Menu++ on your 3DS, plus which settings to flip so DS games boot fast and saves stay safe.",
-   "detail": "One short page you can follow with the SD card in hand: what to download, where each file goes, and how to launch it from the Home Menu.",
-   "size": "S",
-   "cost": "a small piece of a light night",
-   "why": "Gets DS games running on the 3DS, and that flag has sat since October.",
-   "source": "night shift",
-   "created": "2026-11-22T09:25:00Z",
-   "deniedAt": "2026-11-23T15:50:55.982Z",
-   "denyNote": "instead I'll just plug in my SD card to you and ask you to do most of the edits yourself and setup the emulators and stuff. I can do steps too, but your help would be awesome."
   },
   {
    "id": "c1123immich",
@@ -1772,59 +1069,6 @@
    "reviewedAt": "2026-11-23T15:53:04.249Z",
    "resolvedAt": "2026-12-06T09:00:00Z",
    "resolution": "Ready: notes/c1123immich.md"
-  },
-  {
-   "id": "c1123msunlock",
-   "project": "Music Space",
-   "kind": "fix",
-   "status": "done",
-   "text": "When finishing a lesson makes a new song playable, the lesson-done card says \"New song unlocked: <song>\" with a Play it button.\n\nIt only shows when the count of songs you can play actually goes up, with one soft chime, so it stays a real moment instead of noise.",
-   "source": "concept",
-   "created": "2026-11-23T15:51:19.090Z",
-   "concept": {
-    "pitch": "When finishing a lesson makes a new song playable, the lesson-done card says \"New song unlocked: <song>\" with a Play it button.\n\nIt only shows when the count of songs you can play actually goes up, with one soft chime, so it stays a real moment instead of noise.",
-    "created": "2026-11-23T15:51:17.503Z"
-   },
-   "plantedAt": "2026-11-23T15:51:19.090Z",
-   "reviewedAt": "2026-11-23T15:51:19.090Z",
-   "resolvedAt": "2026-11-26T09:02:00Z",
-   "resolution": "Shipped: the lesson-done card now says \"New song unlocked\" with a Play it button when a lesson opens up a new song."
-  },
-  {
-   "id": "c1123needq",
-   "project": "Flag Hub",
-   "kind": "fix",
-   "status": "done",
-   "text": "When Claude leaves a question on a flag (like \"mark this done?\" or \"move it?\"), it shows up under Needs you with one-tap answers instead of hiding in Claude's queue.\n\nRight now the Hub says 0 need you while 3 flags (Party mode and the two Bilingual Blueprints ones) are really waiting on your answer. They'd sit with the proposals, with buttons like Done, Keep, or Move to For me.",
-   "source": "concept",
-   "created": "2026-11-23T15:51:33.935Z",
-   "concept": {
-    "pitch": "When Claude leaves a question on a flag (like \"mark this done?\" or \"move it?\"), it shows up under Needs you with one-tap answers instead of hiding in Claude's queue.",
-    "detail": "Right now the Hub says 0 need you while 3 flags (Party mode and the two Bilingual Blueprints ones) are really waiting on your answer. They'd sit with the proposals, with buttons like Done, Keep, or Move to For me.",
-    "size": "M",
-    "cost": "a small piece of a light night",
-    "why": "Always clear whose turn it is, and fewer taps from flag to shipped.",
-    "created": "2026-11-23T14:55:00Z"
-   },
-   "plantedAt": "2026-11-23T15:51:33.935Z",
-   "reviewedAt": "2026-11-23T15:51:33.935Z",
-   "resolvedAt": "2026-11-26T09:02:00Z",
-   "resolution": "Shipped: Claude's questions on flags now show under Needs you with one-tap answers."
-  },
-  {
-   "id": "c1123wii",
-   "project": "RetroBat",
-   "kind": "concept",
-   "status": "denied",
-   "helps": "rem-28",
-   "text": "For your Wii remotes flag: I compare the real and third-party remotes and nunchucks that pair well with Dolphin in RetroBat (and which ones lag), with links and prices.",
-   "detail": "Also covers whether a DolphinBar or your PC's Bluetooth is the smoother way to pair them.",
-   "size": "S",
-   "cost": "a small piece of a light night",
-   "why": "Moves a For me flag forward so RetroBat game nights just work.",
-   "source": "night shift",
-   "created": "2026-11-23T14:55:00Z",
-   "deniedAt": "2026-11-23T15:49:55.782Z"
   },
   {
    "id": "tst1210pb",
@@ -1967,386 +1211,6 @@
    ],
    "decidedAt": "2026-12-10T16:54:45.217Z",
    "shippedAt": "2026-12-10T16:54:45.217Z"
-  },
-  {
-   "id": "p1119longflag",
-   "project": "Flag Hub",
-   "lane": "cloud",
-   "title": "Longer flags for brain dumps",
-   "summary": "The flag box and edit boxes now hold 8,000 characters instead of 1,500, so long brain dumps fit. Long flags fold to 5 lines in the list with a Show all link, and short ones look the same.",
-   "link": "https://github.com/Feirzen/flag-hub/pull/14",
-   "images": [
-    "previews/p1119longflag/before.png",
-    "previews/p1119longflag/after.png"
-   ],
-   "spots": [
-    {
-     "x": 0.15,
-     "y": 0.345,
-     "r": 0.08
-    }
-   ],
-   "status": "shipped",
-   "created": "2026-11-19T08:56:50Z",
-   "flagIds": [
-    "s20261118150244"
-   ],
-   "decidedAt": "2026-11-20T03:03:23.861Z",
-   "shippedAt": "2026-11-20T08:57:18Z"
-  },
-  {
-   "id": "p1120sdidle",
-   "project": "Study Decks",
-   "lane": "cloud",
-   "title": "Calmer battle idle animation",
-   "summary": "Fighters still breathe and swap idle poses, just slower: the grow and shrink takes 3.6s instead of 2.2s and the pose swap about once a second instead of twice. It applies to every fighter using the breathe idle, so the whole scene feels calmer.",
-   "link": "https://github.com/Feirzen/study-decks/pull/16",
-   "images": [
-    "previews/p1120sdidle/before.png",
-    "previews/p1120sdidle/after.png"
-   ],
-   "status": "shipped",
-   "created": "2026-11-20T08:57:18Z",
-   "flagIds": [
-    "fmwofdx8e"
-   ],
-   "decidedAt": "2026-11-20T21:28:30.635Z",
-   "shippedAt": "2026-11-20T21:30:33Z"
-  },
-  {
-   "id": "p1121msquick",
-   "project": "Music Space",
-   "lane": "cloud",
-   "title": "Short on time? A 5-minute warm-up button",
-   "summary": "A quiet \"Short on time? 5 minutes\" button now sits under Start on the Campfire path. It runs Land It on your two weakest chords with a 5-minute timer, and landing both (or 5 minutes) counts toward your 3 this week without moving your place on the path.",
-   "link": "https://github.com/Feirzen/music-space/pull/4",
-   "images": [
-    "previews/p1121msquick/before.png",
-    "previews/p1121msquick/after.png"
-   ],
-   "spots": [
-    {
-     "x": 0.5,
-     "y": 0.77,
-     "r": 0.08
-    }
-   ],
-   "status": "shipped",
-   "created": "2026-11-21T09:00:05Z",
-   "flagIds": [
-    "c1120quick"
-   ],
-   "decidedAt": "2026-11-22T06:17:42.551Z",
-   "shippedAt": "2026-11-22T09:25:00Z"
-  },
-  {
-   "id": "p1121sdecho",
-   "project": "Study Decks",
-   "lane": "cloud",
-   "title": "Echo Hall trial room in the Tower",
-   "summary": "A new sealed trial room where the torches gutter low and three dark mirrors each ask a question you've missed before, this chapter's first. It only shows up once you have 3+ misses, and only on floors you start after it ships.",
-   "link": "https://github.com/Feirzen/study-decks/pull/17",
-   "images": [
-    "previews/p1121sdecho/before.png",
-    "previews/p1121sdecho/after.png"
-   ],
-   "spots": [
-    {
-     "x": 0.52,
-     "y": 0.153,
-     "r": 0.04
-    },
-    {
-     "x": 0.233,
-     "y": 0.202,
-     "r": 0.04
-    },
-    {
-     "x": 0.197,
-     "y": 0.268,
-     "r": 0.04
-    }
-   ],
-   "status": "shipped",
-   "created": "2026-11-21T09:00:05Z",
-   "flagIds": [
-    "c1120echo"
-   ],
-   "decidedAt": "2026-11-22T06:17:58.007Z",
-   "shippedAt": "2026-11-22T09:25:00Z"
-  },
-  {
-   "id": "p1122bmspark",
-   "project": "Bulk Manager",
-   "lane": "cloud",
-   "title": "Tiny 8-week trend line beside each lift",
-   "summary": "Each lift on the Workout page gets a small gray line with a dot on your latest session, showing the last 8 weeks at a glance, on open and collapsed cards. It stays hidden until a lift has two sessions in 8 weeks (your last log was in September, so the preview uses sample data).",
-   "link": "https://github.com/Feirzen/bulk-manager/pull/4",
-   "images": [
-    "previews/p1122bmspark/before.png",
-    "previews/p1122bmspark/after.png"
-   ],
-   "spots": [
-    {
-     "x": 0.5,
-     "y": 0.365,
-     "r": 0.08
-    }
-   ],
-   "status": "shipped",
-   "created": "2026-11-22T09:25:00Z",
-   "flagIds": [
-    "c1120spark"
-   ],
-   "decidedAt": "2026-11-22T09:03:41.888Z",
-   "shippedAt": "2026-11-23T08:58:29Z"
-  },
-  {
-   "id": "p1123bmsync",
-   "project": "Bulk Manager",
-   "lane": "cloud",
-   "title": "Quiet \"Health Sync last ran\" line on the Review page",
-   "summary": "When your Health Sync hasn't landed in more than 2 days, a small gray line under the month picker says when it last ran (right now: Nov 10). It disappears on its own the moment a sync comes in and never touches your data.",
-   "link": "https://github.com/Feirzen/bulk-manager/pull/5",
-   "images": [
-    "previews/p1123bmsync/before.png",
-    "previews/p1123bmsync/after.png"
-   ],
-   "spots": [
-    {
-     "x": 0.29,
-     "y": 0.136,
-     "r": 0.07
-    }
-   ],
-   "status": "shipped",
-   "created": "2026-11-23T08:58:29Z",
-   "flagIds": [
-    "c1121sync"
-   ],
-   "decidedAt": "2026-11-23T14:32:45.923Z",
-   "shippedAt": "2026-11-23T14:41:31Z"
-  },
-  {
-   "id": "p1123bmsame",
-   "project": "Bulk Manager",
-   "lane": "cloud",
-   "title": "\"Same as last time\" button on each lift",
-   "summary": "Each lift's last-session box gets a Same as last time button that fills your blank sets with last session's weight and reps in one tap. It skips any box you already typed in, and nothing saves until you hit Save (the preview uses sample sessions since your last log was in September).",
-   "link": "https://github.com/Feirzen/bulk-manager/pull/6",
-   "images": [
-    "previews/p1123bmsame/before.png",
-    "previews/p1123bmsame/after.png"
-   ],
-   "spots": [
-    {
-     "x": 0.32,
-     "y": 0.366,
-     "r": 0.09
-    }
-   ],
-   "status": "shipped",
-   "created": "2026-11-23T08:58:29Z",
-   "flagIds": [
-    "c1122fill"
-   ],
-   "decidedAt": "2026-11-23T14:32:53.261Z",
-   "shippedAt": "2026-11-23T14:41:31Z"
-  },
-  {
-   "id": "p1123sdhigh",
-   "project": "Study Decks",
-   "lane": "cloud",
-   "title": "Highlights on lesson pages",
-   "summary": "Select any line on a lesson page, the Lesson pop-up, or a Scroll of Wisdom and tap the little Highlight button. Your highlights show on the deck's home screen grouped by page with their whole sentence, and tapping one takes you right back to it.",
-   "link": "https://github.com/Feirzen/study-decks/pull/18",
-   "images": [
-    "previews/p1123sdhigh/before.png",
-    "previews/p1123sdhigh/after.png"
-   ],
-   "status": "shipped",
-   "created": "2026-11-23T09:40:00Z",
-   "flagIds": [
-    "fmwsqnpth"
-   ],
-   "spots": [
-    {
-     "x": 0.35,
-     "y": 0.535,
-     "r": 0.08
-    }
-   ],
-   "decidedAt": "2026-11-23T14:29:10.261Z",
-   "shippedAt": "2026-11-23T14:55:00Z"
-  },
-  {
-   "id": "p1123sdbal",
-   "project": "Study Decks",
-   "lane": "cloud",
-   "title": "Top techniques worth saving for, steadier fights, more mana",
-   "summary": "Each class's top technique now costs a bit less, hits hardest per charge and has its own trick (Judgment raises guard, Meteor stuns, Arrow Rain refunds charge, all carry damage over), and foes toughen as you level so early fights are shorter and late ones don't melt. You can also grow max charge with a new Deep Well boon or rare mana crystals in chests.",
-   "link": "https://github.com/Feirzen/study-decks/pull/19",
-   "images": [
-    "previews/p1123sdbal/before.png",
-    "previews/p1123sdbal/after.png"
-   ],
-   "status": "shipped",
-   "created": "2026-11-23T09:40:00Z",
-   "flagIds": [
-    "fmwsosqvz"
-   ],
-   "spots": [
-    {
-     "x": 0.72,
-     "y": 0.51,
-     "r": 0.09
-    }
-   ],
-   "decidedAt": "2026-11-23T14:30:17.336Z",
-   "shippedAt": "2026-11-23T14:55:00Z"
-  },
-  {
-   "id": "p1123sdgod",
-   "project": "Study Decks",
-   "lane": "cloud",
-   "title": "God mode: edit your own adventure save",
-   "summary": "Turn on God mode from the Battle save screen or the gear, then tap the gold crown in battle or on the map to count a misclick as right, jump to any floor, heal, set level or charge, pick boons, open a stuck room or boss door, or forgive misses. Every tap saves right away, and your decks are never touched.",
-   "link": "https://github.com/Feirzen/study-decks/pull/20",
-   "images": [
-    "previews/p1123sdgod/before.png",
-    "previews/p1123sdgod/after.png"
-   ],
-   "status": "shipped",
-   "created": "2026-11-23T09:40:00Z",
-   "flagIds": [
-    "fmwsoobyl"
-   ],
-   "spots": [
-    {
-     "x": 0.27,
-     "y": 0.318,
-     "r": 0.09
-    }
-   ],
-   "decidedAt": "2026-11-23T14:31:14.513Z",
-   "shippedAt": "2026-11-23T14:55:00Z"
-  },
-  {
-   "id": "p1123sdroom",
-   "project": "Study Decks",
-   "lane": "cloud",
-   "title": "New Tower rooms: the Arena and the Winding Hall",
-   "summary": "Some floors now have a colosseum where the gates lock and three monsters walk out one at a time and chase you down, plus a Zelda-style hall whose doors keep dropping you back in the same room until you follow the statue's pointing arm. They only show up on floors you start after this ships.",
-   "link": "https://github.com/Feirzen/study-decks/pull/21",
-   "images": [
-    "previews/p1123sdroom/before.png",
-    "previews/p1123sdroom/after.png"
-   ],
-   "status": "shipped",
-   "created": "2026-11-23T09:40:00Z",
-   "flagIds": [
-    "fmwsrz2tv"
-   ],
-   "decidedAt": "2026-11-23T14:31:53.290Z",
-   "shippedAt": "2026-11-23T14:55:00Z"
-  },
-  {
-   "id": "p1123sdrescue",
-   "project": "Study Decks",
-   "lane": "cloud",
-   "title": "Rescue a tied-up captive, plus hold Tab for a big map",
-   "summary": "Some floors have someone tied up: untie them (sometimes it's a trap and a foe jumps you first) and they follow you until you beat the boss, then thank you with XP, a full heal and a free boon. Hold Tab, or tap the corner map on your phone, to see the whole floor map big.",
-   "link": "https://github.com/Feirzen/study-decks/pull/22",
-   "images": [
-    "previews/p1123sdrescue/before.png",
-    "previews/p1123sdrescue/after.png"
-   ],
-   "status": "shipped",
-   "created": "2026-11-23T09:40:00Z",
-   "flagIds": [
-    "fmwspfcon",
-    "fmwsrz2tv"
-   ],
-   "spots": [
-    {
-     "x": 0.41,
-     "y": 0.218,
-     "r": 0.05
-    }
-   ],
-   "decidedAt": "2026-11-23T14:32:33.154Z",
-   "shippedAt": "2026-11-23T14:55:00Z"
-  },
-  {
-   "id": "p1123sdvoice",
-   "project": "Study Decks",
-   "lane": "cloud",
-   "title": "Exam 3 narration with the science words said right",
-   "summary": "All 28 Exam 3 lesson tracks are re-recorded so acronyms like ATP, NADH and FADH2 are spelled out instead of read as made-up words, and CoA, Greek letters, delta G and arrows come out as real words. Future biochem decks get the same fix automatically.",
-   "link": "https://github.com/Feirzen/study-decks/pull/23",
-   "images": [
-    "previews/p1123sdvoice/before.png",
-    "previews/p1123sdvoice/after.png"
-   ],
-   "status": "shipped",
-   "created": "2026-11-23T13:30:00Z",
-   "flagIds": [
-    "fmwsohnoz"
-   ],
-   "decidedAt": "2026-11-23T14:28:44.956Z",
-   "shippedAt": "2026-11-23T14:55:00Z"
-  },
-  {
-   "id": "p1124msunlock",
-   "project": "Music Space",
-   "lane": "cloud",
-   "title": "\"New song unlocked\" on the lesson-done card",
-   "summary": "When finishing a lesson makes a new song playable, the done card now says \"New song unlocked\" with the song and a Play it button. It only shows when your playable count really goes up, with one soft chime.",
-   "link": "https://github.com/Feirzen/music-space/pull/5",
-   "images": [
-    "previews/p1124msunlock/before.png",
-    "previews/p1124msunlock/after.png"
-   ],
-   "spots": [
-    {
-     "x": 0.5,
-     "y": 0.82,
-     "r": 0.09
-    }
-   ],
-   "status": "shipped",
-   "created": "2026-11-24T08:57:19Z",
-   "flagIds": [
-    "c1123msunlock"
-   ],
-   "decidedAt": "2026-11-25T15:46:21.500Z",
-   "shippedAt": "2026-11-26T09:02:00Z"
-  },
-  {
-   "id": "p1125askcards",
-   "project": "Flag Hub",
-   "lane": "cloud",
-   "title": "Claude's questions on flags show under Needs you",
-   "summary": "When Claude leaves a question on a flag, it now shows as a card under Needs you with one-tap answers: Done, Keep for Claude, For me, Idea, or PC. You can also type a reply, and the need-you count includes these so nothing hides in Claude's queue.",
-   "link": "https://github.com/Feirzen/flag-hub/pull/15",
-   "images": [
-    "previews/p1125askcards/before.png",
-    "previews/p1125askcards/after.png"
-   ],
-   "spots": [
-    {
-     "x": 0.5,
-     "y": 0.42,
-     "r": 0.1
-    }
-   ],
-   "status": "shipped",
-   "created": "2026-11-25T08:57:03Z",
-   "flagIds": [
-    "c1123needq"
-   ],
-   "decidedAt": "2026-11-25T15:46:12.095Z",
-   "shippedAt": "2026-11-26T09:02:00Z"
   },
   {
    "id": "p1128instant",
