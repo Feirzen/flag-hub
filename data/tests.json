@@ -1561,6 +1561,62 @@
    "step": "Scroll down to the three-month table and tap a month at its top: the slider jumps to it and that column lights up.",
    "status": "open",
    "created": "2026-12-13T06:45:00Z"
+  },
+  {
+   "id": "t132",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "EXSC 362 Final deck",
+   "step": "Open Study Decks, tap EXSC 362, then Final: you see 9 chapter tiles (Ch 6 through Ch 14) and a Practice Final card at the bottom.",
+   "status": "open",
+   "created": "2026-12-15T01:03:52Z"
+  },
+  {
+   "id": "t133",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "EXSC 362 Final deck",
+   "step": "Tap Ch 6, then the first lesson, \"Your equation sheet\": the picture of the real equation sheet shows up, and tapping it zooms in.",
+   "status": "open",
+   "created": "2026-12-15T01:03:52Z",
+   "tip": "If the picture is blank, scroll a bit. It loads when it comes on screen."
+  },
+  {
+   "id": "t134",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "EXSC 362 Final deck",
+   "step": "Tap \"Am I ready for this exam?\" on the Final home: the checklist opens with 62 items grouped by chapter.",
+   "status": "open",
+   "created": "2026-12-15T01:03:52Z"
+  },
+  {
+   "id": "t135",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "EXSC 362 Final deck",
+   "step": "Open the Practice Final, tap the 📄 Equation sheet button: the final's formulas (angular, center of mass, stress and strain, fluids) are listed.",
+   "status": "open",
+   "created": "2026-12-15T01:03:52Z"
+  },
+  {
+   "id": "t136",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "EXSC 362 Final deck",
+   "step": "Open any lesson page: a narration player sits at the top and plays. The deck home has a 🎧 Listen list with 2 overview tracks.",
+   "status": "open",
+   "created": "2026-12-15T01:03:52Z",
+   "tip": "If there's no player yet, the audio push hasn't gone out. Check back later."
+  },
+  {
+   "id": "t137",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "EXSC 362 Final deck",
+   "step": "Start a Battle on the Final deck: questions come from Ch 6 first and lessons pop up as Scrolls of Wisdom.",
+   "status": "open",
+   "created": "2026-12-15T01:03:52Z"
   }
  ],
  "guides": {
@@ -1943,6 +1999,16 @@
    "where": "iPhone",
    "mins": 3,
    "about": "A private page that shows how different start dates line up with the 2027 plans. Check that it works and reads well on your phone."
+  },
+  "study-decks|EXSC 362 Final deck": {
+   "order": 2,
+   "tags": [
+    "Start here",
+    "Quick"
+   ],
+   "where": "iPhone or computer",
+   "mins": 5,
+   "about": "The new study deck for your EXSC 362 final (lessons 6-14), built around the problem sets. Quick check that everything opens before you study with it."
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."
