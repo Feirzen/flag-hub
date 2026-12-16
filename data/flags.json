@@ -1446,6 +1446,19 @@
    "proposal": "n1215chem",
    "resolvedAt": "2026-12-16T01:30:52Z",
    "resolution": "Shipped in Study Decks PR 31: real sheet on every CHEM 481 deck, plus crops in the ETC lessons."
+  },
+  {
+   "id": "c1215bag",
+   "project": "Study Decks",
+   "kind": "fix",
+   "status": "proposed",
+   "source": "chat",
+   "created": "2026-12-16T03:06:13Z",
+   "proposal": "n1215bag",
+   "text": "Items don't show anywhere and the Tome only shows at level-up, where using it costs the pick (Dec 15 chat). Wants to see items when found and after fights.",
+   "where": {
+    "app": "study-decks"
+   }
   }
  ],
  "proposals": [
@@ -1959,6 +1972,20 @@
    ],
    "decidedAt": "2026-12-16T01:30:52Z",
    "shippedAt": "2026-12-16T01:30:52Z"
+  },
+  {
+   "id": "n1215bag",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "Bag button, item pop-ups, free Tome use",
+   "summary": "A 🎒 bag sits next to your boons on the map and in battle, showing your items. Tap it to see each one and use a Tome of Memory anytime for free (no level-up pick). A 'You found' pop-up with the item art shows whenever you get a key, mana crystal, quest item or tome.",
+   "link": "https://github.com/Feirzen/study-decks/pull/32",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-16T03:06:13Z",
+   "flagIds": [
+    "c1215bag"
+   ]
   }
  ],
  "runs": [

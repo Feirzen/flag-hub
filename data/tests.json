@@ -1954,6 +1954,37 @@
    "status": "open",
    "created": "2026-12-16T01:29:39Z",
    "link": "https://github.com/Feirzen/study-decks/pull/31"
+  },
+  {
+   "id": "t1215bag1",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Tough phase 2 and items",
+   "step": "On the map, look next to your boons at the bottom: a 🎒 bag shows your items as little icons. Tap it to open the bag.",
+   "status": "open",
+   "created": "2026-12-16T03:06:13Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/32"
+  },
+  {
+   "id": "t1215bag2",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Tough phase 2 and items",
+   "step": "Open a chest or beat a quest guardian: a 'You found...' card with the item art drops in at the top.",
+   "status": "open",
+   "created": "2026-12-16T03:06:13Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/32"
+  },
+  {
+   "id": "t1215bag3",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Tough phase 2 and items",
+   "step": "In the bag, tap Use a Tome and pick a lost boon: it comes back, and your level-up pick is still there.",
+   "status": "open",
+   "created": "2026-12-16T03:06:13Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/32",
+   "tip": "Needs a boon you lost to a reroll after today's update; the bag tells you if there's nothing to bring back yet."
   }
  ],
  "guides": {

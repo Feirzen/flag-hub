@@ -146,10 +146,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "Dec 15: PRs 28-31 live (study tools, real CHEM and EXSC sheets, boss phases with real stats, Tome, item art, ambush).",
-   "next": "Refresh at a break and run the new To test groups.",
+   "status": "Dec 15: PRs 28-31 live. PR 32 (bag, item pop-ups, free Tome use) waiting on you.",
+   "next": "Say go to merge PR 32.",
    "who": "you",
-   "updated": "2026-12-16T01:30:52Z",
+   "updated": "2026-12-16T03:06:13Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"
