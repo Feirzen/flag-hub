@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxph5brw",
+   "project": "Study Decks",
+   "text": "add a history button to the calculator please. Just to view the past calculations and allow me to select the text so I can copy paste it",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-16T01:51:23.612Z",
+   "where": {
+    "app": "study-decks",
+    "page": "https://study-decks.wills-steven02.workers.dev/",
+    "element": "div#qt-calc",
+    "says": "⠿ CALCULATOR DEG ✕ 49.5*1.6 = sin cos tan ( ) sin⁻¹ cos⁻¹ tan⁻¹ log ln x² √ ^ ×10ⁿ π 7 8 9 ÷ DEL 4 5 6 × AC 1 2 3 − ans ",
+    "screen": "1536x695 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxpgx2qe",
    "project": "Study Decks",
    "text": "Maybe a couple other interesting NPC's like a skeleton who will let you gamble your stats or stuff for legendary boons, like he lets you roll and if he rolls higher he'll take however much HP or he'll take both your boons or a skill or sum, and if not you get to roll for a rare or legendary boon or sum. And maybe a greedy goblin who offers to follow along and point you to all the bonuses like the tied up elf but he takes half of what you get. Idk things like that? You come up with some more good ones and I think if theres enough content that the game doesnt get old it will help me keep grinding questions lol.",
