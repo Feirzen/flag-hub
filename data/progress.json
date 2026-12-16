@@ -146,10 +146,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "Dec 15: PRs 28-30 live. PR 31 (your real CHEM 481 sheet) built and waiting on you.",
-   "next": "Say go to merge PR 31, then refresh at a break.",
+   "status": "Dec 15: PRs 28-31 live (study tools, real CHEM and EXSC sheets, boss phases with real stats, Tome, item art, ambush).",
+   "next": "Refresh at a break and run the new To test groups.",
    "who": "you",
-   "updated": "2026-12-16T01:29:52Z",
+   "updated": "2026-12-16T01:30:52Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"
