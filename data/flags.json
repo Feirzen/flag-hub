@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxpew081",
+   "project": "Study Decks",
+   "text": "I'd love to get an animation on map when this happens lol",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-16T00:48:09.505Z",
+   "where": {
+    "app": "study-decks",
+    "page": "https://study-decks.wills-steven02.workers.dev/",
+    "element": "div#mapbox > div.mapdlg.overmap",
+    "says": "AMBUSH! You kneel to cut the ropes and something lunges out of the shadows! It's a trap! A Coal Imp was lying in wait. F",
+    "screen": "1536x864 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxpdwicl",
    "project": "Study Decks",
    "text": "yeah I'm going to need a button on the page if there's an equation sheet, cause if I need equations I want to be able to easily access them. Wherever the calculator button goes, put this there too.",
