@@ -1508,6 +1508,20 @@
    },
    "resolvedAt": "2026-12-16T05:16:37Z",
    "resolution": "Shipped in Study Decks PR 33 on Dec 15."
+  },
+  {
+   "id": "c1215quiet",
+   "project": "Study Decks",
+   "kind": "fix",
+   "status": "done",
+   "source": "chat",
+   "created": "2026-12-16T05:46:26Z",
+   "resolvedAt": "2026-12-16T05:46:26Z",
+   "text": "Level-up screen keeps reopening every room and monster after hitting Later; wants it only for new level-ups, plus a mute toggle (Dec 15 chat).",
+   "resolution": "Shipped in Study Decks PR 34: Later is remembered, only new levels pop up, and Options has a Level-up pop-ups switch.",
+   "where": {
+    "app": "study-decks"
+   }
   }
  ],
  "proposals": [

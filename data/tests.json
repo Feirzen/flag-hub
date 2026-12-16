@@ -2046,6 +2046,26 @@
    "created": "2026-12-16T05:12:04Z",
    "link": "https://github.com/Feirzen/study-decks/pull/33",
    "tip": "Arena rooms only show up on some floors."
+  },
+  {
+   "id": "t1215quiet1",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Fixes from Dec 15 night",
+   "step": "Have a level-up waiting, hit Later, then walk through a couple rooms and fight a foe: it doesn't pop up again until you actually gain another level.",
+   "status": "open",
+   "created": "2026-12-16T05:46:26Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/34"
+  },
+  {
+   "id": "t1215quiet2",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Fixes from Dec 15 night",
+   "step": "Settings gear → Options → Battle → turn off Level-up pop-ups: new levels no longer open the screen; spend them from the ★ Level up button.",
+   "status": "open",
+   "created": "2026-12-16T05:46:26Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/34"
   }
  ],
  "guides": {
