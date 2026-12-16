@@ -1750,6 +1750,87 @@
    "step": "Switch the night shift to Heavy in the Hub, then look at the Night Shift widget: it says Heavy in red.",
    "status": "open",
    "created": "2026-12-15T09:12:00Z"
+  },
+  {
+   "id": "t1215calc1",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Calculator and battle polish",
+   "step": "Open any CHEM 481 Exam 4 question in Shuffle: a 🧮 and a 📄 button sit left of the star.",
+   "status": "open",
+   "created": "2026-12-16T00:37:48Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/28"
+  },
+  {
+   "id": "t1215calc2",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Calculator and battle polish",
+   "step": "Tap 🧮 and type 2sin(30)+6.02E23/2: the line under it shows about 3.01 × 10²³, Enter gives the answer, and Backspace in the box only deletes (it never leaves the screen).",
+   "status": "open",
+   "created": "2026-12-16T00:37:48Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/28",
+   "tip": "DEG/RAD in the calculator top bar switches angle units."
+  },
+  {
+   "id": "t1215calc3",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Calculator and battle polish",
+   "step": "Drag the calculator by its top bar somewhere else, answer a question, then reload: it stays open through answers and comes back in the same spot next time.",
+   "status": "open",
+   "created": "2026-12-16T00:37:48Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/28"
+  },
+  {
+   "id": "t1215calc4",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Calculator and battle polish",
+   "step": "Tap 📄: the equation sheet floats next to the question and you can still answer underneath it.",
+   "status": "open",
+   "created": "2026-12-16T00:37:48Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/28"
+  },
+  {
+   "id": "t1215calc5",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Calculator and battle polish",
+   "step": "In Battle, freeze a foe (Wizard Frost Lance): it sits in jagged ice with shards, not a square.",
+   "status": "open",
+   "created": "2026-12-16T00:37:48Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/28"
+  },
+  {
+   "id": "t1215calc6",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Calculator and battle polish",
+   "step": "Reach a boss with a long name (like The Ghost of Christmas Past): the whole name is readable, wrapped inside the arena.",
+   "status": "open",
+   "created": "2026-12-16T00:37:48Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/28"
+  },
+  {
+   "id": "t1215calc7",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Calculator and battle polish",
+   "step": "Roll a few boons: the roll card shows Luck x/8 after commons or uncommons, and a rare or legendary resets it.",
+   "status": "open",
+   "created": "2026-12-16T00:37:48Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/28"
+  },
+  {
+   "id": "t1215calc8",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Calculator and battle polish",
+   "step": "With Christmas on, the snow drifts behind cards, and a confidence check shows up before a new scroll.",
+   "status": "open",
+   "created": "2026-12-16T00:37:48Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/28"
   }
  ],
  "guides": {
@@ -2171,6 +2252,17 @@
    "where": "iPhone",
    "mins": 4,
    "about": "App pages in the Hub now hand you the newest widget code with one tap, so updating a home screen widget is copy and paste."
+  },
+  "study-decks|Calculator and battle polish": {
+   "order": 2,
+   "tags": [
+    "Quick",
+    "Wait for night shift"
+   ],
+   "where": "Computer (calculator also works on iPhone)",
+   "mins": 8,
+   "about": "New study tools from your Dec 15 flags: a calculator and equation sheet on every question, plus battle polish (ice, boss names, boon luck). Approve it in the Hub first so it goes live.",
+   "waitFor": "Approve the proposal in Needs You (PR 28) so it merges"
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."

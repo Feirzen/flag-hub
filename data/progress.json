@@ -146,10 +146,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "Dec 15: two proposals waiting: hero looks, and snow behind cards plus confidence checks before scrolls.",
-   "next": "Approve or send back the two Study Decks proposals.",
+   "status": "Dec 15: calculator, equation sheet, ice, boss names and boon luck built (PR 28, waiting on you); hero looks still waiting too.",
+   "next": "Approve PR 28 in Needs You, then try the calculator on a question.",
    "who": "you",
-   "updated": "2026-12-15T09:12:00Z",
+   "updated": "2026-12-16T00:37:48Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"
@@ -191,7 +191,8 @@
     }
    ],
    "testGroups": [
-    "study-decks|CHEM 481 Exam 4 deck"
+    "study-decks|CHEM 481 Exam 4 deck",
+    "study-decks|Calculator and battle polish"
    ]
   },
   {

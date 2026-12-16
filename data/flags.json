@@ -31,7 +31,7 @@
    "project": "Study Decks",
    "text": "yeah I'm going to need a button on the page if there's an equation sheet, cause if I need equations I want to be able to easily access them. Wherever the calculator button goes, put this there too.",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-16T00:20:33.381Z",
    "where": {
@@ -41,7 +41,8 @@
     "says": null,
     "screen": "1536x695 computer",
     "look": "dark"
-   }
+   },
+   "proposal": "n1215sdfix"
   },
   {
    "id": "fmxpddkzs",
@@ -65,7 +66,7 @@
    "project": "Study Decks",
    "text": "maybe when an enemy is frozen like this, we can make it not just a square but something more ice like? Like spikes of ice around them, or a rock shape? Like the perfect square is a little silly",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-15T23:50:36.562Z",
    "where": {
@@ -75,14 +76,15 @@
     "says": "",
     "screen": "1536x695 computer",
     "look": "dark"
-   }
+   },
+   "proposal": "n1215sdfix"
   },
   {
    "id": "fmxpcs9s8",
    "project": "Study Decks",
    "text": "half of this is behind the edge of the view. I can only see the ghost of christmas",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-15T23:49:16.040Z",
    "where": {
@@ -92,14 +94,15 @@
     "says": "THE GHOST OF CHRISTMAS PAST",
     "screen": "1536x695 computer",
     "look": "dark"
-   }
+   },
+   "proposal": "n1215sdfix"
   },
   {
    "id": "fmxpcr9qw",
    "project": "Study Decks",
    "text": "ok I would like for it to track the boons you get, and if you roll enough commons or uncommons, you might get a higher chance a a higher rarity. When you get one, then it can drop to normal. Maybe, idk maybe I'm just impatient lol. Also a cool feature would be a hard trial or sum that gives you a tome of magic something that let's you get back a boon youve had before or something like that.",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-15T23:48:29.336Z",
    "where": {
@@ -109,7 +112,9 @@
     "says": null,
     "screen": "1536x695 computer",
     "look": "dark"
-   }
+   },
+   "proposal": "n1215sdfix",
+   "note": "Luck streak is built (PR 28). The Tome to win back an old boon is split into its own flag."
   },
   {
    "id": "s20261214164357",
@@ -166,7 +171,7 @@
    "project": "Study Decks",
    "text": "I would love a little button maybe for a calculator maybe whenevr I'm doing a question? Or on the settings gear? idk wherver is best, It doesnt have to bring up a custom made one, but maybe it could bring up the computer's calculator? Can you do that? If not feel free to make a custom simple calculator. I would need trig functions and e x 10 or whatever those are and log, but nothing bigger than that. Simple but intuitive and easy to work, and dragable to different parts of the screen. Hopefully you dont even need to make one though.",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-15T05:06:31.666Z",
    "where": {
@@ -176,7 +181,8 @@
     "says": null,
     "screen": "1536x695 computer",
     "look": "dark"
-   }
+   },
+   "proposal": "n1215sdfix"
   },
   {
    "id": "fmxo7ueyk",
@@ -193,7 +199,8 @@
     "says": null,
     "screen": "1536x864 computer",
     "look": "dark"
-   }
+   },
+   "proposal": "n1215sdfix"
   },
   {
    "id": "fmxo78q7z",
@@ -227,7 +234,8 @@
     "says": null,
     "screen": "1536x864 computer",
     "look": "dark"
-   }
+   },
+   "proposal": "n1215sdfix"
   },
   {
    "id": "fmxo70m4f",
@@ -1252,6 +1260,18 @@
    "source": "siri",
    "heard": "For me for rock band or yard on the doghouse I want to find a whole bunch of Disney songs that I could put into the system",
    "created": "2026-12-14T03:51:16Z"
+  },
+  {
+   "id": "c1215tome",
+   "project": "Study Decks",
+   "kind": "fix",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-16T00:37:48Z",
+   "text": "Tome of Remembering: a hard trial (map room or rare event) that rewards a tome letting you bring back one boon your hero has had before. Needs a per-hero boon history (hero.boonHistory) recorded in lvlRoll in game.js. Split from flag fmxpcr9qw; the luck streak half shipped in PR 28.",
+   "where": {
+    "app": "study-decks"
+   }
   }
  ],
  "proposals": [
@@ -1696,18 +1716,23 @@
    "id": "n1215sdfix",
    "project": "Study Decks",
    "lane": "cloud",
-   "title": "Snow behind the cards, confidence check before new scrolls",
-   "summary": "The Christmas snow now drifts behind cards and text instead of over them. When a confidence check and a new scroll show up at the same time, the check comes first and the scroll right after.",
-   "link": "https://github.com/Feirzen/study-decks/pull/27",
+   "title": "Calculator + equation sheet on questions, icy frozen foes, boss names fit, boon luck, snow behind cards, checks before scrolls",
+   "summary": "Built live with you on Dec 15. A 🧮 calculator (trig, log, ln, ×10ⁿ, draggable) and a 📄 equation sheet button sit next to the star on every question. Frozen foes get a jagged ice shell instead of a square. Long boss names wrap and stay inside the arena. Rolling commons or uncommons builds luck (up to 8) for better rare and legendary odds; 8 is a sure rare or better. Also includes the earlier snow and confidence check fixes. No progress or saves are touched. Approve to merge it.",
+   "link": "https://github.com/Feirzen/study-decks/pull/28",
    "images": [
     "previews/n1215sdfix/before.png",
     "previews/n1215sdfix/after.png"
    ],
    "status": "waiting",
-   "created": "2026-12-15T09:12:00Z",
+   "created": "2026-12-16T00:37:48Z",
    "flagIds": [
-    "fmxo7439f",
-    "fmxo7ueyk"
+    "fmxpdwicl",
+    "fmxpctzwy",
+    "fmxpcs9s8",
+    "fmxpcr9qw",
+    "fmxo8of3m",
+    "fmxo7ueyk",
+    "fmxo7439f"
    ]
   }
  ],
