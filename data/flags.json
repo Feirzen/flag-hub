@@ -1451,14 +1451,16 @@
    "id": "c1215bag",
    "project": "Study Decks",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "chat",
    "created": "2026-12-16T03:06:13Z",
    "proposal": "n1215bag",
    "text": "Items don't show anywhere and the Tome only shows at level-up, where using it costs the pick (Dec 15 chat). Wants to see items when found and after fights.",
    "where": {
     "app": "study-decks"
-   }
+   },
+   "resolvedAt": "2026-12-16T03:08:35Z",
+   "resolution": "Shipped in Study Decks PR 32: pixel backpack bag on both HUDs, You found pop-ups, free Tome use."
   }
  ],
  "proposals": [
@@ -1981,11 +1983,13 @@
    "summary": "A 🎒 bag sits next to your boons on the map and in battle, showing your items. Tap it to see each one and use a Tome of Memory anytime for free (no level-up pick). A 'You found' pop-up with the item art shows whenever you get a key, mana crystal, quest item or tome.",
    "link": "https://github.com/Feirzen/study-decks/pull/32",
    "images": [],
-   "status": "waiting",
+   "status": "shipped",
    "created": "2026-12-16T03:06:13Z",
    "flagIds": [
     "c1215bag"
-   ]
+   ],
+   "decidedAt": "2026-12-16T03:08:35Z",
+   "shippedAt": "2026-12-16T03:08:35Z"
   }
  ],
  "runs": [

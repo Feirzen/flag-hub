@@ -1960,7 +1960,7 @@
    "app": "study-decks",
    "lane": "cloud",
    "for": "Tough phase 2 and items",
-   "step": "On the map, look next to your boons at the bottom: a 🎒 bag shows your items as little icons. Tap it to open the bag.",
+   "step": "On the map, look next to your boons at the bottom: a pixel backpack shows your items as little icons. Tap it to open the bag.",
    "status": "open",
    "created": "2026-12-16T03:06:13Z",
    "link": "https://github.com/Feirzen/study-decks/pull/32"
