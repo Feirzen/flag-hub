@@ -146,10 +146,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "Dec 15: calculator, equation sheet, ice, boss names and boon luck built (PR 28, waiting on you); hero looks still waiting too.",
-   "next": "Approve PR 28 in Needs You, then try the calculator on a question.",
+   "status": "Dec 15: calculator, equation sheet, ice, boss names and boon luck are live (PR 28). Hero looks proposal still waiting.",
+   "next": "Refresh at a break and run the Calculator and battle polish tests.",
    "who": "you",
-   "updated": "2026-12-16T00:37:48Z",
+   "updated": "2026-12-16T00:44:00Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"

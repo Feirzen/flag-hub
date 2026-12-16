@@ -31,7 +31,7 @@
    "project": "Study Decks",
    "text": "yeah I'm going to need a button on the page if there's an equation sheet, cause if I need equations I want to be able to easily access them. Wherever the calculator button goes, put this there too.",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-16T00:20:33.381Z",
    "where": {
@@ -42,7 +42,9 @@
     "screen": "1536x695 computer",
     "look": "dark"
    },
-   "proposal": "n1215sdfix"
+   "proposal": "n1215sdfix",
+   "resolvedAt": "2026-12-16T00:44:00Z",
+   "resolution": "Shipped in Study Decks PR 28 on Dec 15."
   },
   {
    "id": "fmxpddkzs",
@@ -66,7 +68,7 @@
    "project": "Study Decks",
    "text": "maybe when an enemy is frozen like this, we can make it not just a square but something more ice like? Like spikes of ice around them, or a rock shape? Like the perfect square is a little silly",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-15T23:50:36.562Z",
    "where": {
@@ -77,14 +79,16 @@
     "screen": "1536x695 computer",
     "look": "dark"
    },
-   "proposal": "n1215sdfix"
+   "proposal": "n1215sdfix",
+   "resolvedAt": "2026-12-16T00:44:00Z",
+   "resolution": "Shipped in Study Decks PR 28 on Dec 15."
   },
   {
    "id": "fmxpcs9s8",
    "project": "Study Decks",
    "text": "half of this is behind the edge of the view. I can only see the ghost of christmas",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-15T23:49:16.040Z",
    "where": {
@@ -95,14 +99,16 @@
     "screen": "1536x695 computer",
     "look": "dark"
    },
-   "proposal": "n1215sdfix"
+   "proposal": "n1215sdfix",
+   "resolvedAt": "2026-12-16T00:44:00Z",
+   "resolution": "Shipped in Study Decks PR 28 on Dec 15."
   },
   {
    "id": "fmxpcr9qw",
    "project": "Study Decks",
    "text": "ok I would like for it to track the boons you get, and if you roll enough commons or uncommons, you might get a higher chance a a higher rarity. When you get one, then it can drop to normal. Maybe, idk maybe I'm just impatient lol. Also a cool feature would be a hard trial or sum that gives you a tome of magic something that let's you get back a boon youve had before or something like that.",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-15T23:48:29.336Z",
    "where": {
@@ -114,7 +120,9 @@
     "look": "dark"
    },
    "proposal": "n1215sdfix",
-   "note": "Luck streak is built (PR 28). The Tome to win back an old boon is split into its own flag."
+   "note": "Luck streak is built (PR 28). The Tome to win back an old boon is split into its own flag.",
+   "resolvedAt": "2026-12-16T00:44:00Z",
+   "resolution": "Shipped in Study Decks PR 28 on Dec 15."
   },
   {
    "id": "s20261214164357",
@@ -171,7 +179,7 @@
    "project": "Study Decks",
    "text": "I would love a little button maybe for a calculator maybe whenevr I'm doing a question? Or on the settings gear? idk wherver is best, It doesnt have to bring up a custom made one, but maybe it could bring up the computer's calculator? Can you do that? If not feel free to make a custom simple calculator. I would need trig functions and e x 10 or whatever those are and log, but nothing bigger than that. Simple but intuitive and easy to work, and dragable to different parts of the screen. Hopefully you dont even need to make one though.",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-15T05:06:31.666Z",
    "where": {
@@ -182,14 +190,16 @@
     "screen": "1536x695 computer",
     "look": "dark"
    },
-   "proposal": "n1215sdfix"
+   "proposal": "n1215sdfix",
+   "resolvedAt": "2026-12-16T00:44:00Z",
+   "resolution": "Shipped in Study Decks PR 28 on Dec 15."
   },
   {
    "id": "fmxo7ueyk",
    "project": "Study Decks",
    "text": "Whenever I get asked a confidence check AND discover a new scroll at the same time, ask the confidence check first, and AFTER do the new scroll. I just erad about a new concept for 5 min, and then got asked about the last question which I already forgot lol",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-15T04:43:11.804Z",
    "where": {
@@ -200,7 +210,9 @@
     "screen": "1536x864 computer",
     "look": "dark"
    },
-   "proposal": "n1215sdfix"
+   "proposal": "n1215sdfix",
+   "resolvedAt": "2026-12-16T00:44:00Z",
+   "resolution": "Shipped in Study Decks PR 28 on Dec 15."
   },
   {
    "id": "fmxo78q7z",
@@ -224,7 +236,7 @@
    "project": "Study Decks",
    "text": "the snow in the background is awesome, however I'd love for it to go behind the text boxes if possible. When it glides over the front of the text its a little distracting",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-15T04:22:43.587Z",
    "where": {
@@ -235,7 +247,9 @@
     "screen": "1536x864 computer",
     "look": "dark"
    },
-   "proposal": "n1215sdfix"
+   "proposal": "n1215sdfix",
+   "resolvedAt": "2026-12-16T00:44:00Z",
+   "resolution": "Shipped in Study Decks PR 28 on Dec 15."
   },
   {
    "id": "fmxo70m4f",
@@ -1723,7 +1737,7 @@
     "previews/n1215sdfix/before.png",
     "previews/n1215sdfix/after.png"
    ],
-   "status": "waiting",
+   "status": "shipped",
    "created": "2026-12-16T00:37:48Z",
    "flagIds": [
     "fmxpdwicl",
@@ -1733,7 +1747,9 @@
     "fmxo8of3m",
     "fmxo7ueyk",
     "fmxo7439f"
-   ]
+   ],
+   "decidedAt": "2026-12-16T00:44:00Z",
+   "shippedAt": "2026-12-16T00:44:00Z"
   }
  ],
  "runs": [

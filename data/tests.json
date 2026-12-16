@@ -2256,13 +2256,11 @@
   "study-decks|Calculator and battle polish": {
    "order": 2,
    "tags": [
-    "Quick",
-    "Wait for night shift"
+    "Quick"
    ],
    "where": "Computer (calculator also works on iPhone)",
    "mins": 8,
-   "about": "New study tools from your Dec 15 flags: a calculator and equation sheet on every question, plus battle polish (ice, boss names, boon luck). Approve it in the Hub first so it goes live.",
-   "waitFor": "Approve the proposal in Needs You (PR 28) so it merges"
+   "about": "New study tools from your Dec 15 flags: a calculator and equation sheet on every question, plus battle polish (ice, boss names, boon luck). Live now; refresh Study Decks once to get it."
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."
