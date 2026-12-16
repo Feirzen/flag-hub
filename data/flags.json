@@ -340,7 +340,7 @@
    "project": "RetroBat",
    "text": "Go through my whole YARG songs folder and give me a list of songs that aren't family-friendly (and aren't iconic enough to keep) plus totally obscure ones nobody knows, so I can delete them.",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "siri",
    "heard": "I would love for you to go through my entire YARG folder of songs and look through all of my songs and find any totally inappropriate song or not family-friendly songs that really need to come over there that aren't even iconic or look through any songs that are totally obscure and just don't belong on a popular list because no one knows them and then just tell me the whole list so I can delete them",
    "created": "2026-12-14T20:29:58Z"
@@ -350,7 +350,7 @@
    "project": "RetroBat",
    "text": "Get YARG on the Doghouse running smoothly: it lagged a ton, probably from the venues loading in the background, and it's still lagging a little since. The instruments have been working great.",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "siri",
    "heard": "4 yard on the doghouse set up and get another rhythm game I think it was lagging a ton because of the venues loaded in the background I don't know the background because after that it has been low-key lagging just a little bit but the instruments have been working awesome so that's awesome",
    "created": "2026-12-14T20:06:42Z"
@@ -2173,67 +2173,39 @@
    "flagIds": [
     "fmxpgq11r"
    ]
+  },
+  {
+   "id": "n1216yarglag",
+   "project": "RetroBat",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "YARG runs smoother",
+   "summary": "The 3D stage behind the notes now draws at 30 frames a second with its glow effects off, while the notes stay at 60, and YARG gets first pick of the CPU so background work can't make it stutter. Two files change: YARG's settings and Play YARG.ps1.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1216yarglag",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-16T10:22:00Z",
+   "flagIds": [
+    "s20261214130642"
+   ]
+  },
+  {
+   "id": "n1216yarglist",
+   "project": "RetroBat",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "YARG song cleanup list",
+   "summary": "Your whole YARG library sorted into songs to delete (61 not family-friendly), your-call famous ones (43), obscure ones nobody will know (233), and duplicates. Nothing was deleted; you pick what goes.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1216yarglist",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-16T10:22:00Z",
+   "flagIds": [
+    "s20261214132958"
+   ]
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-23T14:55:00Z",
-   "lane": "cloud",
-   "mode": "big",
-   "summary": "Merged all 8 proposals you approved this morning (6 Study Decks, 2 Bulk Manager) and left 2 suggestions.",
-   "items": [
-    {
-     "kind": "merged",
-     "project": "Bulk Manager",
-     "text": "Quiet \"Health Sync last ran\" line on the Review page."
-    },
-    {
-     "kind": "merged",
-     "project": "Bulk Manager",
-     "text": "\"Same as last time\" button on each lift."
-    },
-    {
-     "kind": "merged",
-     "project": "Study Decks",
-     "text": "Highlights on lesson pages."
-    },
-    {
-     "kind": "merged",
-     "project": "Study Decks",
-     "text": "Top techniques worth saving for, steadier fights, more mana."
-    },
-    {
-     "kind": "merged",
-     "project": "Study Decks",
-     "text": "God mode: edit your own adventure save."
-    },
-    {
-     "kind": "merged",
-     "project": "Study Decks",
-     "text": "New Tower rooms: the Arena and the Winding Hall."
-    },
-    {
-     "kind": "merged",
-     "project": "Study Decks",
-     "text": "Rescue a tied-up captive, plus hold Tab for a big map."
-    },
-    {
-     "kind": "merged",
-     "project": "Study Decks",
-     "text": "Exam 3 narration with the science words said right."
-    },
-    {
-     "kind": "suggested",
-     "project": "Flag Hub",
-     "text": "Show Claude's questions on flags under Needs you."
-    },
-    {
-     "kind": "suggested",
-     "project": "RetroBat",
-     "text": "For your Wii remotes flag: compare remotes and nunchucks that work well."
-    }
-   ]
-  },
   {
    "at": "2026-11-24T08:57:19Z",
    "lane": "cloud",
@@ -2771,6 +2743,24 @@
      "kind": "suggested",
      "project": "Big ideas",
      "text": "Compare 3 ways to build your kitchen touchscreen."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-16T10:22:00Z",
+   "lane": "pc",
+   "mode": "big",
+   "summary": "Built two YARG proposals: smoother play with lighter venue settings, and a full song cleanup list for you to delete from.",
+   "items": [
+    {
+     "kind": "proposed",
+     "project": "RetroBat",
+     "text": "YARG's stage draws lighter and YARG gets CPU priority, so songs stutter less."
+    },
+    {
+     "kind": "proposed",
+     "project": "RetroBat",
+     "text": "Song cleanup list: 61 to delete, 43 your call, 233 obscure, plus duplicates."
     }
    ]
   }
