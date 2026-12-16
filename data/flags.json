@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxpnsosn",
+   "project": "Study Decks",
+   "text": "Not all my level ups are carrying over when I hit Later keep exploring. Maybe the ones I get while exploring and not from a monster it does that? idk.",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-16T04:57:31.271Z",
+   "where": {
+    "app": "study-decks",
+    "page": "https://study-decks.wills-steven02.workers.dev/",
+    "element": null,
+    "says": null,
+    "screen": "1396x632 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxpjcozj",
    "project": "Study Decks",
    "text": "in the arena, I'd love for the lights to always be on, even in a dim set floor",
