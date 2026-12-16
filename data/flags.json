@@ -1317,15 +1317,14 @@
    "id": "y1215chemsheet",
    "project": "Study Decks",
    "kind": "you",
-   "status": "done",
+   "status": "proposed",
    "source": "claude",
    "created": "2026-12-16T01:00:54Z",
    "text": "Send Claude the real CHEM 481 equation sheet (PDF, screenshot or photo from Learning Suite) so the 📄 button on the Exam 4 deck shows it. Right now CHEM decks hide 📄 because only a typed version exists.",
    "where": {
     "app": "study-decks"
    },
-   "resolvedAt": "2026-12-16T01:29:39Z",
-   "resolution": "He sent the sheet; it shipped in Study Decks PR 31 on every CHEM 481 deck, plus crops in the ETC lessons."
+   "proposal": "n1215chem"
   }
  ],
  "proposals": [
@@ -1823,6 +1822,20 @@
    ],
    "decidedAt": "2026-12-16T01:24:00Z",
    "shippedAt": "2026-12-16T01:24:00Z"
+  },
+  {
+   "id": "n1215chem",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "Your real CHEM 481 equation sheet on the 📄 button",
+   "summary": "The sheet you sent, shown as an image on every CHEM 481 deck (tap to zoom, drag the corner to resize), plus pieces of it inside the two ETC lessons where those equations are taught.",
+   "link": "https://github.com/Feirzen/study-decks/pull/31",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-16T01:29:52Z",
+   "flagIds": [
+    "y1215chemsheet"
+   ]
   }
  ],
  "runs": [
