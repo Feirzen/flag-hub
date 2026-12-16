@@ -1317,13 +1317,15 @@
    "id": "y1215chemsheet",
    "project": "Study Decks",
    "kind": "you",
-   "status": "open",
+   "status": "done",
    "source": "claude",
    "created": "2026-12-16T01:00:54Z",
    "text": "Send Claude the real CHEM 481 equation sheet (PDF, screenshot or photo from Learning Suite) so the 📄 button on the Exam 4 deck shows it. Right now CHEM decks hide 📄 because only a typed version exists.",
    "where": {
     "app": "study-decks"
-   }
+   },
+   "resolvedAt": "2026-12-16T01:29:39Z",
+   "resolution": "He sent the sheet; it shipped in Study Decks PR 31 on every CHEM 481 deck, plus crops in the ETC lessons."
   }
  ],
  "proposals": [
