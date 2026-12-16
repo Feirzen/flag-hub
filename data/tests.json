@@ -1892,6 +1892,58 @@
    "status": "open",
    "created": "2026-12-16T01:00:54Z",
    "link": "https://github.com/Feirzen/study-decks/pull/29"
+  },
+  {
+   "id": "t1215item1",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Tough phase 2 and items",
+   "step": "Get a boss to half health: its health bar grows (second wind) and the message says how much HP it gained.",
+   "status": "open",
+   "created": "2026-12-16T01:10:35Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/30"
+  },
+  {
+   "id": "t1215item2",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Tough phase 2 and items",
+   "step": "In phase 2, answer a few right: sometimes it still strikes back for a small hit, and it never knocks you out.",
+   "status": "open",
+   "created": "2026-12-16T01:10:35Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/30",
+   "tip": "Guard up (Knight Shield Bash) blocks one of these."
+  },
+  {
+   "id": "t1215item3",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Tough phase 2 and items",
+   "step": "Open a chest on the map that gives a key or mana crystal: the item icons pop in under the message.",
+   "status": "open",
+   "created": "2026-12-16T01:10:35Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/30"
+  },
+  {
+   "id": "t1215item4",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Tough phase 2 and items",
+   "step": "Look at the map list on the right: keys, quest items, mana crystals and tomes show as little pixel icons.",
+   "status": "open",
+   "created": "2026-12-16T01:10:35Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/30"
+  },
+  {
+   "id": "t1215item5",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Tough phase 2 and items",
+   "step": "Find a tied-up captive and untie them until one is a trap: the map shakes, flashes red and the foe leaps out.",
+   "status": "open",
+   "created": "2026-12-16T01:10:35Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/30",
+   "tip": "Not every captive is a trap, so it may take a few floors."
   }
  ],
  "guides": {
@@ -2330,8 +2382,17 @@
    ],
    "where": "Computer",
    "mins": 15,
-   "about": "Bosses now have entrances, traits and a phase 2, and a Tome of Memory brings back lost boons. Best tested during a normal study battle.",
-   "waitFor": "PR 29 merged"
+   "about": "Bosses now have entrances, traits and a phase 2, and a Tome of Memory brings back lost boons. Best tested during a normal study battle."
+  },
+  "study-decks|Tough phase 2 and items": {
+   "order": 4,
+   "tags": [
+    "Your call"
+   ],
+   "where": "Computer",
+   "mins": 15,
+   "about": "Phase 2 bosses now fight back for real (more HP, harder hits, surprise strikes), and items like the tome and mana crystals have pixel art. Test during a normal study battle.",
+   "waitFor": "PR 30 merged"
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."

@@ -31,7 +31,7 @@
    "project": "Study Decks",
    "text": "I'd love to get an animation on map when this happens lol",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-16T00:48:09.505Z",
    "where": {
@@ -41,7 +41,8 @@
     "says": "AMBUSH! You kneel to cut the ropes and something lunges out of the shadows! It's a trap! A Coal Imp was lying in wait. F",
     "screen": "1536x864 computer",
     "look": "dark"
-   }
+   },
+   "proposal": "n1215items"
   },
   {
    "id": "fmxpdwicl",
@@ -68,7 +69,7 @@
    "project": "Study Decks",
    "text": "It could be cool if every boss has a cool intro, or like phases? Like the second half the golem splits into two halves or the oracle summons magic and starts floating and does double damage. idk, sum like that? And when they come into the scene maybe they have cool animations for coming in, or at first they do something unique idk? And maybe each one has specific traits, like golems are resistant to physical attacks from the knight or archer but oracles are resistant to the wizard's magic? Or like some strip you of your boons or idk. Some cool things like that?",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-16T00:05:50.344Z",
    "where": {
@@ -79,7 +80,9 @@
     "screen": "1536x695 computer",
     "look": "dark"
    },
-   "proposal": "n1215boss"
+   "proposal": "n1215boss",
+   "resolvedAt": "2026-12-16T01:10:35Z",
+   "resolution": "Shipped in Study Decks PR 29 on Dec 15 (phase 2 stats follow in PR 30)."
   },
   {
    "id": "fmxpctzwy",
@@ -1297,14 +1300,16 @@
    "id": "c1215tome",
    "project": "Study Decks",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "claude",
    "created": "2026-12-16T00:37:48Z",
    "text": "Tome of Remembering: a hard trial (map room or rare event) that rewards a tome letting you bring back one boon your hero has had before. Needs a per-hero boon history (hero.boonHistory) recorded in lvlRoll in game.js. Split from flag fmxpcr9qw; the luck streak half shipped in PR 28.",
    "where": {
     "app": "study-decks"
    },
-   "proposal": "n1215boss"
+   "proposal": "n1215boss",
+   "resolvedAt": "2026-12-16T01:10:35Z",
+   "resolution": "Shipped in Study Decks PR 29 on Dec 15 (phase 2 stats follow in PR 30)."
   },
   {
    "id": "y1215chemsheet",
@@ -1790,11 +1795,27 @@
    "summary": "Bosses walk in with a line, show one trait, and hit phase 2 at half health: golems split in two, slime kings burst into three, liches and dragons take off, the showman silences your boons, the rest enrage. Beat a boss on Hard or without getting hit for a Tome of Memory that brings back a lost boon. The 📄 button now shows only the real sheet picture (EXSC works, CHEM waits for the image).",
    "link": "https://github.com/Feirzen/study-decks/pull/29",
    "images": [],
-   "status": "waiting",
+   "status": "shipped",
    "created": "2026-12-16T01:00:54Z",
    "flagIds": [
     "fmxpddkzs",
     "c1215tome"
+   ],
+   "decidedAt": "2026-12-16T01:10:35Z",
+   "shippedAt": "2026-12-16T01:10:35Z"
+  },
+  {
+   "id": "n1215items",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "Phase 2 bosses get real stats, item pixel art, map ambush animation",
+   "summary": "Phase 2 is a real fight now: the boss gets a second wind (+25 to 35% HP), hits 1.3 to 2x harder, and can strike back even when you answer right (never a knockout). Its trait gets stronger too. New pixel icons for the Tome of Memory, mana crystals, keys and every quest item pop in on loot and sit in the map list and battle HUD. Springing the captive trap now shakes the map and the ambusher leaps out.",
+   "link": "https://github.com/Feirzen/study-decks/pull/30",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-16T01:10:35Z",
+   "flagIds": [
+    "fmxpew081"
    ]
   }
  ],
