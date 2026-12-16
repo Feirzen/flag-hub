@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxpgq11r",
+   "project": "Study Decks",
+   "text": "ohhh hear me out, maybe when you have the guy following you the reward at the end isnt as big (still nice but not massive like it is rn) and instead while he's following you maybe sometimes he'll find the sparkles on the ground or maybe even like 25% of the time once per floor he might even find a good item like a mana crystel or free boon scroll or sum. So like you enter a room and he runs past you and stands by a sparkly spot with a !, and if you pay attention and talk to him or walk on it he'll tell you and give it to you. Not too crazy but fun in game experiences that make you happy he's following you know?",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-16T01:39:29.871Z",
+   "where": {
+    "app": "study-decks",
+    "page": "https://study-decks.wills-steven02.workers.dev/",
+    "element": null,
+    "says": null,
+    "screen": "1536x695 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxpglvl9",
    "project": "Study Decks",
    "text": "ok the new iced design is better, but I honestly think it would look better without all the triangles. Theyre different colors so maybe just make the main shape bigger to include the whole monster, and then get rid of the spikes, maybe put one or two on the ground next to the monster for aesthetic. Side note, I feel like maybe bosses could get like a 33% chance of breaking the ice every turn even if you dont miss. You know?",
