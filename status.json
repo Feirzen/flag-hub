@@ -1,12 +1,12 @@
 {
  "mode": "big",
- "openFlags": 39,
- "waiting": 3,
+ "openFlags": 36,
+ "waiting": 5,
  "lastRun": {
-  "at": "2026-12-15T10:21:00Z",
-  "summary": "Switched on the Ctrl+Alt+F flag dock, closed the no-controller paw fix and the Audiobookshelf update check, and built a bigger RetroBat wishlist as a proposal."
+  "at": "2026-12-16T09:11:00Z",
+  "summary": "Built Study Decks captions and the helpful rescued friend as proposals, folded in the PC run's notes, and left two suggestions."
  },
- "updated": "2026-12-15T10:21:00Z",
- "suggestions": 0,
+ "updated": "2026-12-16T09:11:00Z",
+ "suggestions": 2,
  "pcMode": "big"
 }

@@ -2066,6 +2066,69 @@
    "status": "open",
    "created": "2026-12-16T05:46:26Z",
    "link": "https://github.com/Feirzen/study-decks/pull/34"
+  },
+  {
+   "id": "tpaw1",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "No paw without a controller",
+   "step": "With every controller off, open an app from the Doghouse (like a browser tile): no paw or couch mouse panel should slide in.",
+   "status": "open",
+   "created": "2026-12-15T10:21:00Z"
+  },
+  {
+   "id": "tpaw2",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "No paw without a controller",
+   "step": "Turn a controller on in that app and press L3 + R3: the paw slides in and the couch mouse works like before.",
+   "status": "open",
+   "created": "2026-12-15T10:21:00Z"
+  },
+  {
+   "id": "tpaw3",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "No paw without a controller",
+   "step": "Turn the controller off while the paw is showing: after about 3 seconds the paw slides away.",
+   "status": "open",
+   "created": "2026-12-15T10:21:00Z"
+  },
+  {
+   "id": "tplant1",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Ctrl+Alt+F flag dock",
+   "step": "Press Ctrl+Alt+F anywhere on the PC: a small flag dock shows up in the top-right corner, and you can drag it by its dots.",
+   "status": "open",
+   "created": "2026-12-15T10:21:00Z"
+  },
+  {
+   "id": "tplant2",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Ctrl+Alt+F flag dock",
+   "step": "Press Flag, type a few words and hit Enter: a \"Flag planted\" note shows, and the flag is in your Hub the next morning.",
+   "status": "open",
+   "created": "2026-12-15T10:21:00Z"
+  },
+  {
+   "id": "tplant3",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Ctrl+Alt+F flag dock",
+   "step": "Press Shot, draw a box or arrow on the screen, press Next and plant it: the flag shows up with your marked-up picture.",
+   "status": "open",
+   "created": "2026-12-15T10:21:00Z"
+  },
+  {
+   "id": "tplant4",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Ctrl+Alt+F flag dock",
+   "step": "Open a game or YARG, press Ctrl+Alt+F and type in the game afterward: the game still gets your keys and doesn't slow down.",
+   "status": "open",
+   "created": "2026-12-15T10:21:00Z"
   }
  ],
  "guides": {

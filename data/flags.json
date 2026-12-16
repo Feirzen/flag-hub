@@ -27,6 +27,33 @@
  ],
  "flags": [
   {
+   "id": "c1216screen",
+   "project": "Big ideas",
+   "kind": "concept",
+   "status": "open",
+   "helps": "rem-15",
+   "text": "For your kitchen touchscreen idea: I compare 3 ways to build it (old iPad on a wall mount, a touch monitor with a mini PC, a Raspberry Pi kit), with rough costs and what each can do.",
+   "detail": "Short notes with links, so you can pick a path before building anything.",
+   "size": "S",
+   "cost": "a small piece of a light night",
+   "why": "Moves one of your Big ideas forward with the research piece, no building yet.",
+   "source": "night shift",
+   "created": "2026-12-16T09:11:00Z"
+  },
+  {
+   "id": "c1216check",
+   "project": "Study Decks",
+   "kind": "concept",
+   "status": "open",
+   "text": "When a lesson's narration finishes, the player offers a quick 3-question check on that lesson, right there.",
+   "detail": "One tap starts three questions pulled from that lesson's chapter, so listening turns straight into recall. Skip it and nothing changes.",
+   "size": "M",
+   "cost": "about half a Medium night",
+   "why": "Makes the narrated lessons pull you into actually studying before a test, without touching the quiz screen.",
+   "source": "night shift",
+   "created": "2026-12-16T09:11:00Z"
+  },
+  {
    "id": "fmxpnsosn",
    "project": "Study Decks",
    "text": "Not all my level ups are carrying over when I hit Later keep exploring. Maybe the ones I get while exploring and not from a monster it does that? idk.",
@@ -145,7 +172,7 @@
    "project": "Study Decks",
    "text": "ohhh hear me out, maybe when you have the guy following you the reward at the end isnt as big (still nice but not massive like it is rn) and instead while he's following you maybe sometimes he'll find the sparkles on the ground or maybe even like 25% of the time once per floor he might even find a good item like a mana crystel or free boon scroll or sum. So like you enter a room and he runs past you and stands by a sparkly spot with a !, and if you pay attention and talk to him or walk on it he'll tell you and give it to you. Not too crazy but fun in game experiences that make you happy he's following you know?",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-16T01:39:29.871Z",
    "where": {
@@ -333,20 +360,24 @@
    "project": "HomeBox",
    "text": "Ctrl+Alt+F anywhere on the PC plants a flag about whatever's on screen (a tray tool, like the web apps' flag card).",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "claude",
    "lane": "pc",
-   "created": "2026-12-15T03:10:00Z"
+   "created": "2026-12-15T03:10:00Z",
+   "resolvedAt": "2026-12-15T10:21:00Z",
+   "resolution": "Ctrl+Alt+F flag dock is live in Doghouse build 24 (rebuild clean, log says it's ready, servers fine). Undo: 1c4f5da"
   },
   {
    "id": "s20261214211203",
    "project": "HomeBox",
    "text": "Audio bookshelf on my computer under doghouse or I guess under the home box just had an update so maybe go in and doublecheck that it didn't screw anything up and that everything is working OK it says the server started so I don't know that that would need to be doublecheck if nothing needs to be double checked then we're all good I just got updated so if there is anything to worry about please check it out and if not don't worry about it",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "siri",
    "heard": "Audio bookshelf on my computer under doghouse or I guess under the home box just had an update so maybe go in and doublecheck that it didn't screw anything up and that everything is working OK it says the server started so I don't know that that would need to be doublecheck if nothing needs to be double checked then we're all good I just got updated so if there is anything to worry about please check it out and if not don't worry about it",
-   "created": "2026-12-15T05:47:13.622Z"
+   "created": "2026-12-15T05:47:13.622Z",
+   "resolvedAt": "2026-12-15T10:21:00Z",
+   "resolution": "Audiobookshelf updated cleanly from 2.38 to 2.39: its database opened, no data changes were needed and the server is answering; the only errors are that the Audiobooks and Ebooks folders are still empty, same as before the update. Nothing was changed. Undo: none needed"
   },
   {
    "id": "fmxo8of3m",
@@ -393,7 +424,7 @@
    "project": "Study Decks",
    "text": "For any audio that plays, I'd love to get a button next to the speed for CC (captions) and then get one line at a time of captions at the bottom of the screen if enabled. Then, if I scroll and the player goes to the bottom, the player goes under the captions and they keep going along with what I'm hearing at the same time. Maybe also add a Aa button to size up or down the captions, making them take more or less of the screen.",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-15T04:26:19.967Z",
    "where": {
@@ -458,12 +489,14 @@
    "id": "tfmxjg4bhu",
    "project": "HomeBox",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "test",
    "created": "2026-12-11T20:35:59.922Z",
    "text": "Test didn't pass (Doghouse builds 19-22): \"Couch mouse: the paw animation works both ways and the controller stays on.\" What happened: yes this worked great, but it also happens when there is no xbox controller connected. I do have a mouse and keyboard obviously, but is there a way to keep the animatino from happening if I dont even have any controllers that could use couch mouse? Like I dont want to see the controller stuff if the controllers not there",
    "lane": "pc",
-   "nightNote": "Dec 14: the helper answers again (test servers passed: Jellyfin, Audiobookshelf, Dashboard all up), and build 23 with the paw fix is live. Not marked done yet: tonight was proposals-only because the vault backup is 36 hours old. Next normal night: snapshot 'flag tfmxjg4bhu: paw hides with no controller (b23)', mark done, add the 3 To test steps from 2026-12-13-pc-run.json."
+   "nightNote": "Dec 14: the helper answers again (test servers passed: Jellyfin, Audiobookshelf, Dashboard all up), and build 23 with the paw fix is live. Not marked done yet: tonight was proposals-only because the vault backup is 36 hours old. Next normal night: snapshot 'flag tfmxjg4bhu: paw hides with no controller (b23)', mark done, add the 3 To test steps from 2026-12-13-pc-run.json.",
+   "resolvedAt": "2026-12-15T10:21:00Z",
+   "resolution": "The paw and couch mouse now only show up when a controller was on in the last 3 seconds (Doghouse build 23, kept in build 24). Undo: 75105b0"
   },
   {
    "id": "tnmxjfwg05",
@@ -1100,7 +1133,7 @@
    "project": "RetroBat",
    "text": "Update the Retrobat wishlist on Claude to include a good list of flash games to track down. I want to track down each BTD, fancy pants, N+, etc. and also all the ones in the video it says. Basically, have claude find all the most popular Flash games especially older ones, and add them to the retrobat wishlist. Then, figure how the heck to add the artwork... lol\nAlso help me figure out how the heck to get those broswer games working! Also, I dont like them living under \"windows\" and I'd love to get them somewhere else if I can. Any ideas? If none, that's fine, but maybe we create a custom browser Games list. idk. Also, they have had a hard time from day one, and there's not many that live there. I'd love to make them work well, and add plenty more, or just get rid of them. Help me with that call. \nLastly, I want to update the wihslist with a couple more games. I feel like some of the classics arent there, so double check on some of those consoles. Also, I don't have like any sports ones on the more modern consoles, maybe help me add a couple to the mix? Idk. You tell me, but I think we can get a more rounded out collection.",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "hub",
    "created": "2026-10-26T07:19:48.753Z",
    "editedAt": "2026-10-26T08:00:42.736Z",
@@ -1931,7 +1964,7 @@
    "summary": "Reworked with Steven: Ctrl+Alt+F shows a small movable flag dock in the corner with Flag (quick text flag) and Shot (takes the screenshot only then, lets you draw marker, boxes and arrows, then add text). The source is already in place; tonight's Doghouse rebuild turns it on.",
    "link": "https://claude.ai/artifact/PpWU22WNSJabvFuNAFpjFF",
    "images": [],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-15T03:10:00Z",
    "flagIds": [
     "f1214planter"
@@ -2072,95 +2105,77 @@
    ],
    "decidedAt": "2026-12-16T05:16:37Z",
    "shippedAt": "2026-12-16T05:16:37Z"
+  },
+  {
+   "id": "n1215wishlist",
+   "project": "RetroBat",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Wishlist: Flash classics, sports picks and a few classics",
+   "summary": "Adds a Flash classics section (63 games, like every Bloons TD, Fancy Pants and Fireboy and Watergirl) plus sports picks for the newer consoles and a few big classics to your RetroBat Wishlist page, keeping your checkmarks. The rest of your flag is already done: browser games live in their own Browser Games tile, and Flashpoint import and Get Flash Artwork handle getting them working with pictures.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1215wishlist",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-15T10:21:00Z",
+   "flagIds": [
+    "fmvoxf8cx"
+   ]
+  },
+  {
+   "id": "n1216captions",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "CC captions for the narrated lessons",
+   "summary": "Every narrated track gets a CC button under the speed button, and the words you're hearing show one line at a time in a frosted bar at the bottom that sits right above the mini player when you scroll. An Aa button on that bar cycles 4 text sizes, and 98 of the 112 tracks have captions (the rest just don't show CC).",
+   "link": "https://github.com/Feirzen/study-decks/pull/35",
+   "images": [
+    "previews/n1216captions/before.png",
+    "previews/n1216captions/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.85,
+     "y": 0.47,
+     "r": 0.07
+    },
+    {
+     "x": 0.5,
+     "y": 0.955,
+     "r": 0.1
+    }
+   ],
+   "status": "waiting",
+   "created": "2026-12-16T09:11:00Z",
+   "flagIds": [
+    "fmxo78q7z"
+   ]
+  },
+  {
+   "id": "n1216friend",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "Your rescued friend helps while they follow you",
+   "summary": "Once untied, your friend runs to hidden sparkles in a room and waits beside them with a little \"!\", and on about 1 in 4 floors they spot a mana crystal or a boon scroll you can grab if you're paying attention. Since they help along the way, the thank-you after the boss drops to +20 XP and half your missing HP (it was +30 XP, full HP and a free boon roll).",
+   "link": "https://github.com/Feirzen/study-decks/pull/36",
+   "images": [
+    "previews/n1216friend/before.png",
+    "previews/n1216friend/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.34,
+     "y": 0.38,
+     "r": 0.06
+    }
+   ],
+   "status": "waiting",
+   "created": "2026-12-16T09:11:00Z",
+   "flagIds": [
+    "fmxpgq11r"
+   ]
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-23T08:58:29Z",
-   "lane": "cloud",
-   "mode": "big",
-   "summary": "Merged your lift trend lines, built both Bulk Manager ideas you planted as proposals, and left two suggestions.",
-   "items": [
-    {
-     "kind": "merged",
-     "project": "Bulk Manager",
-     "text": "The 8-week trend line beside each lift is live."
-    },
-    {
-     "kind": "proposed",
-     "project": "Bulk Manager",
-     "text": "Quiet \"Health Sync last ran\" line, ready for a look."
-    },
-    {
-     "kind": "proposed",
-     "project": "Bulk Manager",
-     "text": "\"Same as last time\" button on each lift, ready for a look."
-    },
-    {
-     "kind": "suggested",
-     "project": "Big ideas",
-     "text": "A step-by-step Immich plan for the Z240."
-    },
-    {
-     "kind": "suggested",
-     "project": "Music Space",
-     "text": "A \"New song unlocked\" moment when a lesson opens up a song."
-    }
-   ]
-  },
-  {
-   "at": "2026-11-23T13:30:00Z",
-   "lane": "cloud",
-   "mode": "big",
-   "summary": "Extra overnight session on Study Decks: fixed 3 flags and built 6 proposals for your morning review.",
-   "items": [
-    {
-     "kind": "fixed",
-     "project": "Study Decks",
-     "text": "The labyrinth rune now clearly says it opened the doors."
-    },
-    {
-     "kind": "fixed",
-     "project": "Study Decks",
-     "text": "Sections you marked green stop asking for a confidence check."
-    },
-    {
-     "kind": "fixed",
-     "project": "Study Decks",
-     "text": "The Answer Stones room shows the new chapter's scroll before asking."
-    },
-    {
-     "kind": "proposed",
-     "project": "Study Decks",
-     "text": "Highlights on lesson pages, listed on the deck home."
-    },
-    {
-     "kind": "proposed",
-     "project": "Study Decks",
-     "text": "Top techniques worth saving for, steadier fights, more mana."
-    },
-    {
-     "kind": "proposed",
-     "project": "Study Decks",
-     "text": "God mode for editing your own adventure save."
-    },
-    {
-     "kind": "proposed",
-     "project": "Study Decks",
-     "text": "Arena and Winding Hall Tower rooms."
-    },
-    {
-     "kind": "proposed",
-     "project": "Study Decks",
-     "text": "Rescue a captive, plus hold Tab for a big map."
-    },
-    {
-     "kind": "proposed",
-     "project": "Study Decks",
-     "text": "Exam 3 narration with biochem words said right."
-    }
-   ]
-  },
   {
    "at": "2026-11-23T14:55:00Z",
    "lane": "cloud",
@@ -2700,6 +2715,62 @@
      "kind": "fixed",
      "project": "Flag Hub",
      "text": "Plan for one login and data setup across all apps: notes/fmxjenys1.md."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-15T10:21:00Z",
+   "lane": "pc",
+   "mode": "big",
+   "summary": "Switched on the Ctrl+Alt+F flag dock, closed the no-controller paw fix and the Audiobookshelf update check, and built a bigger RetroBat wishlist as a proposal.",
+   "items": [
+    {
+     "kind": "shipped",
+     "project": "HomeBox",
+     "text": "Ctrl+Alt+F flag dock is live on the PC after a clean Doghouse rebuild."
+    },
+    {
+     "kind": "fixed",
+     "project": "HomeBox",
+     "text": "The couch mouse paw stays hidden when no controller is on."
+    },
+    {
+     "kind": "fixed",
+     "project": "HomeBox",
+     "text": "Checked Audiobookshelf after its update: all good, nothing needed fixing."
+    },
+    {
+     "kind": "proposed",
+     "project": "RetroBat",
+     "text": "Wishlist gets Flash classics, sports picks and a few big classics."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-16T09:11:00Z",
+   "lane": "cloud",
+   "mode": "medium",
+   "summary": "Built Study Decks captions and the helpful rescued friend as proposals, folded in the PC run's notes, and left two suggestions.",
+   "items": [
+    {
+     "kind": "proposed",
+     "project": "Study Decks",
+     "text": "CC captions with a size button for every narrated lesson, ready for a look."
+    },
+    {
+     "kind": "proposed",
+     "project": "Study Decks",
+     "text": "Your rescued friend points out sparkles and sometimes finds an item, ready for a look."
+    },
+    {
+     "kind": "suggested",
+     "project": "Study Decks",
+     "text": "A quick 3-question check when a lesson's narration ends."
+    },
+    {
+     "kind": "suggested",
+     "project": "Big ideas",
+     "text": "Compare 3 ways to build your kitchen touchscreen."
     }
    ]
   }

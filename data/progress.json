@@ -146,10 +146,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "Dec 15: PRs 28-34 live (study tools, real sheets, boss phases, items and bag, tome picker, saved free rolls, quiet level-ups).",
-   "next": "Refresh at a break and run the To test groups. Open: captions, more NPCs, secret lever rooms, helper follower finds, lost progress on the new address.",
+   "status": "Dec 16: two proposals waiting: CC captions for the narrated lessons (PR 35) and the helpful rescued friend (PR 36).",
+   "next": "Look at PRs 35 and 36 in the Hub. Still open: more NPCs, secret lever rooms, lost progress on the new address.",
    "who": "you",
-   "updated": "2026-12-16T05:46:26Z",
+   "updated": "2026-12-16T09:11:00Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"
