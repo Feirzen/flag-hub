@@ -1985,6 +1985,67 @@
    "created": "2026-12-16T03:06:13Z",
    "link": "https://github.com/Feirzen/study-decks/pull/32",
    "tip": "Needs a boon you lost to a reroll after today's update; the bag tells you if there's nothing to bring back yet."
+  },
+  {
+   "id": "t1215fix1",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Fixes from Dec 15 night",
+   "step": "Open the bag and tap Use a Tome: the button is purple and readable, the list fits your screen, and it shows boons your hero had before.",
+   "status": "open",
+   "created": "2026-12-16T05:12:04Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/33"
+  },
+  {
+   "id": "t1215fix2",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Fixes from Dec 15 night",
+   "step": "Win a shrine's free boon roll, tap Later, then walk into a fight and come back: a '★ Free boon roll' button is still waiting on the map.",
+   "status": "open",
+   "created": "2026-12-16T05:12:04Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/33"
+  },
+  {
+   "id": "t1215fix3",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Fixes from Dec 15 night",
+   "step": "Open 📄 on a question and tap the sheet: it zooms in. Tap again to zoom out.",
+   "status": "open",
+   "created": "2026-12-16T05:12:04Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/33"
+  },
+  {
+   "id": "t1215fix4",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Fixes from Dec 15 night",
+   "step": "In the calculator, do a couple of sums and tap History: past answers show, you can select and copy them, and ↵ reuses one.",
+   "status": "open",
+   "created": "2026-12-16T05:12:04Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/33"
+  },
+  {
+   "id": "t1215fix5",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Fixes from Dec 15 night",
+   "step": "Freeze a boss: one big ice shell, no spikes, and sometimes the boss smashes out even when you answer right.",
+   "status": "open",
+   "created": "2026-12-16T05:12:04Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/33"
+  },
+  {
+   "id": "t1215fix6",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Fixes from Dec 15 night",
+   "step": "On a dark floor, find the Arena room: it's fully lit.",
+   "status": "open",
+   "created": "2026-12-16T05:12:04Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/33",
+   "tip": "Arena rooms only show up on some floors."
   }
  ],
  "guides": {
@@ -2433,6 +2494,16 @@
    "where": "Computer",
    "mins": 15,
    "about": "Phase 2 bosses now fight back for real (more HP, harder hits, surprise strikes), and items like the tome and mana crystals have pixel art. Test during a normal study battle."
+  },
+  "study-decks|Fixes from Dec 15 night": {
+   "order": 5,
+   "tags": [
+    "Quick"
+   ],
+   "where": "Computer",
+   "mins": 10,
+   "about": "Fixes for the tome picker, lost free boon rolls, sheet zoom, calculator history, ice and the dark Arena.",
+   "waitFor": "PR 33 merged"
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."

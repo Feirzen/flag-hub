@@ -146,10 +146,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "Dec 15: PRs 28-32 live (study tools, real sheets, boss phases with real stats, Tome, items, bag, ambush).",
-   "next": "Refresh at a break and run the new To test groups.",
+   "status": "Dec 15: PRs 28-32 live. PR 33 (tome picker fix, saved free rolls, calc history, zoom, ice, lit Arena) waiting on you.",
+   "next": "Say go to merge PR 33.",
    "who": "you",
-   "updated": "2026-12-16T03:08:35Z",
+   "updated": "2026-12-16T05:12:04Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"
@@ -194,7 +194,8 @@
     "study-decks|CHEM 481 Exam 4 deck",
     "study-decks|Calculator and battle polish",
     "study-decks|Boss phases and Tome",
-    "study-decks|Tough phase 2 and items"
+    "study-decks|Tough phase 2 and items",
+    "study-decks|Fixes from Dec 15 night"
    ]
   },
   {
