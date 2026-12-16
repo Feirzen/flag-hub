@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxpgt3s7",
+   "project": "Study Decks",
+   "text": "Maybe a random lever in one room that has no explanation other than a mysterious lever could open a hole in a wall to an invisible room (not on the map) that has a chest or a couple little prizes or sum. Maybe a couple different ones, like one with an old man who gives you a free boon roll (looks just like from zelda? That'd be a fun easter egg) or another that has like +1 XP on every tile of the floor (maybe it doesnt open a chat when you walk on them, just shows a little +1 xp animation on screen but nothing else? idk. And maybe another fun one or sum.",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-16T01:41:53.383Z",
+   "where": {
+    "app": "study-decks",
+    "page": "https://study-decks.wills-steven02.workers.dev/",
+    "element": null,
+    "says": null,
+    "screen": "1536x695 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxpgq11r",
    "project": "Study Decks",
    "text": "ohhh hear me out, maybe when you have the guy following you the reward at the end isnt as big (still nice but not massive like it is rn) and instead while he's following you maybe sometimes he'll find the sparkles on the ground or maybe even like 25% of the time once per floor he might even find a good item like a mana crystel or free boon scroll or sum. So like you enter a room and he runs past you and stands by a sparkly spot with a !, and if you pay attention and talk to him or walk on it he'll tell you and give it to you. Not too crazy but fun in game experiences that make you happy he's following you know?",
