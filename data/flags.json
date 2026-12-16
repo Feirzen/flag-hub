@@ -2169,11 +2169,12 @@
      "r": 0.06
     }
    ],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-16T09:11:00Z",
    "flagIds": [
     "fmxpgq11r"
-   ]
+   ],
+   "decidedAt": "2026-12-16T18:16:33.524Z"
   },
   {
    "id": "n1216yarglag",
