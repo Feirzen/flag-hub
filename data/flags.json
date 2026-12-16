@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxpglvl9",
+   "project": "Study Decks",
+   "text": "ok the new iced design is better, but I honestly think it would look better without all the triangles. Theyre different colors so maybe just make the main shape bigger to include the whole monster, and then get rid of the spikes, maybe put one or two on the ground next to the monster for aesthetic. Side note, I feel like maybe bosses could get like a 33% chance of breaking the ice every turn even if you dont miss. You know?",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-16T01:36:16.173Z",
+   "where": {
+    "app": "study-decks",
+    "page": "https://study-decks.wills-steven02.workers.dev/",
+    "element": "div#enemySlot > div.act:nth-of-type(1) > div.body.idle-flap:nth-of-type(2) > canvas",
+    "says": "",
+    "screen": "1536x695 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxpew081",
    "project": "Study Decks",
    "text": "I'd love to get an animation on map when this happens lol",
