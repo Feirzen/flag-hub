@@ -31,7 +31,7 @@
    "project": "Study Decks",
    "text": "Not all my level ups are carrying over when I hit Later keep exploring. Maybe the ones I get while exploring and not from a monster it does that? idk.",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-16T04:57:31.271Z",
    "where": {
@@ -42,14 +42,16 @@
     "screen": "1396x632 computer",
     "look": "dark"
    },
-   "proposal": "n1215fixes"
+   "proposal": "n1215fixes",
+   "resolvedAt": "2026-12-16T05:16:37Z",
+   "resolution": "Shipped in Study Decks PR 33 on Dec 15."
   },
   {
    "id": "fmxpjcozj",
    "project": "Study Decks",
    "text": "in the arena, I'd love for the lights to always be on, even in a dim set floor",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-16T02:53:06.559Z",
    "where": {
@@ -60,14 +62,16 @@
     "screen": "1536x695 computer",
     "look": "dark"
    },
-   "proposal": "n1215fixes"
+   "proposal": "n1215fixes",
+   "resolvedAt": "2026-12-16T05:16:37Z",
+   "resolution": "Shipped in Study Decks PR 33 on Dec 15."
   },
   {
    "id": "fmxphb761",
    "project": "Study Decks",
    "text": "supposedly I can click to zoom, but nothing happens.",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-16T01:55:57.577Z",
    "where": {
@@ -78,14 +82,16 @@
     "screen": "1536x695 computer",
     "look": "dark"
    },
-   "proposal": "n1215fixes"
+   "proposal": "n1215fixes",
+   "resolvedAt": "2026-12-16T05:16:37Z",
+   "resolution": "Shipped in Study Decks PR 33 on Dec 15."
   },
   {
    "id": "fmxph5brw",
    "project": "Study Decks",
    "text": "add a history button to the calculator please. Just to view the past calculations and allow me to select the text so I can copy paste it",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-16T01:51:23.612Z",
    "where": {
@@ -96,7 +102,9 @@
     "screen": "1536x695 computer",
     "look": "dark"
    },
-   "proposal": "n1215fixes"
+   "proposal": "n1215fixes",
+   "resolvedAt": "2026-12-16T05:16:37Z",
+   "resolution": "Shipped in Study Decks PR 33 on Dec 15."
   },
   {
    "id": "fmxpgx2qe",
@@ -154,7 +162,7 @@
    "project": "Study Decks",
    "text": "ok the new iced design is better, but I honestly think it would look better without all the triangles. Theyre different colors so maybe just make the main shape bigger to include the whole monster, and then get rid of the spikes, maybe put one or two on the ground next to the monster for aesthetic. Side note, I feel like maybe bosses could get like a 33% chance of breaking the ice every turn even if you dont miss. You know?",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-16T01:36:16.173Z",
    "where": {
@@ -165,7 +173,9 @@
     "screen": "1536x695 computer",
     "look": "dark"
    },
-   "proposal": "n1215fixes"
+   "proposal": "n1215fixes",
+   "resolvedAt": "2026-12-16T05:16:37Z",
+   "resolution": "Shipped in Study Decks PR 33 on Dec 15."
   },
   {
    "id": "fmxpew081",
@@ -1488,14 +1498,16 @@
    "id": "c1215tomeui",
    "project": "Study Decks",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "chat",
    "created": "2026-12-16T05:12:04Z",
    "proposal": "n1215fixes",
    "text": "Tome button is white on white, the boon list misses some of this hero's boons, and the picker is too big for the screen (Dec 15 chat).",
    "where": {
     "app": "study-decks"
-   }
+   },
+   "resolvedAt": "2026-12-16T05:16:37Z",
+   "resolution": "Shipped in Study Decks PR 33 on Dec 15."
   }
  ],
  "proposals": [
@@ -2034,7 +2046,7 @@
    "summary": "Tome button readable, picker fits your screen and lists every boon your hero has had. Free boon rolls from shrines and the stranger are saved until you use them (that was the lost level-ups). Sheet tap-to-zoom works. Calculator has a copyable history. Ice is one clean shell and bosses can smash out. The Arena stays lit on dark floors.",
    "link": "https://github.com/Feirzen/study-decks/pull/33",
    "images": [],
-   "status": "waiting",
+   "status": "shipped",
    "created": "2026-12-16T05:12:04Z",
    "flagIds": [
     "fmxpnsosn",
@@ -2043,7 +2055,9 @@
     "fmxpglvl9",
     "fmxpjcozj",
     "c1215tomeui"
-   ]
+   ],
+   "decidedAt": "2026-12-16T05:16:37Z",
+   "shippedAt": "2026-12-16T05:16:37Z"
   }
  ],
  "runs": [

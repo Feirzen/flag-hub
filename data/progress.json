@@ -146,10 +146,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "Dec 15: PRs 28-32 live. PR 33 (tome picker fix, saved free rolls, calc history, zoom, ice, lit Arena) waiting on you.",
-   "next": "Say go to merge PR 33.",
+   "status": "Dec 15: PRs 28-33 live (study tools, real sheets, boss phases with real stats, items and bag, tome picker, saved free rolls, calc history).",
+   "next": "Refresh at a break and run the To test groups. Open: captions, more NPCs, secret lever rooms, helper follower finds, lost progress on the new address.",
    "who": "you",
-   "updated": "2026-12-16T05:12:04Z",
+   "updated": "2026-12-16T05:16:37Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"
