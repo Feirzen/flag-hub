@@ -44,14 +44,15 @@
    "id": "c1216check",
    "project": "Study Decks",
    "kind": "concept",
-   "status": "open",
+   "status": "denied",
    "text": "When a lesson's narration finishes, the player offers a quick 3-question check on that lesson, right there.",
    "detail": "One tap starts three questions pulled from that lesson's chapter, so listening turns straight into recall. Skip it and nothing changes.",
    "size": "M",
    "cost": "about half a Medium night",
    "why": "Makes the narrated lessons pull you into actually studying before a test, without touching the quiz screen.",
    "source": "night shift",
-   "created": "2026-12-16T09:11:00Z"
+   "created": "2026-12-16T09:11:00Z",
+   "deniedAt": "2026-12-16T18:17:50.299Z"
   },
   {
    "id": "fmxpnsosn",
