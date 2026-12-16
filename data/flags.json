@@ -2183,11 +2183,12 @@
    "summary": "The 3D stage behind the notes now draws at 30 frames a second with its glow effects off, while the notes stay at 60, and YARG gets first pick of the CPU so background work can't make it stutter. Two files change: YARG's settings and Play YARG.ps1.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1216yarglag",
    "images": [],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-16T10:22:00Z",
    "flagIds": [
     "s20261214130642"
-   ]
+   ],
+   "decidedAt": "2026-12-16T18:15:16.030Z"
   },
   {
    "id": "n1216yarglist",
