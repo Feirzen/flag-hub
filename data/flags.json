@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxphb761",
+   "project": "Study Decks",
+   "text": "supposedly I can click to zoom, but nothing happens.",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-16T01:55:57.577Z",
+   "where": {
+    "app": "study-decks",
+    "page": "https://study-decks.wills-steven02.workers.dev/",
+    "element": "div#qt-sheet > div.qt-sheet-body:nth-of-type(2)",
+    "says": "Final half (below End of Midterm) The whole sheet Tap the sheet to zoom. Drag the corner to make this bigger.",
+    "screen": "1536x695 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxph5brw",
    "project": "Study Decks",
    "text": "add a history button to the calculator please. Just to view the past calculations and allow me to select the text so I can copy paste it",
