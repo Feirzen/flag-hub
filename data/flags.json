@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxqhuw9c",
+   "project": "Study Decks",
+   "text": "on the cold braziers room, I'd love for it to just be dark everywhere but a little around you, and the braziers when lit have light circles. Eyes and sounds in the dark would be cool. Then when you light them all the torches in the room light up too.",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-16T18:59:02.736Z",
+   "where": {
+    "app": "study-decks",
+    "page": "https://study-decks.wills-steven02.workers.dev/",
+    "element": null,
+    "says": null,
+    "screen": "1600x900 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "c1216screen",
    "project": "Big ideas",
    "kind": "concept",
