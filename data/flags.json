@@ -1989,11 +1989,12 @@
      "r": 0.12
     }
    ],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-15T09:12:00Z",
    "flagIds": [
     "c1210grim"
-   ]
+   ],
+   "decidedAt": "2026-12-16T18:16:50.041Z"
   },
   {
    "id": "n1215sdfix",
