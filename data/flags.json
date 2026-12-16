@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxqqv7ce",
+   "project": "Study Decks",
+   "text": "This whole stone statue pointing thing was pretty exciting! However I definitely felt like it was begging to go unnoticed, like the statue told you to go down, the footprints did too, the one going up had a different design, it all said go down. Maybe a couple more steps? Like hear me out, theres doors on every side, you follow the statues points 3 tiumes in a row and the magic breaks. (and I like that the fake doorways turn into painted brick) If you enter ANY other direction though you enter a tiny tiny room with maybe a statue of someone losing their mind, or maybe you get locked in with an easy monster or sum to that effect add a couple more options. That way you can easily see not following was a bad move.  Make sense?",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-16T23:11:13.646Z",
+   "where": {
+    "app": "study-decks",
+    "page": "https://study-decks.wills-steven02.workers.dev/",
+    "element": null,
+    "says": null,
+    "screen": "1536x864 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxqhuw9c",
    "project": "Study Decks",
    "text": "on the cold braziers room, I'd love for it to just be dark everywhere but a little around you, and the braziers when lit have light circles. Eyes and sounds in the dark would be cool. Then when you light them all the torches in the room light up too.",
