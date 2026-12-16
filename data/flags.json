@@ -31,7 +31,7 @@
    "project": "Study Decks",
    "text": "I'd love to get an animation on map when this happens lol",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-16T00:48:09.505Z",
    "where": {
@@ -42,7 +42,9 @@
     "screen": "1536x864 computer",
     "look": "dark"
    },
-   "proposal": "n1215items"
+   "proposal": "n1215items",
+   "resolvedAt": "2026-12-16T01:24:00Z",
+   "resolution": "Shipped in Study Decks PR 30: the trap ambush shakes the map, flashes red and the foe leaps out."
   },
   {
    "id": "fmxpdwicl",
@@ -1812,11 +1814,13 @@
    "summary": "Phase 2 is a real fight now: the boss gets a second wind (+25 to 35% HP), hits 1.3 to 2x harder, and can strike back even when you answer right (never a knockout). Its trait gets stronger too. New pixel icons for the Tome of Memory, mana crystals, keys and every quest item pop in on loot and sit in the map list and battle HUD. Springing the captive trap now shakes the map and the ambusher leaps out.",
    "link": "https://github.com/Feirzen/study-decks/pull/30",
    "images": [],
-   "status": "waiting",
+   "status": "shipped",
    "created": "2026-12-16T01:10:35Z",
    "flagIds": [
     "fmxpew081"
-   ]
+   ],
+   "decidedAt": "2026-12-16T01:24:00Z",
+   "shippedAt": "2026-12-16T01:24:00Z"
   }
  ],
  "runs": [

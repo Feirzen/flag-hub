@@ -146,10 +146,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "Dec 15: PR 29 live (boss phases, Tome, real sheets). PR 30 (tough phase 2, item art, ambush) waiting on you.",
-   "next": "Say go to merge PR 30; send the real CHEM 481 equation sheet.",
+   "status": "Dec 15: PRs 28, 29 and 30 live (study tools, boss phases with real stats, Tome, item art, ambush).",
+   "next": "Refresh at a break and run the new To test groups; send the real CHEM 481 equation sheet.",
    "who": "you",
-   "updated": "2026-12-16T01:10:35Z",
+   "updated": "2026-12-16T01:24:00Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"

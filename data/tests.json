@@ -2391,8 +2391,7 @@
    ],
    "where": "Computer",
    "mins": 15,
-   "about": "Phase 2 bosses now fight back for real (more HP, harder hits, surprise strikes), and items like the tome and mana crystals have pixel art. Test during a normal study battle.",
-   "waitFor": "PR 30 merged"
+   "about": "Phase 2 bosses now fight back for real (more HP, harder hits, surprise strikes), and items like the tome and mana crystals have pixel art. Test during a normal study battle."
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."
