@@ -68,7 +68,7 @@
    "project": "Study Decks",
    "text": "It could be cool if every boss has a cool intro, or like phases? Like the second half the golem splits into two halves or the oracle summons magic and starts floating and does double damage. idk, sum like that? And when they come into the scene maybe they have cool animations for coming in, or at first they do something unique idk? And maybe each one has specific traits, like golems are resistant to physical attacks from the knight or archer but oracles are resistant to the wizard's magic? Or like some strip you of your boons or idk. Some cool things like that?",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-16T00:05:50.344Z",
    "where": {
@@ -78,7 +78,8 @@
     "says": null,
     "screen": "1536x695 computer",
     "look": "dark"
-   }
+   },
+   "proposal": "n1215boss"
   },
   {
    "id": "fmxpctzwy",
@@ -1296,10 +1297,23 @@
    "id": "c1215tome",
    "project": "Study Decks",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "claude",
    "created": "2026-12-16T00:37:48Z",
    "text": "Tome of Remembering: a hard trial (map room or rare event) that rewards a tome letting you bring back one boon your hero has had before. Needs a per-hero boon history (hero.boonHistory) recorded in lvlRoll in game.js. Split from flag fmxpcr9qw; the luck streak half shipped in PR 28.",
+   "where": {
+    "app": "study-decks"
+   },
+   "proposal": "n1215boss"
+  },
+  {
+   "id": "y1215chemsheet",
+   "project": "Study Decks",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-16T01:00:54Z",
+   "text": "Send Claude the real CHEM 481 equation sheet (PDF, screenshot or photo from Learning Suite) so the 📄 button on the Exam 4 deck shows it. Right now CHEM decks hide 📄 because only a typed version exists.",
    "where": {
     "app": "study-decks"
    }
@@ -1767,6 +1781,21 @@
    ],
    "decidedAt": "2026-12-16T00:44:00Z",
    "shippedAt": "2026-12-16T00:44:00Z"
+  },
+  {
+   "id": "n1215boss",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "Boss intros, traits and phase 2, Tome of Memory, real equation sheet only",
+   "summary": "Bosses walk in with a line, show one trait, and hit phase 2 at half health: golems split in two, slime kings burst into three, liches and dragons take off, the showman silences your boons, the rest enrage. Beat a boss on Hard or without getting hit for a Tome of Memory that brings back a lost boon. The 📄 button now shows only the real sheet picture (EXSC works, CHEM waits for the image).",
+   "link": "https://github.com/Feirzen/study-decks/pull/29",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-16T01:00:54Z",
+   "flagIds": [
+    "fmxpddkzs",
+    "c1215tome"
+   ]
   }
  ],
  "runs": [

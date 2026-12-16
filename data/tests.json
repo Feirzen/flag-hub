@@ -1831,6 +1831,67 @@
    "status": "open",
    "created": "2026-12-16T00:37:48Z",
    "link": "https://github.com/Feirzen/study-decks/pull/28"
+  },
+  {
+   "id": "t1215boss1",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Boss phases and Tome",
+   "step": "In Battle, reach a boss: it walks in with a short line over its head, and under its health bar you see its trait (like Stone hide).",
+   "status": "open",
+   "created": "2026-12-16T01:00:54Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/29"
+  },
+  {
+   "id": "t1215boss2",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Boss phases and Tome",
+   "step": "Knock the boss to half health: a Phase 2 banner shows. A golem splits into two smaller golems; a lich floats with a purple glow.",
+   "status": "open",
+   "created": "2026-12-16T01:00:54Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/29"
+  },
+  {
+   "id": "t1215boss3",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Boss phases and Tome",
+   "step": "Get a question wrong in phase 2: the boss hits noticeably harder than before.",
+   "status": "open",
+   "created": "2026-12-16T01:00:54Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/29"
+  },
+  {
+   "id": "t1215boss4",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Boss phases and Tome",
+   "step": "Beat a boss without getting hit (or on Hard): the hit message says you found a Tome of Memory.",
+   "status": "open",
+   "created": "2026-12-16T01:00:54Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/29",
+   "tip": "Reroll a boon at least once first, so the tome has something to bring back."
+  },
+  {
+   "id": "t1215boss5",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Boss phases and Tome",
+   "step": "At your next level-up, tap 📖 Use a Tome of Memory and pick the old boon: it comes back into a slot.",
+   "status": "open",
+   "created": "2026-12-16T01:00:54Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/29"
+  },
+  {
+   "id": "t1215boss6",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Boss phases and Tome",
+   "step": "Open an EXSC 362 question and tap 📄: the real sheet picture shows, and tapping it zooms. On CHEM 481 the 📄 is hidden for now.",
+   "status": "open",
+   "created": "2026-12-16T01:00:54Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/29"
   }
  ],
  "guides": {
@@ -2261,6 +2322,16 @@
    "where": "Computer (calculator also works on iPhone)",
    "mins": 8,
    "about": "New study tools from your Dec 15 flags: a calculator and equation sheet on every question, plus battle polish (ice, boss names, boon luck). Live now; refresh Study Decks once to get it."
+  },
+  "study-decks|Boss phases and Tome": {
+   "order": 3,
+   "tags": [
+    "Your call"
+   ],
+   "where": "Computer",
+   "mins": 15,
+   "about": "Bosses now have entrances, traits and a phase 2, and a Tome of Memory brings back lost boons. Best tested during a normal study battle.",
+   "waitFor": "PR 29 merged"
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."

@@ -146,10 +146,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "Dec 15: calculator, equation sheet, ice, boss names and boon luck are live (PR 28). Hero looks proposal still waiting.",
-   "next": "Refresh at a break and run the Calculator and battle polish tests.",
+   "status": "Dec 15: PR 28 live. PR 29 (boss phases, Tome of Memory, real sheet images) waiting on you.",
+   "next": "Say go to merge PR 29, and send the real CHEM 481 equation sheet.",
    "who": "you",
-   "updated": "2026-12-16T00:44:00Z",
+   "updated": "2026-12-16T01:00:54Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"
@@ -192,7 +192,8 @@
    ],
    "testGroups": [
     "study-decks|CHEM 481 Exam 4 deck",
-    "study-decks|Calculator and battle polish"
+    "study-decks|Calculator and battle polish",
+    "study-decks|Boss phases and Tome"
    ]
   },
   {
