@@ -146,10 +146,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "Dec 16: two proposals waiting: CC captions for the narrated lessons (PR 35) and the helpful rescued friend (PR 36).",
-   "next": "Look at PRs 35 and 36 in the Hub. Still open: more NPCs, secret lever rooms, lost progress on the new address.",
+   "status": "Dec 16: Xbox controller support is live (PR 37). Still waiting: CC captions (PR 35) and the helpful rescued friend (PR 36).",
+   "next": "Try the Xbox controller steps in To test, then look at PRs 35 and 36. Still open: more NPCs, secret lever rooms, lost progress on the new address.",
    "who": "you",
-   "updated": "2026-12-16T09:11:00Z",
+   "updated": "2026-12-16T18:10:00Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"
@@ -195,7 +195,8 @@
     "study-decks|Calculator and battle polish",
     "study-decks|Boss phases and Tome",
     "study-decks|Tough phase 2 and items",
-    "study-decks|Fixes from Dec 15 night"
+    "study-decks|Fixes from Dec 15 night",
+    "study-decks|Xbox controller"
    ]
   },
   {
@@ -619,7 +620,7 @@
    "name": "Archived apps",
    "area": "Other",
    "stage": "paused",
-   "status": "Trip Board, Interview Prep and GRE Quant Daily are kept but get no follow-ups.",
+   "status": "Parked: Trip Board, Interview Prep and GRE Quant Daily are kept but get no follow-ups.",
    "next": "Nothing.",
    "who": "none",
    "updated": "2026-12-10T18:00:00Z",

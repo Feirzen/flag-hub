@@ -1,0 +1,111 @@
+{
+ "flags": {},
+ "newFlags": [],
+ "proposals": {},
+ "runs": [],
+ "tests": [
+  {
+   "id": "t142",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Xbox controller",
+   "step": "Open Study Decks on the computer with an Xbox controller connected and press A: a small \"Controller ready\" card shows at the bottom and the first deck gets a blue outline.",
+   "status": "open",
+   "created": "2026-12-16T18:10:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/37",
+   "tip": "If nothing happens, press A once more. Some browsers only see a controller after its first button press."
+  },
+  {
+   "id": "t143",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Xbox controller",
+   "step": "Use the D-pad or left stick to move, A to open a deck and a set, then B to go back: every screen starts on its main button, not the back arrow.",
+   "status": "open",
+   "created": "2026-12-16T18:10:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/37"
+  },
+  {
+   "id": "t144",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Xbox controller",
+   "step": "Start a quiz, pick an answer with the D-pad and A, then press Submit: you feel a light buzz for right or wrong. Press X: the question gets starred.",
+   "status": "open",
+   "created": "2026-12-16T18:10:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/37"
+  },
+  {
+   "id": "t145",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Xbox controller",
+   "step": "On a set page, open Filters or Reset this deck's progress: you can move between the popup's buttons, and Reset starts on Cancel so a double press can't wipe anything.",
+   "status": "open",
+   "created": "2026-12-16T18:10:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/37"
+  },
+  {
+   "id": "t146",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Xbox controller",
+   "step": "Press Menu (the three lines button): the settings tray opens with Look highlighted. Open Look, pick a theme with A, then B twice to close it all.",
+   "status": "open",
+   "created": "2026-12-16T18:10:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/37"
+  },
+  {
+   "id": "t147",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Xbox controller",
+   "step": "In a quiz, highlight the calculator button and press A, then type a sum with the D-pad and A: you can also move left back to the answer choices. B closes the calculator.",
+   "status": "open",
+   "created": "2026-12-16T18:10:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/37"
+  },
+  {
+   "id": "t148",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Xbox controller",
+   "step": "Start an adventure and make a new hero. On the name screen, move up to the name box and press A: an on-screen keyboard opens. A types, B deletes, X adds a space, Menu is Done and creates the hero.",
+   "status": "open",
+   "created": "2026-12-16T18:10:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/37"
+  },
+  {
+   "id": "t149",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Xbox controller",
+   "step": "On the map, hold the left stick to walk and press A next to things to talk or open them. Press RB to step through the buttons around the map (Floors, ?, back) and A to use one.",
+   "status": "open",
+   "created": "2026-12-16T18:10:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/37",
+   "tip": "Moving the stick again drops that button highlight and you walk."
+  },
+  {
+   "id": "t150",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Xbox controller",
+   "step": "On the map, hold View (the two squares button): the big floor map shows until you let go. Open Floors with RB and A: it starts on \"You are here\".",
+   "status": "open",
+   "created": "2026-12-16T18:10:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/37"
+  },
+  {
+   "id": "t151",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Xbox controller",
+   "step": "Try the right stick on a long lesson page: it scrolls. LT and RT jump a page up or down.",
+   "status": "open",
+   "created": "2026-12-16T18:10:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/37",
+   "tip": "Highlighting text still needs a mouse; everything else should work with just the controller."
+  }
+ ]
+}
