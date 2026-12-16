@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxpdwicl",
+   "project": "Study Decks",
+   "text": "yeah I'm going to need a button on the page if there's an equation sheet, cause if I need equations I want to be able to easily access them. Wherever the calculator button goes, put this there too.",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-16T00:20:33.381Z",
+   "where": {
+    "app": "study-decks",
+    "page": "https://study-decks.wills-steven02.workers.dev/",
+    "element": null,
+    "says": null,
+    "screen": "1536x695 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxpddkzs",
    "project": "Study Decks",
    "text": "It could be cool if every boss has a cool intro, or like phases? Like the second half the golem splits into two halves or the oracle summons magic and starts floating and does double damage. idk, sum like that? And when they come into the scene maybe they have cool animations for coming in, or at first they do something unique idk? And maybe each one has specific traits, like golems are resistant to physical attacks from the knight or archer but oracles are resistant to the wizard's magic? Or like some strip you of your boons or idk. Some cool things like that?",
