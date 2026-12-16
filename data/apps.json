@@ -29,6 +29,13 @@
     "study deck",
     "quiz app",
     "battle mode"
+   ],
+   "denied": [
+    {
+     "id": "c1216check",
+     "text": "When a lesson's narration finishes, the player offers a quick 3-question check on that lesson, right there.",
+     "at": "2026-12-16T18:17:50.299Z"
+    }
    ]
   },
   {
