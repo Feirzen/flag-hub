@@ -27,6 +27,23 @@
  ],
  "flags": [
   {
+   "id": "fmxpjcozj",
+   "project": "Study Decks",
+   "text": "in the arena, I'd love for the lights to always be on, even in a dim set floor",
+   "kind": "fix",
+   "status": "open",
+   "source": "app",
+   "created": "2026-12-16T02:53:06.559Z",
+   "where": {
+    "app": "study-decks",
+    "page": "https://study-decks.wills-steven02.workers.dev/",
+    "element": "canvas#mapcv",
+    "says": "",
+    "screen": "1536x695 computer",
+    "look": "dark"
+   }
+  },
+  {
    "id": "fmxphb761",
    "project": "Study Decks",
    "text": "supposedly I can click to zoom, but nothing happens.",
