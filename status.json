@@ -1,12 +1,12 @@
 {
- "mode": "off",
- "openFlags": 34,
- "waiting": 7,
+ "mode": "medium",
+ "openFlags": 37,
+ "waiting": 2,
  "lastRun": {
   "at": "2026-12-16T10:22:00Z",
   "summary": "Built two YARG proposals: smoother play with lighter venue settings, and a full song cleanup list for you to delete from."
  },
- "updated": "2026-12-16T18:14:50.686Z",
+ "updated": "2026-12-18T22:16:37.656Z",
  "suggestions": 2,
  "pcMode": "off"
 }
