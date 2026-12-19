@@ -2205,10 +2205,19 @@
    "summary": "Adds a Flash classics section (63 games, like every Bloons TD, Fancy Pants and Fireboy and Watergirl) plus sports picks for the newer consoles and a few big classics to your RetroBat Wishlist page, keeping your checkmarks. The rest of your flag is already done: browser games live in their own Browser Games tile, and Flashpoint import and Get Flash Artwork handle getting them working with pictures.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1215wishlist",
    "images": [],
-   "status": "waiting",
+   "status": "redo",
    "created": "2026-12-15T10:21:00Z",
    "flagIds": [
     "fmvoxf8cx"
+   ],
+   "decidedAt": "2026-12-19T14:49:45.904Z",
+   "feedback": "We can just delete this flag, thanks though",
+   "history": [
+    {
+     "at": "2026-12-19T14:49:45.904Z",
+     "status": "redo",
+     "feedback": "We can just delete this flag, thanks though"
+    }
    ]
   },
   {
