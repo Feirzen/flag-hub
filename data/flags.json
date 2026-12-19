@@ -2318,11 +2318,12 @@
      "r": 0.07
     }
    ],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-19T09:24:00Z",
    "flagIds": [
     "fmxpgt3s7"
-   ]
+   ],
+   "decidedAt": "2026-12-19T14:44:15.189Z"
   },
   {
    "id": "n1219gambler",
