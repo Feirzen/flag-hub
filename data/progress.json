@@ -7,10 +7,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "One place for every fix, idea and test across your projects, so small stuff gets handled overnight.",
-   "status": "Dec 15: four-step night shift switch, side page flag card and widgets are live. Link buttons reworked with a round cat.",
-   "next": "Try the new To test steps, then approve or send back the link buttons.",
+   "status": "Dec 19: round link buttons are live on every app page.",
+   "next": "Try the Round link buttons steps in To test.",
    "who": "you",
-   "updated": "2026-12-15T09:12:00Z",
+   "updated": "2026-12-19T09:24:00Z",
    "app": "flag-hub",
    "labels": [
     "Flag Hub"
@@ -49,7 +49,8 @@
    ],
    "testGroups": [
     "flag-hub|This To test page",
-    "flag-hub|Branch previews fixed"
+    "flag-hub|Branch previews fixed",
+    "flag-hub|Round link buttons"
    ]
   },
   {
@@ -146,10 +147,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "Dec 16: Xbox controller support is live (PR 37). Still waiting: CC captions (PR 35) and the helpful rescued friend (PR 36).",
-   "next": "Try the Xbox controller steps in To test, then look at PRs 35 and 36. Still open: more NPCs, secret lever rooms, lost progress on the new address.",
+   "status": "Dec 19: hero looks, CC captions and the helpful rescued friend are live. Waiting on you: the secret lever room (PR 38) and the Bone Gambler (PR 39).",
+   "next": "Try the new To test steps, then look at PRs 38 and 39 in the Hub. Still open: dark brazier room, statue room, curses, lost progress on the new address.",
    "who": "you",
-   "updated": "2026-12-16T18:10:00Z",
+   "updated": "2026-12-19T09:24:00Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"
@@ -171,7 +172,7 @@
     },
     {
      "t": "New hero art",
-     "done": false
+     "done": true
     },
     {
      "t": "Party (phone multiplayer)",
@@ -196,7 +197,10 @@
     "study-decks|Boss phases and Tome",
     "study-decks|Tough phase 2 and items",
     "study-decks|Fixes from Dec 15 night",
-    "study-decks|Xbox controller"
+    "study-decks|Xbox controller",
+    "study-decks|Hero looks",
+    "study-decks|CC captions",
+    "study-decks|Helpful friend"
    ]
   },
   {

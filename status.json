@@ -1,12 +1,12 @@
 {
  "mode": "medium",
- "openFlags": 37,
- "waiting": 2,
+ "openFlags": 36,
+ "waiting": 4,
  "lastRun": {
-  "at": "2026-12-16T10:22:00Z",
-  "summary": "Built two YARG proposals: smoother play with lighter venue settings, and a full song cleanup list for you to delete from."
+  "at": "2026-12-19T09:24:00Z",
+  "summary": "Merged the round link buttons and three Study Decks updates (hero looks, captions, helpful friend), built the secret lever room and the Bone Gambler as proposals, and left one suggestion."
  },
- "updated": "2026-12-18T22:16:42.260Z",
+ "updated": "2026-12-19T09:24:00Z",
  "suggestions": 2,
  "pcMode": "medium"
 }

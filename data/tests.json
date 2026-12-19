@@ -2232,6 +2232,127 @@
    "created": "2026-12-16T18:10:00Z",
    "link": "https://github.com/Feirzen/study-decks/pull/37",
    "tip": "Highlighting text still needs a mouse; everything else should work with just the controller."
+  },
+  {
+   "id": "t1219a1",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Round link buttons",
+   "step": "In the Hub, tap Apps, then Study Decks: three round buttons sit right of the name (globe, cat, cloud). On your iPhone they sit just under the name.",
+   "status": "open",
+   "created": "2026-12-19T09:24:00Z",
+   "link": "https://github.com/Feirzen/flag-hub/pull/20"
+  },
+  {
+   "id": "t1219a2",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Round link buttons",
+   "step": "Tap the globe: Study Decks opens. Tap the cat: its GitHub code opens.",
+   "status": "open",
+   "created": "2026-12-19T09:24:00Z",
+   "link": "https://github.com/Feirzen/flag-hub/pull/20"
+  },
+  {
+   "id": "t1219a3",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Round link buttons",
+   "step": "Open a PC app like RetroBat Wizard: no cloud button, and nothing overlaps.",
+   "status": "open",
+   "created": "2026-12-19T09:24:00Z",
+   "link": "https://github.com/Feirzen/flag-hub/pull/20"
+  },
+  {
+   "id": "t1219b1",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Hero looks",
+   "step": "Battle > new save slot > New hero > Knight: the name screen shows two looks, Crusader and Iron Warden. Tap each: the big picture switches.",
+   "status": "open",
+   "created": "2026-12-19T09:24:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/26"
+  },
+  {
+   "id": "t1219b2",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Hero looks",
+   "step": "Make an Iron Warden and start: the map and the first fight both show the new look.",
+   "status": "open",
+   "created": "2026-12-19T09:24:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/26"
+  },
+  {
+   "id": "t1219b3",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Hero looks",
+   "step": "Open an old save: your existing heroes look the same as before.",
+   "status": "open",
+   "created": "2026-12-19T09:24:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/26"
+  },
+  {
+   "id": "t1219c1",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "CC captions",
+   "step": "Open EXSC 362 > Midterm and play a Listen track. Tap CC: the words show up line by line in a bar at the bottom.",
+   "status": "open",
+   "created": "2026-12-19T09:24:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/35"
+  },
+  {
+   "id": "t1219c2",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "CC captions",
+   "step": "Scroll down so the mini player pops up: the captions slide up and sit right above it.",
+   "status": "open",
+   "created": "2026-12-19T09:24:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/35"
+  },
+  {
+   "id": "t1219c3",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "CC captions",
+   "step": "Tap Aa a few times: the caption text cycles through 4 sizes. Reload: CC and the size are remembered.",
+   "status": "open",
+   "created": "2026-12-19T09:24:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/35"
+  },
+  {
+   "id": "t1219d1",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Helpful friend",
+   "step": "In Battle, untie a captive so they follow you. Walk into a room with a hidden sparkle: after a second they run over with a bobbing ! next to it.",
+   "status": "open",
+   "created": "2026-12-19T09:24:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/36"
+  },
+  {
+   "id": "t1219d2",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Helpful friend",
+   "step": "Step on the spot they're pointing at: it collects like normal and they jog back to you.",
+   "status": "open",
+   "created": "2026-12-19T09:24:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/36"
+  },
+  {
+   "id": "t1219d3",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Helpful friend",
+   "step": "Beat the boss with them following: the thank-you is +20 XP and half your missing HP back.",
+   "status": "open",
+   "created": "2026-12-19T09:24:00Z",
+   "link": "https://github.com/Feirzen/study-decks/pull/36",
+   "tip": "Real finds (a mana crystal or boon scroll) only happen on about 1 in 4 floors, so don't worry if you don't see one right away."
   }
  ],
  "guides": {
@@ -2689,6 +2810,40 @@
    "where": "Computer",
    "mins": 10,
    "about": "Fixes for the tome picker, lost free boon rolls, sheet zoom, calculator history, ice and the dark Arena."
+  },
+  "flag-hub|Round link buttons": {
+   "order": 30,
+   "tags": [
+    "Quick"
+   ],
+   "where": "iPhone, then computer",
+   "mins": 2,
+   "about": "App pages in the Hub swapped the small text links for round buttons by the app's name: open the app, its code, and its Cloudflare page."
+  },
+  "study-decks|Hero looks": {
+   "order": 27,
+   "tags": [
+    "Quick"
+   ],
+   "where": "iPhone or computer",
+   "mins": 3,
+   "about": "New heroes now pick one of two looks per class. Old heroes keep the look they have."
+  },
+  "study-decks|CC captions": {
+   "order": 28,
+   "tags": [
+    "Quick"
+   ],
+   "where": "iPhone",
+   "mins": 3,
+   "about": "Narrated tracks got captions (CC) with a size button, so you can read along. 14 tracks whose scripts changed don't have a CC button yet."
+  },
+  "study-decks|Helpful friend": {
+   "order": 29,
+   "tags": [],
+   "where": "iPhone or computer",
+   "mins": 10,
+   "about": "The captive you rescue now helps while following you: points out sparkles and sometimes finds an item. The end gift got smaller to balance it."
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."

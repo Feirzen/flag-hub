@@ -190,7 +190,7 @@
    "project": "Study Decks",
    "text": "Maybe a couple other interesting NPC's like a skeleton who will let you gamble your stats or stuff for legendary boons, like he lets you roll and if he rolls higher he'll take however much HP or he'll take both your boons or a skill or sum, and if not you get to roll for a rare or legendary boon or sum. And maybe a greedy goblin who offers to follow along and point you to all the bonuses like the tied up elf but he takes half of what you get. Idk things like that? You come up with some more good ones and I think if theres enough content that the game doesnt get old it will help me keep grinding questions lol.",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-16T01:44:58.646Z",
    "where": {
@@ -207,7 +207,7 @@
    "project": "Study Decks",
    "text": "Maybe a random lever in one room that has no explanation other than a mysterious lever could open a hole in a wall to an invisible room (not on the map) that has a chest or a couple little prizes or sum. Maybe a couple different ones, like one with an old man who gives you a free boon roll (looks just like from zelda? That'd be a fun easter egg) or another that has like +1 XP on every tile of the floor (maybe it doesnt open a chat when you walk on them, just shows a little +1 xp animation on screen but nothing else? idk. And maybe another fun one or sum.",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-16T01:41:53.383Z",
    "where": {
@@ -224,7 +224,7 @@
    "project": "Study Decks",
    "text": "ohhh hear me out, maybe when you have the guy following you the reward at the end isnt as big (still nice but not massive like it is rn) and instead while he's following you maybe sometimes he'll find the sparkles on the ground or maybe even like 25% of the time once per floor he might even find a good item like a mana crystel or free boon scroll or sum. So like you enter a room and he runs past you and stands by a sparkly spot with a !, and if you pay attention and talk to him or walk on it he'll tell you and give it to you. Not too crazy but fun in game experiences that make you happy he's following you know?",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-16T01:39:29.871Z",
    "where": {
@@ -234,7 +234,9 @@
     "says": null,
     "screen": "1536x695 computer",
     "look": "dark"
-   }
+   },
+   "resolvedAt": "2026-12-19T09:24:00Z",
+   "resolution": "Your rescued friend now runs to hidden sparkles and sometimes finds a mana crystal or boon scroll; the end gift is +20 XP and half your missing HP."
   },
   {
    "id": "fmxpglvl9",
@@ -476,7 +478,7 @@
    "project": "Study Decks",
    "text": "For any audio that plays, I'd love to get a button next to the speed for CC (captions) and then get one line at a time of captions at the bottom of the screen if enabled. Then, if I scroll and the player goes to the bottom, the player goes under the captions and they keep going along with what I'm hearing at the same time. Maybe also add a Aa button to size up or down the captions, making them take more or less of the screen.",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-15T04:26:19.967Z",
    "where": {
@@ -486,7 +488,9 @@
     "says": "10 10 The big picture: how lessons 6 through 14 connect 3:35 3:35 1x",
     "screen": "1536x864 computer",
     "look": "dark"
-   }
+   },
+   "resolvedAt": "2026-12-19T09:24:00Z",
+   "resolution": "Narrated tracks have a CC button: captions show line by line above the player, with an Aa size button."
   },
   {
    "id": "fmxo7439f",
@@ -760,7 +764,7 @@
    "project": "Flag Hub",
    "text": "Can you make this and the code on github links bigger or use cooler icons up near the top of this page? Like instead of what they are at now, move them up to the right side up by the title with a little website symbol and a cat icon for github? oh and a cloud icon for the repo on cloudflare if it has one or whatever.",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-11T19:45:01.852Z",
    "where": {
@@ -772,7 +776,9 @@
     "look": "dark"
    },
    "editedAt": "2026-12-11T19:48:21.697Z",
-   "reviewedAt": "2026-12-11T19:48:21.697Z"
+   "reviewedAt": "2026-12-11T19:48:21.697Z",
+   "resolvedAt": "2026-12-19T09:24:00Z",
+   "resolution": "App pages now have round buttons by the name: globe opens the app, cat opens the code, cloud opens Cloudflare."
   },
   {
    "id": "fmxjdzbm2",
@@ -1000,7 +1006,7 @@
    "id": "c1210grim",
    "project": "Study Decks",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "text": "New Grim-style heroes: pick a knight, wizard and ranger from 6 cooler, less chibi pixel designs (plus a sample boss look)\n\nMuted colors, black outline, real body proportions and more pixels than the old 8-bit look. Tell me a number per class (like 1, 3, 5) and I'll redraw them through the art pipeline so battles and the class cards match.\n\nMy notes: Yeah I like them all, maybe make it so I can choose one per new character I make. Remember their sprite over time. Also, maybe add art for trophies carried, and customize with colors and such. Not overkill but some fun little customizations?",
    "source": "concept",
    "created": "2026-12-11T19:12:59.196Z",
@@ -1015,7 +1021,9 @@
    },
    "plantedAt": "2026-12-11T19:12:59.196Z",
    "reviewedAt": "2026-12-11T19:12:59.196Z",
-   "note": "Sized for a Go Big night (a full hero redraw plus per-character picks and colors), so light nights leave it for then."
+   "note": "Sized for a Go Big night (a full hero redraw plus per-character picks and colors), so light nights leave it for then.",
+   "resolvedAt": "2026-12-19T09:24:00Z",
+   "resolution": "New heroes get a pick of two looks per class (Crusader or Iron Warden, Star Wizard or Grey Sage, Hooded Warden or Fur Scout)."
   },
   {
    "id": "fcfmorn1",
@@ -1607,6 +1615,31 @@
    "where": {
     "app": "study-decks"
    }
+  },
+  {
+   "id": "s20261218170852",
+   "project": "RetroBat Wizard",
+   "text": "When the Wizard opens (on my PC or someone else's), it should come up in front at first, but then let me minimize it or pull other windows in front of it instead of always staying on top.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "When updating the wizard on someone else's computer or the opening wizard window that pops up I would love for them not to be the first thing no matter what I would love for it to come up as the first thing initially no matter what but I'd love to be able to minimize it or be able to pull other things in front of it without it always getting in the way",
+   "created": "2026-12-19T00:08:52Z"
+  },
+  {
+   "id": "c1219pretendo",
+   "project": "3DS Setup",
+   "lane": "cloud",
+   "kind": "concept",
+   "status": "open",
+   "text": "For your Pretendo flag: a short step-by-step for getting your 2DS online with Pretendo, plus which of your games actually work there",
+   "detail": "Plain steps in the order you'd do them on the 2DS, what to back up first, and a list of your games sorted into works / partly / not yet, with links.",
+   "size": "S",
+   "cost": "a small piece of a light night",
+   "why": "Moves your open 'Connect to Pretendo online?' to-do forward without you having to dig through forums.",
+   "helps": "rem-06",
+   "source": "night shift",
+   "created": "2026-12-19T09:24:00Z"
   }
  ],
  "proposals": [
@@ -1845,7 +1878,7 @@
      "r": 0.2
     }
    ],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-12T09:00:38Z",
    "flagIds": [
     "fmxjearvg"
@@ -1863,7 +1896,8 @@
      "note": "Night shift rework: round cat head, buttons fit on phones."
     }
    ],
-   "revision": 2
+   "revision": 2,
+   "shippedAt": "2026-12-19T09:24:00Z"
   },
   {
    "id": "n1213flagcard",
@@ -2041,12 +2075,13 @@
      "r": 0.12
     }
    ],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-15T09:12:00Z",
    "flagIds": [
     "c1210grim"
    ],
-   "decidedAt": "2026-12-16T18:16:50.041Z"
+   "decidedAt": "2026-12-16T18:16:50.041Z",
+   "shippedAt": "2026-12-19T09:24:00Z"
   },
   {
    "id": "n1215sdfix",
@@ -2197,12 +2232,13 @@
      "r": 0.1
     }
    ],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-16T09:11:00Z",
    "flagIds": [
     "fmxo78q7z"
    ],
-   "decidedAt": "2026-12-16T18:16:11.890Z"
+   "decidedAt": "2026-12-16T18:16:11.890Z",
+   "shippedAt": "2026-12-19T09:24:00Z"
   },
   {
    "id": "n1216friend",
@@ -2222,12 +2258,13 @@
      "r": 0.06
     }
    ],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-16T09:11:00Z",
    "flagIds": [
     "fmxpgq11r"
    ],
-   "decidedAt": "2026-12-16T18:16:33.524Z"
+   "decidedAt": "2026-12-16T18:16:33.524Z",
+   "shippedAt": "2026-12-19T09:24:00Z"
   },
   {
    "id": "n1216yarglag",
@@ -2259,22 +2296,57 @@
    "flagIds": [
     "s20261214132958"
    ]
+  },
+  {
+   "id": "n1219secret",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "A mysterious lever and a hidden room off the map",
+   "summary": "On about 3 in 10 floors a rusty lever by the wall cracks open a hidden room that never shows on the map. Inside is one of three: an old hermit with a free boon roll, a golden chest that opens without a riddle, or a room full of glints worth +1 XP each.",
+   "link": "https://github.com/Feirzen/study-decks/pull/38",
+   "images": [
+    "previews/n1219secret/before.png",
+    "previews/n1219secret/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.52,
+     "y": 0.32,
+     "r": 0.07
+    }
+   ],
+   "status": "waiting",
+   "created": "2026-12-19T09:24:00Z",
+   "flagIds": [
+    "fmxpgt3s7"
+   ]
+  },
+  {
+   "id": "n1219gambler",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "The Bone Gambler",
+   "summary": "On about 1 in 3 floors a skeleton in a top hat will roll two dice with you once: win and he maxes your luck for a free rare-or-better boon roll, lose and he takes 30% of your max HP. The greedy goblin follower is left for a follow-up.",
+   "link": "https://github.com/Feirzen/study-decks/pull/39",
+   "images": [
+    "previews/n1219gambler/before.png",
+    "previews/n1219gambler/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.3,
+     "y": 0.43,
+     "r": 0.06
+    }
+   ],
+   "status": "waiting",
+   "created": "2026-12-19T09:24:00Z",
+   "flagIds": [
+    "fmxpgx2qe"
+   ]
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-24T08:57:19Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Built a Music Space proposal: a \"New song unlocked\" moment on the lesson-done card.",
-   "items": [
-    {
-     "kind": "proposed",
-     "project": "Music Space",
-     "text": "\"New song unlocked\" with a Play it button when a lesson opens up a new song."
-    }
-   ]
-  },
   {
    "at": "2026-11-25T08:57:03Z",
    "lane": "cloud",
@@ -2817,6 +2889,49 @@
      "kind": "proposed",
      "project": "RetroBat",
      "text": "Song cleanup list: 61 to delete, 43 your call, 233 obscure, plus duplicates."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-19T09:24:00Z",
+   "lane": "cloud",
+   "mode": "medium",
+   "summary": "Merged the round link buttons and three Study Decks updates (hero looks, captions, helpful friend), built the secret lever room and the Bone Gambler as proposals, and left one suggestion.",
+   "items": [
+    {
+     "kind": "merged",
+     "project": "Flag Hub",
+     "text": "Round link buttons by each app's name."
+    },
+    {
+     "kind": "merged",
+     "project": "Study Decks",
+     "text": "Pick one of two looks for each new hero."
+    },
+    {
+     "kind": "merged",
+     "project": "Study Decks",
+     "text": "CC captions for the narrated lessons."
+    },
+    {
+     "kind": "merged",
+     "project": "Study Decks",
+     "text": "Your rescued friend points out sparkles and sometimes finds an item."
+    },
+    {
+     "kind": "proposed",
+     "project": "Study Decks",
+     "text": "A mysterious lever opens a hidden room that isn't on the map."
+    },
+    {
+     "kind": "proposed",
+     "project": "Study Decks",
+     "text": "The Bone Gambler: roll dice for a sure rare boon or lose some HP."
+    },
+    {
+     "kind": "suggested",
+     "project": "3DS Setup",
+     "text": "Step-by-step for getting your 2DS on Pretendo."
     }
    ]
   }
