@@ -2343,11 +2343,12 @@
      "r": 0.06
     }
    ],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-19T09:24:00Z",
    "flagIds": [
     "fmxpgx2qe"
-   ]
+   ],
+   "decidedAt": "2026-12-19T14:45:05.215Z"
   },
   {
    "id": "n1219wizfront",
