@@ -2353,6 +2353,33 @@
    "created": "2026-12-19T09:24:00Z",
    "link": "https://github.com/Feirzen/study-decks/pull/36",
    "tip": "Real finds (a mana crystal or boon scroll) only happen on about 1 in 4 floors, so don't worry if you don't see one right away."
+  },
+  {
+   "id": "tyarglag1",
+   "app": "retrobat",
+   "lane": "pc",
+   "for": "YARG runs smoother",
+   "step": "Start YARG from the Doghouse and play a full song: notes should scroll as smoothly as before, with the stage behind them a little flatter (no glow).",
+   "status": "open",
+   "created": "2026-12-19T10:23:00Z"
+  },
+  {
+   "id": "tyarglag2",
+   "app": "retrobat",
+   "lane": "pc",
+   "for": "YARG runs smoother",
+   "step": "Play a long session (several songs, more than one player if you can): the little hiccups later in the night should be gone or much rarer.",
+   "status": "open",
+   "created": "2026-12-19T10:23:00Z"
+  },
+  {
+   "id": "tyarglag3",
+   "app": "retrobat",
+   "lane": "pc",
+   "for": "YARG runs smoother",
+   "step": "While YARG is open, look in Task Manager > Details: YARG's priority should say Above normal.",
+   "status": "open",
+   "created": "2026-12-19T10:23:00Z"
   }
  ],
  "guides": {
