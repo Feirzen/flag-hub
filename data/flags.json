@@ -2357,12 +2357,13 @@
    "summary": "The updater box and wizard boxes that pop up with no wizard window behind them still open on top, then let go so you can click other windows in front or minimize them from their new taskbar button. The main wizard window already worked this way; this covers the two that stayed stuck on top.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1219wizfront",
    "images": [],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-19T10:23:00Z",
    "flagIds": [
     "s20261218170852"
    ],
-   "note": "SetupWizard.ps1 is 775 KB, too big for the night shift's GitHub write, and the SHA-256 manifest needs updating, so this lands in a live chat with git access alongside n1214wizback and n1214wizspeed."
+   "note": "SetupWizard.ps1 is 775 KB, too big for the night shift's GitHub write, and the SHA-256 manifest needs updating, so this lands in a live chat with git access alongside n1214wizback and n1214wizspeed.",
+   "decidedAt": "2026-12-19T14:43:55.611Z"
   }
  ],
  "runs": [
