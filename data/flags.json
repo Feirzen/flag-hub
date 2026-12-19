@@ -404,10 +404,12 @@
    "project": "RetroBat",
    "text": "Get YARG on the Doghouse running smoothly: it lagged a ton, probably from the venues loading in the background, and it's still lagging a little since. The instruments have been working great.",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "siri",
    "heard": "4 yard on the doghouse set up and get another rhythm game I think it was lagging a ton because of the venues loaded in the background I don't know the background because after that it has been low-key lagging just a little bit but the instruments have been working awesome so that's awesome",
-   "created": "2026-12-14T20:06:42Z"
+   "created": "2026-12-14T20:06:42Z",
+   "resolvedAt": "2026-12-19T10:16:00Z",
+   "resolution": "YARG's stage now draws at 30 frames a second with no glow effects and YARG gets above-normal CPU priority, so long sessions should stutter less. Undo: e04fb67 (settings.json copy in _nightshift\\backups\\n1219yarglag)"
   },
   {
    "id": "f1214planter",
@@ -1621,7 +1623,7 @@
    "project": "RetroBat Wizard",
    "text": "When the Wizard opens (on my PC or someone else's), it should come up in front at first, but then let me minimize it or pull other windows in front of it instead of always staying on top.",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "siri",
    "heard": "When updating the wizard on someone else's computer or the opening wizard window that pops up I would love for them not to be the first thing no matter what I would love for it to come up as the first thing initially no matter what but I'd love to be able to minimize it or be able to pull other things in front of it without it always getting in the way",
    "created": "2026-12-19T00:08:52Z"
@@ -2275,12 +2277,13 @@
    "summary": "The 3D stage behind the notes now draws at 30 frames a second with its glow effects off, while the notes stay at 60, and YARG gets first pick of the CPU so background work can't make it stutter. Two files change: YARG's settings and Play YARG.ps1.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1216yarglag",
    "images": [],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-16T10:22:00Z",
    "flagIds": [
     "s20261214130642"
    ],
-   "decidedAt": "2026-12-16T18:15:16.030Z"
+   "decidedAt": "2026-12-16T18:15:16.030Z",
+   "shippedAt": "2026-12-19T10:16:00Z"
   },
   {
    "id": "n1216yarglist",
@@ -2344,27 +2347,25 @@
    "flagIds": [
     "fmxpgx2qe"
    ]
+  },
+  {
+   "id": "n1219wizfront",
+   "project": "RetroBat Wizard",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Wizard opens in front, then gets out of your way",
+   "summary": "The updater box and wizard boxes that pop up with no wizard window behind them still open on top, then let go so you can click other windows in front or minimize them from their new taskbar button. The main wizard window already worked this way; this covers the two that stayed stuck on top.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1219wizfront",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-19T10:23:00Z",
+   "flagIds": [
+    "s20261218170852"
+   ],
+   "note": "SetupWizard.ps1 is 775 KB, too big for the night shift's GitHub write, and the SHA-256 manifest needs updating, so this lands in a live chat with git access alongside n1214wizback and n1214wizspeed."
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-25T08:57:03Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Fixed the jumpy Colosseum foes in Study Decks and built your Needs you question cards as a Flag Hub proposal.",
-   "items": [
-    {
-     "kind": "fixed",
-     "project": "Study Decks",
-     "text": "Arena foes slide smoothly now instead of jumping ahead and snapping back, and walk a bit faster."
-    },
-    {
-     "kind": "proposed",
-     "project": "Flag Hub",
-     "text": "Claude's questions on flags show under Needs you with one-tap answers."
-    }
-   ]
-  },
   {
    "at": "2026-11-26T09:02:00Z",
    "lane": "cloud",
@@ -2932,6 +2933,24 @@
      "kind": "suggested",
      "project": "3DS Setup",
      "text": "Step-by-step for getting your 2DS on Pretendo."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-19T10:23:00Z",
+   "lane": "pc",
+   "mode": "medium",
+   "summary": "Shipped the smoother YARG settings you approved and built a proposal so Wizard windows stop staying stuck on top.",
+   "items": [
+    {
+     "kind": "shipped",
+     "project": "RetroBat",
+     "text": "YARG's stage draws lighter and YARG gets CPU priority, so songs stutter less."
+    },
+    {
+     "kind": "proposed",
+     "project": "RetroBat Wizard",
+     "text": "Updater and pop-up boxes open in front, then can be minimized or covered."
     }
    ]
   }
