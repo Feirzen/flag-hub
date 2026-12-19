@@ -2294,11 +2294,12 @@
    "summary": "Your whole YARG library sorted into songs to delete (61 not family-friendly), your-call famous ones (43), obscure ones nobody will know (233), and duplicates. Nothing was deleted; you pick what goes.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1216yarglist",
    "images": [],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-16T10:22:00Z",
    "flagIds": [
     "s20261214132958"
-   ]
+   ],
+   "decidedAt": "2026-12-19T14:45:51.218Z"
   },
   {
    "id": "n1219secret",
