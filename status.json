@@ -1,12 +1,12 @@
 {
- "mode": "medium",
+ "mode": "light",
  "openFlags": 32,
  "waiting": 0,
  "lastRun": {
   "at": "2026-12-20T10:20:00Z",
   "summary": "Closed out the YARG song list and the wishlist flag you dropped, and built a recording kit for the Wizard video."
  },
- "updated": "2026-12-20T17:23:03.391Z",
+ "updated": "2026-12-20T17:23:06.268Z",
  "suggestions": 3,
  "pcMode": "medium"
 }
