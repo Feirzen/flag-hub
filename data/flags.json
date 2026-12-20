@@ -48,7 +48,7 @@
    "project": "Study Decks",
    "text": "This whole stone statue pointing thing was pretty exciting! However I definitely felt like it was begging to go unnoticed, like the statue told you to go down, the footprints did too, the one going up had a different design, it all said go down. Maybe a couple more steps? Like hear me out, theres doors on every side, you follow the statues points 3 tiumes in a row and the magic breaks. (and I like that the fake doorways turn into painted brick) If you enter ANY other direction though you enter a tiny tiny room with maybe a statue of someone losing their mind, or maybe you get locked in with an easy monster or sum to that effect add a couple more options. That way you can easily see not following was a bad move.  Make sense?",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-16T23:11:13.646Z",
    "where": {
@@ -65,7 +65,7 @@
    "project": "Study Decks",
    "text": "on the cold braziers room, I'd love for it to just be dark everywhere but a little around you, and the braziers when lit have light circles. Eyes and sounds in the dark would be cool. Then when you light them all the torches in the room light up too.",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-16T18:59:02.736Z",
    "where": {
@@ -190,7 +190,7 @@
    "project": "Study Decks",
    "text": "Maybe a couple other interesting NPC's like a skeleton who will let you gamble your stats or stuff for legendary boons, like he lets you roll and if he rolls higher he'll take however much HP or he'll take both your boons or a skill or sum, and if not you get to roll for a rare or legendary boon or sum. And maybe a greedy goblin who offers to follow along and point you to all the bonuses like the tied up elf but he takes half of what you get. Idk things like that? You come up with some more good ones and I think if theres enough content that the game doesnt get old it will help me keep grinding questions lol.",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-16T01:44:58.646Z",
    "where": {
@@ -200,14 +200,16 @@
     "says": null,
     "screen": "1536x695 computer",
     "look": "dark"
-   }
+   },
+   "resolvedAt": "2026-12-20T09:40:00Z",
+   "resolution": "The Bone Gambler is live on about 1 in 3 floors: win a sure rare-or-better boon roll, lose 30% of your max HP."
   },
   {
    "id": "fmxpgt3s7",
    "project": "Study Decks",
    "text": "Maybe a random lever in one room that has no explanation other than a mysterious lever could open a hole in a wall to an invisible room (not on the map) that has a chest or a couple little prizes or sum. Maybe a couple different ones, like one with an old man who gives you a free boon roll (looks just like from zelda? That'd be a fun easter egg) or another that has like +1 XP on every tile of the floor (maybe it doesnt open a chat when you walk on them, just shows a little +1 xp animation on screen but nothing else? idk. And maybe another fun one or sum.",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-16T01:41:53.383Z",
    "where": {
@@ -217,7 +219,9 @@
     "says": null,
     "screen": "1536x695 computer",
     "look": "dark"
-   }
+   },
+   "resolvedAt": "2026-12-20T09:40:00Z",
+   "resolution": "The rusty lever and hidden room (hermit, golden chest or glitter room) are live on about 3 in 10 floors."
   },
   {
    "id": "fmxpgq11r",
@@ -1642,6 +1646,20 @@
    "helps": "rem-06",
    "source": "night shift",
    "created": "2026-12-19T09:24:00Z"
+  },
+  {
+   "id": "c1220formcoach",
+   "project": "Big ideas",
+   "kind": "concept",
+   "status": "open",
+   "text": "For your Live workout form coach idea: I compare the ways a phone camera can watch your lifts (pose tracking options that run in a web page), which lifts they handle well, and a simple first version that could live in Bulk Manager.",
+   "detail": "Short notes with links, plus a rough plan for one lift (like squat depth and knee tracking) so you can see if it's worth building.",
+   "size": "S",
+   "cost": "a small piece of a light night",
+   "why": "Moves your form coach idea forward and lines up with the Bulk Manager rebuild you flagged (workout coach first).",
+   "helps": "rem-12",
+   "source": "night shift",
+   "created": "2026-12-20T09:40:00Z"
   }
  ],
  "proposals": [
@@ -2328,12 +2346,13 @@
      "r": 0.07
     }
    ],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-19T09:24:00Z",
    "flagIds": [
     "fmxpgt3s7"
    ],
-   "decidedAt": "2026-12-19T14:44:15.189Z"
+   "decidedAt": "2026-12-19T14:44:15.189Z",
+   "shippedAt": "2026-12-20T09:40:00Z"
   },
   {
    "id": "n1219gambler",
@@ -2353,12 +2372,13 @@
      "r": 0.06
     }
    ],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-19T09:24:00Z",
    "flagIds": [
     "fmxpgx2qe"
    ],
-   "decidedAt": "2026-12-19T14:45:05.215Z"
+   "decidedAt": "2026-12-19T14:45:05.215Z",
+   "shippedAt": "2026-12-20T09:40:00Z"
   },
   {
    "id": "n1219wizfront",
@@ -2376,27 +2396,57 @@
    ],
    "note": "SetupWizard.ps1 is 775 KB, too big for the night shift's GitHub write, and the SHA-256 manifest needs updating, so this lands in a live chat with git access alongside n1214wizback and n1214wizspeed.",
    "decidedAt": "2026-12-19T14:43:55.611Z"
+  },
+  {
+   "id": "n1220dark",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "The cold brazier room goes dark",
+   "summary": "The brazier trial room is pitch black now except a little light around you, every brazier you light throws its own warm circle, and eyes blink at you from the dark with the odd soft rumble. Light all three and the wall torches flicker on one by one as the dark fades away.",
+   "link": "https://github.com/Feirzen/study-decks/pull/40",
+   "images": [
+    "previews/n1220dark/before.png",
+    "previews/n1220dark/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.23,
+     "y": 0.25,
+     "r": 0.07
+    }
+   ],
+   "status": "waiting",
+   "created": "2026-12-20T09:40:00Z",
+   "flagIds": [
+    "fmxqhuw9c"
+   ]
+  },
+  {
+   "id": "n1220thrice",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "Follow the statue three times (wrong turns land in a tiny room)",
+   "summary": "The Winding Hall has a way out on every side, and the statue turns to point somewhere new each time you follow it: follow it three times in a row to break the spell. Any other way drops you in a cramped little room (a madman statue, an easy foe that locks you in, or scratchy thorns) and sends you back to the start of the hall.",
+   "link": "https://github.com/Feirzen/study-decks/pull/41",
+   "images": [
+    "previews/n1220thrice/before.png",
+    "previews/n1220thrice/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.52,
+     "y": 0.18,
+     "r": 0.06
+    }
+   ],
+   "status": "waiting",
+   "created": "2026-12-20T09:40:00Z",
+   "flagIds": [
+    "fmxqqv7ce"
+   ]
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-26T09:02:00Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Merged both proposals you approved: the Music Space \"New song unlocked\" card and the Needs you question cards in the Hub.",
-   "items": [
-    {
-     "kind": "merged",
-     "project": "Music Space",
-     "text": "\"New song unlocked\" with a Play it button on the lesson-done card."
-    },
-    {
-     "kind": "merged",
-     "project": "Flag Hub",
-     "text": "Claude's questions on flags show under Needs you with one-tap answers."
-    }
-   ]
-  },
   {
    "at": "2026-11-27T08:53:36Z",
    "lane": "cloud",
@@ -2964,6 +3014,39 @@
      "kind": "proposed",
      "project": "RetroBat Wizard",
      "text": "Updater and pop-up boxes open in front, then can be minimized or covered."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-20T09:40:00Z",
+   "lane": "cloud",
+   "mode": "medium",
+   "summary": "Shipped the secret lever room and the Bone Gambler, and built proposals for a dark brazier room and a harder statue hall.",
+   "items": [
+    {
+     "kind": "merged",
+     "project": "Study Decks",
+     "text": "The secret lever and hidden room is live."
+    },
+    {
+     "kind": "merged",
+     "project": "Study Decks",
+     "text": "The Bone Gambler is live."
+    },
+    {
+     "kind": "proposed",
+     "project": "Study Decks",
+     "text": "The cold brazier room goes dark until you light it (PR 40)."
+    },
+    {
+     "kind": "proposed",
+     "project": "Study Decks",
+     "text": "Follow the Winding Hall statue three times; wrong turns land in a tiny room (PR 41)."
+    },
+    {
+     "kind": "suggested",
+     "project": "Big ideas",
+     "text": "Research piece for your live workout form coach idea."
     }
    ]
   }

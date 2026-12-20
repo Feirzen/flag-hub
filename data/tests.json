@@ -2380,6 +2380,66 @@
    "step": "While YARG is open, look in Task Manager > Details: YARG's priority should say Above normal.",
    "status": "open",
    "created": "2026-12-19T10:23:00Z"
+  },
+  {
+   "id": "tsecret1",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Secret lever room",
+   "link": "https://github.com/Feirzen/study-decks/pull/38",
+   "step": "Start a Tower run and play a few floors: on some floors a rusty lever sits by a wall. Tap it and a chunk of wall crumbles open.",
+   "status": "open",
+   "created": "2026-12-20T09:40:00Z"
+  },
+  {
+   "id": "tsecret2",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Secret lever room",
+   "link": "https://github.com/Feirzen/study-decks/pull/38",
+   "step": "Walk through the hole: you're in a hidden room (an old hermit, a golden chest, or a room full of glints), and the map shows \"Secret room\" instead of a room number.",
+   "status": "open",
+   "created": "2026-12-20T09:40:00Z"
+  },
+  {
+   "id": "tsecret3",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Secret lever room",
+   "link": "https://github.com/Feirzen/study-decks/pull/38",
+   "step": "Walk back out the door: you're back where you pulled the lever, and nothing attacks you inside the hidden room.",
+   "status": "open",
+   "created": "2026-12-20T09:40:00Z"
+  },
+  {
+   "id": "tgambler1",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Bone Gambler",
+   "link": "https://github.com/Feirzen/study-decks/pull/39",
+   "step": "On some floors a skeleton in a top hat sits in a room. Talk to him and tap Roll the bones: the dice clatter and you see both rolls.",
+   "status": "open",
+   "created": "2026-12-20T09:40:00Z"
+  },
+  {
+   "id": "tgambler2",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Bone Gambler",
+   "link": "https://github.com/Feirzen/study-decks/pull/39",
+   "step": "Win and you get a free boon roll that's rare or better; lose and about 30% of your max HP is gone (never your last 1 HP).",
+   "status": "open",
+   "created": "2026-12-20T09:40:00Z"
+  },
+  {
+   "id": "tgambler3",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Bone Gambler",
+   "link": "https://github.com/Feirzen/study-decks/pull/39",
+   "step": "Talk to him again on the same floor: he says to come back next floor.",
+   "status": "open",
+   "created": "2026-12-20T09:40:00Z"
   }
  ],
  "guides": {
@@ -2871,6 +2931,26 @@
    "where": "iPhone or computer",
    "mins": 10,
    "about": "The captive you rescue now helps while following you: points out sparkles and sometimes finds an item. The end gift got smaller to balance it."
+  },
+  "study-decks|Secret lever room": {
+   "order": 92,
+   "tags": [
+    "Your call"
+   ],
+   "where": "iPhone or computer",
+   "mins": 15,
+   "about": "A rusty lever on about 3 in 10 floors opens a hidden room that never shows on the map. It's random, so it can take a few floors to find one.",
+   "waitFor": "Start a new floor (floors you were already on keep their old layout)."
+  },
+  "study-decks|Bone Gambler": {
+   "order": 93,
+   "tags": [
+    "Your call"
+   ],
+   "where": "iPhone or computer",
+   "mins": 10,
+   "about": "A skeleton in a top hat on about 1 in 3 floors rolls dice with you once per floor for a big boon or a chunk of HP.",
+   "waitFor": "Start a new floor (floors you were already on keep their old layout)."
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."

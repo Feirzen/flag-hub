@@ -1,12 +1,12 @@
 {
  "mode": "medium",
- "openFlags": 36,
- "waiting": 4,
+ "openFlags": 33,
+ "waiting": 2,
  "lastRun": {
-  "at": "2026-12-19T10:23:00Z",
-  "summary": "Shipped the smoother YARG settings you approved and built a proposal so Wizard windows stop staying stuck on top."
+  "at": "2026-12-20T09:40:00Z",
+  "summary": "Shipped the secret lever room and the Bone Gambler, and built proposals for a dark brazier room and a harder statue hall."
  },
- "updated": "2026-12-19T10:23:00Z",
- "suggestions": 2,
+ "updated": "2026-12-20T09:40:00Z",
+ "suggestions": 3,
  "pcMode": "medium"
 }
