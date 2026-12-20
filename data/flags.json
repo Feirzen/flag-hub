@@ -398,10 +398,12 @@
    "project": "RetroBat",
    "text": "Go through my whole YARG songs folder and give me a list of songs that aren't family-friendly (and aren't iconic enough to keep) plus totally obscure ones nobody knows, so I can delete them.",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "siri",
    "heard": "I would love for you to go through my entire YARG folder of songs and look through all of my songs and find any totally inappropriate song or not family-friendly songs that really need to come over there that aren't even iconic or look through any songs that are totally obscure and just don't belong on a popular list because no one knows them and then just tell me the whole list so I can delete them",
-   "created": "2026-12-14T20:29:58Z"
+   "created": "2026-12-14T20:29:58Z",
+   "resolvedAt": "2026-12-20T10:20:00Z",
+   "resolution": "Your song cleanup list is in R:\\HomeBox\\_nightshift\\proposals\\n1216yarglist\\song-review.md; deleting the songs you pick is yours to do. Undo: nothing changed on the PC."
   },
   {
    "id": "s20261214130642",
@@ -1199,18 +1201,20 @@
    "project": "RetroBat",
    "text": "Update the Retrobat wishlist on Claude to include a good list of flash games to track down. I want to track down each BTD, fancy pants, N+, etc. and also all the ones in the video it says. Basically, have claude find all the most popular Flash games especially older ones, and add them to the retrobat wishlist. Then, figure how the heck to add the artwork... lol\nAlso help me figure out how the heck to get those broswer games working! Also, I dont like them living under \"windows\" and I'd love to get them somewhere else if I can. Any ideas? If none, that's fine, but maybe we create a custom browser Games list. idk. Also, they have had a hard time from day one, and there's not many that live there. I'd love to make them work well, and add plenty more, or just get rid of them. Help me with that call. \nLastly, I want to update the wihslist with a couple more games. I feel like some of the classics arent there, so double check on some of those consoles. Also, I don't have like any sports ones on the more modern consoles, maybe help me add a couple to the mix? Idk. You tell me, but I think we can get a more rounded out collection.",
    "kind": "fix",
-   "status": "proposed",
+   "status": "denied",
    "source": "hub",
    "created": "2026-10-26T07:19:48.753Z",
    "editedAt": "2026-10-26T08:00:42.736Z",
-   "reviewedAt": "2026-10-26T08:00:42.736Z"
+   "reviewedAt": "2026-10-26T08:00:42.736Z",
+   "resolvedAt": "2026-12-20T10:20:00Z",
+   "resolution": "Dropped at your request (you said to just delete this flag)."
   },
   {
    "id": "fmvov292k",
    "project": "RetroBat Wizard",
    "text": "Let's make a video! Tell me what I need to screen record and make a little questionnaire of what I want it to look like and let's get a video on here!",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-10-26T06:13:43.916Z",
    "where": {
@@ -2223,7 +2227,7 @@
    "summary": "Adds a Flash classics section (63 games, like every Bloons TD, Fancy Pants and Fireboy and Watergirl) plus sports picks for the newer consoles and a few big classics to your RetroBat Wishlist page, keeping your checkmarks. The rest of your flag is already done: browser games live in their own Browser Games tile, and Flashpoint import and Get Flash Artwork handle getting them working with pictures.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1215wishlist",
    "images": [],
-   "status": "redo",
+   "status": "denied",
    "created": "2026-12-15T10:21:00Z",
    "flagIds": [
     "fmvoxf8cx"
@@ -2236,7 +2240,8 @@
      "status": "redo",
      "feedback": "We can just delete this flag, thanks though"
     }
-   ]
+   ],
+   "note": "Reworked: dropped as you asked, along with its flag."
   },
   {
    "id": "n1216captions",
@@ -2321,12 +2326,13 @@
    "summary": "Your whole YARG library sorted into songs to delete (61 not family-friendly), your-call famous ones (43), obscure ones nobody will know (233), and duplicates. Nothing was deleted; you pick what goes.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1216yarglist",
    "images": [],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-16T10:22:00Z",
    "flagIds": [
     "s20261214132958"
    ],
-   "decidedAt": "2026-12-19T14:45:51.218Z"
+   "decidedAt": "2026-12-19T14:45:51.218Z",
+   "shippedAt": "2026-12-20T10:20:00Z"
   },
   {
    "id": "n1219secret",
@@ -2444,16 +2450,24 @@
    "flagIds": [
     "fmxqqv7ce"
    ]
+  },
+  {
+   "id": "n1220wizvideo",
+   "project": "RetroBat Wizard",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Wizard video: shot list and questionnaire",
+   "summary": "A 9-question questionnaire on how you want the Wizard video to feel, plus a list of 6 short clips to record in OBS with simple setup steps. Fill it in, drop the clips in the proposal's clips folder, and a live chat cuts them into the video for the site's \"Video coming soon\" spot.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1220wizvideo",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-20T10:20:00Z",
+   "flagIds": [
+    "fmvov292k"
+   ]
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-27T08:53:36Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Quiet night: no approvals or reworks waiting, and the only open Cloud flag (Study Decks party mode) is waiting on your answer to Claude's question.",
-   "items": []
-  },
   {
    "at": "2026-11-28T09:05:00Z",
    "lane": "cloud",
@@ -3047,6 +3061,29 @@
      "kind": "suggested",
      "project": "Big ideas",
      "text": "Research piece for your live workout form coach idea."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-20T10:20:00Z",
+   "lane": "pc",
+   "mode": "medium",
+   "summary": "Closed out the YARG song list and the wishlist flag you dropped, and built a recording kit for the Wizard video.",
+   "items": [
+    {
+     "kind": "proposed",
+     "project": "RetroBat",
+     "text": "Reworked: dropped the Flash wishlist proposal and its flag like you asked."
+    },
+    {
+     "kind": "shipped",
+     "project": "RetroBat",
+     "text": "YARG song cleanup list is yours to use; deleting songs stays your call."
+    },
+    {
+     "kind": "proposed",
+     "project": "RetroBat Wizard",
+     "text": "Questionnaire and shot list for the Wizard video."
     }
    ]
   }
