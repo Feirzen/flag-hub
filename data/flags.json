@@ -2421,11 +2421,12 @@
      "r": 0.07
     }
    ],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-20T09:40:00Z",
    "flagIds": [
     "fmxqhuw9c"
-   ]
+   ],
+   "decidedAt": "2026-12-20T17:22:15.827Z"
   },
   {
    "id": "n1220thrice",
