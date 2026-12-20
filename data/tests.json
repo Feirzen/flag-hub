@@ -2440,6 +2440,24 @@
    "step": "Talk to him again on the same floor: he says to come back next floor.",
    "status": "open",
    "created": "2026-12-20T09:40:00Z"
+  },
+  {
+   "id": "t1220yl1",
+   "app": "retrobat",
+   "lane": "pc",
+   "for": "YARG song cleanup",
+   "step": "Open R:\\HomeBox\\_nightshift\\proposals\\n1216yarglist\\song-review.md and delete the song folders you don't want from R:\\HomeBox\\Arcade\\YARG\\songs\\.",
+   "status": "open",
+   "created": "2026-12-20T10:20:00Z"
+  },
+  {
+   "id": "t1220yl2",
+   "app": "retrobat",
+   "lane": "pc",
+   "for": "YARG song cleanup",
+   "step": "Start YARG: the songs you deleted are gone from the list and everything else still plays.",
+   "status": "open",
+   "created": "2026-12-20T10:20:00Z"
   }
  ],
  "guides": {
