@@ -2446,11 +2446,12 @@
      "r": 0.06
     }
    ],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-20T09:40:00Z",
    "flagIds": [
     "fmxqqv7ce"
-   ]
+   ],
+   "decidedAt": "2026-12-20T17:22:33.943Z"
   },
   {
    "id": "n1220wizvideo",
