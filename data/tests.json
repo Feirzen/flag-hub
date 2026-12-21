@@ -2458,6 +2458,66 @@
    "step": "Start YARG: the songs you deleted are gone from the list and everything else still plays.",
    "status": "open",
    "created": "2026-12-20T10:20:00Z"
+  },
+  {
+   "id": "t1221dk1",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Dark brazier room",
+   "link": "https://github.com/Feirzen/study-decks/pull/40",
+   "step": "Start a new floor in the Tower and find a room with three cold braziers: when the doors slam, the room goes black except a small light around you.",
+   "status": "open",
+   "created": "2026-12-21T09:52:00Z"
+  },
+  {
+   "id": "t1221dk2",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Dark brazier room",
+   "link": "https://github.com/Feirzen/study-decks/pull/40",
+   "step": "Light a brazier (answer its question): it throws its own warm circle of light, and now and then eyes blink at you from the dark.",
+   "status": "open",
+   "created": "2026-12-21T09:52:00Z"
+  },
+  {
+   "id": "t1221dk3",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Dark brazier room",
+   "link": "https://github.com/Feirzen/study-decks/pull/40",
+   "step": "Light all three: the wall torches flicker on one by one, the dark fades, and the doors open.",
+   "status": "open",
+   "created": "2026-12-21T09:52:00Z"
+  },
+  {
+   "id": "t1221st1",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Statue hall, three in a row",
+   "link": "https://github.com/Feirzen/study-decks/pull/41",
+   "step": "On a new floor, find the Winding Hall (statue on a plinth that says \"Follow me thrice\"): every side has a way out.",
+   "status": "open",
+   "created": "2026-12-21T09:52:00Z"
+  },
+  {
+   "id": "t1221st2",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Statue hall, three in a row",
+   "link": "https://github.com/Feirzen/study-decks/pull/41",
+   "step": "Follow where the statue points three times in a row: the hall loops you back each time, then the spell breaks (+20 XP).",
+   "status": "open",
+   "created": "2026-12-21T09:52:00Z"
+  },
+  {
+   "id": "t1221st3",
+   "app": "study-decks",
+   "lane": "cloud",
+   "for": "Statue hall, three in a row",
+   "link": "https://github.com/Feirzen/study-decks/pull/41",
+   "step": "Take a wrong way out on purpose: you land in a tiny room (a madman statue, a pest to beat, or thorns), and walking out puts you back at the hall's start.",
+   "status": "open",
+   "created": "2026-12-21T09:52:00Z"
   }
  ],
  "guides": {
@@ -2969,6 +3029,26 @@
    "mins": 10,
    "about": "A skeleton in a top hat on about 1 in 3 floors rolls dice with you once per floor for a big boon or a chunk of HP.",
    "waitFor": "Start a new floor (floors you were already on keep their old layout)."
+  },
+  "study-decks|Dark brazier room": {
+   "order": 94,
+   "tags": [
+    "Your call"
+   ],
+   "where": "iPhone or computer",
+   "mins": 10,
+   "about": "The cold brazier trial room is pitch black now, lit only around you and by the braziers you light.",
+   "waitFor": "Start a new floor; the brazier room shows up on some floors."
+  },
+  "study-decks|Statue hall, three in a row": {
+   "order": 95,
+   "tags": [
+    "Your call"
+   ],
+   "where": "iPhone or computer",
+   "mins": 10,
+   "about": "The Winding Hall statue now has to be followed three times in a row, and wrong turns land you in a little room.",
+   "waitFor": "Start a new floor (floors you were already on keep the old hall)."
   }
  },
  "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."

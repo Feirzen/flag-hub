@@ -7,10 +7,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "One place for every fix, idea and test across your projects, so small stuff gets handled overnight.",
-   "status": "Dec 19: round link buttons are live on every app page.",
-   "next": "Try the Round link buttons steps in To test.",
+   "status": "Dec 21: a two-finger hold to open the flag card on your phone is waiting on you (PR 25).",
+   "next": "Approve or send back PR 25 in the Hub, then try it on your iPhone.",
    "who": "you",
-   "updated": "2026-12-19T09:24:00Z",
+   "updated": "2026-12-21T09:52:00Z",
    "app": "flag-hub",
    "labels": [
     "Flag Hub"
@@ -147,10 +147,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "Dec 20: the secret lever room and the Bone Gambler are live. Waiting on you: the dark brazier room (PR 40) and the harder statue hall (PR 41).",
-   "next": "Try the new To test steps, then look at PRs 40 and 41 in the Hub. Still open: curses and setbacks, lost progress on the new address.",
+   "status": "Dec 21: the dark brazier room and the three-in-a-row statue hall are live. Waiting on you: bad luck in the tower (PR 42).",
+   "next": "Try the new To test steps, look at PR 42 in the Hub, and read notes/fmxw4u8ql.md (what helped on your exams).",
    "who": "you",
-   "updated": "2026-12-20T09:40:00Z",
+   "updated": "2026-12-21T09:52:00Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"
@@ -202,7 +202,9 @@
     "study-decks|CC captions",
     "study-decks|Helpful friend",
     "study-decks|Secret lever room",
-    "study-decks|Bone Gambler"
+    "study-decks|Bone Gambler",
+    "study-decks|Dark brazier room",
+    "study-decks|Statue hall, three in a row"
    ]
   },
   {

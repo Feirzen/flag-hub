@@ -31,21 +31,23 @@
    "project": "Study Decks",
    "text": "Here are the grades I got on my Biochem exams. I still don’t know my results on the final, but I got 90% on the MCQ(80 pts), and felt good about the FRQ (60 pts). I want you to use these results to analyze our convo, the content I gave you, and the study decks themselves to see what was most helpful and what wasn’t. Are there any trends in content or aspects to higher grades on my tests? I will upload another flag with another screenshot biomechanics, but it belongs to this same flag. Whatever worked or didn’t work, make suggestions for maybe changes we could make to study deck builds to make it always better?",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "share",
    "created": "2026-12-20T17:41:14.303Z",
    "images": [
     "shots/20261220-103832.jpg",
     "shots/20261220-104141.jpg"
    ],
-   "reviewedAt": "2026-12-20T17:41:51.178Z"
+   "reviewedAt": "2026-12-20T17:41:51.178Z",
+   "resolvedAt": "2026-12-21T09:52:00Z",
+   "resolution": "Ready: notes/fmxw4u8ql.md"
   },
   {
    "id": "fmxqqxqhr",
    "project": "Study Decks",
    "text": "I'd love a couple bad luck things that could happen, like you find a cool item or something, and if you take it a whitch curses you with 1/2 your mana for the rest of the floor, or until you can find a remedy. Maybe some enemies have vampiric abilities that if they hit you your HP permanently decreases until you find lesser rememdies, or stuff like that idk. fun little setbacks that just make you show your mettle after you already get OP with crazy boons and stuff",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "app",
    "created": "2026-12-16T23:13:11.775Z",
    "where": {
@@ -62,7 +64,7 @@
    "project": "Study Decks",
    "text": "This whole stone statue pointing thing was pretty exciting! However I definitely felt like it was begging to go unnoticed, like the statue told you to go down, the footprints did too, the one going up had a different design, it all said go down. Maybe a couple more steps? Like hear me out, theres doors on every side, you follow the statues points 3 tiumes in a row and the magic breaks. (and I like that the fake doorways turn into painted brick) If you enter ANY other direction though you enter a tiny tiny room with maybe a statue of someone losing their mind, or maybe you get locked in with an easy monster or sum to that effect add a couple more options. That way you can easily see not following was a bad move.  Make sense?",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-16T23:11:13.646Z",
    "where": {
@@ -72,14 +74,16 @@
     "says": null,
     "screen": "1536x864 computer",
     "look": "dark"
-   }
+   },
+   "resolvedAt": "2026-12-21T09:52:00Z",
+   "resolution": "The Winding Hall statue now has to be followed three times in a row; wrong turns land in a tiny room."
   },
   {
    "id": "fmxqhuw9c",
    "project": "Study Decks",
    "text": "on the cold braziers room, I'd love for it to just be dark everywhere but a little around you, and the braziers when lit have light circles. Eyes and sounds in the dark would be cool. Then when you light them all the torches in the room light up too.",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-16T18:59:02.736Z",
    "where": {
@@ -89,7 +93,9 @@
     "says": null,
     "screen": "1600x900 computer",
     "look": "dark"
-   }
+   },
+   "resolvedAt": "2026-12-21T09:52:00Z",
+   "resolution": "The cold brazier room now goes dark, with light around you and each lit brazier, until all three are lit."
   },
   {
    "id": "c1216screen",
@@ -710,7 +716,7 @@
    "id": "tfmxjewjca",
    "project": "Flag Hub",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "test",
    "created": "2026-12-11T20:01:57.226Z",
    "text": "Test didn't pass (Flag card (Ctrl+Alt+F)): \"On your iPhone, open one of the apps and tap the screen with three fingers at once: the same card opens. Three fingers again closes it.\" What happened: I cant get it to work :/ I checked with the camp map, but this might be realted to some of the issues loading any of my cloudflare sites lol.",
@@ -1678,6 +1684,33 @@
    "helps": "rem-12",
    "source": "night shift",
    "created": "2026-12-20T09:40:00Z"
+  },
+  {
+   "id": "c1221candle",
+   "project": "Study Decks",
+   "kind": "concept",
+   "status": "open",
+   "text": "The Candle Clock: a new Tower trial where candles burn down while you answer, each right answer relights one, and you break the seal before the last one goes out",
+   "detail": "A gentle timer, not a stopwatch: the candles burn slowly and a wrong answer just costs you a little wax. It's practice at answering under a bit of pressure, like the real exam.",
+   "size": "M",
+   "cost": "about half of a Medium night",
+   "why": "More Tower trial rooms, and your best scores came from decks with timed practice exams.",
+   "source": "night shift",
+   "created": "2026-12-21T09:52:00Z"
+  },
+  {
+   "id": "c1221theme",
+   "project": "3DS Setup",
+   "kind": "concept",
+   "status": "open",
+   "helps": "rem-04",
+   "text": "For your 3DS theme, splash and badges flag: I pick a few themes, a boot splash and badge sets that fit you, and get them ready so it's a quick copy the next time your SD card is plugged into the PC",
+   "detail": "You'd pick from a short list with pictures. No step lists to follow: the files sit in a folder ready to drop on the card.",
+   "size": "S",
+   "cost": "a small piece of a light night",
+   "why": "Moves your oldest 3DS to-do forward the way you like: Claude does the setup, you just plug in.",
+   "source": "night shift",
+   "created": "2026-12-21T09:52:00Z"
   }
  ],
  "proposals": [
@@ -2435,12 +2468,13 @@
      "r": 0.07
     }
    ],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-20T09:40:00Z",
    "flagIds": [
     "fmxqhuw9c"
    ],
-   "decidedAt": "2026-12-20T17:22:15.827Z"
+   "decidedAt": "2026-12-20T17:22:15.827Z",
+   "shippedAt": "2026-12-21T09:52:00Z"
   },
   {
    "id": "n1220thrice",
@@ -2460,12 +2494,13 @@
      "r": 0.06
     }
    ],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-20T09:40:00Z",
    "flagIds": [
     "fmxqqv7ce"
    ],
-   "decidedAt": "2026-12-20T17:22:33.943Z"
+   "decidedAt": "2026-12-20T17:22:33.943Z",
+   "shippedAt": "2026-12-21T09:52:00Z"
   },
   {
    "id": "n1220wizvideo",
@@ -2482,27 +2517,62 @@
     "fmvov292k"
    ],
    "decidedAt": "2026-12-20T17:22:00.744Z"
+  },
+  {
+   "id": "n1221badluck",
+   "project": "Study Decks",
+   "lane": "cloud",
+   "title": "Bad luck in the tower: the witch's trinket and vampire bites",
+   "summary": "Some floors have a glittering amulet that gives a sure rare boon roll, but a witch hexes you to half your max charge until you find the moonpetal on that floor. From floor 3 on, some foes are vampires whose hits drain max HP for the rest of the run, and garlic in chests gives some back.",
+   "link": "https://github.com/Feirzen/study-decks/pull/42",
+   "images": [
+    "previews/n1221badluck/before.png",
+    "previews/n1221badluck/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.63,
+     "y": 0.165,
+     "r": 0.06
+    },
+    {
+     "x": 0.14,
+     "y": 0.363,
+     "r": 0.07
+    }
+   ],
+   "status": "waiting",
+   "created": "2026-12-21T09:52:00Z",
+   "flagIds": [
+    "fmxqqxqhr"
+   ]
+  },
+  {
+   "id": "n1221gesture",
+   "project": "Flag Hub",
+   "lane": "cloud",
+   "title": "Two-finger hold opens the flag card on your phone",
+   "summary": "On your iPhone or iPad, hold two fingers still on the screen for half a second and the flag card pops up (do it again to close). The three-finger tap also counts now when the iPhone grabs it for its Undo bar.",
+   "link": "https://github.com/Feirzen/flag-hub/pull/25",
+   "images": [
+    "previews/n1221gesture/before.png",
+    "previews/n1221gesture/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.57,
+     "y": 0.94,
+     "r": 0.1
+    }
+   ],
+   "status": "waiting",
+   "created": "2026-12-21T09:52:00Z",
+   "flagIds": [
+    "tfmxjewjca"
+   ]
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-28T09:05:00Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Flag Hub buttons now react the instant you tap them, and a proposal to make flags move instantly is waiting for you.",
-   "items": [
-    {
-     "kind": "fixed",
-     "project": "Flag Hub",
-     "text": "Flag buttons light up the moment you tap them and the row locks until the save lands."
-    },
-    {
-     "kind": "proposed",
-     "project": "Flag Hub",
-     "text": "Flags move the instant you tap and save in the background."
-    }
-   ]
-  },
   {
    "at": "2026-11-29T08:53:37Z",
    "lane": "cloud",
@@ -3101,6 +3171,49 @@
      "kind": "proposed",
      "project": "RetroBat Wizard",
      "text": "Questionnaire and shot list for the Wizard video."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-21T09:52:00Z",
+   "lane": "cloud",
+   "mode": "medium",
+   "summary": "Shipped the dark brazier room and the harder statue hall, wrote up what helped on your exams, and built two proposals: bad luck in the tower and a two-finger flag gesture for your phone.",
+   "items": [
+    {
+     "kind": "merged",
+     "project": "Study Decks",
+     "text": "The cold brazier room goes dark until you light it."
+    },
+    {
+     "kind": "merged",
+     "project": "Study Decks",
+     "text": "Follow the Winding Hall statue three times; wrong turns land in a tiny room."
+    },
+    {
+     "kind": "fixed",
+     "project": "Study Decks",
+     "text": "What helped on your Biochem and Biomech exams, with changes for future decks (notes/fmxw4u8ql.md)."
+    },
+    {
+     "kind": "proposed",
+     "project": "Study Decks",
+     "text": "The witch's trinket and vampire bites, with remedies (PR 42)."
+    },
+    {
+     "kind": "proposed",
+     "project": "Flag Hub",
+     "text": "Hold two fingers still to open the flag card on your phone (PR 25)."
+    },
+    {
+     "kind": "suggested",
+     "project": "Study Decks",
+     "text": "The Candle Clock trial room."
+    },
+    {
+     "kind": "suggested",
+     "project": "3DS Setup",
+     "text": "Themes, splash and badges picked and ready to copy."
     }
    ]
   }
