@@ -716,11 +716,13 @@
    "id": "tfmxjewjca",
    "project": "Flag Hub",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "test",
    "created": "2026-12-11T20:01:57.226Z",
    "text": "Test didn't pass (Flag card (Ctrl+Alt+F)): \"On your iPhone, open one of the apps and tap the screen with three fingers at once: the same card opens. Three fingers again closes it.\" What happened: I cant get it to work :/ I checked with the camp map, but this might be realted to some of the issues loading any of my cloudflare sites lol.",
-   "note": "Night shift: likely iPhone grabbing three-finger taps for its own Undo/Paste bar, so the page never hears it. The fix needs an iPhone to confirm, so it isn't pushed blind. Ctrl+Alt+F still works on a computer."
+   "note": "Night shift: likely iPhone grabbing three-finger taps for its own Undo/Paste bar, so the page never hears it. The fix needs an iPhone to confirm, so it isn't pushed blind. Ctrl+Alt+F still works on a computer.",
+   "resolvedAt": "2026-12-21T22:47:01Z",
+   "resolution": "Your iPhone keeps three-finger taps for itself, so now you hold two fingers still for a second and the flag card pops up. The To test page also has a flag button on phones. One quick try on your iPhone is on To test."
   },
   {
    "id": "tfmxjet8i9",
@@ -813,7 +815,7 @@
    "project": "Flag Hub",
    "text": "BB has its own app and flag hub, this can go away",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "app",
    "created": "2026-12-11T19:36:07.562Z",
    "where": {
@@ -824,14 +826,16 @@
     "screen": "1280x551 computer",
     "look": "dark"
    },
-   "note": "Night shift: taking an app out of the library means editing apps.json, which the night shift isn't allowed to touch. Ask Claude in a chat to remove Bilingual Blueprints, or move this to For me."
+   "note": "Night shift: taking an app out of the library means editing apps.json, which the night shift isn't allowed to touch. Ask Claude in a chat to remove Bilingual Blueprints, or move this to For me.",
+   "resolvedAt": "2026-12-21T22:47:01Z",
+   "resolution": "The Bilingual Blueprints tile is gone from the Hub. Its old flags are still under All flags."
   },
   {
    "id": "fmxjdy88s",
    "project": "Flag Hub",
    "text": "ok so about this PC apps page: I love having all of PC on one page, but I think we should split it into sections so I can actually understand what's going on better- for example Doghouse needs it's own section, Retrobat needs another, and HomeBox needs another. Any apps built for Doghouse or the doghouse itself can get tiles there, Retrobat wizard and the website each get separate tiles, and then all the other spaces still get separate tiles outsied of those sections you know? Just so I can make sense of all this- doghouse has a lot of custom apps built in it already and I'd love for them all to get icons and places in this menu so I can leave flags for them specifically. \n\nDown below, you can hide the share and siri inbox parts, maybe throw them all under a dropdown down there or sum. I did them and they can go away now.",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "app",
    "created": "2026-12-11T19:35:16.540Z",
    "where": {
@@ -842,7 +846,9 @@
     "screen": "1280x551 computer",
     "look": "dark"
    },
-   "note": "Night shift: the Doghouse apps aren't in the app library yet and the cloud run can't add them. Once the PC run or a chat adds them, the sections become a quick proposal."
+   "note": "Night shift: the Doghouse apps aren't in the app library yet and the cloud run can't add them. Once the PC run or a chat adds them, the sections become a quick proposal.",
+   "resolvedAt": "2026-12-21T22:47:01Z",
+   "resolution": "The PC page now has Doghouse, RetroBat and HomeBox sections, each Doghouse app has its own tile you can flag, and the Siri and share setup is tucked into one dropdown."
   },
   {
    "id": "fmxjdaytq",
@@ -2566,7 +2572,7 @@
      "r": 0.1
     }
    ],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-21T09:52:00Z",
    "flagIds": [
     "tfmxjewjca"
@@ -2579,7 +2585,8 @@
      "status": "approved",
      "feedback": "Yes please! The three finger hold hasn’t been working until now actually lol"
     }
-   ]
+   ],
+   "shippedAt": "2026-12-21T22:47:01Z"
   }
  ],
  "runs": [

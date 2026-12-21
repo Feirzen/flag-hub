@@ -7,10 +7,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "One place for every fix, idea and test across your projects, so small stuff gets handled overnight.",
-   "status": "Dec 21: a two-finger hold to open the flag card on your phone is waiting on you (PR 25).",
-   "next": "Approve or send back PR 25 in the Hub, then try it on your iPhone.",
+   "status": "Dec 21: To test is down to a short list with a Later section, and the PC page has Doghouse, RetroBat and HomeBox sections.",
+   "next": "Try the two-finger hold on your iPhone.",
    "who": "you",
-   "updated": "2026-12-21T09:52:00Z",
+   "updated": "2026-12-21T22:47:01Z",
    "app": "flag-hub",
    "labels": [
     "Flag Hub"
@@ -48,9 +48,8 @@
     }
    ],
    "testGroups": [
-    "flag-hub|This To test page",
-    "flag-hub|Branch previews fixed",
-    "flag-hub|Round link buttons"
+    "flag-hub|Flag card on your phone",
+    "flag-hub|Home screen widgets"
    ]
   },
   {
@@ -373,10 +372,10 @@
    "area": "Apps",
    "stage": "building",
    "purpose": "Bilingual sites for small businesses, as light side income during school.",
-   "status": "Its own night shift runs at 2:47am and fixes flags on client sites. The pricing card has a For me flag.",
-   "next": "Dry run: plant a small test flag on the example site with BB's switch on Light.",
-   "who": "you",
-   "updated": "2026-12-10T18:00:00Z",
+   "status": "Lives in its own hub now, with its own night shift.",
+   "next": "Nothing here.",
+   "who": "none",
+   "updated": "2026-12-21T22:47:01Z",
    "app": "blueprints",
    "labels": [
     "Bilingual Blueprints"
@@ -423,10 +422,10 @@
    "area": "Doghouse",
    "stage": "testing",
    "purpose": "Your couch entertainment center: games, movies, music games and karaoke, built to share with family.",
-   "status": "Dec 10: Field Journal look, finished idle screens for every look (light + dark), and three new tiles built: Classics, Lyric maker, Storybook maker. Go-Box code is ready.",
-   "next": "Run Rebuild Doghouse, then the Field Journal, Classics, Lyric maker and Storybook steps on To test.",
+   "status": "Dec 21: the LAN party build is in place (Doghouse build 25 plus RetroBat touch-ups).",
+   "next": "Run Rebuild Doghouse, then the six LAN party steps on To test.",
    "who": "you",
-   "updated": "2026-12-10T22:20:00Z",
+   "updated": "2026-12-21T22:47:01Z",
    "labels": [
     "HomeBox"
    ],
@@ -465,19 +464,8 @@
     }
    ],
    "testGroups": [
-    "homebox|After the drive move",
-    "homebox|Front USB + powered hub",
-    "homebox|Doghouse builds 19-22",
-    "homebox|YARG launcher",
-    "homebox|Rock Band drums",
-    "homebox|JDMO tile",
-    "homebox|Laptop copy of the Vault",
-    "homebox|Restore from Vault",
-    "homebox|PC night shift",
-    "homebox|Field Journal + idle screens",
-    "homebox|Classics tile",
-    "homebox|Lyric maker tile",
-    "homebox|Storybook maker tile"
+    "homebox|LAN party build",
+    "homebox|Restore from Vault"
    ]
   },
   {
@@ -486,10 +474,10 @@
    "area": "Doghouse",
    "stage": "testing",
    "purpose": "The Doghouse on the Seagate: plays on the laptop or a friend's PC, streams the heavy stuff from the Hub, and doubles as a backup.",
-   "status": "Code ready. Setup 48 can now do the streaming part (Apollo) without the drive; the Go-Box copy waits for the Seagate.",
-   "next": "Optional now: run setup 48 for Apollo. Later: plug in the Seagate and run it again.",
-   "who": "you",
-   "updated": "2026-12-10T22:20:00Z",
+   "status": "Set up on the Seagate Dec 11, with streaming ready.",
+   "next": "Try it on the laptop when you have both out (in Later on To test).",
+   "who": "none",
+   "updated": "2026-12-21T22:47:01Z",
    "labels": [
     "HomeBox"
    ],
@@ -509,7 +497,7 @@
     },
     {
      "t": "Seagate set up (setup 48)",
-     "done": false
+     "done": true
     },
     {
      "t": "Tested on the laptop",
@@ -544,7 +532,9 @@
      "url": "https://claude.ai/artifact/H9Xv9kxS49BwLs53nMxW3Y"
     }
    ],
-   "testGroups": []
+   "testGroups": [
+    "homebox|Jellyfin on the Roku"
+   ]
   },
   {
    "id": "retrobat-wizard",

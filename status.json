@@ -1,12 +1,12 @@
 {
  "mode": "medium",
- "openFlags": 30,
- "waiting": 2,
+ "openFlags": 28,
+ "waiting": 0,
  "lastRun": {
   "at": "2026-12-21T10:15:00Z",
   "summary": "Nothing to work on the PC tonight: no open fix flags, and the Wizard video kit is still waiting on your clips."
  },
- "updated": "2026-12-21T10:15:00Z",
+ "updated": "2026-12-21T22:47:01Z",
  "suggestions": 5,
  "pcMode": "medium"
 }

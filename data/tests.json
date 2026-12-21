@@ -168,8 +168,10 @@
    "for": "Update, sync, screen awake",
    "link": "https://github.com/Feirzen/music-space/pull/6",
    "step": "Tap the little sync dot: you see Last synced and a Retry button. In airplane mode, Retry gives a plain offline message.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "retired",
+   "created": "2026-12-10T14:12:47Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t015",
@@ -178,8 +180,10 @@
    "for": "Update, sync, screen awake",
    "link": "https://github.com/Feirzen/music-space/pull/6",
    "step": "Open a song, start autoscroll, put the phone down: the screen stays on until you stop.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "retired",
+   "created": "2026-12-10T14:12:47Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t016",
@@ -225,9 +229,11 @@
    "for": "Works on bad signal",
    "link": "https://github.com/Feirzen/panicbutton/pull/3",
    "step": "Airplane mode on, log something: home and Saved show a calm \"Not synced · retry\".",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-10T14:12:47Z",
-   "tip": "Panic Button is paused in the app library, but this fix already shipped, so it just needs a quick check."
+   "tip": "Panic Button is paused in the app library, but this fix already shipped, so it just needs a quick check.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: it opens with no connection, and the code saves to the phone before it tries to sync."
   },
   {
    "id": "t020",
@@ -236,8 +242,10 @@
    "for": "Works on bad signal",
    "link": "https://github.com/Feirzen/panicbutton/pull/3",
    "step": "Airplane off, tap retry: Syncing…, then Synced, and the note goes away.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "retired",
+   "created": "2026-12-10T14:12:47Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: it opens with no connection, and the code saves to the phone before it tries to sync."
   },
   {
    "id": "t021",
@@ -246,8 +254,10 @@
    "for": "Works on bad signal",
    "link": "https://github.com/Feirzen/panicbutton/pull/3",
    "step": "On weak signal the app opens within a few seconds instead of a blank screen.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "retired",
+   "created": "2026-12-10T14:12:47Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: it opens with no connection, and the code saves to the phone before it tries to sync."
   },
   {
    "id": "t022",
@@ -256,9 +266,11 @@
    "for": "Offline + Battle fixes",
    "link": "https://github.com/Feirzen/study-decks/pull/24",
    "step": "Open Study Decks online, close it, airplane mode on, reopen and start a quiz: it still works.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-10T14:12:47Z",
-   "tip": "Needs your phone in real airplane mode, so Claude can't do this one."
+   "tip": "Needs your phone in real airplane mode, so Claude can't do this one.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: with no connection, Study Decks opened and started a quiz."
   },
   {
    "id": "t023",
@@ -303,9 +315,11 @@
    "for": "Pick new hero art",
    "link": "",
    "step": "Open the Hub, find the Study Decks suggestion \"New Grim-style heroes\" (purple, in Someday), and reply with your pick for the knight, wizard and ranger (numbers 1-6).",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-10T14:12:47Z",
-   "tip": "Not really a test, just a choice. Battle mode can't get the new art until you pick."
+   "tip": "Not really a test, just a choice. Battle mode can't get the new art until you pick.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You already decided: you pick one of two looks for each new hero."
   },
   {
    "id": "t027",
@@ -314,9 +328,11 @@
    "for": "Offline + directions",
    "link": "https://github.com/Feirzen/camp-map/pull/1",
    "step": "Airplane mode, reopen Camp Map: the map opens; tap a spot and weather says \"Weather unavailable offline\".",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-10T14:12:47Z",
-   "tip": "Needs your phone in real airplane mode, so Claude can't do this one."
+   "tip": "Needs your phone in real airplane mode, so Claude can't do this one.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: with no connection, Camp Map still opened, and the code sends directions to Apple Maps."
   },
   {
    "id": "t028",
@@ -325,8 +341,10 @@
    "for": "Offline + directions",
    "link": "https://github.com/Feirzen/camp-map/pull/1",
    "step": "If a \"Couldn't load…\" banner shows, reconnect and tap Retry: it loads and the banner goes away.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "retired",
+   "created": "2026-12-10T14:12:47Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: with no connection, Camp Map still opened, and the code sends directions to Apple Maps."
   },
   {
    "id": "t029",
@@ -335,9 +353,11 @@
    "for": "Offline + directions",
    "link": "https://github.com/Feirzen/camp-map/pull/1",
    "step": "Tap Directions on a spot: Apple Maps opens.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-10T14:12:47Z",
-   "tip": "Claude checked the code; this just confirms it on your iPhone."
+   "tip": "Claude checked the code; this just confirms it on your iPhone.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: with no connection, Camp Map still opened, and the code sends directions to Apple Maps."
   },
   {
    "id": "t030",
@@ -358,8 +378,10 @@
    "for": "Pins export + share",
    "link": "https://github.com/Feirzen/camp-map/pull/2",
    "step": "Save two pins, then gear > My pins > Export GPX. Open the file in Files or Apple Maps: both pins show.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "retired",
+   "created": "2026-12-10T14:12:47Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t032",
@@ -380,9 +402,11 @@
    "for": "Pins export + share",
    "link": "https://github.com/Feirzen/camp-map/pull/2",
    "step": "Tap Share on any spot and send it to yourself: the Apple Maps link and Camp Map link both open.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-10T14:12:47Z",
-   "tip": "Claude checked the code; this just confirms it on your iPhone."
+   "tip": "Claude checked the code; this just confirms it on your iPhone.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t034",
@@ -436,13 +460,10 @@
    "id": "t038",
    "app": "flag-hub",
    "lane": "cloud",
-   "for": "Cloudflare move",
-   "link": "",
-   "step": "Re-copy the changed Scriptable widgets from the repo's scriptable folder (Music Space Campfire, Flag Hub large, Night Shift, Bulk Manager, Interview Prep) and tap each: it opens the new address. The Night Shift widget now shows the PC switch too.",
-   "status": "broken",
+   "for": "Home screen widgets",
+   "step": "In the Hub's Flag Hub page, scroll to Widgets, tap Copy code, and paste it over the old script in Scriptable. Do the same on the Music Space and Bulk Manager pages, then tap each widget: it opens the new address.",
+   "status": "open",
    "created": "2026-12-10T14:12:47Z",
-   "doneAt": "2026-12-11T19:52:25.909Z",
-   "note": "Ok, I havent done this yet so once you do my next ask move it back to \"to test\" \n\nThis is the perfect thing to include in the flag hub's app page, if it has a widget add a little menu saying it's size and displaying the widget, and then add a little copy button to copy the scripteable code so I can paste it. That should always show the most updated widgets and stuff.",
    "flagId": "tfmxjekavn"
   },
   {
@@ -475,8 +496,10 @@
    "for": "Doghouse builds 19-22",
    "link": "",
    "step": "Press Guide anywhere: the menu strip shows (face, volume slider, couch mouse list, red X).",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "retired",
+   "created": "2026-12-10T14:12:47Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t042",
@@ -509,8 +532,10 @@
    "for": "Doghouse builds 19-22",
    "link": "",
    "step": "Keyboard, light/dark and XP pop-ups all look right.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "retired",
+   "created": "2026-12-10T14:12:47Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t045",
@@ -519,8 +544,10 @@
    "for": "Doghouse builds 19-22",
    "link": "",
    "step": "Screen-time warning shows in front of a full-screen game.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "retired",
+   "created": "2026-12-10T14:12:47Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t046",
@@ -553,19 +580,19 @@
    "for": "Wizard 3.5.1 Setup Pack",
    "link": "",
    "step": "All Games / Flash shelf: each series shows once; A opens the picker with every version.",
-   "status": "open",
-   "created": "2026-12-10T14:12:47Z"
+   "status": "retired",
+   "created": "2026-12-10T14:12:47Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t049",
    "app": "retrobat-wizard",
    "lane": "pc",
-   "for": "Wizard 3.5.1 Setup Pack",
-   "link": "",
-   "step": "On a fresh drive copy without the Owner folder: setup says \"getting the setup pack\", then your art, Browser Games tile and intros show.",
+   "for": "Setting up someone's drive",
+   "step": "Start the Wizard on the new drive: setup says \"getting the setup pack\", and afterwards your art, the Browser Games tile and the intros are there.",
    "status": "open",
-   "created": "2026-12-10T14:12:47Z",
-   "tip": "Needs a spare drive or a friend's drive copy. Skip it until you're setting up someone's drive."
+   "created": "2026-12-10T14:12:47Z"
   },
   {
    "id": "t050",
@@ -636,8 +663,10 @@
    "lane": "cloud",
    "for": "Branch previews fixed",
    "step": "Next time a proposal shows under Needs You, tap its preview link: it asks you to sign in, then shows the proposed version.",
-   "status": "open",
-   "created": "2026-12-10T15:30:04Z"
+   "status": "retired",
+   "created": "2026-12-10T15:30:04Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t056",
@@ -645,8 +674,10 @@
    "lane": "cloud",
    "for": "Branch previews fixed",
    "step": "On that preview, open the gear and tap Flag: the sheet opens and the flag lands in the same Hub.",
-   "status": "open",
-   "created": "2026-12-10T15:30:04Z"
+   "status": "retired",
+   "created": "2026-12-10T15:30:04Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t057",
@@ -654,8 +685,10 @@
    "lane": "cloud",
    "for": "Bilingual Blueprints night shift",
    "step": "In BB Hub, set the night shift switch to Light, then plant a small test flag (like a typo fix) on the example site.",
-   "status": "open",
-   "created": "2026-12-10T15:30:04Z"
+   "status": "retired",
+   "created": "2026-12-10T15:30:04Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Bilingual Blueprints has its own hub now, so its checks live there."
   },
   {
    "id": "t058",
@@ -663,8 +696,10 @@
    "lane": "cloud",
    "for": "Bilingual Blueprints night shift",
    "step": "Next morning: BB Hub shows that flag as fixed or waiting for your OK, with before/after pictures.",
-   "status": "open",
-   "created": "2026-12-10T15:30:04Z"
+   "status": "retired",
+   "created": "2026-12-10T15:30:04Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Bilingual Blueprints has its own hub now, so its checks live there."
   },
   {
    "id": "t059",
@@ -683,7 +718,7 @@
    "app": "homebox",
    "lane": "pc",
    "for": "Restore from Vault",
-   "step": "Double-click R:\\HomeBox\\Restore from Vault.bat, drag in a small file (like R:\\HomeBox\\RUNBOOK.md), pick the newest version: a folder opens in R:\\HomeBox\\Restored with the file.",
+   "step": "Double-click R:\\HomeBox\\Restore from Vault.bat, drag in R:\\HomeBox\\RUNBOOK.md and pick the newest version: a folder opens in R:\\HomeBox\\Restored with the file in it.",
    "status": "open",
    "created": "2026-12-10T15:53:12Z"
   },
@@ -713,8 +748,10 @@
    "lane": "pc",
    "for": "YARG launcher",
    "step": "If WiitarThing ever crashes mid-song: it reopens by itself and a small Guitars dropped card shows top right.",
-   "status": "open",
-   "created": "2026-12-10T15:53:12Z"
+   "status": "retired",
+   "created": "2026-12-10T15:53:12Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t064",
@@ -732,9 +769,11 @@
    "lane": "pc",
    "for": "PC night shift",
    "step": "Plant a small HomeBox or RetroBat fix flag tonight (PC switch is already on Light). Next morning: the Hub shows a PC run entry with it fixed (with Undo) or a proposal.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-10T15:53:12Z",
-   "tip": "Leave the PC on overnight with the Claude desktop app open."
+   "tip": "Leave the PC on overnight with the Claude desktop app open.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Already proven: the PC night shift fixed your couch mouse paw flag on Dec 15, with an Undo."
   },
   {
    "id": "t067",
@@ -743,9 +782,11 @@
    "for": "Wizard 3.6 private-repo prep",
    "link": "https://github.com/Feirzen/retrobat-wizard/pull/6",
    "step": "Tomorrow morning, open the Hub's latest PC run: it says the 3.6 tests passed and 3.6 went to Dev, or it explains why it stopped.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-10T16:44:14Z",
-   "tip": "The PC night shift runs the PowerShell tests for you tonight (priority flag), so you don't have to. If it stopped, just read why and tell Claude."
+   "tip": "The PC night shift runs the PowerShell tests for you tonight (priority flag), so you don't have to. If it stopped, just read why and tell Claude.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: Wizard 3.6: ready for everyone?"
   },
   {
    "id": "t069",
@@ -754,8 +795,10 @@
    "for": "Wizard 3.6 private-repo prep",
    "link": "https://github.com/Feirzen/retrobat-wizard/pull/6",
    "step": "Once 3.6 is on Dev: in the wizard on your own drive, press Update now: it updates, and the wizard log has no key in it.",
-   "status": "open",
-   "created": "2026-12-10T16:44:14Z"
+   "status": "retired",
+   "created": "2026-12-10T16:44:14Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: Wizard 3.6: ready for everyone?"
   },
   {
    "id": "t070",
@@ -764,8 +807,10 @@
    "for": "Wizard 3.6 private-repo prep",
    "link": "https://github.com/Feirzen/retrobat-wizard/pull/6",
    "step": "Still on Dev: open the online library and the Setup Pack button: the list, pictures and a small game download all work.",
-   "status": "open",
-   "created": "2026-12-10T16:44:14Z"
+   "status": "retired",
+   "created": "2026-12-10T16:44:14Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: Wizard 3.6: ready for everyone?"
   },
   {
    "id": "t074",
@@ -846,7 +891,7 @@
    "id": "t083",
    "app": "claude-os",
    "lane": "cloud",
-   "for": "Claude OS 3.0 (visuals + music)",
+   "for": "Music on the desk iPhone",
    "status": "open",
    "created": "2026-12-10T17:43:28Z",
    "step": "Make sure the desk iPhone is on the new address (flag-hub.wills-steven02.workers.dev/os/) and Spotify shows as connected in Settings > Music.",
@@ -858,9 +903,11 @@
    "lane": "cloud",
    "for": "Claude OS 3.0 (visuals + music)",
    "step": "On the desk iPhone, wait up to 5 minutes (or tap Refresh now in settings): Settings shows Claude OS 3.0 and the only panels are the clock home and Music.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-10T17:43:13Z",
-   "tip": "Miss a panel? Settings > Panels turns any of them back on."
+   "tip": "Miss a panel? Settings > Panels turns any of them back on.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t080",
@@ -868,9 +915,11 @@
    "lane": "cloud",
    "for": "Claude OS 3.0 (visuals + music)",
    "step": "Play something on Spotify: within a few seconds the background picks up the album's colors. Change to a very different album: the colors slowly shift.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-10T17:43:13Z",
-   "tip": "Don't like it? Settings > Music > Tint the background with the album's colors."
+   "tip": "Don't like it? Settings > Music > Tint the background with the album's colors.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t081",
@@ -878,8 +927,10 @@
    "lane": "cloud",
    "for": "Claude OS 3.0 (visuals + music)",
    "step": "On the Music panel tap the album art: a big album view opens over the blurred visuals with controls and Up next. Tap the X or the edges to close.",
-   "status": "open",
-   "created": "2026-12-10T17:43:13Z"
+   "status": "retired",
+   "created": "2026-12-10T17:43:13Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t082",
@@ -887,8 +938,10 @@
    "lane": "cloud",
    "for": "Claude OS 3.0 (visuals + music)",
    "step": "Tap partway along the progress bar: the song jumps there. Tap shuffle and repeat: they light up green (repeat shows a 1 on its second tap, meaning repeat this song).",
-   "status": "open",
-   "created": "2026-12-10T17:43:13Z"
+   "status": "retired",
+   "created": "2026-12-10T17:43:13Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t084",
@@ -1039,9 +1092,11 @@
    "lane": "pc",
    "for": "Go-Box on the laptop",
    "step": "Plug the Go-Box into the laptop, open the drive and double-click Start Doghouse.bat: the Doghouse opens. Games tiles show a little house (runs here) or a wifi mark (streams from the Hub); focus one and the word slides out.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-10T19:00:00Z",
-   "tip": "The drive letter may not be P: on the laptop. That's fine."
+   "tip": "The drive letter may not be P: on the laptop. That's fine.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: play a game on the laptop and see the save come home."
   },
   {
    "id": "t098",
@@ -1049,8 +1104,10 @@
    "lane": "pc",
    "for": "Go-Box on the laptop",
    "step": "Jam tiles (UltraStar, YARG, ITGmania) show a filled orange house: Plays here only. Plug a mic into the laptop and open UltraStar: it runs from the drive.",
-   "status": "open",
-   "created": "2026-12-10T19:00:00Z"
+   "status": "retired",
+   "created": "2026-12-10T19:00:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: play a game on the laptop and see the save come home."
   },
   {
    "id": "t099",
@@ -1068,8 +1125,10 @@
    "lane": "pc",
    "for": "Go-Box on the laptop",
    "step": "Steam tile on the laptop: Steam Big Picture from the Hub shows up on the laptop and your controller works. Quit it: you're back in the Doghouse.",
-   "status": "open",
-   "created": "2026-12-10T19:00:00Z"
+   "status": "retired",
+   "created": "2026-12-10T19:00:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: play a game on the laptop and see the save come home."
   },
   {
    "id": "t101",
@@ -1077,8 +1136,10 @@
    "lane": "pc",
    "for": "Go-Box on the laptop",
    "step": "Play RetroBat on the laptop: a SNES or Wii game runs. PS2, PS3, Wii U and Xbox aren't in the list; the Big consoles tile streams them from the Hub instead.",
-   "status": "open",
-   "created": "2026-12-10T19:00:00Z"
+   "status": "retired",
+   "created": "2026-12-10T19:00:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: play a game on the laptop and see the save come home."
   },
   {
    "id": "t102",
@@ -1086,18 +1147,19 @@
    "lane": "pc",
    "for": "Go-Box on the laptop",
    "step": "Family photos tile says it lives at home. Jellyfin opens the naverogflix site and you can sign in.",
-   "status": "open",
-   "created": "2026-12-10T19:00:00Z"
+   "status": "retired",
+   "created": "2026-12-10T19:00:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: play a game on the laptop and see the save come home."
   },
   {
    "id": "t103",
    "app": "homebox",
    "lane": "pc",
    "for": "Go-Box on the laptop",
-   "step": "Save a game on the laptop, plug the Go-Box back into the Hub, press Sync Go-Box now: the save is there on the Hub.",
+   "step": "Plug the Go-Box into the laptop, double-click Start Doghouse.bat, play a RetroBat game and save. Plug the drive back into the Z240 and press Sync Go-Box now: your save is there.",
    "status": "open",
-   "created": "2026-12-10T19:00:00Z",
-   "tip": "Saves always come home before the Hub copies anything to the drive."
+   "created": "2026-12-10T19:00:00Z"
   },
   {
    "id": "t104",
@@ -1115,8 +1177,10 @@
    "lane": "pc",
    "for": "Field Journal + idle screens",
    "step": "Run Rebuild Doghouse. Settings > Look > Looks: Field Journal is in the list. Apply it: grid paper, Fraunces italic names, tiles like taped index cards, the chosen section underlined in clay.",
-   "status": "open",
-   "created": "2026-12-10T22:20:00Z"
+   "status": "retired",
+   "created": "2026-12-10T22:20:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t106",
@@ -1124,8 +1188,10 @@
    "lane": "pc",
    "for": "Field Journal + idle screens",
    "step": "Switch Field Journal to Dark: warm campfire glow in the corner, kraft-paper cards with dark writing. Sounds: Page turn (a soft paper flick).",
-   "status": "open",
-   "created": "2026-12-10T22:20:00Z"
+   "status": "retired",
+   "created": "2026-12-10T22:20:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t107",
@@ -1133,9 +1199,11 @@
    "lane": "pc",
    "for": "Field Journal + idle screens",
    "step": "Settings > Look > Home screen for each look: Studio Night (Aurora, Silk, Embers, Ruby's walk), Sunbeam, Gouache (Paint washes, Sketchbook stars, Ruby's walk) and Field Journal (Page doodles, Campfire, Ruby's walk). Press Y on each to preview it.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-10T22:20:00Z",
-   "tip": "Check each one in Light and in Dark. Studio's light backgrounds are new: soft watercolour light instead of a colour flip."
+   "tip": "Check each one in Light and in Dark. Studio's light backgrounds are new: soft watercolour light instead of a colour flip.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t108",
@@ -1143,8 +1211,10 @@
    "lane": "pc",
    "for": "Field Journal + idle screens",
    "step": "Leave the Doghouse alone for a few minutes in Gouache and in Field Journal: the home screen comes up with its own moving background, and Ruby trots across now and then.",
-   "status": "open",
-   "created": "2026-12-10T22:20:00Z"
+   "status": "retired",
+   "created": "2026-12-10T22:20:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t109",
@@ -1152,8 +1222,10 @@
    "lane": "pc",
    "for": "Classics tile",
    "step": "Games > Classics: four big cards (Snake, Minesweeper, Blocks, 2048). Pick one with A and choose a speed. Play with the controller; Start pauses.",
-   "status": "open",
-   "created": "2026-12-10T22:20:00Z"
+   "status": "retired",
+   "created": "2026-12-10T22:20:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t110",
@@ -1161,9 +1233,11 @@
    "lane": "pc",
    "for": "Classics tile",
    "step": "Turn on Family round, pick a game: it passes the controller to each person in turn, then shows the round results. Scores land on the high-score board.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-10T22:20:00Z",
-   "tip": "Names come from Settings > Family. With nobody set up it uses Player 1 and Player 2."
+   "tip": "Names come from Settings > Family. With nobody set up it uses Player 1 and Player 2.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t111",
@@ -1171,8 +1245,10 @@
    "lane": "pc",
    "for": "Classics tile",
    "step": "Minesweeper: your first dig is always safe and opens an area. A on a number opens around it when its flags are placed. X flags.",
-   "status": "open",
-   "created": "2026-12-10T22:20:00Z"
+   "status": "retired",
+   "created": "2026-12-10T22:20:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t112",
@@ -1180,9 +1256,11 @@
    "lane": "pc",
    "for": "Lyric maker tile",
    "step": "Create > Lyric maker > New song > Verse, Chorus, Verse... Type a few lines: each line shows its beat count (green when it hits the aim) and a coloured letter for its rhyme sound.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-10T22:20:00Z",
-   "tip": "Press A on a line to type. With a controller the couch keyboard pops up; B leaves the line."
+   "tip": "Press A on a line to type. With a controller the couch keyboard pops up; B leaves the line.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t113",
@@ -1190,8 +1268,10 @@
    "lane": "pc",
    "for": "Lyric maker tile",
    "step": "On a line press X: rhymes for its last word show on the right, grouped by beats. Pick one: it starts a new line ending in it. Try Similar and Stuck? too.",
-   "status": "open",
-   "created": "2026-12-10T22:20:00Z"
+   "status": "retired",
+   "created": "2026-12-10T22:20:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t114",
@@ -1199,8 +1279,10 @@
    "lane": "pc",
    "for": "Lyric maker tile",
    "step": "Back out to the song list, then check R:\\HomeBox\\Personal\\Creations\\lyrics: the song's .json file is there. Song > Read it to me reads it out.",
-   "status": "open",
-   "created": "2026-12-10T22:20:00Z"
+   "status": "retired",
+   "created": "2026-12-10T22:20:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t115",
@@ -1208,8 +1290,10 @@
    "lane": "pc",
    "for": "Storybook maker tile",
    "step": "Create > Storybook maker > New book. Give it a title on the cover, then page 1: Draw it (mouse, or stick + A for brush down/up) and write a sentence.",
-   "status": "open",
-   "created": "2026-12-10T22:20:00Z"
+   "status": "retired",
+   "created": "2026-12-10T22:20:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t116",
@@ -1217,8 +1301,10 @@
    "lane": "pc",
    "for": "Storybook maker tile",
    "step": "Add a picture: pick a phone photo of a real drawing; it fills the page. X (or Book menu > Read it to me): the pages turn while it reads, and the words light up.",
-   "status": "open",
-   "created": "2026-12-10T22:20:00Z"
+   "status": "retired",
+   "created": "2026-12-10T22:20:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t117",
@@ -1226,8 +1312,10 @@
    "lane": "pc",
    "for": "Storybook maker tile",
    "step": "Book menu > Print the book: one page per sheet, picture beside the words, cover first. The book saves to Personal\\Creations\\storybook.",
-   "status": "open",
-   "created": "2026-12-10T22:20:00Z"
+   "status": "retired",
+   "created": "2026-12-10T22:20:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t118",
@@ -1246,9 +1334,11 @@
    "lane": "cloud",
    "for": "Casey demo",
    "step": "Open the Resilience Scribe Schedule (demo) page: it should look like Casey's January 2027 tab, same row colors, with a new green Scheduler menu.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-11T06:00:00Z",
-   "tip": "The link is on this task's card, or in Claude under Artifacts."
+   "tip": "The link is on this task's card, or in Claude under Artifacts.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: try it, then decide about sharing it."
   },
   {
    "id": "t120",
@@ -1256,8 +1346,10 @@
    "lane": "cloud",
    "for": "Casey demo",
    "step": "Tap Scheduler, then Auto-fill January: empty cells fill in italics and nothing that was already typed changes.",
-   "status": "open",
-   "created": "2026-12-11T06:00:00Z"
+   "status": "retired",
+   "created": "2026-12-11T06:00:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: try it, then decide about sharing it."
   },
   {
    "id": "t121",
@@ -1265,9 +1357,11 @@
    "lane": "cloud",
    "for": "Casey demo",
    "step": "Tap an italic cell, type AGBH and press Enter: it turns regular, and stays put when you run Auto-fill again.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-11T06:00:00Z",
-   "tip": "On a phone, double-tap the cell to type in it."
+   "tip": "On a phone, double-tap the cell to type in it.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: try it, then decide about sharing it."
   },
   {
    "id": "t122",
@@ -1275,8 +1369,10 @@
    "lane": "cloud",
    "for": "Casey demo",
    "step": "Scheduler, then Review weeks, then Jan 18-24: Tuesday shows a red Clinic 1/2 and the top shows Brigham's admin days.",
-   "status": "open",
-   "created": "2026-12-11T06:00:00Z"
+   "status": "retired",
+   "created": "2026-12-11T06:00:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: try it, then decide about sharing it."
   },
   {
    "id": "t123",
@@ -1284,8 +1380,10 @@
    "lane": "cloud",
    "for": "Casey demo",
    "step": "Open the Time off tab, type Jan 20 next to Lexi, go back to January 2027 and run Auto-fill: her Wed Jan 20 says Requested OFF in blue.",
-   "status": "open",
-   "created": "2026-12-11T06:00:00Z"
+   "status": "retired",
+   "created": "2026-12-11T06:00:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: try it, then decide about sharing it."
   },
   {
    "id": "t124",
@@ -1293,8 +1391,10 @@
    "lane": "cloud",
    "for": "Casey demo",
    "step": "Scheduler, then Finalize and email everyone: go Next, pick a few names in Preview, then Send (practice). Checkmarks roll down and nothing is really sent.",
-   "status": "open",
-   "created": "2026-12-11T06:00:00Z"
+   "status": "retired",
+   "created": "2026-12-11T06:00:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: try it, then decide about sharing it."
   },
   {
    "id": "t125",
@@ -1302,18 +1402,20 @@
    "lane": "cloud",
    "for": "Casey demo",
    "step": "Scheduler, then Add a person: add a test name and every week gets a new row. Tap Undo and it's gone.",
-   "status": "open",
-   "created": "2026-12-11T06:00:00Z"
+   "status": "retired",
+   "created": "2026-12-11T06:00:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: try it, then decide about sharing it."
   },
   {
    "id": "t126",
    "app": "scribe-scheduler",
    "lane": "cloud",
    "for": "Casey demo",
-   "step": "Your call: when you like it, share the page with Casey from its Share menu on claude.ai.",
+   "step": "Tap Scheduler, then Auto-fill January, and look it over. If you like it, share the page with Casey from its Share menu.",
    "status": "open",
    "created": "2026-12-11T06:00:00Z",
-   "tip": "It holds coworkers' first names and shifts, so share it only with Casey, not as a public link."
+   "tip": "It has coworkers' first names and shifts, so share it only with Casey, not as a public link."
   },
   {
    "id": "t127",
@@ -1378,8 +1480,10 @@
    "lane": "pc",
    "for": "Steam waits in the tray",
    "step": "Restart the PC (or run Restart HomeBox on the desktop). After sign-in, the Steam icon sits in the tray by the clock, with no Steam window.",
-   "status": "open",
-   "created": "2026-12-11T10:18:00Z"
+   "status": "retired",
+   "created": "2026-12-11T10:18:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1211s2",
@@ -1387,8 +1491,10 @@
    "lane": "pc",
    "for": "Steam waits in the tray",
    "step": "Open a Steam or Jackbox tile in the Doghouse. It starts straight away with no Steam pop-ups.",
-   "status": "open",
-   "created": "2026-12-11T10:18:00Z"
+   "status": "retired",
+   "created": "2026-12-11T10:18:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1211s3",
@@ -1396,17 +1502,20 @@
    "lane": "pc",
    "for": "Steam waits in the tray",
    "step": "Play something from RetroBat's PLAY, then quit. Steam stays in the tray and isn't closed.",
-   "status": "open",
-   "created": "2026-12-11T10:18:00Z"
+   "status": "retired",
+   "created": "2026-12-11T10:18:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1211j1",
    "app": "homebox",
    "lane": "pc",
    "for": "Jellyfin on the Roku",
-   "step": "On the Roku: Streaming Channels, search Jellyfin, add it, and sign in as Wills Family. Your movies show up.",
+   "step": "On the Roku, open Streaming Channels, search Jellyfin, add it, and sign in as Wills Family. Play a movie for a minute: it runs smoothly.",
    "status": "open",
-   "created": "2026-12-11T10:18:00Z"
+   "created": "2026-12-11T10:18:00Z",
+   "tip": "If it stutters, turn on force transcoding for that movie in the app's Options."
   },
   {
    "id": "t1211j2",
@@ -1414,8 +1523,10 @@
    "lane": "pc",
    "for": "Jellyfin on the Roku",
    "step": "Play a movie for a minute on the Roku. It plays smoothly; if it stutters, turn on force transcoding for that movie in the app's Options.",
-   "status": "open",
-   "created": "2026-12-11T10:18:00Z"
+   "status": "retired",
+   "created": "2026-12-11T10:18:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: add the app and play a movie."
   },
   {
    "id": "t1211j3",
@@ -1423,8 +1534,10 @@
    "lane": "pc",
    "for": "Jellyfin on the Roku",
    "step": "If you want skip buttons: add Intro Skipper in Jellyfin's Dashboard, Plugins, restart Jellyfin once, then a show episode offers Skip Intro on the Roku.",
-   "status": "open",
-   "created": "2026-12-11T10:18:00Z"
+   "status": "retired",
+   "created": "2026-12-11T10:18:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: add the app and play a movie."
   },
   {
    "id": "t1211w1",
@@ -1432,8 +1545,10 @@
    "lane": "pc",
    "for": "Wizard 3.6 on Dev",
    "step": "On a drive set to Dev (Admin tab), open the wizard and check for updates. It offers 3.6.0; install it and the wizard reopens fine.",
-   "status": "open",
-   "created": "2026-12-11T17:05:00Z"
+   "status": "retired",
+   "created": "2026-12-11T17:05:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: Wizard 3.6: ready for everyone?"
   },
   {
    "id": "t1211w2",
@@ -1441,8 +1556,10 @@
    "lane": "pc",
    "for": "Wizard 3.6 on Dev",
    "step": "On the Games tab, download one small free game. It downloads and shows up like before.",
-   "status": "open",
-   "created": "2026-12-11T17:05:00Z"
+   "status": "retired",
+   "created": "2026-12-11T17:05:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: Wizard 3.6: ready for everyone?"
   },
   {
    "id": "t1211w3",
@@ -1450,17 +1567,20 @@
    "lane": "pc",
    "for": "Wizard 3.6 on Dev",
    "step": "Try Go back one update. It returns to 3.5.1, then update again to land back on 3.6.0.",
-   "status": "open",
-   "created": "2026-12-11T17:05:00Z"
+   "status": "retired",
+   "created": "2026-12-11T17:05:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Rolled into one step: Wizard 3.6: ready for everyone?"
   },
   {
    "id": "t1211w4",
    "app": "retrobat-wizard",
    "lane": "pc",
-   "for": "Wizard 3.6 on Dev",
-   "step": "Your call: when it all works, tell Claude to move 3.6 to Stable (that also rebuilds the installer zip).",
+   "for": "Wizard 3.6: ready for everyone?",
+   "step": "On your own drive, open the Wizard, press Update now, and download one small game. If both work, tap the green note button here and write \"move 3.6 to Stable\".",
    "status": "open",
-   "created": "2026-12-11T17:05:00Z"
+   "created": "2026-12-11T17:05:00Z",
+   "tip": "If it says you're up to date on 3.5.1, set the drive to Dev in the Admin tab first."
   },
   {
    "id": "t1212c1",
@@ -1469,8 +1589,10 @@
    "for": "App pages open",
    "link": "https://flag-hub.wills-steven02.workers.dev/#apps",
    "step": "In the Hub, tap Apps, then Camp Map: its page opens with the North star and lists.",
-   "status": "open",
-   "created": "2026-12-12T09:00:38Z"
+   "status": "retired",
+   "created": "2026-12-12T09:00:38Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: both pages open."
   },
   {
    "id": "t1212c2",
@@ -1479,8 +1601,10 @@
    "for": "App pages open",
    "link": "https://flag-hub.wills-steven02.workers.dev/#apps",
    "step": "Back in Apps, tap Jam Index: its page opens too, with your guitar icon flag under Claude's working on.",
-   "status": "open",
-   "created": "2026-12-12T09:00:38Z"
+   "status": "retired",
+   "created": "2026-12-12T09:00:38Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: both pages open."
   },
   {
    "id": "t1212h1",
@@ -1489,8 +1613,10 @@
    "for": "Title below the icons",
    "link": "https://flag-hub.wills-steven02.workers.dev/",
    "step": "On your iPhone, open the Hub: the Flag Hub title and counts sit just below the round icons, nothing covered.",
-   "status": "open",
-   "created": "2026-12-12T09:00:38Z"
+   "status": "retired",
+   "created": "2026-12-12T09:00:38Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21 at phone and computer size: nothing covers the title."
   },
   {
    "id": "t1212h2",
@@ -1499,8 +1625,10 @@
    "for": "Title below the icons",
    "link": "https://flag-hub.wills-steven02.workers.dev/",
    "step": "On the computer, the Hub looks the same as before at the top.",
-   "status": "open",
-   "created": "2026-12-12T09:00:38Z"
+   "status": "retired",
+   "created": "2026-12-12T09:00:38Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21 at phone and computer size: nothing covers the title."
   },
   {
    "id": "t1213ts1",
@@ -1509,8 +1637,10 @@
    "for": "Timing Slider first look",
    "link": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
    "step": "On your iPhone, open the Timing Slider page: the slider, the four small numbers and the whole timeline fit on one screen without scrolling.",
-   "status": "open",
-   "created": "2026-12-13T06:45:00Z"
+   "status": "retired",
+   "created": "2026-12-13T06:45:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1213ts2",
@@ -1519,8 +1649,10 @@
    "for": "Timing Slider first look",
    "link": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
    "step": "Drag the slider: it clicks between only four stops (Jan, Feb, Mar, Apr), and the month labels under it light up to match.",
-   "status": "open",
-   "created": "2026-12-13T06:45:00Z"
+   "status": "retired",
+   "created": "2026-12-13T06:45:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1213ts3",
@@ -1529,8 +1661,10 @@
    "for": "Timing Slider first look",
    "link": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
    "step": "Look at the first column: dots and short bars show each month's estimated dates, and the striped band after the cruise is easy to read.",
-   "status": "open",
-   "created": "2026-12-13T06:45:00Z"
+   "status": "retired",
+   "created": "2026-12-13T06:45:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1213ts4",
@@ -1539,8 +1673,10 @@
    "for": "Timing Slider first look",
    "link": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
    "step": "Look at the middle column: each plan is a thin line between two dots with its label beside it, and no labels overlap.",
-   "status": "open",
-   "created": "2026-12-13T06:45:00Z"
+   "status": "retired",
+   "created": "2026-12-13T06:45:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1213ts5",
@@ -1549,8 +1685,10 @@
    "for": "Timing Slider first look",
    "link": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
    "step": "Tap the sun or moon button at the top right: the page switches between light and dark, and stays that way when you reopen it.",
-   "status": "open",
-   "created": "2026-12-13T06:45:00Z"
+   "status": "retired",
+   "created": "2026-12-13T06:45:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1213ts6",
@@ -1559,8 +1697,10 @@
    "for": "Timing Slider first look",
    "link": "https://claude.ai/artifact/6hWddwinqe1BvEEioPqmZZ",
    "step": "Scroll down to the three-month table and tap a month at its top: the slider jumps to it and that column lights up.",
-   "status": "open",
-   "created": "2026-12-13T06:45:00Z"
+   "status": "retired",
+   "created": "2026-12-13T06:45:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t132",
@@ -1568,8 +1708,10 @@
    "lane": "cloud",
    "for": "EXSC 362 Final deck",
    "step": "Open Study Decks, tap EXSC 362, then Final: you see 9 chapter tiles (Ch 6 through Ch 14) and a Practice Final card at the bottom.",
-   "status": "open",
-   "created": "2026-12-15T01:03:52Z"
+   "status": "retired",
+   "created": "2026-12-15T01:03:52Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "The exam is over."
   },
   {
    "id": "t133",
@@ -1577,9 +1719,11 @@
    "lane": "cloud",
    "for": "EXSC 362 Final deck",
    "step": "Tap Ch 6, then the first lesson, \"Your equation sheet\": the picture of the real equation sheet shows up, and tapping it zooms in.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-15T01:03:52Z",
-   "tip": "If the picture is blank, scroll a bit. It loads when it comes on screen."
+   "tip": "If the picture is blank, scroll a bit. It loads when it comes on screen.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "The exam is over."
   },
   {
    "id": "t134",
@@ -1587,8 +1731,10 @@
    "lane": "cloud",
    "for": "EXSC 362 Final deck",
    "step": "Tap \"Am I ready for this exam?\" on the Final home: the checklist opens with 62 items grouped by chapter.",
-   "status": "open",
-   "created": "2026-12-15T01:03:52Z"
+   "status": "retired",
+   "created": "2026-12-15T01:03:52Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "The exam is over."
   },
   {
    "id": "t135",
@@ -1596,8 +1742,10 @@
    "lane": "cloud",
    "for": "EXSC 362 Final deck",
    "step": "Open the Practice Final, tap the 📄 Equation sheet button: the final's formulas (angular, center of mass, stress and strain, fluids) are listed.",
-   "status": "open",
-   "created": "2026-12-15T01:03:52Z"
+   "status": "retired",
+   "created": "2026-12-15T01:03:52Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "The exam is over."
   },
   {
    "id": "t136",
@@ -1605,9 +1753,11 @@
    "lane": "cloud",
    "for": "EXSC 362 Final deck",
    "step": "Open any lesson page: a narration player sits at the top and plays. The deck home has a 🎧 Listen list with 2 overview tracks.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-15T01:03:52Z",
-   "tip": "If there's no player yet, the audio push hasn't gone out. Check back later."
+   "tip": "If there's no player yet, the audio push hasn't gone out. Check back later.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "The exam is over."
   },
   {
    "id": "t137",
@@ -1615,8 +1765,10 @@
    "lane": "cloud",
    "for": "EXSC 362 Final deck",
    "step": "Start a Battle on the Final deck: questions come from Ch 6 first and lessons pop up as Scrolls of Wisdom.",
-   "status": "open",
-   "created": "2026-12-15T01:03:52Z"
+   "status": "retired",
+   "created": "2026-12-15T01:03:52Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "The exam is over."
   },
   {
    "id": "t138",
@@ -1624,8 +1776,10 @@
    "lane": "cloud",
    "for": "CHEM 481 Exam 4 deck",
    "step": "Open Study Decks → CHEM 481 → Exam 4 (Final): 7 chapters, a Readiness checklist button and a Practice Exam 4 card show up.",
-   "status": "open",
-   "created": "2026-12-15T02:25:24Z"
+   "status": "retired",
+   "created": "2026-12-15T02:25:24Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "The exam is over."
   },
   {
    "id": "t139",
@@ -1633,8 +1787,10 @@
    "lane": "cloud",
    "for": "CHEM 481 Exam 4 deck",
    "step": "Open Ch 2: TCA Cycle → tap L1: the lesson shows the TCA wheel diagram, and tapping the diagram zooms it.",
-   "status": "open",
-   "created": "2026-12-15T02:25:24Z"
+   "status": "retired",
+   "created": "2026-12-15T02:25:24Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "The exam is over."
   },
   {
    "id": "t140",
@@ -1642,9 +1798,11 @@
    "lane": "cloud",
    "for": "CHEM 481 Exam 4 deck",
    "step": "Answer question 2 in Ch 2: the hidden-label TCA picture shows letters A to D and the answer choices line up with it.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-15T02:25:24Z",
-   "tip": "Tap the picture to zoom if the labels look small on your phone."
+   "tip": "Tap the picture to zoom if the labels look small on your phone.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "The exam is over."
   },
   {
    "id": "t141",
@@ -1652,9 +1810,11 @@
    "lane": "cloud",
    "for": "CHEM 481 Exam 4 deck",
    "step": "Open any lesson page: a narration player sits at the top and plays. The deck home has a 🎧 Listen list with 2 overview tracks.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-15T02:25:24Z",
-   "tip": "If there's no player yet, the audio push hasn't gone out. Check back later."
+   "tip": "If there's no player yet, the audio push hasn't gone out. Check back later.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "The exam is over."
   },
   {
    "id": "t1215w1",
@@ -1662,8 +1822,10 @@
    "lane": "pc",
    "for": "New Doghouse weather",
    "step": "After tonight's rebuild, open the Doghouse > Settings > Behavior > Try the weather. Snow falls at different depths and sways, a big snowflake drifts by now and then, and snow piles up along the bottom over a few minutes.",
-   "status": "open",
-   "created": "2026-12-15T03:30:00Z"
+   "status": "retired",
+   "created": "2026-12-15T03:30:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215w2",
@@ -1671,8 +1833,10 @@
    "lane": "pc",
    "for": "New Doghouse weather",
    "step": "Press Try the weather again: rain leans and splashes at the bottom. Again: soft clouds drift across the top. Again: back to the real weather.",
-   "status": "open",
-   "created": "2026-12-15T03:30:00Z"
+   "status": "retired",
+   "created": "2026-12-15T03:30:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215w3",
@@ -1680,8 +1844,10 @@
    "lane": "pc",
    "for": "New Doghouse weather",
    "step": "Switch the look to a light one (and Gouache). The snow is still easy to see, in slate blue or paint colors.",
-   "status": "open",
-   "created": "2026-12-15T03:30:00Z"
+   "status": "retired",
+   "created": "2026-12-15T03:30:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215s1",
@@ -1689,15 +1855,17 @@
    "lane": "pc",
    "for": "Steam tile library window",
    "step": "Open the Steam tile in the Doghouse. Steam opens on your game list (no black screen). Pick a game with couch mouse; closing Steam's window brings you back to the Doghouse.",
-   "status": "open",
-   "created": "2026-12-15T03:30:00Z"
+   "status": "retired",
+   "created": "2026-12-15T03:30:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215a1",
    "app": "retrobat",
    "lane": "pc",
    "for": "Ad blocker for browser games",
-   "step": "Double-click R:\\HomeBox\\_nightshift\\proposals\\n1214adblock\\Add ad blocker to browser games.bat, click Add to Chrome, then open Poptropica from RetroBat. The ads are gone or mostly gone.",
+   "step": "Double-click R:\\HomeBox\\_nightshift\\proposals\\n1214adblock\\Add ad blocker to browser games.bat and click Add to Chrome. Then open Poptropica from RetroBat: the ads are gone.",
    "status": "open",
    "created": "2026-12-15T03:30:00Z"
   },
@@ -1708,8 +1876,10 @@
    "for": "Flag card on side pages",
    "link": "https://flag-hub.wills-steven02.workers.dev/",
    "step": "On a computer, open the Hub's To test page and press Ctrl+Alt+F: the flag card pops up bottom right, and the page keeps its own look (no gear).",
-   "status": "open",
-   "created": "2026-12-15T09:12:00Z"
+   "status": "retired",
+   "created": "2026-12-15T09:12:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: Ctrl+Alt+F opens the card on all three pages."
   },
   {
    "id": "t1215tsp2",
@@ -1718,8 +1888,10 @@
    "for": "Flag card on side pages",
    "link": "https://flag-hub.wills-steven02.workers.dev/",
    "step": "Do the same on the Progress page and the Requests page: the card opens on each.",
-   "status": "open",
-   "created": "2026-12-15T09:12:00Z"
+   "status": "retired",
+   "created": "2026-12-15T09:12:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: Ctrl+Alt+F opens the card on all three pages."
   },
   {
    "id": "t1215twg1",
@@ -1728,8 +1900,10 @@
    "for": "Widgets on app pages",
    "link": "https://flag-hub.wills-steven02.workers.dev/",
    "step": "Open an app page in the Hub (Flag Hub or Music Space) and scroll down: there's a Widgets section with a size preview.",
-   "status": "open",
-   "created": "2026-12-15T09:12:00Z"
+   "status": "retired",
+   "created": "2026-12-15T09:12:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: the Widgets section and Copy code button are there. Pasting it is its own step now."
   },
   {
    "id": "t1215twg2",
@@ -1738,8 +1912,10 @@
    "for": "Widgets on app pages",
    "link": "https://flag-hub.wills-steven02.workers.dev/",
    "step": "Tap Copy code: the button turns green and says Copied. Paste it into your Scriptable widget's script: it runs like before.",
-   "status": "open",
-   "created": "2026-12-15T09:12:00Z"
+   "status": "retired",
+   "created": "2026-12-15T09:12:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: the Widgets section and Copy code button are there. Pasting it is its own step now."
   },
   {
    "id": "t1215twg3",
@@ -1748,8 +1924,10 @@
    "for": "Widgets on app pages",
    "link": "https://flag-hub.wills-steven02.workers.dev/",
    "step": "Switch the night shift to Heavy in the Hub, then look at the Night Shift widget: it says Heavy in red.",
-   "status": "open",
-   "created": "2026-12-15T09:12:00Z"
+   "status": "retired",
+   "created": "2026-12-15T09:12:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: the Widgets section and Copy code button are there. Pasting it is its own step now."
   },
   {
    "id": "t1215calc1",
@@ -1757,9 +1935,11 @@
    "lane": "cloud",
    "for": "Calculator and battle polish",
    "step": "Open any CHEM 481 Exam 4 question in Shuffle: a 🧮 and a 📄 button sit left of the star.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T00:37:48Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/28"
+   "link": "https://github.com/Feirzen/study-decks/pull/28",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215calc2",
@@ -1767,10 +1947,12 @@
    "lane": "cloud",
    "for": "Calculator and battle polish",
    "step": "Tap 🧮 and type 2sin(30)+6.02E23/2: the line under it shows about 3.01 × 10²³, Enter gives the answer, and Backspace in the box only deletes (it never leaves the screen).",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T00:37:48Z",
    "link": "https://github.com/Feirzen/study-decks/pull/28",
-   "tip": "DEG/RAD in the calculator top bar switches angle units."
+   "tip": "DEG/RAD in the calculator top bar switches angle units.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215calc3",
@@ -1778,9 +1960,11 @@
    "lane": "cloud",
    "for": "Calculator and battle polish",
    "step": "Drag the calculator by its top bar somewhere else, answer a question, then reload: it stays open through answers and comes back in the same spot next time.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T00:37:48Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/28"
+   "link": "https://github.com/Feirzen/study-decks/pull/28",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215calc4",
@@ -1788,9 +1972,11 @@
    "lane": "cloud",
    "for": "Calculator and battle polish",
    "step": "Tap 📄: the equation sheet floats next to the question and you can still answer underneath it.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T00:37:48Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/28"
+   "link": "https://github.com/Feirzen/study-decks/pull/28",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215calc5",
@@ -1798,9 +1984,11 @@
    "lane": "cloud",
    "for": "Calculator and battle polish",
    "step": "In Battle, freeze a foe (Wizard Frost Lance): it sits in jagged ice with shards, not a square.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T00:37:48Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/28"
+   "link": "https://github.com/Feirzen/study-decks/pull/28",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215calc6",
@@ -1808,9 +1996,11 @@
    "lane": "cloud",
    "for": "Calculator and battle polish",
    "step": "Reach a boss with a long name (like The Ghost of Christmas Past): the whole name is readable, wrapped inside the arena.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T00:37:48Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/28"
+   "link": "https://github.com/Feirzen/study-decks/pull/28",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215calc7",
@@ -1818,9 +2008,11 @@
    "lane": "cloud",
    "for": "Calculator and battle polish",
    "step": "Roll a few boons: the roll card shows Luck x/8 after commons or uncommons, and a rare or legendary resets it.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T00:37:48Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/28"
+   "link": "https://github.com/Feirzen/study-decks/pull/28",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215calc8",
@@ -1828,9 +2020,11 @@
    "lane": "cloud",
    "for": "Calculator and battle polish",
    "step": "With Christmas on, the snow drifts behind cards, and a confidence check shows up before a new scroll.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T00:37:48Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/28"
+   "link": "https://github.com/Feirzen/study-decks/pull/28",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215boss1",
@@ -1838,9 +2032,11 @@
    "lane": "cloud",
    "for": "Boss phases and Tome",
    "step": "In Battle, reach a boss: it walks in with a short line over its head, and under its health bar you see its trait (like Stone hide).",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T01:00:54Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/29"
+   "link": "https://github.com/Feirzen/study-decks/pull/29",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215boss2",
@@ -1848,9 +2044,11 @@
    "lane": "cloud",
    "for": "Boss phases and Tome",
    "step": "Knock the boss to half health: a Phase 2 banner shows. A golem splits into two smaller golems; a lich floats with a purple glow.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T01:00:54Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/29"
+   "link": "https://github.com/Feirzen/study-decks/pull/29",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215boss3",
@@ -1858,9 +2056,11 @@
    "lane": "cloud",
    "for": "Boss phases and Tome",
    "step": "Get a question wrong in phase 2: the boss hits noticeably harder than before.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T01:00:54Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/29"
+   "link": "https://github.com/Feirzen/study-decks/pull/29",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215boss4",
@@ -1868,10 +2068,12 @@
    "lane": "cloud",
    "for": "Boss phases and Tome",
    "step": "Beat a boss without getting hit (or on Hard): the hit message says you found a Tome of Memory.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T01:00:54Z",
    "link": "https://github.com/Feirzen/study-decks/pull/29",
-   "tip": "Reroll a boon at least once first, so the tome has something to bring back."
+   "tip": "Reroll a boon at least once first, so the tome has something to bring back.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215boss5",
@@ -1879,9 +2081,11 @@
    "lane": "cloud",
    "for": "Boss phases and Tome",
    "step": "At your next level-up, tap 📖 Use a Tome of Memory and pick the old boon: it comes back into a slot.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T01:00:54Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/29"
+   "link": "https://github.com/Feirzen/study-decks/pull/29",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215boss6",
@@ -1889,9 +2093,11 @@
    "lane": "cloud",
    "for": "Boss phases and Tome",
    "step": "Open an EXSC 362 question and tap 📄: the real sheet picture shows, and tapping it zooms. On CHEM 481 the 📄 is hidden for now.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T01:00:54Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/29"
+   "link": "https://github.com/Feirzen/study-decks/pull/29",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215item1",
@@ -1899,9 +2105,11 @@
    "lane": "cloud",
    "for": "Tough phase 2 and items",
    "step": "Get a boss to half health: its health bar grows (second wind) and the message says how much HP it gained.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T01:10:35Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/30"
+   "link": "https://github.com/Feirzen/study-decks/pull/30",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215item2",
@@ -1909,10 +2117,12 @@
    "lane": "cloud",
    "for": "Tough phase 2 and items",
    "step": "In phase 2, answer a few right: sometimes it still strikes back for a small hit, and it never knocks you out.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T01:10:35Z",
    "link": "https://github.com/Feirzen/study-decks/pull/30",
-   "tip": "Guard up (Knight Shield Bash) blocks one of these."
+   "tip": "Guard up (Knight Shield Bash) blocks one of these.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215item3",
@@ -1920,9 +2130,11 @@
    "lane": "cloud",
    "for": "Tough phase 2 and items",
    "step": "Open a chest on the map that gives a key or mana crystal: the item icons pop in under the message.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T01:10:35Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/30"
+   "link": "https://github.com/Feirzen/study-decks/pull/30",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215item4",
@@ -1930,9 +2142,11 @@
    "lane": "cloud",
    "for": "Tough phase 2 and items",
    "step": "Look at the map list on the right: keys, quest items, mana crystals and tomes show as little pixel icons.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T01:10:35Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/30"
+   "link": "https://github.com/Feirzen/study-decks/pull/30",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215item5",
@@ -1940,10 +2154,12 @@
    "lane": "cloud",
    "for": "Tough phase 2 and items",
    "step": "Find a tied-up captive and untie them until one is a trap: the map shakes, flashes red and the foe leaps out.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T01:10:35Z",
    "link": "https://github.com/Feirzen/study-decks/pull/30",
-   "tip": "Not every captive is a trap, so it may take a few floors."
+   "tip": "Not every captive is a trap, so it may take a few floors.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215chem1",
@@ -1951,9 +2167,11 @@
    "lane": "cloud",
    "for": "Calculator and battle polish",
    "step": "On a CHEM 481 Exam 4 question, tap 📄: your real Table and Equation Sheet shows (equations, constants, amino acid table, Table 13-7). Tap it to zoom; drag the corner to resize.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T01:29:39Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/31"
+   "link": "https://github.com/Feirzen/study-decks/pull/31",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215bag1",
@@ -1961,9 +2179,11 @@
    "lane": "cloud",
    "for": "Tough phase 2 and items",
    "step": "On the map, look next to your boons at the bottom: a pixel backpack shows your items as little icons. Tap it to open the bag.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T03:06:13Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/32"
+   "link": "https://github.com/Feirzen/study-decks/pull/32",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215bag2",
@@ -1971,9 +2191,11 @@
    "lane": "cloud",
    "for": "Tough phase 2 and items",
    "step": "Open a chest or beat a quest guardian: a 'You found...' card with the item art drops in at the top.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T03:06:13Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/32"
+   "link": "https://github.com/Feirzen/study-decks/pull/32",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215bag3",
@@ -1981,10 +2203,12 @@
    "lane": "cloud",
    "for": "Tough phase 2 and items",
    "step": "In the bag, tap Use a Tome and pick a lost boon: it comes back, and your level-up pick is still there.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T03:06:13Z",
    "link": "https://github.com/Feirzen/study-decks/pull/32",
-   "tip": "Needs a boon you lost to a reroll after today's update; the bag tells you if there's nothing to bring back yet."
+   "tip": "Needs a boon you lost to a reroll after today's update; the bag tells you if there's nothing to bring back yet.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215fix1",
@@ -1992,9 +2216,11 @@
    "lane": "cloud",
    "for": "Fixes from Dec 15 night",
    "step": "Open the bag and tap Use a Tome: the button is purple and readable, the list fits your screen, and it shows boons your hero had before.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T05:12:04Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/33"
+   "link": "https://github.com/Feirzen/study-decks/pull/33",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215fix2",
@@ -2002,9 +2228,11 @@
    "lane": "cloud",
    "for": "Fixes from Dec 15 night",
    "step": "Win a shrine's free boon roll, tap Later, then walk into a fight and come back: a '★ Free boon roll' button is still waiting on the map.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T05:12:04Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/33"
+   "link": "https://github.com/Feirzen/study-decks/pull/33",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215fix3",
@@ -2012,9 +2240,11 @@
    "lane": "cloud",
    "for": "Fixes from Dec 15 night",
    "step": "Open 📄 on a question and tap the sheet: it zooms in. Tap again to zoom out.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T05:12:04Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/33"
+   "link": "https://github.com/Feirzen/study-decks/pull/33",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215fix4",
@@ -2022,9 +2252,11 @@
    "lane": "cloud",
    "for": "Fixes from Dec 15 night",
    "step": "In the calculator, do a couple of sums and tap History: past answers show, you can select and copy them, and ↵ reuses one.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T05:12:04Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/33"
+   "link": "https://github.com/Feirzen/study-decks/pull/33",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215fix5",
@@ -2032,9 +2264,11 @@
    "lane": "cloud",
    "for": "Fixes from Dec 15 night",
    "step": "Freeze a boss: one big ice shell, no spikes, and sometimes the boss smashes out even when you answer right.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T05:12:04Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/33"
+   "link": "https://github.com/Feirzen/study-decks/pull/33",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215fix6",
@@ -2042,10 +2276,12 @@
    "lane": "cloud",
    "for": "Fixes from Dec 15 night",
    "step": "On a dark floor, find the Arena room: it's fully lit.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T05:12:04Z",
    "link": "https://github.com/Feirzen/study-decks/pull/33",
-   "tip": "Arena rooms only show up on some floors."
+   "tip": "Arena rooms only show up on some floors.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215quiet1",
@@ -2053,9 +2289,11 @@
    "lane": "cloud",
    "for": "Fixes from Dec 15 night",
    "step": "Have a level-up waiting, hit Later, then walk through a couple rooms and fight a foe: it doesn't pop up again until you actually gain another level.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T05:46:26Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/34"
+   "link": "https://github.com/Feirzen/study-decks/pull/34",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1215quiet2",
@@ -2063,9 +2301,11 @@
    "lane": "cloud",
    "for": "Fixes from Dec 15 night",
    "step": "Settings gear → Options → Battle → turn off Level-up pop-ups: new levels no longer open the screen; spend them from the ★ Level up button.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T05:46:26Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/34"
+   "link": "https://github.com/Feirzen/study-decks/pull/34",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "tpaw1",
@@ -2073,8 +2313,10 @@
    "lane": "pc",
    "for": "No paw without a controller",
    "step": "With every controller off, open an app from the Doghouse (like a browser tile): no paw or couch mouse panel should slide in.",
-   "status": "open",
-   "created": "2026-12-15T10:21:00Z"
+   "status": "retired",
+   "created": "2026-12-15T10:21:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "tpaw2",
@@ -2082,8 +2324,10 @@
    "lane": "pc",
    "for": "No paw without a controller",
    "step": "Turn a controller on in that app and press L3 + R3: the paw slides in and the couch mouse works like before.",
-   "status": "open",
-   "created": "2026-12-15T10:21:00Z"
+   "status": "retired",
+   "created": "2026-12-15T10:21:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "tpaw3",
@@ -2091,8 +2335,10 @@
    "lane": "pc",
    "for": "No paw without a controller",
    "step": "Turn the controller off while the paw is showing: after about 3 seconds the paw slides away.",
-   "status": "open",
-   "created": "2026-12-15T10:21:00Z"
+   "status": "retired",
+   "created": "2026-12-15T10:21:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "tplant1",
@@ -2100,8 +2346,10 @@
    "lane": "pc",
    "for": "Ctrl+Alt+F flag dock",
    "step": "Press Ctrl+Alt+F anywhere on the PC: a small flag dock shows up in the top-right corner, and you can drag it by its dots.",
-   "status": "open",
-   "created": "2026-12-15T10:21:00Z"
+   "status": "retired",
+   "created": "2026-12-15T10:21:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "tplant2",
@@ -2109,8 +2357,10 @@
    "lane": "pc",
    "for": "Ctrl+Alt+F flag dock",
    "step": "Press Flag, type a few words and hit Enter: a \"Flag planted\" note shows, and the flag is in your Hub the next morning.",
-   "status": "open",
-   "created": "2026-12-15T10:21:00Z"
+   "status": "retired",
+   "created": "2026-12-15T10:21:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "tplant3",
@@ -2118,8 +2368,10 @@
    "lane": "pc",
    "for": "Ctrl+Alt+F flag dock",
    "step": "Press Shot, draw a box or arrow on the screen, press Next and plant it: the flag shows up with your marked-up picture.",
-   "status": "open",
-   "created": "2026-12-15T10:21:00Z"
+   "status": "retired",
+   "created": "2026-12-15T10:21:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "tplant4",
@@ -2127,8 +2379,10 @@
    "lane": "pc",
    "for": "Ctrl+Alt+F flag dock",
    "step": "Open a game or YARG, press Ctrl+Alt+F and type in the game afterward: the game still gets your keys and doesn't slow down.",
-   "status": "open",
-   "created": "2026-12-15T10:21:00Z"
+   "status": "retired",
+   "created": "2026-12-15T10:21:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t142",
@@ -2136,10 +2390,12 @@
    "lane": "cloud",
    "for": "Xbox controller",
    "step": "Open Study Decks on the computer with an Xbox controller connected and press A: a small \"Controller ready\" card shows at the bottom and the first deck gets a blue outline.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T18:10:00Z",
    "link": "https://github.com/Feirzen/study-decks/pull/37",
-   "tip": "If nothing happens, press A once more. Some browsers only see a controller after its first button press."
+   "tip": "If nothing happens, press A once more. Some browsers only see a controller after its first button press.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t143",
@@ -2147,9 +2403,11 @@
    "lane": "cloud",
    "for": "Xbox controller",
    "step": "Use the D-pad or left stick to move, A to open a deck and a set, then B to go back: every screen starts on its main button, not the back arrow.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T18:10:00Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/37"
+   "link": "https://github.com/Feirzen/study-decks/pull/37",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t144",
@@ -2157,9 +2415,11 @@
    "lane": "cloud",
    "for": "Xbox controller",
    "step": "Start a quiz, pick an answer with the D-pad and A, then press Submit: you feel a light buzz for right or wrong. Press X: the question gets starred.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T18:10:00Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/37"
+   "link": "https://github.com/Feirzen/study-decks/pull/37",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t145",
@@ -2167,9 +2427,11 @@
    "lane": "cloud",
    "for": "Xbox controller",
    "step": "On a set page, open Filters or Reset this deck's progress: you can move between the popup's buttons, and Reset starts on Cancel so a double press can't wipe anything.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T18:10:00Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/37"
+   "link": "https://github.com/Feirzen/study-decks/pull/37",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t146",
@@ -2177,9 +2439,11 @@
    "lane": "cloud",
    "for": "Xbox controller",
    "step": "Press Menu (the three lines button): the settings tray opens with Look highlighted. Open Look, pick a theme with A, then B twice to close it all.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T18:10:00Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/37"
+   "link": "https://github.com/Feirzen/study-decks/pull/37",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t147",
@@ -2187,9 +2451,11 @@
    "lane": "cloud",
    "for": "Xbox controller",
    "step": "In a quiz, highlight the calculator button and press A, then type a sum with the D-pad and A: you can also move left back to the answer choices. B closes the calculator.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T18:10:00Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/37"
+   "link": "https://github.com/Feirzen/study-decks/pull/37",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t148",
@@ -2197,9 +2463,11 @@
    "lane": "cloud",
    "for": "Xbox controller",
    "step": "Start an adventure and make a new hero. On the name screen, move up to the name box and press A: an on-screen keyboard opens. A types, B deletes, X adds a space, Menu is Done and creates the hero.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T18:10:00Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/37"
+   "link": "https://github.com/Feirzen/study-decks/pull/37",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t149",
@@ -2207,10 +2475,12 @@
    "lane": "cloud",
    "for": "Xbox controller",
    "step": "On the map, hold the left stick to walk and press A next to things to talk or open them. Press RB to step through the buttons around the map (Floors, ?, back) and A to use one.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T18:10:00Z",
    "link": "https://github.com/Feirzen/study-decks/pull/37",
-   "tip": "Moving the stick again drops that button highlight and you walk."
+   "tip": "Moving the stick again drops that button highlight and you walk.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t150",
@@ -2218,9 +2488,11 @@
    "lane": "cloud",
    "for": "Xbox controller",
    "step": "On the map, hold View (the two squares button): the big floor map shows until you let go. Open Floors with RB and A: it starts on \"You are here\".",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T18:10:00Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/37"
+   "link": "https://github.com/Feirzen/study-decks/pull/37",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t151",
@@ -2228,10 +2500,12 @@
    "lane": "cloud",
    "for": "Xbox controller",
    "step": "Try the right stick on a long lesson page: it scrolls. LT and RT jump a page up or down.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-16T18:10:00Z",
    "link": "https://github.com/Feirzen/study-decks/pull/37",
-   "tip": "Highlighting text still needs a mouse; everything else should work with just the controller."
+   "tip": "Highlighting text still needs a mouse; everything else should work with just the controller.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1219a1",
@@ -2239,9 +2513,11 @@
    "lane": "cloud",
    "for": "Round link buttons",
    "step": "In the Hub, tap Apps, then Study Decks: three round buttons sit right of the name (globe, cat, cloud). On your iPhone they sit just under the name.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-19T09:24:00Z",
-   "link": "https://github.com/Feirzen/flag-hub/pull/20"
+   "link": "https://github.com/Feirzen/flag-hub/pull/20",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: the buttons show up and nothing overlaps."
   },
   {
    "id": "t1219a2",
@@ -2249,9 +2525,11 @@
    "lane": "cloud",
    "for": "Round link buttons",
    "step": "Tap the globe: Study Decks opens. Tap the cat: its GitHub code opens.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-19T09:24:00Z",
-   "link": "https://github.com/Feirzen/flag-hub/pull/20"
+   "link": "https://github.com/Feirzen/flag-hub/pull/20",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: the buttons show up and nothing overlaps."
   },
   {
    "id": "t1219a3",
@@ -2259,9 +2537,11 @@
    "lane": "cloud",
    "for": "Round link buttons",
    "step": "Open a PC app like RetroBat Wizard: no cloud button, and nothing overlaps.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-19T09:24:00Z",
-   "link": "https://github.com/Feirzen/flag-hub/pull/20"
+   "link": "https://github.com/Feirzen/flag-hub/pull/20",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "Claude tested it Dec 21: the buttons show up and nothing overlaps."
   },
   {
    "id": "t1219b1",
@@ -2269,9 +2549,11 @@
    "lane": "cloud",
    "for": "Hero looks",
    "step": "Battle > new save slot > New hero > Knight: the name screen shows two looks, Crusader and Iron Warden. Tap each: the big picture switches.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-19T09:24:00Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/26"
+   "link": "https://github.com/Feirzen/study-decks/pull/26",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1219b2",
@@ -2279,9 +2561,11 @@
    "lane": "cloud",
    "for": "Hero looks",
    "step": "Make an Iron Warden and start: the map and the first fight both show the new look.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-19T09:24:00Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/26"
+   "link": "https://github.com/Feirzen/study-decks/pull/26",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1219b3",
@@ -2289,9 +2573,11 @@
    "lane": "cloud",
    "for": "Hero looks",
    "step": "Open an old save: your existing heroes look the same as before.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-19T09:24:00Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/26"
+   "link": "https://github.com/Feirzen/study-decks/pull/26",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1219c1",
@@ -2299,9 +2585,11 @@
    "lane": "cloud",
    "for": "CC captions",
    "step": "Open EXSC 362 > Midterm and play a Listen track. Tap CC: the words show up line by line in a bar at the bottom.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-19T09:24:00Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/35"
+   "link": "https://github.com/Feirzen/study-decks/pull/35",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1219c2",
@@ -2309,9 +2597,11 @@
    "lane": "cloud",
    "for": "CC captions",
    "step": "Scroll down so the mini player pops up: the captions slide up and sit right above it.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-19T09:24:00Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/35"
+   "link": "https://github.com/Feirzen/study-decks/pull/35",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1219c3",
@@ -2319,9 +2609,11 @@
    "lane": "cloud",
    "for": "CC captions",
    "step": "Tap Aa a few times: the caption text cycles through 4 sizes. Reload: CC and the size are remembered.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-19T09:24:00Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/35"
+   "link": "https://github.com/Feirzen/study-decks/pull/35",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1219d1",
@@ -2329,9 +2621,11 @@
    "lane": "cloud",
    "for": "Helpful friend",
    "step": "In Battle, untie a captive so they follow you. Walk into a room with a hidden sparkle: after a second they run over with a bobbing ! next to it.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-19T09:24:00Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/36"
+   "link": "https://github.com/Feirzen/study-decks/pull/36",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1219d2",
@@ -2339,9 +2633,11 @@
    "lane": "cloud",
    "for": "Helpful friend",
    "step": "Step on the spot they're pointing at: it collects like normal and they jog back to you.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-19T09:24:00Z",
-   "link": "https://github.com/Feirzen/study-decks/pull/36"
+   "link": "https://github.com/Feirzen/study-decks/pull/36",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1219d3",
@@ -2349,10 +2645,12 @@
    "lane": "cloud",
    "for": "Helpful friend",
    "step": "Beat the boss with them following: the thank-you is +20 XP and half your missing HP back.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-19T09:24:00Z",
    "link": "https://github.com/Feirzen/study-decks/pull/36",
-   "tip": "Real finds (a mana crystal or boon scroll) only happen on about 1 in 4 floors, so don't worry if you don't see one right away."
+   "tip": "Real finds (a mana crystal or boon scroll) only happen on about 1 in 4 floors, so don't worry if you don't see one right away.",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "tyarglag1",
@@ -2360,8 +2658,10 @@
    "lane": "pc",
    "for": "YARG runs smoother",
    "step": "Start YARG from the Doghouse and play a full song: notes should scroll as smoothly as before, with the stage behind them a little flatter (no glow).",
-   "status": "open",
-   "created": "2026-12-19T10:23:00Z"
+   "status": "retired",
+   "created": "2026-12-19T10:23:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "tyarglag2",
@@ -2369,8 +2669,10 @@
    "lane": "pc",
    "for": "YARG runs smoother",
    "step": "Play a long session (several songs, more than one player if you can): the little hiccups later in the night should be gone or much rarer.",
-   "status": "open",
-   "created": "2026-12-19T10:23:00Z"
+   "status": "retired",
+   "created": "2026-12-19T10:23:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "tyarglag3",
@@ -2378,8 +2680,10 @@
    "lane": "pc",
    "for": "YARG runs smoother",
    "step": "While YARG is open, look in Task Manager > Details: YARG's priority should say Above normal.",
-   "status": "open",
-   "created": "2026-12-19T10:23:00Z"
+   "status": "retired",
+   "created": "2026-12-19T10:23:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "tsecret1",
@@ -2388,8 +2692,10 @@
    "for": "Secret lever room",
    "link": "https://github.com/Feirzen/study-decks/pull/38",
    "step": "Start a Tower run and play a few floors: on some floors a rusty lever sits by a wall. Tap it and a chunk of wall crumbles open.",
-   "status": "open",
-   "created": "2026-12-20T09:40:00Z"
+   "status": "retired",
+   "created": "2026-12-20T09:40:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "tsecret2",
@@ -2398,8 +2704,10 @@
    "for": "Secret lever room",
    "link": "https://github.com/Feirzen/study-decks/pull/38",
    "step": "Walk through the hole: you're in a hidden room (an old hermit, a golden chest, or a room full of glints), and the map shows \"Secret room\" instead of a room number.",
-   "status": "open",
-   "created": "2026-12-20T09:40:00Z"
+   "status": "retired",
+   "created": "2026-12-20T09:40:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "tsecret3",
@@ -2408,8 +2716,10 @@
    "for": "Secret lever room",
    "link": "https://github.com/Feirzen/study-decks/pull/38",
    "step": "Walk back out the door: you're back where you pulled the lever, and nothing attacks you inside the hidden room.",
-   "status": "open",
-   "created": "2026-12-20T09:40:00Z"
+   "status": "retired",
+   "created": "2026-12-20T09:40:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "tgambler1",
@@ -2418,8 +2728,10 @@
    "for": "Bone Gambler",
    "link": "https://github.com/Feirzen/study-decks/pull/39",
    "step": "On some floors a skeleton in a top hat sits in a room. Talk to him and tap Roll the bones: the dice clatter and you see both rolls.",
-   "status": "open",
-   "created": "2026-12-20T09:40:00Z"
+   "status": "retired",
+   "created": "2026-12-20T09:40:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "tgambler2",
@@ -2428,8 +2740,10 @@
    "for": "Bone Gambler",
    "link": "https://github.com/Feirzen/study-decks/pull/39",
    "step": "Win and you get a free boon roll that's rare or better; lose and about 30% of your max HP is gone (never your last 1 HP).",
-   "status": "open",
-   "created": "2026-12-20T09:40:00Z"
+   "status": "retired",
+   "created": "2026-12-20T09:40:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "tgambler3",
@@ -2438,15 +2752,17 @@
    "for": "Bone Gambler",
    "link": "https://github.com/Feirzen/study-decks/pull/39",
    "step": "Talk to him again on the same floor: he says to come back next floor.",
-   "status": "open",
-   "created": "2026-12-20T09:40:00Z"
+   "status": "retired",
+   "created": "2026-12-20T09:40:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1220yl1",
    "app": "retrobat",
    "lane": "pc",
    "for": "YARG song cleanup",
-   "step": "Open R:\\HomeBox\\_nightshift\\proposals\\n1216yarglist\\song-review.md and delete the song folders you don't want from R:\\HomeBox\\Arcade\\YARG\\songs\\.",
+   "step": "Open R:\\HomeBox\\_nightshift\\proposals\\n1216yarglist\\song-review.md, then delete the song folders you don't want from R:\\HomeBox\\Arcade\\YARG\\songs.",
    "status": "open",
    "created": "2026-12-20T10:20:00Z"
   },
@@ -2456,8 +2772,10 @@
    "lane": "pc",
    "for": "YARG song cleanup",
    "step": "Start YARG: the songs you deleted are gone from the list and everything else still plays.",
-   "status": "open",
-   "created": "2026-12-20T10:20:00Z"
+   "status": "retired",
+   "created": "2026-12-20T10:20:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1221dk1",
@@ -2466,8 +2784,10 @@
    "for": "Dark brazier room",
    "link": "https://github.com/Feirzen/study-decks/pull/40",
    "step": "Start a new floor in the Tower and find a room with three cold braziers: when the doors slam, the room goes black except a small light around you.",
-   "status": "open",
-   "created": "2026-12-21T09:52:00Z"
+   "status": "retired",
+   "created": "2026-12-21T09:52:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1221dk2",
@@ -2476,8 +2796,10 @@
    "for": "Dark brazier room",
    "link": "https://github.com/Feirzen/study-decks/pull/40",
    "step": "Light a brazier (answer its question): it throws its own warm circle of light, and now and then eyes blink at you from the dark.",
-   "status": "open",
-   "created": "2026-12-21T09:52:00Z"
+   "status": "retired",
+   "created": "2026-12-21T09:52:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1221dk3",
@@ -2486,8 +2808,10 @@
    "for": "Dark brazier room",
    "link": "https://github.com/Feirzen/study-decks/pull/40",
    "step": "Light all three: the wall torches flicker on one by one, the dark fades, and the doors open.",
-   "status": "open",
-   "created": "2026-12-21T09:52:00Z"
+   "status": "retired",
+   "created": "2026-12-21T09:52:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1221st1",
@@ -2496,8 +2820,10 @@
    "for": "Statue hall, three in a row",
    "link": "https://github.com/Feirzen/study-decks/pull/41",
    "step": "On a new floor, find the Winding Hall (statue on a plinth that says \"Follow me thrice\"): every side has a way out.",
-   "status": "open",
-   "created": "2026-12-21T09:52:00Z"
+   "status": "retired",
+   "created": "2026-12-21T09:52:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1221st2",
@@ -2506,8 +2832,10 @@
    "for": "Statue hall, three in a row",
    "link": "https://github.com/Feirzen/study-decks/pull/41",
    "step": "Follow where the statue points three times in a row: the hall loops you back each time, then the spell breaks (+20 XP).",
-   "status": "open",
-   "created": "2026-12-21T09:52:00Z"
+   "status": "retired",
+   "created": "2026-12-21T09:52:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
   },
   {
    "id": "t1221st3",
@@ -2516,8 +2844,74 @@
    "for": "Statue hall, three in a row",
    "link": "https://github.com/Feirzen/study-decks/pull/41",
    "step": "Take a wrong way out on purpose: you land in a tiny room (a madman statue, a pest to beat, or thorns), and walking out puts you back at the hall's start.",
+   "status": "retired",
+   "created": "2026-12-21T09:52:00Z",
+   "retiredAt": "2026-12-21T22:47:01Z",
+   "retiredWhy": "You'd notice this yourself if it looked wrong. Flag it if it does."
+  },
+  {
+   "id": "t152",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "LAN party build",
+   "step": "Open Ruby's Doghouse, go back to the desktop, and open it again a few times: it shows up every time, never as an invisible window.",
    "status": "open",
-   "created": "2026-12-21T09:52:00Z"
+   "created": "2026-12-21T22:47:01Z"
+  },
+  {
+   "id": "t153",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "LAN party build",
+   "step": "Press Guide on the controller: the banner is about half the screen wide and easy to read from the couch.",
+   "status": "open",
+   "created": "2026-12-21T22:47:01Z"
+  },
+  {
+   "id": "t154",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "LAN party build",
+   "step": "Press the new Controllers button in the bar at the top of the Doghouse: it opens and matches the controllers you have on.",
+   "status": "open",
+   "created": "2026-12-21T22:47:01Z"
+  },
+  {
+   "id": "t155",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "LAN party build",
+   "step": "Open Just Dance (JDMO), YARG, UltraStar and ITGmania: each one shows a QR code, and scanning it opens that game's own room in Jam Index.",
+   "status": "open",
+   "created": "2026-12-21T22:47:01Z"
+  },
+  {
+   "id": "t156",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "LAN party build",
+   "step": "In RetroBat, open the 5+ Players shelf: it has games that really fit five or more people.",
+   "status": "open",
+   "created": "2026-12-21T22:47:01Z"
+  },
+  {
+   "id": "t157",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "LAN party build",
+   "step": "In RetroBat, look at the Jackbox packs: they line up in the right order.",
+   "status": "open",
+   "created": "2026-12-21T22:47:01Z"
+  },
+  {
+   "id": "t158",
+   "app": "flag-hub",
+   "lane": "cloud",
+   "for": "Flag card on your phone",
+   "step": "In any of your apps, hold two fingers still on the screen for a second: the flag card pops up. Do it again and it closes.",
+   "status": "open",
+   "created": "2026-12-21T22:47:01Z",
+   "tip": "If nothing happens, close the app all the way and open it once more so it gets the new version."
   }
  ],
  "guides": {
@@ -2713,14 +3107,12 @@
    "about": "The Vault (R:\\Vault) holds the stuff you can't replace. Syncthing mirrors it to the laptop so there's always a second copy."
   },
   "homebox|Restore from Vault": {
-   "order": 21,
-   "tags": [
-    "Quick",
-    "At the PC"
-   ],
-   "where": "Z240",
+   "order": 40,
+   "do": "Bring one small file back, so you know the backups really work.",
    "mins": 3,
-   "about": "Proves a backup actually comes back. Use a small file so it's quick."
+   "where": "Z240",
+   "about": "The Vault holds the stuff you can't replace. A backup only counts once you've seen it come back.",
+   "readyAt": "2026-12-21T22:47:01Z"
   },
   "homebox|PC night shift": {
    "order": 30,
@@ -2792,26 +3184,22 @@
    "about": "The Seagate becomes the Go-Box: the same Ruby's Doghouse you can run on the laptop or a friend's PC. This sets it up, puts Moonlight on it and installs Apollo (the streaming host) on the Hub."
   },
   "homebox|Go-Box on the laptop": {
-   "order": 7,
-   "tags": [
-    "Laptop",
-    "Controller"
-   ],
-   "where": "Laptop at home, Go-Box plugged in",
-   "mins": 20,
-   "about": "Checks the Go-Box Doghouse on the laptop: what runs right there, what streams from the Hub, and that trip saves come back home.",
-   "waitFor": "Do Go-Box setup first and let the first sync finish."
+   "order": 60,
+   "do": "Play one game off the drive and make sure the save comes home.",
+   "mins": 15,
+   "where": "Laptop, then the Z240",
+   "waitFor": "Having the Go-Box and the laptop out at the same time.",
+   "about": "The Go-Box is the travel copy of the Doghouse.",
+   "readyAt": "2026-12-21T22:47:01Z"
   },
   "homebox|Go-Box streaming away": {
-   "order": 8,
-   "tags": [
-    "Laptop",
-    "Quick"
-   ],
-   "where": "Laptop on a phone hotspot",
+   "order": 61,
+   "do": "Stream a game from home over your phone's hotspot.",
    "mins": 5,
-   "about": "You chose streaming from anywhere, like Jellyfin. This checks the Hub can be reached when you're not on home Wi-Fi.",
-   "waitFor": "Pair Moonlight at home first (Go-Box on the laptop)."
+   "where": "Laptop on a phone hotspot",
+   "waitFor": "The Go-Box on the laptop steps (Moonlight has to be paired at home first).",
+   "about": "Checks the HomeBox can be reached when you're not on home Wi-Fi.",
+   "readyAt": "2026-12-21T22:47:01Z"
   },
   "homebox|Field Journal + idle screens": {
    "order": 9,
@@ -2856,14 +3244,13 @@
    "waitFor": "Run Rebuild Doghouse first."
   },
   "scribe-scheduler|Casey demo": {
-   "order": 1,
-   "tags": [
-    "Start here",
-    "Quick"
-   ],
-   "where": "Phone or computer, in Claude",
+   "order": 20,
+   "do": "Click around the practice schedule, then decide if Casey sees it.",
    "mins": 10,
-   "about": "A clickable practice copy of Casey's schedule sheet with the new Scheduler menu, so you can try it before showing her. Spring changes (Lily Tue/Thu, Sarah at front desk, more M/W/F) are already in."
+   "where": "Phone or computer",
+   "open": "https://claude.ai/artifact/W1xe5o4X1bEBrRNiY3xQAm",
+   "about": "A clickable practice copy of her schedule sheet with the new Scheduler menu. Nothing in it really sends.",
+   "readyAt": "2026-12-21T22:47:01Z"
   },
   "flag-hub|Flag card (Ctrl+Alt+F)": {
    "order": 2,
@@ -3049,7 +3436,83 @@
    "mins": 10,
    "about": "The Winding Hall statue now has to be followed three times in a row, and wrong turns land you in a little room.",
    "waitFor": "Start a new floor (floors you were already on keep the old hall)."
+  },
+  "homebox|LAN party build": {
+   "order": 1,
+   "do": "Double-click Rebuild Doghouse on the desktop first, then try these six at the TV.",
+   "mins": 15,
+   "where": "TV with a controller and your phone",
+   "about": "The Dec 21 Doghouse and RetroBat touch-ups, ready before people come over.",
+   "readyAt": "2026-12-21T22:47:01Z"
+  },
+  "retrobat-wizard|Wizard 3.6: ready for everyone?": {
+   "order": 10,
+   "do": "Update your own drive, then make the call on sending 3.6 to everyone.",
+   "mins": 5,
+   "where": "Z240",
+   "about": "3.6 lets the Wizard repo go private without breaking friends' drives. Only drives set to Dev get it until you say go.",
+   "readyAt": "2026-12-21T22:47:01Z"
+  },
+  "retrobat|Ad blocker for browser games": {
+   "order": 20,
+   "do": "One double-click and one button in Chrome.",
+   "mins": 2,
+   "where": "Z240",
+   "about": "Poptropica and the other browser games run in their own Chrome, which never got an ad blocker.",
+   "readyAt": "2026-12-21T22:47:01Z"
+  },
+  "retrobat|YARG song cleanup": {
+   "order": 30,
+   "do": "Pick which songs go. Claude made the list, but deleting is your call.",
+   "mins": 20,
+   "where": "Z240",
+   "about": "A review of every YARG song: 61 to delete, 43 that could go either way, plus duplicates.",
+   "readyAt": "2026-12-21T22:47:01Z"
+  },
+  "homebox|Jellyfin on the Roku": {
+   "order": 50,
+   "do": "Add the Jellyfin app to the Roku and play a movie.",
+   "mins": 5,
+   "where": "The Roku TV",
+   "about": "How movies from the HomeBox get to a TV with no DVD player.",
+   "readyAt": "2026-12-21T22:47:01Z"
+  },
+  "flag-hub|Flag card on your phone": {
+   "order": 1,
+   "do": "Try the new two-finger hold on your iPhone.",
+   "mins": 1,
+   "where": "iPhone",
+   "about": "iPhones keep the three-finger tap for themselves, so there's a new way in. Claude can't test on a real iPhone.",
+   "readyAt": "2026-12-21T22:47:01Z"
+  },
+  "flag-hub|Home screen widgets": {
+   "order": 10,
+   "do": "Paste the new code into your Scriptable widgets.",
+   "mins": 8,
+   "where": "iPhone",
+   "open": "https://flag-hub.wills-steven02.workers.dev/#app/flag-hub",
+   "about": "Your old widgets still point at the old addresses. You asked for this one back once the Copy code button was built.",
+   "readyAt": "2026-12-21T22:47:01Z"
+  },
+  "retrobat-wizard|Setting up someone's drive": {
+   "order": 62,
+   "do": "Watch the first setup screen on a brand new drive.",
+   "mins": 5,
+   "where": "Their PC",
+   "waitFor": "The next time you set up a friend's or family member's drive.",
+   "about": "New drives download your art and intros by themselves now.",
+   "readyAt": "2026-12-21T22:47:01Z"
+  },
+  "claude-os|Music on the desk iPhone": {
+   "order": 60,
+   "do": "Open the new address on the desk iPhone and connect Spotify.",
+   "mins": 5,
+   "where": "Desk iPhone",
+   "open": "https://flag-hub.wills-steven02.workers.dev/os/",
+   "waitFor": "Claude OS is paused. Do this when you put the desk iPhone back up.",
+   "about": "The desk display moved to a new address, so Spotify has to be connected once there.",
+   "readyAt": "2026-12-21T22:47:01Z"
   }
  },
- "_about": "tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken, created, link?, tip? (one plain line of help)}. guides: keyed \"app|for\", one per group {order (lower shows first), tags (from: Start here, Quick, One-time setup, Airplane mode, At the PC, At the TV, Controller, Laptop, 2 phones, Takes 2 days, PC on overnight, Wait for night shift, Your call, At the desk), where, mins, about (what this is and why, 1-2 plain sentences), waitFor? (what has to happen first)}. Whenever you add steps, add or update the group's guide too, so he can test without asking."
+ "_about": "RULES: read night-shift/to-test-standard.md before adding anything. In short: only steps that need his hands or his decision, never something he'd notice by himself or that you can check yourself; at most 15 active in all. tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken|retired, created, tip? (one plain line of help), readyAt? (restarts the expiry clock), retiredAt?, retiredWhy?}. guides: keyed \"app|for\", required for every group {order (lower shows first), do (one plain sentence: what to do), mins (how long the whole group takes), where, about (why, for other Claudes), open? (link to the thing to test), waitFor? (what has to happen first: puts the group in Later, out of the bubble), readyAt?}. Steps expire by themselves after 21 days (90 in Later). Never delete a step: set status retired with a retiredWhy. tests-rules.js does the counting."
 }

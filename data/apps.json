@@ -1,5 +1,5 @@
 {
- "_about": "App library for the Flag Hub and night shift. state: on (normal), focus (look here first at every step), off (paused: don't build or look). lane: cloud or pc. labels: the flag labels that belong to this app. vision: what it's for, what it must never become, current priorities. Suggestions must tie back to the vision. denied: suggestions he turned down (never re-propose these). say: spoken nicknames the Siri inbox matches. otherSay: nicknames for labels that aren't apps. archived: true = retired on purpose (Dec 2026). Never work, suggest for, or follow up on it.",
+ "_about": "App library for the Flag Hub and night shift. state: on (normal), focus (look here first at every step), off (paused: don't build or look). lane: cloud or pc. labels: the flag labels that belong to this app. vision: what it's for, what it must never become, current priorities. Suggestions must tie back to the vision. denied: suggestions he turned down (never re-propose these). say: spoken nicknames the Siri inbox matches. otherSay: nicknames for labels that aren't apps. archived: true = retired on purpose (Dec 2026). Never work, suggest for, or follow up on it. group: section on the PC page (doghouse, retrobat, homebox), at: its place there. parts: pieces of an app with their own tile {id, name, glyph, group, at, url?, label?}; a flag for one keeps the parent's label plus part: \"<name>\". hidden: true = no tile (the flags stay).",
  "apps": [
   {
    "id": "study-decks",
@@ -253,6 +253,18 @@
    },
    "say": [
     "wizard"
+   ],
+   "group": "retrobat",
+   "at": 2,
+   "parts": [
+    {
+     "id": "rw-site",
+     "name": "Wizard website",
+     "glyph": "globe",
+     "group": "retrobat",
+     "at": 3,
+     "url": "https://feirzen.github.io/retrobat-wizard/"
+    }
    ]
   },
   {
@@ -287,7 +299,9 @@
      "text": "For your Wii remotes flag: I compare the real and third-party remotes and nunchucks that pair well with Dolphin in RetroBat (and which ones lag), with links and prices.",
      "at": "2026-11-23T15:49:55.782Z"
     }
-   ]
+   ],
+   "group": "retrobat",
+   "at": 1
   },
   {
    "id": "homebox",
@@ -318,6 +332,109 @@
     "movie server",
     "jellyseerr",
     "homepage"
+   ],
+   "group": "homebox",
+   "at": 1,
+   "parts": [
+    {
+     "id": "dh-doghouse",
+     "name": "Ruby's Doghouse",
+     "glyph": "paw",
+     "group": "doghouse",
+     "at": 1
+    },
+    {
+     "id": "dh-classics",
+     "name": "Classics",
+     "glyph": "blocks",
+     "group": "doghouse",
+     "at": 2
+    },
+    {
+     "id": "dh-lyrics",
+     "name": "Lyric maker",
+     "glyph": "lyric",
+     "group": "doghouse",
+     "at": 3
+    },
+    {
+     "id": "dh-storybook",
+     "name": "Storybook maker",
+     "glyph": "book",
+     "group": "doghouse",
+     "at": 4
+    },
+    {
+     "id": "dh-jam",
+     "name": "Jam games",
+     "glyph": "guitar",
+     "group": "doghouse",
+     "at": 5
+    },
+    {
+     "id": "dh-guide",
+     "name": "Guide menu",
+     "glyph": "menu",
+     "group": "doghouse",
+     "at": 6
+    },
+    {
+     "id": "dh-mouse",
+     "name": "Couch mouse",
+     "glyph": "mouse",
+     "group": "doghouse",
+     "at": 7
+    },
+    {
+     "id": "dh-looks",
+     "name": "Looks and idle",
+     "glyph": "brush",
+     "group": "doghouse",
+     "at": 8
+    },
+    {
+     "id": "dh-time",
+     "name": "Screen time",
+     "glyph": "clock",
+     "group": "doghouse",
+     "at": 9
+    },
+    {
+     "id": "dh-flags",
+     "name": "PC flag dock",
+     "glyph": "flag",
+     "group": "doghouse",
+     "at": 10
+    },
+    {
+     "id": "hb-jellyfin",
+     "name": "Jellyfin",
+     "glyph": "film",
+     "group": "homebox",
+     "at": 2,
+     "label": "Jellyfin"
+    },
+    {
+     "id": "hb-books",
+     "name": "Audiobookshelf",
+     "glyph": "phones",
+     "group": "homebox",
+     "at": 3
+    },
+    {
+     "id": "hb-backups",
+     "name": "Backups",
+     "glyph": "safe",
+     "group": "homebox",
+     "at": 4
+    },
+    {
+     "id": "hb-gobox",
+     "name": "Go-Box",
+     "glyph": "drive",
+     "group": "homebox",
+     "at": 5
+    }
    ]
   },
   {
@@ -390,7 +507,10 @@
    },
    "say": [
     "blueprints"
-   ]
+   ],
+   "archived": true,
+   "hidden": true,
+   "archivedNote": "Dec 21, 2026: has its own app and flag hub, so its tile is gone from here."
   },
   {
    "id": "trip-board",
