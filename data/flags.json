@@ -2541,11 +2541,12 @@
      "r": 0.07
     }
    ],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-21T09:52:00Z",
    "flagIds": [
     "fmxqqxqhr"
-   ]
+   ],
+   "decidedAt": "2026-12-21T15:02:37.874Z"
   },
   {
    "id": "n1221gesture",
