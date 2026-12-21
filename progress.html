@@ -92,6 +92,7 @@ h2 { font-family: var(--fd); font-size: 13px; letter-spacing: .08em; text-transf
   <div class="filters" id="filters" role="group" aria-label="Show"></div>
   <div id="list"><p class="msg">Loading…</p></div>
 </div>
+<script src="tests-rules.js?v=1"></script>
 <script>
 (function () {
   'use strict';
@@ -126,7 +127,7 @@ h2 { font-family: var(--fd); font-size: 13px; letter-spacing: .08em; text-transf
     const f = flags.filter((x) => x.status === 'open' && labs.includes(x.project) && x.kind !== 'concept').length;
     const w = props.filter((x) => x.status === 'waiting' && labs.includes(x.project)).length;
     const groups = p.testGroups;
-    const t = tests.filter((x) => x.status === 'open' && (groups ? groups.includes(x.app + '|' + x.for) : (x.app === (p.app || p.id)))).length;
+    const t = tests.filter((x) => (groups ? groups.includes(x.app + '|' + x.for) : (x.app === (p.app || p.id)))).length;
     return { f, w, t };
   }
   function card(p, i) {
@@ -164,7 +165,7 @@ h2 { font-family: var(--fd); font-size: 13px; letter-spacing: .08em; text-transf
     const act = P.filter((p) => p.stage !== 'paused');
     const you = P.filter((p) => p.who === 'you' || counts(p).w > 0).length;
     const night = P.filter((p) => p.who === 'night').length;
-    const tst = tests.filter((t) => t.status === 'open').length;
+    const tst = tests.length;
     $('#sum').innerHTML = `<button class="you ${filt === 'you' ? 'on' : ''}" data-f="you"><b>${you}</b><span>your move</span></button>
       <button class="night" data-f="all"><b>${night}</b><span>night shift has it</span></button>
       <a class="test" href="tests.html" style="text-decoration:none"><button tabindex="-1" style="width:100%;height:100%"><b>${tst}</b><span>steps to test</span></button></a>`;
@@ -181,7 +182,7 @@ h2 { font-family: var(--fd); font-size: 13px; letter-spacing: .08em; text-transf
   async function load() {
     try {
       const [pr, fl, ts, ap] = await Promise.all([getFile('data/progress.json'), getFile('data/flags.json'), getFile('data/tests.json'), getFile('data/apps.json')]);
-      P = (pr && pr.projects) || []; flags = (fl && fl.flags) || []; props = (fl && fl.proposals) || []; tests = (ts && ts.tests) || [];
+      P = (pr && pr.projects) || []; flags = (fl && fl.flags) || []; props = (fl && fl.proposals) || []; tests = ts ? ToTest.active(ts) : [];   /* only steps that need him now, same as the To test page */
       ((ap && ap.apps) || []).forEach((a) => { apps[a.id] = a; });
       render();
     } catch (e) {

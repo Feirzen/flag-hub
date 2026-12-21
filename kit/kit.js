@@ -23,12 +23,15 @@
   const REPO = "Feirzen/flag-hub";
   /* Flags-only mode for apps that already have their own look:
      data-look="off"  -> never touches the app's colors, no Look panel
+     data-look="follow" -> a side page (like To test) wears whatever look was picked on the main page of the same site,
+                         the exact Chameleon colors included, and changes along with it. No picker of its own.
      data-gear="off"  -> no gear; a small flag button sits bottom-left instead
                          (data-button="off" hides it when the app has its own flag entry)
      data-longpress   -> "on" brings back long-press (phone) and right-click (computer) to plant a flag.
                          Off by default: Plant a flag and Aim in the gear do the job without getting in the way. */
   const opt = k => (me && me.dataset[k]) || "";
   const LOOK = opt("look") !== "off";
+  const FOLLOW = opt("look") === "follow";
   const GEAR = opt("gear") !== "off";
   /* Public copies of an app (<app>-public.….workers.dev) are for other people: Look only, never flags. */
   const PUBLIC = /^[a-z0-9-]+-public\./i.test(location.hostname) || opt("flags") === "off";
@@ -121,9 +124,12 @@
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(look)); } catch (e) {} };
   let current = null;
   const listeners = [];
+  const NOWKEY = "fk.now";   /* the colors on screen right now, so a follow page can match an unlocked Chameleon */
+  const chamNow = () => { try { const p = JSON.parse(localStorage.getItem(NOWKEY) || "null"); return p && p.vars && p.vars.bg ? p : null; } catch (e) { return null; } };
 
   function paint(p) {
     current = p;
+    if (!FOLLOW && look.theme === "chameleon") { try { localStorage.setItem(NOWKEY, JSON.stringify(p)); } catch (e) {} }
     const r = document.documentElement;
     VARS.forEach(v => r.style.setProperty("--" + v, p.vars[v]));
     r.dataset.theme = look.theme;
@@ -147,7 +153,7 @@
   }
   function reroll() {
     if (ADAPT) { if (cur().theme === "chameleon" && !cur().locked && ADAPT.reroll) ADAPT.reroll(); return; }
-    if (!LOOK) return;
+    if (!LOOK || FOLLOW) return;
     if (look.theme !== "chameleon" || look.lock) return;
     paint(makeCham(look.tone));
   }
@@ -157,7 +163,13 @@
   function newColors() { if (ADAPT) { if (cur().locked && ADAPT.lock) ADAPT.lock(false); ADAPT.reroll && ADAPT.reroll(); syncUI(); return; } if (look.lock) { look.lock = null; save(); } paint(makeCham(look.tone)); syncUI(); }
 
   /* paint before anything shows (no flash) */
-  if (LOOK && !ADAPT) { if (look.theme === "chameleon") paint(look.lock || makeCham(look.tone)); else paint(FIXED[look.theme]); }
+  const firstPaint = () => { if (look.theme === "chameleon") paint(look.lock || (FOLLOW && chamNow()) || makeCham(look.tone)); else paint(FIXED[look.theme]); };
+  if (LOOK && !ADAPT) firstPaint();
+  if (FOLLOW) {
+    const again = () => { try { Object.assign(look, { theme: "dark", tone: "any", lock: null }, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {} if (!FIXED[look.theme] && look.theme !== "chameleon") look.theme = "dark"; firstPaint(); };
+    addEventListener("storage", e => { if (e.key === KEY || e.key === NOWKEY) again(); });   /* changed in another tab */
+    addEventListener("pageshow", e => { if (e.persisted) again(); });                          /* came back with the Back button */
+  }
 
   /* ---------- icons ---------- */
   const SV = (d, w) => `<svg width="${w || 18}" height="${w || 18}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;

@@ -5,10 +5,10 @@ Home base for flags across every app and project, plus the shared kit every app 
 - **Flag Hub:** https://feirzen.github.io/flag-hub/ (raise flags for any project, night shift switch, approve or deny proposals)
 - **data/flags.json:** every flag, proposal, and night shift run. The Hub, the kit, and the night shift all read and write this file.
 - **App flags:** with the device connected (key saved once in the Hub), flags from any app go straight into data/flags.json. Without it, they open a filled-in GitHub Issue labeled `flag`.
-- **data/apps.json:** the app library. Each app's state (on, focus, paused), lane (cloud or PC), labels, north-star vision, and suggestions he turned down. Edited from the Apps tab in the Hub.
+- **data/apps.json:** the app library. Each app's state (on, focus, paused), lane (cloud or PC), labels, north-star vision, and suggestions he turned down. Edited from the Apps tab in the Hub. `group` puts an app in a section of the PC page (doghouse, retrobat, homebox), and `parts` gives pieces of it their own tile. A flag for a part keeps the parent's label plus `part`.
 - **Suggestions:** concept flags (kind `concept`, purple) that only Claude creates. Plant one and it becomes a normal flag; turn it down and it's remembered in apps.json so it never comes back.
 - **data/progress.json + progress.html:** the Progress board. One card per project (stage, where it stands, next step, whose move). Open flags, waiting proposals and tests are counted live. Any Claude that changes a project updates its card in the same commit.
-- **data/tests.json + tests.html:** the To test list. Every group has a `guides` entry (what it is, where, how long, tags) so steps make sense without asking.
+- **data/tests.json + tests.html:** the To test list. Only things that need his hands or his decision, 15 at most. Read `night-shift/to-test-standard.md` before adding a step. `tests-rules.js` decides what counts (active, Later, expired) for the page, the Progress board and the Hub's bubble.
 - **status.json:** what the Scriptable widget and Claude OS read (mode, open flags, waiting proposals, last run).
 - **Claude OS:** https://feirzen.github.io/flag-hub/os/ (desk display on the old iPhone: clock, weather, the day, timers, alarms, flags, and a message board). Personal data in `os/data/` is locked so only the phone can read it. Tasks post to it with `os/POSTING.md`.
 
@@ -23,7 +23,7 @@ One line before `</body>` in any app:
 
 It adds the settings gear (top right) with:
 - **Look:** Light, Dark, Sepia, Chameleon. When Chameleon is on, the gecko token sits next to the gear: tap it for new colors, tap its lock to freeze.
-- **Flags (no button on the page, since Dec 11 2026):** press **Ctrl+Alt+F** (computer) or tap with **three fingers** (phone, iPad) to open a small flag card. Drag it anywhere; it remembers its spot for each app. It has Flag (tap the exact thing), Feedback (about the app as a whole), a list of this app's open and recently done flags, and X (or Esc). `Kit.flag.menu()` / `Kit.flag.card()` open it from an app's own button. Public copies never show it.
+- **Flags (no button on the page, since Dec 11 2026):** press **Ctrl+Alt+F** (computer) or **hold two fingers still** for a second (phone, iPad) to open a small flag card. Drag it anywhere; it remembers its spot for each app. It has Flag (tap the exact thing), Feedback (about the app as a whole), a list of this app's open and recently done flags, and X (or Esc). `Kit.flag.menu()` / `Kit.flag.card()` open it from an app's own button. Public copies never show it.
 - **Shared hotkey with the HomeBox PC tray tool (planned):** the tray flag planter also uses Ctrl+Alt+F, but it must let the key through when Chrome or Edge is in front, so a web app's own card handles it (it knows the exact element). Outside the browser, the tray tool takes it.
 
 Apps color themselves with these CSS variables:
