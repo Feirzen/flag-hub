@@ -3,7 +3,7 @@
    - Settings gear (top right) that rolls out a tray
    - Look panel: Light / Dark / Sepia / Chameleon
    - Gecko token (top bar) when Chameleon is on: tap = new colors, lock = freeze
-   - Flags: Ctrl+Alt+F (or a three-finger tap on a phone or iPad) opens a small flag card you can drag
+   - Flags: Ctrl+Alt+F (or a two-finger hold or three-finger tap on a phone or iPad) opens a small flag card you can drag
      anywhere: plant a flag, send general feedback, or see this app's flags. No buttons on the page.
 
    Add to any app, right before </body>:
@@ -650,7 +650,7 @@
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 
-  /* ---------- the flag card (2026-12-11): Ctrl+Alt+F, or a three-finger tap on touch screens ----------
+  /* ---------- the flag card (2026-12-11): Ctrl+Alt+F, or a two-finger hold / three-finger tap on touch screens ----------
      A small card you can drag anywhere (it remembers its spot for each app): plant a flag, general feedback,
      this app's flags, close. Hidden until asked for, so it never sits on top of an app's own look. */
   let dock = null, list = null;
@@ -729,11 +729,26 @@
     if (e.ctrlKey && e.altKey && !e.shiftKey && !e.metaKey && (e.code === "KeyF" || (e.key || "").toLowerCase() === "f")) { e.preventDefault(); e.stopPropagation(); openDock(); return; }
     if (e.key === "Escape" && dock && !sheet && !planting) { list ? closeList() : closeDock(); }
   }, true);
-  /* three fingers tapping together (and lifting quickly, without moving) opens or closes the card on a phone or iPad */
+  /* three fingers tapping together (and lifting quickly, without moving) opens or closes the card on a phone or iPad.
+     iPhone often keeps a three-finger tap for its own Undo/Paste bar and cancels the touch instead of ending it,
+     so a quick cancel counts too. */
   let tri = null;
   document.addEventListener("touchstart", e => { if (e.touches.length === 3) tri = { t: Date.now(), xy: [...e.touches].map(p => [p.clientX, p.clientY]) }; else if (e.touches.length > 3) tri = null; }, { passive: true });
   document.addEventListener("touchmove", e => { if (tri && [...e.touches].some((p, i) => tri.xy[i] && Math.hypot(p.clientX - tri.xy[i][0], p.clientY - tri.xy[i][1]) > 24)) tri = null; }, { passive: true });
   document.addEventListener("touchend", e => { if (tri && e.touches.length === 0) { const ok = Date.now() - tri.t < 450; tri = null; if (ok) openDock(); } }, { passive: true });
+  document.addEventListener("touchcancel", () => { if (tri) { const ok = Date.now() - tri.t < 600; tri = null; if (ok) openDock(); } }, { passive: true });
+  /* (2026-12-21) the sure way on a phone: hold two fingers still on the screen for a moment */
+  let duo = null;
+  function duoOff() { if (duo) { clearTimeout(duo.timer); duo = null; } }
+  document.addEventListener("touchstart", e => {
+    duoOff();
+    if (PUBLIC || e.touches.length !== 2 || e.target.closest("input,textarea,select,[contenteditable]")) return;
+    duo = { xy: [...e.touches].map(p => [p.clientX, p.clientY]) };
+    duo.timer = setTimeout(() => { duo = null; if (navigator.vibrate) navigator.vibrate(15); openDock(); }, 600);
+  }, { passive: true });
+  document.addEventListener("touchmove", e => { if (duo && [...e.touches].some((p, i) => duo.xy[i] && Math.hypot(p.clientX - duo.xy[i][0], p.clientY - duo.xy[i][1]) > 14)) duoOff(); }, { passive: true });
+  document.addEventListener("touchend", duoOff, { passive: true });
+  document.addEventListener("touchcancel", duoOff, { passive: true });
 
   /* long-press (phone) and right-click (computer) plant a flag right there */
   let lp = null, lpXY = null;
