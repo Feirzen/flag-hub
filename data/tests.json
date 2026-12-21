@@ -1577,10 +1577,10 @@
    "app": "retrobat-wizard",
    "lane": "pc",
    "for": "Wizard 3.6: ready for everyone?",
-   "step": "On your own drive, open the Wizard, press Update now, and download one small game. If both work, tap the green note button here and write \"move 3.6 to Stable\".",
+   "step": "On your own drive, open the Wizard, press Update now, and download one small game. Then press PLAY, quit RetroBat, and the Wizard pops back up. If it all works, tap the green note button here and write \"move 3.6.1 to Stable\".",
    "status": "open",
    "created": "2026-12-11T17:05:00Z",
-   "tip": "If it says you're up to date on 3.5.1, set the drive to Dev in the Admin tab first."
+   "tip": "It should offer 3.6.1. If it says you're up to date on 3.5.1, set the drive to Dev in the Admin tab first."
   },
   {
    "id": "t1212c1",
@@ -3448,7 +3448,7 @@
   "retrobat-wizard|Wizard 3.6: ready for everyone?": {
    "order": 10,
    "do": "Update your own drive, then make the call on sending 3.6 to everyone.",
-   "mins": 5,
+   "mins": 8,
    "where": "Z240",
    "about": "3.6 lets the Wizard repo go private without breaking friends' drives. Only drives set to Dev get it until you say go.",
    "readyAt": "2026-12-21T22:47:01Z"
