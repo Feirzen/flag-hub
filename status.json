@@ -3,10 +3,10 @@
  "openFlags": 29,
  "waiting": 0,
  "lastRun": {
-  "at": "2026-12-22T09:15:00Z",
-  "summary": "Shipped bad luck in the tower and filed your Doghouse controller note for the PC; nothing else on the Cloud lane was workable tonight."
+  "at": "2026-12-22T10:23:00Z",
+  "summary": "Fixed the Doghouse reopening a game right after you close it with Select + Start, because the A you pressed to confirm was still held when it came back."
  },
- "updated": "2026-12-22T09:15:00Z",
+ "updated": "2026-12-22T10:23:00Z",
  "suggestions": 5,
  "pcMode": "medium"
 }
