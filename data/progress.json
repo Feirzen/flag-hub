@@ -146,10 +146,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "Dec 21: the dark brazier room and the three-in-a-row statue hall are live. Waiting on you: bad luck in the tower (PR 42).",
-   "next": "Try the new To test steps, look at PR 42 in the Hub, and read notes/fmxw4u8ql.md (what helped on your exams).",
+   "status": "Dec 22: bad luck in the tower is live: the witch's trinket and vampire bites, on top of the dark brazier room and statue hall.",
+   "next": "Play a few floors past floor 3 and see if the bad luck feels fair. Flag it if it's too mean.",
    "who": "you",
-   "updated": "2026-12-21T09:52:00Z",
+   "updated": "2026-12-22T09:15:00Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"

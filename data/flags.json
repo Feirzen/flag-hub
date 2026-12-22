@@ -47,7 +47,7 @@
    "project": "Study Decks",
    "text": "I'd love a couple bad luck things that could happen, like you find a cool item or something, and if you take it a whitch curses you with 1/2 your mana for the rest of the floor, or until you can find a remedy. Maybe some enemies have vampiric abilities that if they hit you your HP permanently decreases until you find lesser rememdies, or stuff like that idk. fun little setbacks that just make you show your mettle after you already get OP with crazy boons and stuff",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "app",
    "created": "2026-12-16T23:13:11.775Z",
    "where": {
@@ -57,7 +57,9 @@
     "says": null,
     "screen": "1536x864 computer",
     "look": "dark"
-   }
+   },
+   "resolvedAt": "2026-12-22T09:15:00Z",
+   "resolution": "Shipped: some floors now have the witch's trinket (sure rare boon, but half charge until you find the moonpetal), and from floor 3 some foes are vampires that drain max HP, with garlic in chests to win some back."
   },
   {
    "id": "fmxqqv7ce",
@@ -1717,6 +1719,17 @@
    "why": "Moves your oldest 3DS to-do forward the way you like: Claude does the setup, you just plug in.",
    "source": "night shift",
    "created": "2026-12-21T09:52:00Z"
+  },
+  {
+   "id": "s20261221230749",
+   "project": "HomeBox",
+   "part": "Ruby's Doghouse",
+   "text": "On the Doghouse, the controller drives two things at once: after I open Settings and pick a section, the cursor moves in Settings and in the game list behind it, so I accidentally start games. Then Select + Start to close the game also moves the Doghouse menu, so it keeps clicking and reopening. Controller input should only go to whatever is in front.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "On the doghouse every time I click the settings button and then click any of the sections of the settings and then makes it so that I can also move the cursor on the settings as well as on the selection of the games and then I accidentally opened a game and then it's also when I'm trying to close the game when I press both select and start at the same time it makes it so I can move that one as well as the doghouse menu where I'm selecting one so I'm trying to click out of a game because I accidentally started it and then it clicked it again over and over etc.",
+   "created": "2026-12-22T06:07:49Z"
   }
  ],
  "proposals": [
@@ -2547,12 +2560,13 @@
      "r": 0.07
     }
    ],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-21T09:52:00Z",
    "flagIds": [
     "fmxqqxqhr"
    ],
-   "decidedAt": "2026-12-21T15:02:37.874Z"
+   "decidedAt": "2026-12-21T15:02:37.874Z",
+   "shippedAt": "2026-12-22T09:15:00Z"
   },
   {
    "id": "n1221gesture",
@@ -2590,13 +2604,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-30T08:58:00Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Quiet night: nothing approved or sent back and no open Cloud fixes to work; the instant-flags proposal still merges cleanly and is waiting for you.",
-   "items": []
-  },
   {
    "at": "2026-12-01T08:57:27Z",
    "lane": "cloud",
@@ -3233,6 +3240,19 @@
    "mode": "medium",
    "summary": "Nothing to work on the PC tonight: no open fix flags, and the Wizard video kit is still waiting on your clips.",
    "items": []
+  },
+  {
+   "at": "2026-12-22T09:15:00Z",
+   "lane": "cloud",
+   "mode": "medium",
+   "summary": "Shipped bad luck in the tower and filed your Doghouse controller note for the PC; nothing else on the Cloud lane was workable tonight.",
+   "items": [
+    {
+     "kind": "merged",
+     "project": "Study Decks",
+     "text": "The witch's trinket and vampire bites are live in the tower (PR 42)."
+    }
+   ]
   }
  ],
  "digestAt": "2026-11-10T08:58:58Z",

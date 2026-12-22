@@ -892,10 +892,12 @@
    "app": "claude-os",
    "lane": "cloud",
    "for": "Music on the desk iPhone",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-10T17:43:28Z",
    "step": "Make sure the desk iPhone is on the new address (flag-hub.wills-steven02.workers.dev/os/) and Spotify shows as connected in Settings > Music.",
-   "tip": "If Spotify says \"Invalid redirect URI\" when you connect: on developer.spotify.com open your app > Settings > Redirect URIs, add https://flag-hub.wills-steven02.workers.dev/os/ and Save, then connect again."
+   "tip": "If Spotify says \"Invalid redirect URI\" when you connect: on developer.spotify.com open your app > Settings > Redirect URIs, add https://flag-hub.wills-steven02.workers.dev/os/ and Save, then connect again.",
+   "retiredAt": "2026-12-22T09:15:00Z",
+   "retiredWhy": "Claude OS is archived, so this desk iPhone step no longer applies."
   },
   {
    "id": "t079",
@@ -1413,9 +1415,11 @@
    "lane": "cloud",
    "for": "Casey demo",
    "step": "Tap Scheduler, then Auto-fill January, and look it over. If you like it, share the page with Casey from its Share menu.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-11T06:00:00Z",
-   "tip": "It has coworkers' first names and shifts, so share it only with Casey, not as a public link."
+   "tip": "It has coworkers' first names and shifts, so share it only with Casey, not as a public link.",
+   "retiredAt": "2026-12-22T09:15:00Z",
+   "retiredWhy": "Scribe Scheduler is paused, so this demo step can wait until it's back on."
   },
   {
    "id": "t127",
