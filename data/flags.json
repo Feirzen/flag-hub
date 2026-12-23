@@ -1726,10 +1726,36 @@
    "part": "Ruby's Doghouse",
    "text": "On the Doghouse, the controller drives two things at once: after I open Settings and pick a section, the cursor moves in Settings and in the game list behind it, so I accidentally start games. Then Select + Start to close the game also moves the Doghouse menu, so it keeps clicking and reopening. Controller input should only go to whatever is in front.",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "siri",
    "heard": "On the doghouse every time I click the settings button and then click any of the sections of the settings and then makes it so that I can also move the cursor on the settings as well as on the selection of the games and then I accidentally opened a game and then it's also when I'm trying to close the game when I press both select and start at the same time it makes it so I can move that one as well as the doghouse menu where I'm selecting one so I'm trying to click out of a game because I accidentally started it and then it clicked it again over and over etc.",
-   "created": "2026-12-22T06:07:49Z"
+   "created": "2026-12-22T06:07:49Z",
+   "resolvedAt": "2026-12-22T10:23:00Z",
+   "resolution": "When the Doghouse comes back to the front (a game or app just closed), it now ignores any buttons still held until you let go, so the A from \"Yes, close it\" can't reopen the app and Start can't pop Settings open. If the Settings plus game list double move still happens, mark its To test step broken. Undo: 1a2d75a"
+  },
+  {
+   "id": "s20261222075522",
+   "project": "RetroBat Wizard",
+   "text": "Double-check that every RetroBat game has an accurate player count (including the 5+ players ones you added), and add a button in the Wizard that lists any games missing a player count, so you can copy the list over or Claude can fill them in.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "I would like you to triple check on the Retrobat set up all of the games player account because I've added more games since then and so I would love to doublecheck that all of the games have an accurate player account and maybe we can add a button in the wizard that can check if any of them don't have a player account that you created for them / Continuation of last flag this is for the player accounts I would wanna but I could open a list of all of the games that don't have a player account because you haven't added one yet and then I can just copy and paste that over to you or you can fix it and then update it and you're backend and then when I press the button nothing comes up after that I added a 5+ player account in there so I would love for you to be able to doublecheck if that's all accurate",
+   "created": "2026-12-22T14:55:22Z",
+   "note": "Night shift: your two Siri notes (7:55 and 7:56) were one request, so they're filed together here. \"Player account\" read as player count."
+  },
+  {
+   "id": "c1223resume",
+   "project": "Music Space",
+   "kind": "concept",
+   "status": "open",
+   "text": "Pick up where you left off: a small strip at the top of Practice that reopens the last tool you used, with the same chords, tempo or song you had set",
+   "detail": "One tap gets you back to Chord Flash with your picked chords or the metronome at your tempo, instead of setting it up again each time you grab the guitar.",
+   "size": "S",
+   "cost": "a small piece of a light night",
+   "why": "Smoother practice flows on the phone, and fewer taps between picking up the guitar and playing.",
+   "source": "night shift",
+   "created": "2026-12-23T08:57:00Z"
   }
  ],
  "proposals": [
@@ -2605,26 +2631,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-01T08:57:27Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Merged the instant-flags proposal you approved, so flags in the Hub now move the moment you tap.",
-   "items": [
-    {
-     "kind": "merged",
-     "project": "Flag Hub",
-     "text": "Flags move the instant you tap and save in the background."
-    }
-   ]
-  },
-  {
-   "at": "2026-12-02T08:56:00Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Quiet night: nothing approved or sent back, no new flags or Siri notes, and no open Cloud fixes to work.",
-   "items": []
-  },
-  {
    "at": "2026-12-03T08:57:00Z",
    "lane": "cloud",
    "mode": "light",
@@ -3251,6 +3257,32 @@
      "kind": "merged",
      "project": "Study Decks",
      "text": "The witch's trinket and vampire bites are live in the tower (PR 42)."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-22T10:23:00Z",
+   "lane": "pc",
+   "mode": "medium",
+   "summary": "Fixed the Doghouse reopening a game right after you close it with Select + Start, because the A you pressed to confirm was still held when it came back.",
+   "items": [
+    {
+     "kind": "fixed",
+     "project": "HomeBox",
+     "text": "Buttons still held when you come back to the Doghouse no longer click or open anything."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-23T08:57:00Z",
+   "lane": "cloud",
+   "mode": "medium",
+   "summary": "Quiet night on the Cloud lane: filed your Siri note about RetroBat player counts for the PC and left one Music Space suggestion.",
+   "items": [
+    {
+     "kind": "suggested",
+     "project": "Music Space",
+     "text": "Pick up where you left off on the Practice tab."
     }
    ]
   }

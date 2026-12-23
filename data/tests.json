@@ -2868,8 +2868,10 @@
    "lane": "pc",
    "for": "LAN party build",
    "step": "Press Guide on the controller: the banner is about half the screen wide and easy to read from the couch.",
-   "status": "open",
-   "created": "2026-12-21T22:47:01Z"
+   "status": "retired",
+   "created": "2026-12-21T22:47:01Z",
+   "retiredAt": "2026-12-23T08:57:00Z",
+   "retiredWhy": "Something you'd see right away on the TV, so it doesn't need a test step."
   },
   {
    "id": "t154",
@@ -2904,8 +2906,10 @@
    "lane": "pc",
    "for": "LAN party build",
    "step": "In RetroBat, look at the Jackbox packs: they line up in the right order.",
-   "status": "open",
-   "created": "2026-12-21T22:47:01Z"
+   "status": "retired",
+   "created": "2026-12-21T22:47:01Z",
+   "retiredAt": "2026-12-23T08:57:00Z",
+   "retiredWhy": "Something you'd see right away on the TV, so it doesn't need a test step."
   },
   {
    "id": "t158",
@@ -2916,6 +2920,46 @@
    "status": "open",
    "created": "2026-12-21T22:47:01Z",
    "tip": "If nothing happens, close the app all the way and open it once more so it gets the new version."
+  },
+  {
+   "id": "t1222held1",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "No double input after closing a game",
+   "step": "Open a game or the RetroBat Wizard from the Doghouse, press Select + Start, then press A on \"Yes, close it\" (once holding A for 2 seconds, once with a quick tap): the game stays closed and Settings does not pop open.",
+   "status": "open",
+   "created": "2026-12-22T10:23:00Z"
+  },
+  {
+   "id": "t1222held2",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "No double input after closing a game",
+   "step": "Do the same thing again, but just tap A quickly on \"Yes, close it\". The game should stay closed and Settings should not pop open.",
+   "status": "retired",
+   "created": "2026-12-22T10:23:00Z",
+   "retiredAt": "2026-12-23T08:57:00Z",
+   "retiredWhy": "Folded into the other two steps for this fix."
+  },
+  {
+   "id": "t1222held3",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "No double input after closing a game",
+   "step": "Right after that, move around and press A on a tile like normal. The Doghouse should respond right away.",
+   "status": "retired",
+   "created": "2026-12-22T10:23:00Z",
+   "retiredAt": "2026-12-23T08:57:00Z",
+   "retiredWhy": "Folded into the other two steps for this fix."
+  },
+  {
+   "id": "t1222held4",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "No double input after closing a game",
+   "step": "Open Settings, pick a section with A, then move around: only Settings moves, the game list behind it stays still and nothing launches.",
+   "status": "open",
+   "created": "2026-12-22T10:23:00Z"
   }
  ],
  "guides": {
@@ -3516,6 +3560,13 @@
    "waitFor": "Claude OS is paused. Do this when you put the desk iPhone back up.",
    "about": "The desk display moved to a new address, so Spotify has to be connected once there.",
    "readyAt": "2026-12-21T22:47:01Z"
+  },
+  "homebox|No double input after closing a game": {
+   "order": 20,
+   "do": "Close a game with Select + Start and check nothing reopens, then check Settings moves by itself.",
+   "mins": 3,
+   "where": "Ruby's Doghouse at the TV, with a controller",
+   "about": "PC run 2026-12-22 fix for held buttons carrying over after a game closes (flag s20261221230749). Mark broken if the double input still happens."
   }
  },
  "_about": "RULES: read night-shift/to-test-standard.md before adding anything. In short: only steps that need his hands or his decision, never something he'd notice by himself or that you can check yourself; at most 15 active in all. tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken|retired, created, tip? (one plain line of help), readyAt? (restarts the expiry clock), retiredAt?, retiredWhy?}. guides: keyed \"app|for\", required for every group {order (lower shows first), do (one plain sentence: what to do), mins (how long the whole group takes), where, about (why, for other Claudes), open? (link to the thing to test), waitFor? (what has to happen first: puts the group in Later, out of the bubble), readyAt?}. Steps expire by themselves after 21 days (90 in Later). Never delete a step: set status retired with a retiredWhy. tests-rules.js does the counting."
