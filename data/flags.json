@@ -1738,7 +1738,7 @@
    "project": "RetroBat Wizard",
    "text": "Double-check that every RetroBat game has an accurate player count (including the 5+ players ones you added), and add a button in the Wizard that lists any games missing a player count, so you can copy the list over or Claude can fill them in.",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "siri",
    "heard": "I would like you to triple check on the Retrobat set up all of the games player account because I've added more games since then and so I would love to doublecheck that all of the games have an accurate player account and maybe we can add a button in the wizard that can check if any of them don't have a player account that you created for them / Continuation of last flag this is for the player accounts I would wanna but I could open a list of all of the games that don't have a player account because you haven't added one yet and then I can just copy and paste that over to you or you can fix it and then update it and you're backend and then when I press the button nothing comes up after that I added a 5+ player account in there so I would love for you to be able to doublecheck if that's all accurate",
    "created": "2026-12-22T14:55:22Z",
@@ -2627,23 +2627,25 @@
     }
    ],
    "shippedAt": "2026-12-21T22:47:01Z"
+  },
+  {
+   "id": "n1223players",
+   "project": "RetroBat Wizard",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Player counts: every game checked, plus a Check Player Counts button",
+   "summary": "252 games had no checked player count, so I filled in 240 and left 12 I wasn't sure about as ? (the 5+ shelf and your existing 427 counts all hold up). A new Check Player Counts button lists any game still missing one, ready to paste to Claude, plus the whole 5+ Players shelf.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1223players",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-23T20:17:00Z",
+   "flagIds": [
+    "s20261222075522"
+   ],
+   "note": "The counts file is a setting the night shift can copy in once approved (old one backed up first). The button is Wizard code, which ships through the retrobat-wizard repo's SHA-256 manifest, so a live chat adds it to ship-list.txt and publishes it (can ride with 3.5.2 / 3.6)."
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-03T08:57:00Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Quiet night: nothing approved or sent back, no new flags or Siri notes, and no open Cloud fixes to work.",
-   "items": []
-  },
-  {
-   "at": "2026-12-04T08:57:00Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Quiet night: nothing approved or sent back, no new flags or Siri notes, and no open Cloud fixes to work.",
-   "items": []
-  },
   {
    "at": "2026-12-05T08:54:00Z",
    "lane": "cloud",
@@ -3285,6 +3287,26 @@
      "text": "Pick up where you left off on the Practice tab."
     }
    ]
+  },
+  {
+   "at": "2026-12-23T20:17:00Z",
+   "lane": "pc",
+   "mode": "medium",
+   "summary": "Checked every RetroBat player count and built a proposal that fills in 240 missing ones and adds a button listing any still missing.",
+   "items": [
+    {
+     "kind": "proposed",
+     "project": "RetroBat Wizard",
+     "text": "Filled in player counts for 240 unchecked games and built a Check Player Counts button."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-24T08:54:00Z",
+   "lane": "cloud",
+   "mode": "medium",
+   "summary": "Quiet night on the Cloud lane: folded in the PC run's player counts proposal, and every open Cloud fix is still waiting on your answer or on repo access.",
+   "items": []
   }
  ],
  "digestAt": "2026-11-10T08:58:58Z",

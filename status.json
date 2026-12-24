@@ -1,12 +1,12 @@
 {
  "mode": "medium",
- "openFlags": 29,
- "waiting": 0,
+ "openFlags": 28,
+ "waiting": 1,
  "lastRun": {
-  "at": "2026-12-23T20:17:00Z",
-  "summary": "Checked every RetroBat player count and built a proposal that fills in 240 missing ones and adds a button listing any still missing."
+  "at": "2026-12-24T08:54:00Z",
+  "summary": "Quiet night on the Cloud lane: folded in the PC run's player counts proposal, and every open Cloud fix is still waiting on your answer or on repo access."
  },
- "updated": "2026-12-23T20:17:00Z",
+ "updated": "2026-12-24T08:54:00Z",
  "suggestions": 6,
  "pcMode": "medium"
 }
