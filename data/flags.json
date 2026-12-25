@@ -2637,12 +2637,13 @@
    "summary": "252 games had no checked player count, so I filled in 240 and left 12 I wasn't sure about as ? (the 5+ shelf and your existing 427 counts all hold up). A new Check Player Counts button lists any game still missing one, ready to paste to Claude, plus the whole 5+ Players shelf.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1223players",
    "images": [],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-23T20:17:00Z",
    "flagIds": [
     "s20261222075522"
    ],
-   "note": "The counts file is a setting the night shift can copy in once approved (old one backed up first). The button is Wizard code, which ships through the retrobat-wizard repo's SHA-256 manifest, so a live chat adds it to ship-list.txt and publishes it (can ride with 3.5.2 / 3.6)."
+   "note": "The counts file is a setting the night shift can copy in once approved (old one backed up first). The button is Wizard code, which ships through the retrobat-wizard repo's SHA-256 manifest, so a live chat adds it to ship-list.txt and publishes it (can ride with 3.5.2 / 3.6).",
+   "decidedAt": "2026-12-25T08:14:29.803Z"
   }
  ],
  "runs": [
