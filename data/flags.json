@@ -2647,13 +2647,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-05T08:54:00Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Quiet night: nothing approved or sent back, no new flags or Siri notes, and no open Cloud fixes to work.",
-   "items": []
-  },
-  {
    "at": "2026-12-06T09:00:00Z",
    "lane": "cloud",
    "mode": "light",
@@ -3306,6 +3299,13 @@
    "lane": "cloud",
    "mode": "medium",
    "summary": "Quiet night on the Cloud lane: folded in the PC run's player counts proposal, and every open Cloud fix is still waiting on your answer or on repo access.",
+   "items": []
+  },
+  {
+   "at": "2026-12-24T10:13:00Z",
+   "lane": "pc",
+   "mode": "medium",
+   "summary": "Nothing to work on the PC tonight: backups and servers are fine, the approved Wizard changes are waiting on a live chat, the video kit is still waiting on your clips, and the player counts proposal is waiting on you.",
    "items": []
   }
  ],
