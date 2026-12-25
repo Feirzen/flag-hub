@@ -422,10 +422,10 @@
    "area": "Doghouse",
    "stage": "testing",
    "purpose": "Your couch entertainment center: games, movies, music games and karaoke, built to share with family.",
-   "status": "Dec 25: build 26 is in place: the controller overhaul, and Field Journal redrawn in bold ink like Camp Map.",
-   "next": "Run Rebuild Doghouse, then the three Controller overhaul steps on To test.",
+   "status": "Dec 25: build 27 is in place: Classics doubled to 8 games with two-player, a new Game night tile, and Shelf and Big Tiles for every look.",
+   "next": "Run Rebuild Doghouse, then the four Controller overhaul steps on To test.",
    "who": "you",
-   "updated": "2026-12-25T16:20:00Z",
+   "updated": "2026-12-25T18:10:00Z",
    "labels": [
     "HomeBox"
    ],
@@ -460,6 +460,10 @@
     },
     {
      "t": "Coming tiles: Classics, Lyrics, Storybook",
+     "done": true
+    },
+    {
+     "t": "Two-player Classics + Game night",
      "done": true
     }
    ],

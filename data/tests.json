@@ -2880,8 +2880,10 @@
    "lane": "pc",
    "for": "LAN party build",
    "step": "Press the new Controllers button in the bar at the top of the Doghouse: it opens and matches the controllers you have on.",
-   "status": "open",
-   "created": "2026-12-21T22:47:01Z"
+   "status": "retired",
+   "created": "2026-12-21T22:47:01Z",
+   "retiredAt": "2026-12-25T18:10:00Z",
+   "retiredWhy": "Folded into t162, which needs both controllers to show up anyway."
   },
   {
    "id": "t155",
@@ -3024,6 +3026,16 @@
    "status": "open",
    "created": "2026-12-25T16:20:00Z",
    "tip": "B puts the keyboard away. Press Cancel after so the name doesn't change."
+  },
+  {
+   "id": "t162",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Controller overhaul",
+   "step": "With two controllers on, open Classics, Snake, 2 players, and press A on each one: both of you join, and each controller steers its own snake.",
+   "status": "open",
+   "created": "2026-12-25T18:10:00Z",
+   "tip": "If only one can join, press the Controllers button at the top of the Doghouse and check that both show up there."
   }
  ],
  "guides": {
@@ -3634,11 +3646,11 @@
   },
   "homebox|Controller overhaul": {
    "order": 1,
-   "do": "Double-click Rebuild Doghouse on the desktop first, then try these three with a controller.",
-   "mins": 5,
+   "do": "Double-click Rebuild Doghouse on the desktop first, then try these four with a controller.",
+   "mins": 7,
    "where": "TV with a controller",
-   "about": "Build 26 (Dec 25): one press does one thing in one place, one controller leads at a time, and the Field Journal look was redrawn. These three need real Windows and a real controller.",
-   "readyAt": "2026-12-25T16:20:00Z"
+   "about": "Builds 26 and 27 (Dec 25): one press does one thing in one place, Field Journal was redrawn, Classics has 8 games with real two-player, and Game night is new. These four need real Windows and real controllers.",
+   "readyAt": "2026-12-25T18:10:00Z"
   }
  },
  "_about": "RULES: read night-shift/to-test-standard.md before adding anything. In short: only steps that need his hands or his decision, never something he'd notice by himself or that you can check yourself; at most 15 active in all. tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken|retired, created, tip? (one plain line of help), readyAt? (restarts the expiry clock), retiredAt?, retiredWhy?}. guides: keyed \"app|for\", required for every group {order (lower shows first), do (one plain sentence: what to do), mins (how long the whole group takes), where, about (why, for other Claudes), open? (link to the thing to test), waitFor? (what has to happen first: puts the group in Later, out of the bubble), readyAt?}. Steps expire by themselves after 21 days (90 in Later). Never delete a step: set status retired with a retiredWhy. tests-rules.js does the counting."
