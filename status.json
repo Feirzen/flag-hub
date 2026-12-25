@@ -3,10 +3,10 @@
  "openFlags": 28,
  "waiting": 0,
  "lastRun": {
-  "at": "2026-12-25T08:55:31Z",
-  "summary": "Quiet night on the Cloud lane: nothing approved to merge, the Jam Index fixes still need the Dance-index repo added to the night shift, and the Study Decks progress flag is waiting on your answer."
+  "at": "2026-12-25T10:17:00Z",
+  "summary": "Copied in the approved player counts, so 240 more RetroBat games show a checked player count after your next PLAY, with one wrong count fixed along the way."
  },
- "updated": "2026-12-25T08:55:31Z",
+ "updated": "2026-12-25T10:17:00Z",
  "suggestions": 6,
  "pcMode": "heavy"
 }
