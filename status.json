@@ -1,12 +1,12 @@
 {
  "mode": "heavy",
  "openFlags": 28,
- "waiting": 1,
+ "waiting": 0,
  "lastRun": {
-  "at": "2026-12-24T10:13:00Z",
-  "summary": "Nothing to work on the PC tonight: backups and servers are fine, the approved Wizard changes are waiting on a live chat, the video kit is still waiting on your clips, and the player counts proposal is waiting on you."
+  "at": "2026-12-25T08:55:31Z",
+  "summary": "Quiet night on the Cloud lane: nothing approved to merge, the Jam Index fixes still need the Dance-index repo added to the night shift, and the Study Decks progress flag is waiting on your answer."
  },
- "updated": "2026-12-25T08:14:16.396Z",
+ "updated": "2026-12-25T08:55:31Z",
  "suggestions": 6,
  "pcMode": "heavy"
 }

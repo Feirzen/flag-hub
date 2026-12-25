@@ -2648,19 +2648,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-06T09:00:00Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Wrote your step-by-step Immich plan for the Z240, now that the new drive is in.",
-   "items": [
-    {
-     "kind": "fixed",
-     "project": "Big ideas",
-     "text": "Immich plan ready: backups first, install, phone backup, partner sharing (notes/c1123immich.md)."
-    }
-   ]
-  },
-  {
    "at": "2026-12-09T22:40:00Z",
    "lane": "pc",
    "mode": "light",
@@ -3307,6 +3294,13 @@
    "lane": "pc",
    "mode": "medium",
    "summary": "Nothing to work on the PC tonight: backups and servers are fine, the approved Wizard changes are waiting on a live chat, the video kit is still waiting on your clips, and the player counts proposal is waiting on you.",
+   "items": []
+  },
+  {
+   "at": "2026-12-25T08:55:31Z",
+   "lane": "cloud",
+   "mode": "heavy",
+   "summary": "Quiet night on the Cloud lane: nothing approved to merge, the Jam Index fixes still need the Dance-index repo added to the night shift, and the Study Decks progress flag is waiting on your answer.",
    "items": []
   }
  ],
