@@ -1,0 +1,53 @@
+{
+ "flags": {},
+ "newFlags": [],
+ "proposals": {
+  "n1223players": {
+   "note": "Counts file applied 2026-12-25 by the night shift (old file in R:\\HomeBox\\_nightshift\\backups\\n1223players\\player-counts.ini.before). The review caught one wrong count, so Going Commando is 1 instead of 1-4. Still approved: the Check Player Counts button needs a live chat to add it to ship-list.txt and publish (can ride with 3.5.2 / 3.6). Set shipped once that lands."
+  }
+ },
+ "runs": [
+  {
+   "at": "2026-12-25T10:17:00Z",
+   "lane": "pc",
+   "mode": "heavy",
+   "summary": "Copied in the approved player counts, so 240 more RetroBat games show a checked player count after your next PLAY, with one wrong count fixed along the way.",
+   "items": [
+    {
+     "kind": "shipped",
+     "project": "RetroBat Wizard",
+     "text": "240 more games now have checked player counts; the Check Player Counts button still waits on a live chat."
+    }
+   ]
+  }
+ ],
+ "tests": [
+  {
+   "id": "t1225pc1",
+   "app": "retrobat-wizard",
+   "lane": "pc",
+   "for": "Checked player counts for every game",
+   "step": "Press PLAY once, then in RetroBat open GameCube and look at Mario Party 4: it should say 1-4 players.",
+   "status": "open",
+   "created": "2026-12-25T10:17:00Z"
+  },
+  {
+   "id": "t1225pc2",
+   "app": "retrobat-wizard",
+   "lane": "pc",
+   "for": "Checked player counts for every game",
+   "step": "In PlayStation, Final Fantasy IX should now say 1-2 players.",
+   "status": "open",
+   "created": "2026-12-25T10:17:00Z"
+  },
+  {
+   "id": "t1225pc3",
+   "app": "retrobat-wizard",
+   "lane": "pc",
+   "for": "Checked player counts for every game",
+   "step": "Open the 5+ Players shelf: it should have the same party games as before, nothing new or missing.",
+   "status": "open",
+   "created": "2026-12-25T10:17:00Z"
+  }
+ ]
+}
