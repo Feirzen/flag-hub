@@ -422,10 +422,10 @@
    "area": "Doghouse",
    "stage": "testing",
    "purpose": "Your couch entertainment center: games, movies, music games and karaoke, built to share with family.",
-   "status": "Dec 21: the LAN party build is in place (Doghouse build 25 plus RetroBat touch-ups).",
-   "next": "Run Rebuild Doghouse, then the six LAN party steps on To test.",
+   "status": "Dec 25: build 26 is in place: the controller overhaul, and Field Journal redrawn in bold ink like Camp Map.",
+   "next": "Run Rebuild Doghouse, then the three Controller overhaul steps on To test.",
    "who": "you",
-   "updated": "2026-12-21T22:47:01Z",
+   "updated": "2026-12-25T16:20:00Z",
    "labels": [
     "HomeBox"
    ],
@@ -464,6 +464,7 @@
     }
    ],
    "testGroups": [
+    "homebox|Controller overhaul",
     "homebox|LAN party build",
     "homebox|Restore from Vault"
    ]
@@ -542,10 +543,10 @@
    "area": "Doghouse",
    "stage": "testing",
    "purpose": "Sets up and updates RetroBat on your drive and your friends' drives.",
-   "status": "3.6 (ready for a private repo) is merged. Tonight the PC night shift runs the tests and publishes it to Dev only.",
-   "next": "Tomorrow: check the run, then press Update now on your own drive.",
-   "who": "night",
-   "updated": "2026-12-10T18:00:00Z",
+   "status": "3.6.2 is on Dev: faster opening after you play, a Check Player Counts button, and the window fixes. Everyone else stays on 3.5.1.",
+   "next": "Press Update now in the Wizard on your own drive, then decide if it goes to everyone.",
+   "who": "you",
+   "updated": "2026-12-25T16:20:00Z",
    "app": "retrobat-wizard",
    "labels": [
     "RetroBat Wizard"
@@ -561,7 +562,7 @@
     },
     {
      "t": "3.6 on Dev",
-     "done": false
+     "done": true
     },
     {
      "t": "3.6 on Stable",

@@ -1581,10 +1581,11 @@
    "app": "retrobat-wizard",
    "lane": "pc",
    "for": "Wizard 3.6: ready for everyone?",
-   "step": "On your own drive, open the Wizard, press Update now, and download one small game. Then press PLAY, quit RetroBat, and the Wizard pops back up. If it all works, tap the green note button here and write \"move 3.6.1 to Stable\".",
+   "step": "On your own drive, open the Wizard, press Update now, and download one small game. Then press PLAY, quit RetroBat, and the Wizard pops back up. If it all works, tap the green note button here and write \"move 3.6.2 to Stable\".",
    "status": "open",
    "created": "2026-12-11T17:05:00Z",
-   "tip": "It should offer 3.6.1. If it says you're up to date on 3.5.1, set the drive to Dev in the Admin tab first."
+   "tip": "It should offer 3.6.2. If it says you're up to date on 3.5.1, set the drive to Dev in the Admin tab first.",
+   "readyAt": "2026-12-25T16:20:00Z"
   },
   {
    "id": "t1212c1",
@@ -2927,8 +2928,10 @@
    "lane": "pc",
    "for": "No double input after closing a game",
    "step": "Open a game or the RetroBat Wizard from the Doghouse, press Select + Start, then press A on \"Yes, close it\" (once holding A for 2 seconds, once with a quick tap): the game stays closed and Settings does not pop open.",
-   "status": "open",
-   "created": "2026-12-22T10:23:00Z"
+   "status": "retired",
+   "created": "2026-12-22T10:23:00Z",
+   "retiredAt": "2026-12-25T16:20:00Z",
+   "retiredWhy": "Folded into the new Controller overhaul steps, which test the same thing on the newer build."
   },
   {
    "id": "t1222held2",
@@ -2958,8 +2961,10 @@
    "lane": "pc",
    "for": "No double input after closing a game",
    "step": "Open Settings, pick a section with A, then move around: only Settings moves, the game list behind it stays still and nothing launches.",
-   "status": "open",
-   "created": "2026-12-22T10:23:00Z"
+   "status": "retired",
+   "created": "2026-12-22T10:23:00Z",
+   "retiredAt": "2026-12-25T16:20:00Z",
+   "retiredWhy": "Folded into the new Controller overhaul steps, which test the same thing on the newer build."
   },
   {
    "id": "t1225pc1",
@@ -2976,8 +2981,10 @@
    "lane": "pc",
    "for": "Checked player counts for every game",
    "step": "In PlayStation, Final Fantasy IX should now say 1-2 players.",
-   "status": "open",
-   "created": "2026-12-25T10:17:00Z"
+   "status": "retired",
+   "created": "2026-12-25T10:17:00Z",
+   "retiredAt": "2026-12-25T16:20:00Z",
+   "retiredWhy": "One player count check is enough; the Mario Party 4 step covers it."
   },
   {
    "id": "t1225pc3",
@@ -2985,8 +2992,38 @@
    "lane": "pc",
    "for": "Checked player counts for every game",
    "step": "Open the 5+ Players shelf: it should have the same party games as before, nothing new or missing.",
+   "status": "retired",
+   "created": "2026-12-25T10:17:00Z",
+   "retiredAt": "2026-12-25T16:20:00Z",
+   "retiredWhy": "One player count check is enough; the Mario Party 4 step covers it."
+  },
+  {
+   "id": "t159",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Controller overhaul",
+   "step": "Open any game's page, press Start for Settings, and move all around with the controller: only Settings moves, and closing it puts you back where you were.",
    "status": "open",
-   "created": "2026-12-25T10:17:00Z"
+   "created": "2026-12-25T16:20:00Z"
+  },
+  {
+   "id": "t160",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Controller overhaul",
+   "step": "With a game open, press Select + Start and pick \"Yes, close it\" with A: the game closes, and nothing in the Doghouse opens or moves by itself.",
+   "status": "open",
+   "created": "2026-12-25T16:20:00Z"
+  },
+  {
+   "id": "t161",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Controller overhaul",
+   "step": "In Settings, Family, pick a person and press A on the name box: the on-screen keyboard comes up and the controller types on it.",
+   "status": "open",
+   "created": "2026-12-25T16:20:00Z",
+   "tip": "B puts the keyboard away. Press Cancel after so the name doesn't change."
   }
  ],
  "guides": {
@@ -3594,6 +3631,14 @@
    "mins": 3,
    "where": "Ruby's Doghouse at the TV, with a controller",
    "about": "PC run 2026-12-22 fix for held buttons carrying over after a game closes (flag s20261221230749). Mark broken if the double input still happens."
+  },
+  "homebox|Controller overhaul": {
+   "order": 1,
+   "do": "Double-click Rebuild Doghouse on the desktop first, then try these three with a controller.",
+   "mins": 5,
+   "where": "TV with a controller",
+   "about": "Build 26 (Dec 25): one press does one thing in one place, one controller leads at a time, and the Field Journal look was redrawn. These three need real Windows and a real controller.",
+   "readyAt": "2026-12-25T16:20:00Z"
   }
  },
  "_about": "RULES: read night-shift/to-test-standard.md before adding anything. In short: only steps that need his hands or his decision, never something he'd notice by himself or that you can check yourself; at most 15 active in all. tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken|retired, created, tip? (one plain line of help), readyAt? (restarts the expiry clock), retiredAt?, retiredWhy?}. guides: keyed \"app|for\", required for every group {order (lower shows first), do (one plain sentence: what to do), mins (how long the whole group takes), where, about (why, for other Claudes), open? (link to the thing to test), waitFor? (what has to happen first: puts the group in Later, out of the bubble), readyAt?}. Steps expire by themselves after 21 days (90 in Later). Never delete a step: set status retired with a retiredWhy. tests-rules.js does the counting."

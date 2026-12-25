@@ -588,22 +588,26 @@
    "id": "tnmxjfwg05",
    "project": "RetroBat Wizard",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "test-note",
    "created": "2026-12-11T20:29:52.517Z",
    "text": "Noticed while testing (the test itself passed: Wizard 3.5.1 Setup Pack): btw, when I playon retrobat, and then I close retrobat, and the wizard is still open? I'd like for the wizard to be the next app underneath or there when I close retrobat. Does that make sense? I dont want to just forget it's open, like close retrobat and boom, wizard's there. Then I can close the wizard if I want to, wahtever.",
-   "lane": "pc"
+   "lane": "pc",
+   "resolvedAt": "2026-12-25T16:20:00Z",
+   "resolution": "The Wizard comes back to the front when RetroBat closes. It's in Wizard 3.6.2 on Dev: open the Wizard and press Update now to get it."
   },
   {
    "id": "tnmxjft3rv",
    "project": "HomeBox",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "test-note",
    "created": "2026-12-11T20:27:16.699Z",
    "text": "Noticed while testing (the test itself passed: After the drive move): Retrobat wizard takes quite a while to load. I dont mind too much, but if there's anything we can do to make it load faster that would be a win. I know the PLAY button also does the same stuff so it needs to be things that could also run while retrobat starts in the background if theres anything that could be moved. otherwise ig it stays long lol.",
    "lane": "pc",
-   "nightNote": "Found why the wizard opens slowly (wizard.log, Dec 7-11): the window waits for the Saves tab. Working out game names ('rebuilt the found-names list') took 3-35 s on 3 of 5 opens, because it rebuilds whenever any gamelist.xml changed, and PLAY's game prep touches gamelists, so the open after a play session is the slow one. The cache check also walks every file under roms\\ looking for gamelist.xml. Reading the saves list adds ~5 s, the health check 4-11 s, and the Admin tab ~4-7 s. Fix to build next: show the window first and fill the Saves tab right after, only check roms\\*\\gamelist.xml (one level), and refresh the names cache in the background after game prep. Needs a live chat to land (SetupWizard.ps1 is 775 KB, too big for the night shift's GitHub write)."
+   "nightNote": "Found why the wizard opens slowly (wizard.log, Dec 7-11): the window waits for the Saves tab. Working out game names ('rebuilt the found-names list') took 3-35 s on 3 of 5 opens, because it rebuilds whenever any gamelist.xml changed, and PLAY's game prep touches gamelists, so the open after a play session is the slow one. The cache check also walks every file under roms\\ looking for gamelist.xml. Reading the saves list adds ~5 s, the health check 4-11 s, and the Admin tab ~4-7 s. Fix to build next: show the window first and fill the Saves tab right after, only check roms\\*\\gamelist.xml (one level), and refresh the names cache in the background after game prep. Needs a live chat to land (SetupWizard.ps1 is 775 KB, too big for the night shift's GitHub write).",
+   "resolvedAt": "2026-12-25T16:20:00Z",
+   "resolution": "The Wizard opens faster after you play, because it uses the game names it already has and updates them in the background. It's in Wizard 3.6.2 on Dev: open the Wizard and press Update now to get it."
   },
   {
    "id": "tnmxjfhrie",
@@ -709,10 +713,12 @@
    "id": "tnmxjexroz",
    "project": "Jam Index",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "test-note",
    "created": "2026-12-11T20:02:54.707Z",
-   "text": "Noticed while testing (the test itself passed: Animations + TV mode): The rock icon looks like a test vial with somtheing in it. Make the guitar look better?"
+   "text": "Noticed while testing (the test itself passed: Animations + TV mode): The rock icon looks like a test vial with somtheing in it. Make the guitar look better?",
+   "resolvedAt": "2026-12-25T16:20:00Z",
+   "resolution": "Already fixed in the Jam Index code, just never closed here: the Rock icon is a new guitar."
   },
   {
    "id": "tfmxjewjca",
@@ -730,11 +736,13 @@
    "id": "tfmxjet8i9",
    "project": "Flag Hub",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "test",
    "created": "2026-12-11T19:59:23.217Z",
    "text": "Test didn't pass (Flag card (Ctrl+Alt+F)): \"On a computer, open any of your Cloudflare apps (Music Space, Study Decks, Camp Map...) and press Ctrl+Alt+F: a small flag card pops up bottom right. The gear no longer has a Flag button.\" What happened: worked on all that I tested except for the jam index wont work.",
-   "note": "Jam Index lives in Feirzen/Dance-index, which the night shift's GitHub access doesn't include, so it can't check why Ctrl+Alt+F misses there. Add that repo to the night shift, or move this to For me."
+   "note": "Jam Index lives in Feirzen/Dance-index, which the night shift's GitHub access doesn't include, so it can't check why Ctrl+Alt+F misses there. Add that repo to the night shift, or move this to For me.",
+   "resolvedAt": "2026-12-25T16:20:00Z",
+   "resolution": "Already fixed in the Jam Index code, just never closed here: the Ctrl+Alt+F flag card is on every Jam Index page."
   },
   {
    "id": "fmxjeroav",
@@ -1563,12 +1571,14 @@
    "project": "Jam Index",
    "text": "Change the last listen button on each song from YouTube Music to plain YouTube.",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "siri",
    "heard": "For jam index I want to make it so that it shows up in front of every game that we played on doghouse so that the QR code pops up for every single one including yard and karaoke and all of them because right now it's only happening on the just dance so I want to happen to all of them and also the jam deck directing it to the song so you can listen to it I also want the last one to change from YouTube music to YouTube",
    "from": "s20261213192859",
    "created": "2026-12-14T02:28:59Z",
-   "note": "Night shift: easy change, but this run has no access to the Dance-index repo, so it waits until that repo is added."
+   "note": "Night shift: easy change, but this run has no access to the Dance-index repo, so it waits until that repo is added.",
+   "resolvedAt": "2026-12-25T16:20:00Z",
+   "resolution": "Already fixed in the Jam Index code, just never closed here: the listen button goes to plain YouTube."
   },
   {
    "id": "s20261213205116",
@@ -1659,10 +1669,12 @@
    "project": "RetroBat Wizard",
    "text": "When the Wizard opens (on my PC or someone else's), it should come up in front at first, but then let me minimize it or pull other windows in front of it instead of always staying on top.",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "siri",
    "heard": "When updating the wizard on someone else's computer or the opening wizard window that pops up I would love for them not to be the first thing no matter what I would love for it to come up as the first thing initially no matter what but I'd love to be able to minimize it or be able to pull other things in front of it without it always getting in the way",
-   "created": "2026-12-19T00:08:52Z"
+   "created": "2026-12-19T00:08:52Z",
+   "resolvedAt": "2026-12-25T16:20:00Z",
+   "resolution": "Wizard windows open in front, then let other windows go over them. It's in Wizard 3.6.2 on Dev: open the Wizard and press Update now to get it."
   },
   {
    "id": "c1219pretendo",
@@ -1738,11 +1750,13 @@
    "project": "RetroBat Wizard",
    "text": "Double-check that every RetroBat game has an accurate player count (including the 5+ players ones you added), and add a button in the Wizard that lists any games missing a player count, so you can copy the list over or Claude can fill them in.",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "siri",
    "heard": "I would like you to triple check on the Retrobat set up all of the games player account because I've added more games since then and so I would love to doublecheck that all of the games have an accurate player account and maybe we can add a button in the wizard that can check if any of them don't have a player account that you created for them / Continuation of last flag this is for the player accounts I would wanna but I could open a list of all of the games that don't have a player account because you haven't added one yet and then I can just copy and paste that over to you or you can fix it and then update it and you're backend and then when I press the button nothing comes up after that I added a 5+ player account in there so I would love for you to be able to doublecheck if that's all accurate",
    "created": "2026-12-22T14:55:22Z",
-   "note": "Night shift: your two Siri notes (7:55 and 7:56) were one request, so they're filed together here. \"Player account\" read as player count."
+   "note": "Night shift: your two Siri notes (7:55 and 7:56) were one request, so they're filed together here. \"Player account\" read as player count.",
+   "resolvedAt": "2026-12-25T16:20:00Z",
+   "resolution": "Player counts are checked and filled in, and there is a new Check Player Counts button. It's in Wizard 3.6.2 on Dev: open the Wizard and press Update now to get it."
   },
   {
    "id": "c1223resume",
@@ -1756,6 +1770,17 @@
    "why": "Smoother practice flows on the phone, and fewer taps between picking up the guitar and playing.",
    "source": "night shift",
    "created": "2026-12-23T08:57:00Z"
+  },
+  {
+   "id": "c1225handles",
+   "project": "RetroBat Wizard",
+   "kind": "fix",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-25T16:20:00Z",
+   "lane": "pc",
+   "text": "The Wizard runs out of window handles when it is left minimised for a long play session.",
+   "note": "Cause not proven. From 3.6.2 on, wizard.log gets a \"window objects: N\" line each time the count grows by 500. After a long session, read those lines next to what else was logged at the time. Steady growth while minimised means something still runs then; a jump points at one event. Do not guess a fix before the log shows it."
   }
  ],
  "proposals": [
@@ -2069,12 +2094,13 @@
    "summary": "The wizard waited up to 35 seconds rebuilding its game names list on the first open after a play session; now it uses the list it has and updates it in the background, and the quick check looks at one game list per console instead of every file. Built on top of the comes-back-after-RetroBat change, and like that one it needs a live chat to land.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1214wizspeed",
    "images": [],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-14T23:30:00Z",
    "flagIds": [
     "tnmxjft3rv"
    ],
-   "feedback": "Approved by Steven in chat. Lands together with n1214wizback in a live chat with git access. Night shift: leave it approved, don't retry."
+   "feedback": "Approved by Steven in chat. Lands together with n1214wizback in a live chat with git access. Night shift: leave it approved, don't retry.",
+   "shippedAt": "2026-12-25T16:20:00Z"
   },
   {
    "id": "n1214adblock",
@@ -2150,12 +2176,13 @@
    "summary": "After PLAY, the wizard waits in the taskbar like now, and pops back up in front (same size) once you quit RetroBat. It's one small addition to SetupWizard.ps1, but that file is too big for the night shift to push, so applying it takes a live chat.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1214wizback",
    "images": [],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-14T20:55:00Z",
    "flagIds": [
     "tnmxjfwg05"
    ],
-   "feedback": "Approved by Steven in chat. SetupWizard.ps1 is too big for the night shift's GitHub write, so this lands in a live chat that has git access to Feirzen/retrobat-wizard (as 3.5.2 or in 3.6). Night shift: leave it approved, don't retry."
+   "feedback": "Approved by Steven in chat. SetupWizard.ps1 is too big for the night shift's GitHub write, so this lands in a live chat that has git access to Feirzen/retrobat-wizard (as 3.5.2 or in 3.6). Night shift: leave it approved, don't retry.",
+   "shippedAt": "2026-12-25T16:20:00Z"
   },
   {
    "id": "n1214planter",
@@ -2487,13 +2514,14 @@
    "summary": "The updater box and wizard boxes that pop up with no wizard window behind them still open on top, then let go so you can click other windows in front or minimize them from their new taskbar button. The main wizard window already worked this way; this covers the two that stayed stuck on top.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1219wizfront",
    "images": [],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-19T10:23:00Z",
    "flagIds": [
     "s20261218170852"
    ],
    "note": "SetupWizard.ps1 is 775 KB, too big for the night shift's GitHub write, and the SHA-256 manifest needs updating, so this lands in a live chat with git access alongside n1214wizback and n1214wizspeed.",
-   "decidedAt": "2026-12-19T14:43:55.611Z"
+   "decidedAt": "2026-12-19T14:43:55.611Z",
+   "shippedAt": "2026-12-25T16:20:00Z"
   },
   {
    "id": "n1220dark",
@@ -2637,13 +2665,14 @@
    "summary": "252 games had no checked player count, so I filled in 240 and left 12 I wasn't sure about as ? (the 5+ shelf and your existing 427 counts all hold up). A new Check Player Counts button lists any game still missing one, ready to paste to Claude, plus the whole 5+ Players shelf.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1223players",
    "images": [],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-23T20:17:00Z",
    "flagIds": [
     "s20261222075522"
    ],
    "note": "Counts file applied 2026-12-25 by the night shift (old file in R:\\HomeBox\\_nightshift\\backups\\n1223players\\player-counts.ini.before). The review caught one wrong count, so Going Commando is 1 instead of 1-4. Still approved: the Check Player Counts button needs a live chat to add it to ship-list.txt and publish (can ride with 3.5.2 / 3.6). Set shipped once that lands.",
-   "decidedAt": "2026-12-25T08:14:29.803Z"
+   "decidedAt": "2026-12-25T08:14:29.803Z",
+   "shippedAt": "2026-12-25T16:20:00Z"
   }
  ],
  "runs": [
