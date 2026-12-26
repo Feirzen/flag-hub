@@ -3051,10 +3051,10 @@
    "app": "homebox",
    "lane": "pc",
    "for": "Phone games + new tiles (build 29)",
-   "step": "Double-click R:\\HomeBox\\Apps\\HomeBox\\setup\\50_let_phones_in.bat and say Yes. Then open Doodle Telephone (Games), and scan the code with your iPhone on home Wi-Fi: your phone asks who you are, and your name shows up on the TV.",
+   "step": "Open Doodle Telephone (Games) and scan the code with your iPhone on home Wi-Fi: your phone asks who you are, and your name shows up on the TV.",
    "status": "open",
    "created": "2026-12-26T17:40:00Z",
-   "tip": "If Windows already asked and you pressed Allow, that's fine too. Run it anyway: it's the version that only allows home phones."
+   "tip": "The phone permission (setup 50) already ran on Dec 26. If the phone can't load the page, run R:\\HomeBox\\Apps\\HomeBox\\setup\\50_let_phones_in.bat again."
   },
   {
    "id": "t164",
@@ -3275,7 +3275,8 @@
    "mins": 3,
    "where": "Z240",
    "about": "The Vault holds the stuff you can't replace. A backup only counts once you've seen it come back.",
-   "readyAt": "2026-12-21T22:47:01Z"
+   "readyAt": "2026-12-21T22:47:01Z",
+   "waitFor": "Being back home at the PC (Tuesday, Dec 29)."
   },
   "homebox|PC night shift": {
    "order": 30,
@@ -3614,7 +3615,8 @@
    "mins": 8,
    "where": "Z240",
    "about": "3.6 lets the Wizard repo go private without breaking friends' drives. Only drives set to Dev get it until you say go.",
-   "readyAt": "2026-12-21T22:47:01Z"
+   "readyAt": "2026-12-21T22:47:01Z",
+   "waitFor": "Being back home at the PC (Tuesday, Dec 29)."
   },
   "retrobat|Ad blocker for browser games": {
    "order": 20,
@@ -3622,7 +3624,8 @@
    "mins": 2,
    "where": "Z240",
    "about": "Poptropica and the other browser games run in their own Chrome, which never got an ad blocker.",
-   "readyAt": "2026-12-21T22:47:01Z"
+   "readyAt": "2026-12-21T22:47:01Z",
+   "waitFor": "Being back home at the PC (Tuesday, Dec 29)."
   },
   "retrobat|YARG song cleanup": {
    "order": 30,
@@ -3630,7 +3633,8 @@
    "mins": 20,
    "where": "Z240",
    "about": "A review of every YARG song: 61 to delete, 43 that could go either way, plus duplicates.",
-   "readyAt": "2026-12-21T22:47:01Z"
+   "readyAt": "2026-12-21T22:47:01Z",
+   "waitFor": "Being back home at the PC (Tuesday, Dec 29)."
   },
   "homebox|Jellyfin on the Roku": {
    "order": 50,
@@ -3689,7 +3693,8 @@
    "mins": 7,
    "where": "TV with a controller",
    "about": "Builds 26 and 27 (Dec 25): one press does one thing in one place, Field Journal was redrawn, Classics has 8 games with real two-player, and Game night is new. These four need real Windows and real controllers.",
-   "readyAt": "2026-12-25T18:10:00Z"
+   "readyAt": "2026-12-25T18:10:00Z",
+   "waitFor": "Being back home at the PC (Tuesday, Dec 29)."
   },
   "homebox|Phone games + new tiles (build 29)": {
    "order": 0,
@@ -3698,11 +3703,12 @@
     "At the TV",
     "2 phones"
    ],
-   "do": "Let phones in once, then try the three things only you can check.",
+   "do": "Try the three things only you can check.",
    "mins": 10,
    "where": "TV, a phone or two, and a microphone",
    "about": "Build 29 is already installed and running. The new tiles were tested with pretend phones; these need real ones and a real microphone.",
-   "readyAt": "2026-12-26T17:40:00Z"
+   "readyAt": "2026-12-26T17:40:00Z",
+   "waitFor": "Being back home at the PC (Tuesday, Dec 29)."
   }
  },
  "_about": "RULES: read night-shift/to-test-standard.md before adding anything. In short: only steps that need his hands or his decision, never something he'd notice by himself or that you can check yourself; at most 15 active in all. tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken|retired, created, tip? (one plain line of help), readyAt? (restarts the expiry clock), retiredAt?, retiredWhy?}. guides: keyed \"app|for\", required for every group {order (lower shows first), do (one plain sentence: what to do), mins (how long the whole group takes), where, about (why, for other Claudes), open? (link to the thing to test), waitFor? (what has to happen first: puts the group in Later, out of the bubble), readyAt?}. Steps expire by themselves after 21 days (90 in Later). Never delete a step: set status retired with a retiredWhy. tests-rules.js does the counting."
