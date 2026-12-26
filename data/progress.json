@@ -560,10 +560,10 @@
    "area": "Doghouse",
    "stage": "testing",
    "purpose": "Sets up and updates RetroBat on your drive and your friends' drives.",
-   "status": "3.6.2 is on Dev: faster opening after you play, a Check Player Counts button, and the window fixes. Everyone else stays on 3.5.1.",
+   "status": "Dec 26: 3.6.4 is on Dev. PLAY no longer waits about 18 seconds when only Steam updated something. Stable is still 3.5.1.",
    "next": "Press Update now in the Wizard on your own drive, then decide if it goes to everyone.",
    "who": "you",
-   "updated": "2026-12-25T16:20:00Z",
+   "updated": "2026-12-26T19:45:00Z",
    "app": "retrobat-wizard",
    "labels": [
     "RetroBat Wizard"

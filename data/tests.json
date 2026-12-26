@@ -1581,7 +1581,7 @@
    "app": "retrobat-wizard",
    "lane": "pc",
    "for": "Wizard 3.6: ready for everyone?",
-   "step": "Open the Wizard and press Update now (3.6.3), then PLAY: Castle Crashers shows its real name on the Steam shelf. Quit RetroBat and the Wizard pops back up. If it all works, tap the green note button here and write \"move 3.6.3 to Stable\".",
+   "step": "Open the Wizard and press Update now (3.6.4), then PLAY: Castle Crashers shows its real name on the Steam shelf. Quit RetroBat and the Wizard pops back up. If it all works, tap the green note button here and write \"move 3.6.4 to Stable\".",
    "status": "open",
    "created": "2026-12-11T17:05:00Z",
    "tip": "It should offer 3.6.3. If it says up to date, set the drive to Dev in the Admin tab first.",

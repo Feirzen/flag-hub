@@ -1802,8 +1802,8 @@
    "source": "claude",
    "created": "2026-12-26T17:40:00Z",
    "lane": "pc",
-   "text": "Check that the eight put-off Steam updates finished overnight.",
-   "note": "Read R:\\HomeBox\\Apps\\HomeBox\\logs\\steam-keep-ready.log after the Dec 27 1:30 AM run. Waiting on Dec 26: Unturned, Black Ops III, PEAK (10 GB), Super Battle Golf, MECCHA CHAMELEON, Deep Rock Galactic, Dota 2, The Escapists 2. The script now sets ScheduledAutoUpdate to 0 while Steam is shut; that step has not run on the PC yet. Black Ops III, MECCHA and Dota 2 showed as paused (StateFlags has 512) and may need Resume pressed on Steam's Downloads page."
+   "text": "Check that last night's Steam updates and the new faster PLAY both worked.",
+   "note": "Read R:\\HomeBox\\Apps\\HomeBox\\logs\\steam-keep-ready.log after the Dec 27 1:30 AM run. Waiting on Dec 26: Unturned, Black Ops III, PEAK (10 GB), Super Battle Golf, MECCHA CHAMELEON, Deep Rock Galactic, Dota 2, The Escapists 2. The script now sets ScheduledAutoUpdate to 0 while Steam is shut; that step has not run on the PC yet. Black Ops III, MECCHA and Dota 2 showed as paused (StateFlags has 512) and may need Resume pressed on Steam's Downloads page. ALSO: in R:\\HomeBox\\Arcade\\RetroBat\\_Wizard\\Cache\\logs\\game-prep.log, the 1:30 AM run should say 'quiet time: something changed' and end with 'all done' (first run after the Dec 26 change). After the next time Steven plays, wizard.log should say 'getting games ready: nothing changed' at PLAY. If it still says 'something changed', compare Cache\\prep-state.txt's time with file dates in roms, _Wizard\\Settings and _Wizard\\Program\\scripts to see what moved. Undo copies end in .before-364 and homebox-nightly.ps1.before-prep."
   }
  ],
  "proposals": [
