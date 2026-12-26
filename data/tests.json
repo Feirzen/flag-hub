@@ -1581,10 +1581,10 @@
    "app": "retrobat-wizard",
    "lane": "pc",
    "for": "Wizard 3.6: ready for everyone?",
-   "step": "On your own drive, open the Wizard, press Update now, and download one small game. Then press PLAY, quit RetroBat, and the Wizard pops back up. If it all works, tap the green note button here and write \"move 3.6.2 to Stable\".",
+   "step": "Open the Wizard and press Update now (3.6.3), then PLAY: Castle Crashers shows its real name on the Steam shelf. Quit RetroBat and the Wizard pops back up. If it all works, tap the green note button here and write \"move 3.6.3 to Stable\".",
    "status": "open",
    "created": "2026-12-11T17:05:00Z",
-   "tip": "It should offer 3.6.2. If it says you're up to date on 3.5.1, set the drive to Dev in the Admin tab first.",
+   "tip": "It should offer 3.6.3. If it says up to date, set the drive to Dev in the Admin tab first.",
    "readyAt": "2026-12-25T16:20:00Z"
   },
   {
@@ -2860,8 +2860,10 @@
    "lane": "pc",
    "for": "LAN party build",
    "step": "Open Ruby's Doghouse, go back to the desktop, and open it again a few times: it shows up every time, never as an invisible window.",
-   "status": "open",
-   "created": "2026-12-21T22:47:01Z"
+   "status": "done",
+   "created": "2026-12-21T22:47:01Z",
+   "doneAt": "2026-12-26T00:20:00Z",
+   "note": "Claude did this on the PC: it came up every time."
   },
   {
    "id": "t153",
@@ -2891,8 +2893,10 @@
    "lane": "pc",
    "for": "LAN party build",
    "step": "Open Just Dance (JDMO), YARG, UltraStar and ITGmania: each one shows a QR code, and scanning it opens that game's own room in Jam Index.",
-   "status": "open",
-   "created": "2026-12-21T22:47:01Z"
+   "status": "done",
+   "created": "2026-12-21T22:47:01Z",
+   "doneAt": "2026-12-26T00:20:00Z",
+   "note": "Claude opened all four on the PC and read the codes: each goes to its own room."
   },
   {
    "id": "t156",
@@ -2900,8 +2904,10 @@
    "lane": "pc",
    "for": "LAN party build",
    "step": "In RetroBat, open the 5+ Players shelf: it has games that really fit five or more people.",
-   "status": "open",
-   "created": "2026-12-21T22:47:01Z"
+   "status": "done",
+   "created": "2026-12-21T22:47:01Z",
+   "doneAt": "2026-12-26T00:20:00Z",
+   "note": "Claude opened the shelf in RetroBat: 29 games, all fit five or more."
   },
   {
    "id": "t157",
@@ -2974,8 +2980,10 @@
    "lane": "pc",
    "for": "Checked player counts for every game",
    "step": "Press PLAY once, then in RetroBat open GameCube and look at Mario Party 4: it should say 1-4 players.",
-   "status": "open",
-   "created": "2026-12-25T10:17:00Z"
+   "status": "done",
+   "created": "2026-12-25T10:17:00Z",
+   "doneAt": "2026-12-26T00:20:00Z",
+   "note": "Claude pressed PLAY and checked: Mario Party 4 says 1-4."
   },
   {
    "id": "t1225pc2",
@@ -3013,9 +3021,10 @@
    "app": "homebox",
    "lane": "pc",
    "for": "Controller overhaul",
-   "step": "With a game open, press Select + Start and pick \"Yes, close it\" with A: the game closes, and nothing in the Doghouse opens or moves by itself.",
+   "step": "Start RetroBat from the Doghouse, press Select + Start and pick \"Yes, close it\" with A: RetroBat quits, the Wizard comes back, and nothing in the Doghouse opens or moves by itself.",
    "status": "open",
-   "created": "2026-12-25T16:20:00Z"
+   "created": "2026-12-25T16:20:00Z",
+   "tip": "This one was broken until build 28, so it matters most."
   },
   {
    "id": "t161",

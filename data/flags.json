@@ -1781,6 +1781,15 @@
    "lane": "pc",
    "text": "The Wizard runs out of window handles when it is left minimised for a long play session.",
    "note": "Cause not proven. From 3.6.2 on, wizard.log gets a \"window objects: N\" line each time the count grows by 500. After a long session, read those lines next to what else was logged at the time. Steady growth while minimised means something still runs then; a jump points at one event. Do not guess a fix before the log shows it."
+  },
+  {
+   "id": "s1225steamupd",
+   "kind": "you",
+   "status": "open",
+   "text": "Open Steam once and let it update: nine shelf games were waiting on Dec 25 (PEAK is 10 GB, the rest are small).",
+   "created": "2026-12-26T00:20:00Z",
+   "project": "homebox",
+   "part": "Steam"
   }
  ],
  "proposals": [
