@@ -3045,6 +3045,36 @@
    "status": "open",
    "created": "2026-12-25T18:10:00Z",
    "tip": "If only one can join, press the Controllers button at the top of the Doghouse and check that both show up there."
+  },
+  {
+   "id": "t163",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Phone games + new tiles (build 29)",
+   "step": "Double-click R:\\HomeBox\\Apps\\HomeBox\\setup\\50_let_phones_in.bat and say Yes. Then open Doodle Telephone (Games), and scan the code with your iPhone on home Wi-Fi: your phone asks who you are, and your name shows up on the TV.",
+   "status": "open",
+   "created": "2026-12-26T17:40:00Z",
+   "tip": "If Windows already asked and you pressed Allow, that's fine too. Run it anyway: it's the version that only allows home phones."
+  },
+  {
+   "id": "t164",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Phone games + new tiles (build 29)",
+   "step": "Play one round of Game show with someone, one phone each: only the first person to buzz gets to answer, and the points go to the right name.",
+   "status": "open",
+   "created": "2026-12-26T17:40:00Z",
+   "tip": "Two phones or two controllers both work."
+  },
+  {
+   "id": "t165",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Phone games + new tiles (build 29)",
+   "step": "Open Song in a night (Create), press Start a new song, go to page 5 (Sing) and record a few seconds: the recording plays back lined up with the music.",
+   "status": "open",
+   "created": "2026-12-26T17:40:00Z",
+   "tip": "If it sounds late, press Earlier a few times. That setting is saved with the song."
   }
  ],
  "guides": {
@@ -3660,6 +3690,19 @@
    "where": "TV with a controller",
    "about": "Builds 26 and 27 (Dec 25): one press does one thing in one place, Field Journal was redrawn, Classics has 8 games with real two-player, and Game night is new. These four need real Windows and real controllers.",
    "readyAt": "2026-12-25T18:10:00Z"
+  },
+  "homebox|Phone games + new tiles (build 29)": {
+   "order": 0,
+   "tags": [
+    "Start here",
+    "At the TV",
+    "2 phones"
+   ],
+   "do": "Let phones in once, then try the three things only you can check.",
+   "mins": 10,
+   "where": "TV, a phone or two, and a microphone",
+   "about": "Build 29 is already installed and running. The new tiles were tested with pretend phones; these need real ones and a real microphone.",
+   "readyAt": "2026-12-26T17:40:00Z"
   }
  },
  "_about": "RULES: read night-shift/to-test-standard.md before adding anything. In short: only steps that need his hands or his decision, never something he'd notice by himself or that you can check yourself; at most 15 active in all. tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken|retired, created, tip? (one plain line of help), readyAt? (restarts the expiry clock), retiredAt?, retiredWhy?}. guides: keyed \"app|for\", required for every group {order (lower shows first), do (one plain sentence: what to do), mins (how long the whole group takes), where, about (why, for other Claudes), open? (link to the thing to test), waitFor? (what has to happen first: puts the group in Later, out of the bubble), readyAt?}. Steps expire by themselves after 21 days (90 in Later). Never delete a step: set status retired with a retiredWhy. tests-rules.js does the counting."

@@ -422,10 +422,10 @@
    "area": "Doghouse",
    "stage": "testing",
    "purpose": "Your couch entertainment center: games, movies, music games and karaoke, built to share with family.",
-   "status": "Dec 25: build 28 is running on the real PC, and the list of what to redo and build next is written.",
-   "next": "Pick numbers from the Doghouse list (what to redo and what to build next), then the four controller steps on To test.",
+   "status": "Dec 26: build 29 is running. Eight new tiles, phones as controllers, tile stats, and Steam updates itself overnight.",
+   "next": "Double-click 50_let_phones_in.bat, then try Doodle Telephone with your phone.",
    "who": "you",
-   "updated": "2026-12-26T00:20:00Z",
+   "updated": "2026-12-26T17:40:00Z",
    "labels": [
     "HomeBox"
    ],
@@ -448,7 +448,7 @@
     },
     {
      "t": "Steam waits in tray",
-     "done": false
+     "done": true
     },
     {
      "t": "Streaming away from home (Go-Box)",
@@ -465,9 +465,22 @@
     {
      "t": "Two-player Classics + Game night",
      "done": true
+    },
+    {
+     "t": "Phones join from the couch",
+     "done": false
+    },
+    {
+     "t": "Create and Learn worth opening (song, movie, map, builds)",
+     "done": true
+    },
+    {
+     "t": "Steam updates overnight",
+     "done": true
     }
    ],
    "testGroups": [
+    "homebox|Phone games + new tiles (build 29)",
     "homebox|Controller overhaul",
     "homebox|LAN party build",
     "homebox|Restore from Vault"
