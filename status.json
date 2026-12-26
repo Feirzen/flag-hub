@@ -1,12 +1,12 @@
 {
  "mode": "heavy",
- "openFlags": 28,
+ "openFlags": 27,
  "waiting": 0,
  "lastRun": {
-  "at": "2026-12-25T10:17:00Z",
-  "summary": "Copied in the approved player counts, so 240 more RetroBat games show a checked player count after your next PLAY, with one wrong count fixed along the way."
+  "at": "2026-12-26T08:54:04Z",
+  "summary": "Quiet night on the Cloud lane: nothing approved or sent back, the Study Decks progress flag is still waiting on your answer, and the other open fixes belong to paused or archived apps."
  },
- "updated": "2026-12-25T10:17:00Z",
+ "updated": "2026-12-26T08:54:04Z",
  "suggestions": 6,
  "pcMode": "heavy"
 }

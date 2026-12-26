@@ -2686,49 +2686,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-10T12:16:00Z",
-   "lane": "cloud",
-   "mode": "big",
-   "summary": "Big run: shipped a small Jam Index fix, built three proposals (Jam Index polish, Music Space sheet notes, a version stamp) and a Study Decks hero concept sheet; Camp Map and the live request test were blocked.",
-   "items": [
-    {
-     "kind": "fixed",
-     "project": "Jam Index",
-     "text": "Request a song in the Dance room now starts on Dance, like the other rooms."
-    },
-    {
-     "kind": "proposed",
-     "project": "Jam Index",
-     "text": "Soft entrance animations, a touch per room, and a TV mode for arrows and controllers."
-    },
-    {
-     "kind": "proposed",
-     "project": "Music Space",
-     "text": "Tap a lyric word on guitar, uke or piano sheets to add a note above it."
-    },
-    {
-     "kind": "proposed",
-     "project": "Music Space",
-     "text": "One command stamps the service worker so phones always get updates."
-    },
-    {
-     "kind": "suggested",
-     "project": "Study Decks",
-     "text": "Concept sheet with 6 Grim-style heroes and a boss look to pick from."
-    },
-    {
-     "kind": "failed",
-     "project": "Jam Index",
-     "text": "Couldn't open the live site or send the test request: this run can't reach workers.dev addresses."
-    },
-    {
-     "kind": "failed",
-     "project": "Camp Map",
-     "text": "Pins export and share not built: this run has no access to the camp-map repo."
-    }
-   ]
-  },
-  {
    "at": "2026-12-11T09:05:00Z",
    "lane": "cloud",
    "mode": "light",
@@ -3335,6 +3292,13 @@
      "text": "240 more games now have checked player counts; the Check Player Counts button still waits on a live chat."
     }
    ]
+  },
+  {
+   "at": "2026-12-26T08:54:04Z",
+   "lane": "cloud",
+   "mode": "heavy",
+   "summary": "Quiet night on the Cloud lane: nothing approved or sent back, the Study Decks progress flag is still waiting on your answer, and the other open fixes belong to paused or archived apps.",
+   "items": []
   }
  ],
  "digestAt": "2026-11-10T08:58:58Z",
