@@ -1,12 +1,12 @@
 {
  "mode": "heavy",
- "openFlags": 27,
+ "openFlags": 28,
  "waiting": 0,
  "lastRun": {
-  "at": "2026-12-26T10:13:00Z",
-  "summary": "Nothing to change on the PC tonight: backups and servers are fine, the ad blocker and video kit are still waiting on you, and the Wizard's window-handle log hasn't grown enough yet to point at a cause."
+  "at": "2026-12-27T09:01:31Z",
+  "summary": "Quiet night on the Cloud lane: nothing approved or sent back, and every open Cloud fix is waiting on your answer or belongs to a paused or archived app."
  },
- "updated": "2026-12-26T10:15:40Z",
+ "updated": "2026-12-27T09:01:31Z",
  "suggestions": 6,
  "pcMode": "heavy"
 }

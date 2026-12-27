@@ -2726,52 +2726,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-11T09:05:00Z",
-   "lane": "cloud",
-   "mode": "light",
-   "summary": "Light run: marked the two public copies shipped and built a proposal that moves the Hub title out from under the top icons on phones.",
-   "items": [
-    {
-     "kind": "merged",
-     "project": "Study Decks",
-     "text": "Public Study Decks was already merged; marked shipped."
-    },
-    {
-     "kind": "merged",
-     "project": "Music Space",
-     "text": "Public Music Space was already merged; marked shipped."
-    },
-    {
-     "kind": "proposed",
-     "project": "Flag Hub",
-     "text": "On phones the Hub title now sits below the top icon row instead of under it."
-    }
-   ]
-  },
-  {
-   "at": "2026-12-11T10:18:00Z",
-   "lane": "pc",
-   "mode": "light",
-   "summary": "Light run: Steam now waits quietly in the tray at sign-in, the Roku plan is closed out, and (finished live with Steven) wizard 3.6 is on the Dev channel.",
-   "items": [
-    {
-     "kind": "shipped",
-     "project": "HomeBox",
-     "text": "Steam starts quietly in the tray at sign-in, so Steam and Jackbox tiles open without pop-ups."
-    },
-    {
-     "kind": "shipped",
-     "project": "Jellyfin",
-     "text": "Roku plan approved and closed; the steps are on your To test list for when you're at the TV."
-    },
-    {
-     "kind": "shipped",
-     "project": "RetroBat Wizard",
-     "text": "Wizard 3.6 is on the Dev channel; Stable stays 3.5.1 until you try it."
-    }
-   ]
-  },
-  {
    "at": "2026-12-12T09:00:38Z",
    "lane": "cloud",
    "mode": "light",
@@ -3339,6 +3293,26 @@
    "mode": "heavy",
    "summary": "Quiet night on the Cloud lane: nothing approved or sent back, the Study Decks progress flag is still waiting on your answer, and the other open fixes belong to paused or archived apps.",
    "items": []
+  },
+  {
+   "at": "2026-12-26T10:13:00Z",
+   "lane": "pc",
+   "mode": "heavy",
+   "summary": "Nothing to change on the PC tonight: backups and servers are fine, the ad blocker and video kit are still waiting on you, and the Wizard's window-handle log hasn't grown enough yet to point at a cause.",
+   "items": []
+  },
+  {
+   "at": "2026-12-27T09:01:31Z",
+   "lane": "cloud",
+   "mode": "heavy",
+   "summary": "Quiet night on the Cloud lane: nothing approved or sent back, and every open Cloud fix is waiting on your answer or belongs to a paused or archived app.",
+   "items": [
+    {
+     "kind": "failed",
+     "project": "Bulk Manager",
+     "text": "Built a coach proposal for Bulk Manager before noticing it's archived, so I closed it unmerged (PR #7). Nothing in the app changed."
+    }
+   ]
   }
  ],
  "digestAt": "2026-11-10T08:58:58Z",
