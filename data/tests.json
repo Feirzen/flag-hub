@@ -3075,6 +3075,25 @@
    "status": "open",
    "created": "2026-12-26T17:40:00Z",
    "tip": "If it sounds late, press Earlier a few times. That setting is saved with the song."
+  },
+  {
+   "id": "t166",
+   "app": "dog-park",
+   "lane": "cloud",
+   "for": "First night at the park",
+   "step": "On an iPhone, play one turn of Heads Up (Just this phone is fine) and tap Allow when it asks about motion: tipping the phone down counts one, tipping it up passes one, and the word is right side up for the people looking at it.",
+   "status": "open",
+   "created": "2026-12-27T03:05:29Z",
+   "tip": "If tilting does nothing, close the tab, open it again and tap Allow. The sides of the screen also work as buttons."
+  },
+  {
+   "id": "t167",
+   "app": "dog-park",
+   "lane": "cloud",
+   "for": "First night at the park",
+   "step": "With 2 or more real phones in a park, start any game, lock one phone for 20 seconds, then unlock it: it comes back to the same spot by itself.",
+   "status": "open",
+   "created": "2026-12-27T03:05:29Z"
   }
  ],
  "guides": {
@@ -3709,6 +3728,14 @@
    "about": "Build 29 is already installed and running. The new tiles were tested with pretend phones; these need real ones and a real microphone.",
    "readyAt": "2026-12-26T17:40:00Z",
    "waitFor": "Being back home at the PC (Tuesday, Dec 29)."
+  },
+  "dog-park|First night at the park": {
+   "order": 0,
+   "do": "Two things that need real phones in your hands.",
+   "mins": 5,
+   "where": "Two phones",
+   "open": "https://dog-park.wills-steven02.workers.dev",
+   "about": "The rules, live connections and screens were tested with thousands of pretend players. Real iPhone tilt and a real locked screen can't be faked."
   }
  },
  "_about": "RULES: read night-shift/to-test-standard.md before adding anything. In short: only steps that need his hands or his decision, never something he'd notice by himself or that you can check yourself; at most 15 active in all. tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken|retired, created, tip? (one plain line of help), readyAt? (restarts the expiry clock), retiredAt?, retiredWhy?}. guides: keyed \"app|for\", required for every group {order (lower shows first), do (one plain sentence: what to do), mins (how long the whole group takes), where, about (why, for other Claudes), open? (link to the thing to test), waitFor? (what has to happen first: puts the group in Later, out of the bubble), readyAt?}. Steps expire by themselves after 21 days (90 in Later). Never delete a step: set status retired with a retiredWhy. tests-rules.js does the counting."

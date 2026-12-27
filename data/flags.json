@@ -23,7 +23,8 @@
   "Flag Hub",
   "Bilingual Blueprints",
   "HomeBox",
-  "Jam Index"
+  "Jam Index",
+  "The Dog Park"
  ],
  "flags": [
   {
@@ -1804,6 +1805,29 @@
    "lane": "pc",
    "text": "Check that last night's Steam updates and the new faster PLAY both worked.",
    "note": "Read R:\\HomeBox\\Apps\\HomeBox\\logs\\steam-keep-ready.log after the Dec 27 1:30 AM run. Waiting on Dec 26: Unturned, Black Ops III, PEAK (10 GB), Super Battle Golf, MECCHA CHAMELEON, Deep Rock Galactic, Dota 2, The Escapists 2. The script now sets ScheduledAutoUpdate to 0 while Steam is shut; that step has not run on the PC yet. Black Ops III, MECCHA and Dota 2 showed as paused (StateFlags has 512) and may need Resume pressed on Steam's Downloads page. ALSO: in R:\\HomeBox\\Arcade\\RetroBat\\_Wizard\\Cache\\logs\\game-prep.log, the 1:30 AM run should say 'quiet time: something changed' and end with 'all done' (first run after the Dec 26 change). After the next time Steven plays, wizard.log should say 'getting games ready: nothing changed' at PLAY. If it still says 'something changed', compare Cache\\prep-state.txt's time with file dates in roms, _Wizard\\Settings and _Wizard\\Program\\scripts to see what moved. Undo copies end in .before-364 and homebox-nightly.ps1.before-prep."
+  },
+  {
+   "id": "c1226dogpark2",
+   "project": "The Dog Park",
+   "kind": "fix",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-27T03:05:29Z",
+   "lane": "cloud",
+   "text": "Build the next 7 games: Secret Hitler, Telestrations, Scattergories, Apples to Apples, Bingo, Family Feud, Jeopardy.",
+   "note": "He asked for these Dec 26 and wants them sooner rather than later, in a chat with him, not the night shift. Repo Feirzen/dog-park, README has the steps for adding a game. Family Feud and Jeopardy need a host (needsHost: true shows the prompt). Secret Hitler is CC BY-NC-SA 4.0: credit Goat, Wolf & Cabbage and keep it non-commercial. When one ships, remove it from NEXT in src/worker.js and from the req table."
+  },
+  {
+   "id": "c1226dogtile",
+   "project": "HomeBox",
+   "part": "Doghouse",
+   "kind": "fix",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-27T03:05:29Z",
+   "lane": "pc",
+   "text": "Add a Dog Park tile to Ruby's Doghouse (Games) that opens the big screen.",
+   "note": "Opens https://dog-park.wills-steven02.workers.dev/tv . The page already works with a controller (D-pad moves, A picks, B closes, Start opens the menu) and arrow keys. Check the Doghouse passes the controller through to a web page."
   }
  ],
  "proposals": [

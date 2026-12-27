@@ -639,6 +639,35 @@
    "say": [
     "timing slider"
    ]
+  },
+  {
+   "id": "dog-park",
+   "name": "The Dog Park",
+   "labels": [
+    "The Dog Park",
+    "Dog Park"
+   ],
+   "lane": "cloud",
+   "state": "on",
+   "glyph": "build",
+   "url": "https://dog-park.wills-steven02.workers.dev",
+   "repo": "Feirzen/dog-park",
+   "vision": {
+    "for": "Party games on phones with an optional TV, for family and close friends. Brings people together in the same room.",
+    "never": [
+     "Never need a TV to play",
+     "Never send a secret (role, word, map) to a phone that shouldn't see it",
+     "No copied card decks or logos"
+    ],
+    "now": [
+     "The park and the first 8 games are live. 7 more games are next."
+    ]
+   },
+   "say": [
+    "dog park",
+    "the dog park",
+    "party games"
+   ]
   }
  ],
  "otherSay": {

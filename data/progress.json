@@ -644,6 +644,19 @@
     "Trip Board",
     "Interview Prep"
    ]
+  },
+  {
+   "id": "dog-park",
+   "name": "The Dog Park",
+   "area": "HomeBox",
+   "stage": "live",
+   "status": "Live with 8 games: Catch Phrase, Heads Up, Charades, Pictionary, Poetry for Neanderthals, Werewolf, Codenames, Wavelength.",
+   "next": "Play it with people, then build the next games.",
+   "who": "you",
+   "updated": "2026-12-27T03:05:29Z",
+   "labels": [
+    "The Dog Park"
+   ]
   }
  ]
 }
