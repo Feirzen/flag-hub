@@ -3104,6 +3104,35 @@
    "status": "open",
    "created": "2026-12-27T03:41:17Z",
    "tip": "Family Feud works the same way. The host reads and judges, so they don't play."
+  },
+  {
+   "id": "t169",
+   "app": "dog-park",
+   "lane": "cloud",
+   "for": "First night at the park",
+   "step": "On Just this phone, play a round of Pictionary: the word shows only until you tap Hide it and draw.",
+   "status": "open",
+   "created": "2026-12-27T17:57:44Z",
+   "tip": "Holding the bar at the top peeks at the word again."
+  },
+  {
+   "id": "t170",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Dog Park tile + new Classics",
+   "step": "Restart the Doghouse, open The Dog Park in Games, then press Open the park with the controller: the scan code shows and your phone can join.",
+   "status": "open",
+   "created": "2026-12-27T17:57:44Z",
+   "tip": "The controller works as a mouse here, like the other web tiles."
+  },
+  {
+   "id": "t171",
+   "app": "homebox",
+   "lane": "pc",
+   "for": "Dog Park tile + new Classics",
+   "step": "Open Classics, start Chess against Ruby and play a few moves with the controller: A picks a piece up, A puts it down, B lets go.",
+   "status": "open",
+   "created": "2026-12-27T17:57:44Z"
   }
  ],
  "guides": {
@@ -3746,6 +3775,18 @@
    "where": "Two phones",
    "open": "https://dog-park.wills-steven02.workers.dev",
    "about": "The rules, live connections and screens were tested with thousands of pretend players. Real iPhone tilt and a real locked screen can't be faked."
+  },
+  "homebox|Dog Park tile + new Classics": {
+   "order": 1,
+   "tags": [
+    "At the TV",
+    "Controller",
+    "Quick"
+   ],
+   "where": "At the TV",
+   "mins": 6,
+   "about": "A tile for the party games, and five new games in Classics. All tested in a browser with a keyboard, but not yet on the real TV with a real controller.",
+   "waitFor": "Restart the Doghouse once so it loads the new files."
   }
  },
  "_about": "RULES: read night-shift/to-test-standard.md before adding anything. In short: only steps that need his hands or his decision, never something he'd notice by himself or that you can check yourself; at most 15 active in all. tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken|retired, created, tip? (one plain line of help), readyAt? (restarts the expiry clock), retiredAt?, retiredWhy?}. guides: keyed \"app|for\", required for every group {order (lower shows first), do (one plain sentence: what to do), mins (how long the whole group takes), where, about (why, for other Claudes), open? (link to the thing to test), waitFor? (what has to happen first: puts the group in Later, out of the bubble), readyAt?}. Steps expire by themselves after 21 days (90 in Later). Never delete a step: set status retired with a retiredWhy. tests-rules.js does the counting."

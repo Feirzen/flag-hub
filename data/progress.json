@@ -422,10 +422,10 @@
    "area": "Doghouse",
    "stage": "testing",
    "purpose": "Your couch entertainment center: games, movies, music games and karaoke, built to share with family.",
-   "status": "Dec 26: build 29 is running. Eight new tiles, phones as controllers, tile stats, and Steam updates itself overnight.",
+   "status": "Dec 27: Classics has five new games (Chess, Mancala, Reversi, Dots and Boxes, Solitaire) and there's a Dog Park tile. Both show after a Doghouse restart.",
    "next": "When you're home Tuesday: scan the Doodle Telephone code with your phone.",
    "who": "you",
-   "updated": "2026-12-26T17:40:00Z",
+   "updated": "2026-12-27T17:57:44Z",
    "labels": [
     "HomeBox"
    ],
@@ -650,10 +650,10 @@
    "name": "The Dog Park",
    "area": "HomeBox",
    "stage": "live",
-   "status": "Dec 26: 15 games are live, including Secret Hitler, Telestrations, Family Feud and Jeopardy.",
-   "next": "Play a round with real people and say what felt off.",
+   "status": "Dec 27: 20 games, favorites, better one-phone play, and team answers need most of the team to agree.",
+   "next": "Play another night and say what still feels off.",
    "who": "you",
-   "updated": "2026-12-27T03:41:17Z",
+   "updated": "2026-12-27T17:57:44Z",
    "labels": [
     "The Dog Park"
    ]

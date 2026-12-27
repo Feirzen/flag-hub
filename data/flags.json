@@ -1824,12 +1824,14 @@
    "project": "HomeBox",
    "part": "Doghouse",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "claude",
    "created": "2026-12-27T03:05:29Z",
    "lane": "pc",
    "text": "Add a Dog Park tile to Ruby's Doghouse (Games) that opens the big screen.",
-   "note": "Opens https://dog-park.wills-steven02.workers.dev/tv . The page already works with a controller (D-pad moves, A picks, B closes, Start opens the menu) and arrow keys. Check the Doghouse passes the controller through to a web page."
+   "note": "Opens https://dog-park.wills-steven02.workers.dev/tv . The page already works with a controller (D-pad moves, A picks, B closes, Start opens the menu) and arrow keys. Check the Doghouse passes the controller through to a web page.",
+   "resolvedAt": "2026-12-27T17:57:44Z",
+   "resolution": "The Dog Park tile is in Games. It shows after the Doghouse restarts. Undo: catalog.json.before-b30."
   }
  ],
  "proposals": [
