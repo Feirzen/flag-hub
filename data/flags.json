@@ -2734,11 +2734,12 @@
    "summary": "Adds a Dog Park tile to Games that opens the big screen. Web tiles turn the couch mouse on by themselves, which would make every press land twice on the Dog Park, so this tile gets a setting that keeps the couch mouse off there (L3 + R3 still turns it on).",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1227dogpark",
    "images": [],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-27T10:20:00Z",
    "flagIds": [
     "c1226dogtile"
-   ]
+   ],
+   "decidedAt": "2026-12-27T21:07:01.275Z"
   }
  ],
  "runs": [
