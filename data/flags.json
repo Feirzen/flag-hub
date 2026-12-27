@@ -1810,12 +1810,14 @@
    "id": "c1226dogpark2",
    "project": "The Dog Park",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "claude",
    "created": "2026-12-27T03:05:29Z",
    "lane": "cloud",
    "text": "Build the next 7 games: Secret Hitler, Telestrations, Scattergories, Apples to Apples, Bingo, Family Feud, Jeopardy.",
-   "note": "He asked for these Dec 26 and wants them sooner rather than later, in a chat with him, not the night shift. Repo Feirzen/dog-park, README has the steps for adding a game. Family Feud and Jeopardy need a host (needsHost: true shows the prompt). Secret Hitler is CC BY-NC-SA 4.0: credit Goat, Wolf & Cabbage and keep it non-commercial. When one ships, remove it from NEXT in src/worker.js and from the req table."
+   "note": "He asked for these Dec 26 and wants them sooner rather than later, in a chat with him, not the night shift. Repo Feirzen/dog-park, README has the steps for adding a game. Family Feud and Jeopardy need a host (needsHost: true shows the prompt). Secret Hitler is CC BY-NC-SA 4.0: credit Goat, Wolf & Cabbage and keep it non-commercial. When one ships, remove it from NEXT in src/worker.js and from the req table.",
+   "resolvedAt": "2026-12-27T03:41:17Z",
+   "resolution": "All seven are built, tested and live: Secret Hitler, Telestrations, Scattergories, Apples to Apples, Bingo, Family Feud and Jeopardy."
   },
   {
    "id": "c1226dogtile",

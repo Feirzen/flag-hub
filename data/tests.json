@@ -3094,6 +3094,16 @@
    "step": "With 2 or more real phones in a park, start any game, lock one phone for 20 seconds, then unlock it: it comes back to the same spot by itself.",
    "status": "open",
    "created": "2026-12-27T03:05:29Z"
+  },
+  {
+   "id": "t168",
+   "app": "dog-park",
+   "lane": "cloud",
+   "for": "First night at the park",
+   "step": "With a few people, start Jeopardy and have one person tap \"I'll host this one\": only the host sees the answer, and the buzzer feels fast and fair.",
+   "status": "open",
+   "created": "2026-12-27T03:41:17Z",
+   "tip": "Family Feud works the same way. The host reads and judges, so they don't play."
   }
  ],
  "guides": {
