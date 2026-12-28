@@ -2744,24 +2744,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-12T10:30:00Z",
-   "lane": "pc",
-   "mode": "light",
-   "summary": "Light run: answered the Apollo startup question (it starts on its own) and built a fix plan for the black Steam screen as a proposal.",
-   "items": [
-    {
-     "kind": "fixed",
-     "project": "HomeBox",
-     "text": "Apollo doesn't need to join the startup: Windows already starts it as a service at boot."
-    },
-    {
-     "kind": "proposed",
-     "project": "HomeBox",
-     "text": "Steam tile black screen: a 1-minute Steam setting to try, plus a ready switch to Steam's normal window if that fails."
-    }
-   ]
-  },
-  {
    "at": "2026-12-13T08:58:00Z",
    "lane": "cloud",
    "mode": "light",
@@ -3321,6 +3303,13 @@
      "text": "Dog Park tile for Games, with the couch mouse kept off so the controller goes straight to the page."
     }
    ]
+  },
+  {
+   "at": "2026-12-28T09:05:00Z",
+   "lane": "cloud",
+   "mode": "heavy",
+   "summary": "Quiet night on the Cloud lane: nothing approved or sent back, every open Cloud fix is waiting on your answer or belongs to a paused or archived app, and you already have 6 suggestions to answer.",
+   "items": []
   }
  ],
  "digestAt": "2026-11-10T08:58:58Z",

@@ -3111,9 +3111,11 @@
    "lane": "cloud",
    "for": "First night at the park",
    "step": "On Just this phone, play a round of Pictionary: the word shows only until you tap Hide it and draw.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-27T17:57:44Z",
-   "tip": "Holding the bar at the top peeks at the word again."
+   "tip": "Holding the bar at the top peeks at the word again.",
+   "retiredAt": "2026-12-28T09:05:00Z",
+   "retiredWhy": "You'd see right away if the Pictionary word didn't hide, so it doesn't need a test step."
   },
   {
    "id": "t170",
@@ -3770,7 +3772,7 @@
   },
   "dog-park|First night at the park": {
    "order": 0,
-   "do": "Two things that need real phones in your hands.",
+   "do": "A few things that need real phones in your hands.",
    "mins": 5,
    "where": "Two phones",
    "open": "https://dog-park.wills-steven02.workers.dev",
@@ -3786,7 +3788,8 @@
    "where": "At the TV",
    "mins": 6,
    "about": "A tile for the party games, and five new games in Classics. All tested in a browser with a keyboard, but not yet on the real TV with a real controller.",
-   "waitFor": "Restart the Doghouse once so it loads the new files."
+   "waitFor": "Restart the Doghouse once so it loads the new files.",
+   "do": "Restart the Doghouse once, then try the new park tile and Chess with a controller."
   }
  },
  "_about": "RULES: read night-shift/to-test-standard.md before adding anything. In short: only steps that need his hands or his decision, never something he'd notice by himself or that you can check yourself; at most 15 active in all. tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken|retired, created, tip? (one plain line of help), readyAt? (restarts the expiry clock), retiredAt?, retiredWhy?}. guides: keyed \"app|for\", required for every group {order (lower shows first), do (one plain sentence: what to do), mins (how long the whole group takes), where, about (why, for other Claudes), open? (link to the thing to test), waitFor? (what has to happen first: puts the group in Later, out of the bubble), readyAt?}. Steps expire by themselves after 21 days (90 in Later). Never delete a step: set status retired with a retiredWhy. tests-rules.js does the counting."
