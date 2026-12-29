@@ -2753,24 +2753,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-13T10:25:00Z",
-   "lane": "pc",
-   "mode": "light",
-   "summary": "Light run: built the hide-the-paw-without-a-controller fix (live, waiting on one last check) and a proposal to stop the helper freezing after rebuilds.",
-   "items": [
-    {
-     "kind": "failed",
-     "project": "HomeBox",
-     "text": "Paw now hides when no controller is on; it's built and running, but the final check didn't run because the helper froze."
-    },
-    {
-     "kind": "proposed",
-     "project": "HomeBox",
-     "text": "Night shift helper: stop it freezing after a Doghouse rebuild (a PC restart unfreezes it for now)."
-    }
-   ]
-  },
-  {
    "at": "2026-12-14T09:20:00Z",
    "lane": "cloud",
    "mode": "light",
@@ -3314,6 +3296,13 @@
      "text": "Reworked: Dog Park controller switch rebuilt on top of the tile you already have, waiting on your pick."
     }
    ]
+  },
+  {
+   "at": "2026-12-29T08:55:00Z",
+   "lane": "cloud",
+   "mode": "heavy",
+   "summary": "Quiet night on the Cloud lane: nothing approved or sent back, the Study Decks progress flag still waits on your answer, and the PC steps you saved for being home today are now on your To test list.",
+   "items": []
   }
  ],
  "digestAt": "2026-11-10T08:58:58Z",

@@ -3012,9 +3012,10 @@
    "app": "homebox",
    "lane": "pc",
    "for": "Controller overhaul",
-   "step": "Open any game's page, press Start for Settings, and move all around with the controller: only Settings moves, and closing it puts you back where you were.",
+   "step": "Open any game's page, press Start for Settings, and move around with the controller: only Settings moves. Then go to Family, pick a person and press A on the name box: the on-screen keyboard comes up and the controller types on it. Closing Settings puts you back where you were.",
    "status": "open",
-   "created": "2026-12-25T16:20:00Z"
+   "created": "2026-12-25T16:20:00Z",
+   "tip": "B puts the keyboard away. Press Cancel after so the name doesn't change."
   },
   {
    "id": "t160",
@@ -3032,9 +3033,11 @@
    "lane": "pc",
    "for": "Controller overhaul",
    "step": "In Settings, Family, pick a person and press A on the name box: the on-screen keyboard comes up and the controller types on it.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-25T16:20:00Z",
-   "tip": "B puts the keyboard away. Press Cancel after so the name doesn't change."
+   "tip": "B puts the keyboard away. Press Cancel after so the name doesn't change.",
+   "retiredAt": "2026-12-29T08:55:00Z",
+   "retiredWhy": "Folded into the Settings step, so the controller check is one step."
   },
   {
    "id": "t162",
@@ -3042,9 +3045,11 @@
    "lane": "pc",
    "for": "Controller overhaul",
    "step": "With two controllers on, open Classics, Snake, 2 players, and press A on each one: both of you join, and each controller steers its own snake.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-25T18:10:00Z",
-   "tip": "If only one can join, press the Controllers button at the top of the Doghouse and check that both show up there."
+   "tip": "If only one can join, press the Controllers button at the top of the Doghouse and check that both show up there.",
+   "retiredAt": "2026-12-29T08:55:00Z",
+   "retiredWhy": "You'd see right away at the TV if the second controller couldn't join Snake."
   },
   {
    "id": "t163",
@@ -3062,9 +3067,11 @@
    "lane": "pc",
    "for": "Phone games + new tiles (build 29)",
    "step": "Play one round of Game show with someone, one phone each: only the first person to buzz gets to answer, and the points go to the right name.",
-   "status": "open",
+   "status": "retired",
    "created": "2026-12-26T17:40:00Z",
-   "tip": "Two phones or two controllers both work."
+   "tip": "Two phones or two controllers both work.",
+   "retiredAt": "2026-12-29T08:55:00Z",
+   "retiredWhy": "You'd see right away in a round of Game show if the buzzers mixed up."
   },
   {
    "id": "t165",
@@ -3335,8 +3342,7 @@
    "mins": 3,
    "where": "Z240",
    "about": "The Vault holds the stuff you can't replace. A backup only counts once you've seen it come back.",
-   "readyAt": "2026-12-21T22:47:01Z",
-   "waitFor": "Being back home at the PC (Tuesday, Dec 29)."
+   "readyAt": "2026-12-29T08:55:00Z"
   },
   "homebox|PC night shift": {
    "order": 30,
@@ -3675,8 +3681,7 @@
    "mins": 8,
    "where": "Z240",
    "about": "3.6 lets the Wizard repo go private without breaking friends' drives. Only drives set to Dev get it until you say go.",
-   "readyAt": "2026-12-21T22:47:01Z",
-   "waitFor": "Being back home at the PC (Tuesday, Dec 29)."
+   "readyAt": "2026-12-29T08:55:00Z"
   },
   "retrobat|Ad blocker for browser games": {
    "order": 20,
@@ -3684,8 +3689,7 @@
    "mins": 2,
    "where": "Z240",
    "about": "Poptropica and the other browser games run in their own Chrome, which never got an ad blocker.",
-   "readyAt": "2026-12-21T22:47:01Z",
-   "waitFor": "Being back home at the PC (Tuesday, Dec 29)."
+   "readyAt": "2026-12-29T08:55:00Z"
   },
   "retrobat|YARG song cleanup": {
    "order": 30,
@@ -3693,8 +3697,7 @@
    "mins": 20,
    "where": "Z240",
    "about": "A review of every YARG song: 61 to delete, 43 that could go either way, plus duplicates.",
-   "readyAt": "2026-12-21T22:47:01Z",
-   "waitFor": "Being back home at the PC (Tuesday, Dec 29)."
+   "readyAt": "2026-12-29T08:55:00Z"
   },
   "homebox|Jellyfin on the Roku": {
    "order": 50,
@@ -3749,26 +3752,19 @@
   },
   "homebox|Controller overhaul": {
    "order": 1,
-   "do": "Double-click Rebuild Doghouse on the desktop first, then try these four with a controller.",
-   "mins": 7,
+   "do": "Double-click Rebuild Doghouse on the desktop first, then try these two with a controller.",
+   "mins": 5,
    "where": "TV with a controller",
    "about": "Builds 26 and 27 (Dec 25): one press does one thing in one place, Field Journal was redrawn, Classics has 8 games with real two-player, and Game night is new. These four need real Windows and real controllers.",
-   "readyAt": "2026-12-25T18:10:00Z",
-   "waitFor": "Being back home at the PC (Tuesday, Dec 29)."
+   "readyAt": "2026-12-29T08:55:00Z"
   },
   "homebox|Phone games + new tiles (build 29)": {
    "order": 0,
-   "tags": [
-    "Start here",
-    "At the TV",
-    "2 phones"
-   ],
-   "do": "Try the three things only you can check.",
-   "mins": 10,
+   "do": "Try the two things only you can check.",
+   "mins": 7,
    "where": "TV, a phone or two, and a microphone",
    "about": "Build 29 is already installed and running. The new tiles were tested with pretend phones; these need real ones and a real microphone.",
-   "readyAt": "2026-12-26T17:40:00Z",
-   "waitFor": "Being back home at the PC (Tuesday, Dec 29)."
+   "readyAt": "2026-12-29T08:55:00Z"
   },
   "dog-park|First night at the park": {
    "order": 0,
