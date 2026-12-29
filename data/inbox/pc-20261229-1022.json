@@ -1,0 +1,50 @@
+{
+ "flags": {
+  "c1226steamlate": {
+   "note": "Checked Dec 29 (PC night shift): good news, game-prep.log said 'quiet time: nothing changed, nothing to do' at 1:31 AM, so the fix-ups finally settled. The Steam step skipped again ('A Steam game is running (434170)', Jackbox 3, last started Dec 27 about 5:40 PM) while the PC sat idle, so that note is probably stuck: if Jackbox 3 isn't open on the TV, proposal n1229steamstuck fixes it. Still no PLAY since Dec 25 for the wizard.log check. Checked Dec 28 (PC night shift): the 1:30 AM Steam step skipped itself because a Steam game was running (434170, Jackbox Party Pack 3), so nothing new; close it before bed if it was left open. Still no PLAY since Dec 25, so the 'nothing changed' check is still waiting. game-prep.log said 'quiet time: something changed' again on Dec 27 and 28 with no files newer in roms, _Wizard\\Settings or Program\\scripts (3 folders deep), so something deeper or outside those folders keeps moving; worth a look in a live chat. Checked Dec 27 (PC night shift): the 1:30 AM run worked. The new step switched 7 games to update right away, and Unturned, PEAK, Super Battle Golf, Deep Rock Galactic and The Escapists 2 are now fully updated. Still paused: Call of Duty: Black Ops III, MECCHA CHAMELEON and Dota 2. Open Steam > Downloads and press Resume on those three. game-prep.log said 'quiet time: something changed' and 'all done' as hoped. Still to check: after your next PLAY, wizard.log should say 'getting games ready: nothing changed' (no PLAY since Dec 26). Read R:\\HomeBox\\Apps\\HomeBox\\logs\\steam-keep-ready.log after the Dec 27 1:30 AM run. Waiting on Dec 26: Unturned, Black Ops III, PEAK (10 GB), Super Battle Golf, MECCHA CHAMELEON, Deep Rock Galactic, Dota 2, The Escapists 2. The script now sets ScheduledAutoUpdate to 0 while Steam is shut; that step has not run on the PC yet. Black Ops III, MECCHA and Dota 2 showed as paused (StateFlags has 512) and may need Resume pressed on Steam's Downloads page. ALSO: in R:\\HomeBox\\Arcade\\RetroBat\\_Wizard\\Cache\\logs\\game-prep.log, the 1:30 AM run should say 'quiet time: something changed' and end with 'all done' (first run after the Dec 26 change). After the next time Steven plays, wizard.log should say 'getting games ready: nothing changed' at PLAY. If it still says 'something changed', compare Cache\\prep-state.txt's time with file dates in roms, _Wizard\\Settings and _Wizard\\Program\\scripts to see what moved. Undo copies end in .before-364 and homebox-nightly.ps1.before-prep."
+  },
+  "c1225handles": {
+   "note": "Checked Dec 29 (PC night shift): no Wizard session since Dec 25 (wizard.log last written Dec 26), only one 'window objects: 34' line so far, so nothing to read yet. Cause not proven. From 3.6.2 on, wizard.log gets a \"window objects: N\" line each time the count grows by 500. After a long session, read those lines next to what else was logged at the time. Steady growth while minimised means something still runs then; a jump points at one event. Do not guess a fix before the log shows it."
+  }
+ },
+ "newFlags": [],
+ "proposals": {
+  "n1227dogpark": {
+   "status": "waiting"
+  },
+  "n1229steamstuck": {
+   "id": "n1229steamstuck",
+   "project": "HomeBox",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Steam night step: don't let a stuck \"game running\" note block updates",
+   "summary": "The 1:30 AM Steam step has skipped two nights because Steam still says Jackbox 3 is running, even though the PC was idle. If Jackbox 3 isn't actually open on the TV, approve this and the step double-checks that a game is really open before skipping.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1229steamstuck",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-29T10:22:00Z",
+   "flagIds": []
+  }
+ },
+ "runs": [
+  {
+   "at": "2026-12-29T10:22:00Z",
+   "lane": "pc",
+   "mode": "heavy",
+   "summary": "Backups and servers are fine, nothing was changed on the PC, and I built one small Steam fix for you to approve because a stuck Jackbox 3 note has blocked the overnight Steam updates two nights running.",
+   "items": [
+    {
+     "kind": "proposed",
+     "project": "HomeBox",
+     "text": "Steam night step double-checks a game is really open before skipping its updates."
+    },
+    {
+     "kind": "proposed",
+     "project": "HomeBox",
+     "text": "Dog Park switch set back to waiting: round 2 never got your pick, the old approval was for round 1."
+    }
+   ]
+  }
+ ],
+ "tests": []
+}
