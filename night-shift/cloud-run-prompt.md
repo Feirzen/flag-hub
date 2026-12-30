@@ -15,7 +15,7 @@ You are the nightly cloud run of the "night shift" for Naverog's web apps (GitHu
 - `data/flags.json`: projects (labels), lanes, flags, proposals, runs, digestAt.
 - Lanes: `lanes[label]` is "pc" or "idea"; any label not listed is "cloud". A flag's lane: kind "idea" means Ideas; otherwise `flag.lane` if set, else its label's lane. A proposal's lane: `proposal.lane` if set, else "pc" if `applyOn` is "pc", else its label's lane. You only work the Cloud lane. Never touch PC-lane flags or proposals.
 - Flag kinds: "fix" (for Claude), "you" (his own to-dos: never touch), "idea" (his own ideas), "concept" (suggestions only Claude creates; see step 5).
-- Proposal statuses: "waiting" (on him), "approved" (merge it; may carry `feedback`), "redo" (rework with his notes), "denied", "shipped". Old status "ready" = "approved".
+- Proposal statuses: "waiting" (on him), "approved" (merge it; may carry `feedback`), "redo" (rework with his notes), "denied", "shipped", "replaced" (an older round of a PC proposal; `replacedBy` names the new one; leave it alone). Old status "ready" = "approved".
 - Never touch GRE Quant Daily. Trip Board, NoteMaker (Resilience-notes), and anything else paused in apps.json stay untouched.
 
 ## 1. Start
@@ -49,6 +49,15 @@ These run even for paused apps only if he approved or denied something there bef
 - Some flags carry `images`: paths in flag-hub (often `shots/`, screenshots he marked up on his phone). Look at them before working the flag.
 - Leave the Hub's check-in fields (`reviewedAt`, `reviewEvery`, `prevKind`) alone. App flags carry `where.page` and `where.element` (a CSS path) pointing at the exact spot.
 
+## 3b. Never leave a flag silently stuck
+The Hub only shows a flag under "Needs you" when its `note` ends with a question mark, and he mostly reads that section. So every night, for each open Cloud "fix" flag you can't work:
+- **Waiting on his answer:** the note must END with one short, plain question (put any explanation first). Fix notes that ask something mid-way or end with a link or a bracket.
+- **Its app is paused** (`state` "off"): set note once to "<App> is paused in the Apps tab, so the night shift skips this. Turn it back on, or should I move this to For me?"
+- **Too big for one night** (a rebuild, a redesign, anything vague): don't skip it. Build a plan proposal (a short `notes/<flag id>.md` plan plus a proposal that links to it, no app code), or, if you can't tell what he wants, set a note that ends with the one question that unblocks it.
+- **An approved proposal whose last step is his** (run something, record something): add one kind "you" flag with that exact step, unless one exists, so it shows on his For me list instead of sitting as "approved" (which the Hub shows as Claude's turn).
+Keep every note to at most 3 short sentences about where it stands now. Replace old notes; don't stack history in them.
+A quiet night (budget left after steps 1 to 3) is when steps 4 and 5 matter most: on Medium and Heavy, use them.
+
 ## 4. Fix directly vs. propose
 - Push straight to main ONLY: clear bug fixes, typos, and tiny visual tweaks (spacing, alignment, a wrong color, something overlapping). A few lines, one app, nothing he'd notice as "new". Then mark the flag done.
 - Everything else is a proposal: new features, redesigns, changed behavior, moved or removed controls, anything touching saved data, and any kit change beyond a clear bug fix (it affects every app). A flag that says "build it as a proposal" is always one.
@@ -58,7 +67,7 @@ These run even for paused apps only if he approved or denied something there bef
 
 ## 5. Suggestions (concept flags), medium and heavy only
 Only when mode is "medium" (or "big") or "heavy" and budget items are left after step 3. At most 2 new suggestions per night across all Cloud apps.
-- Don't add any if 6 or more concept flags are already "open" (he hasn't answered them yet), or if the app already has 2 open ones.
+- Don't add any if 6 or more concept flags created in the last 10 days are still "open" (he hasn't answered them yet), or if the app already has 2 open ones from the last 10 days. Older unanswered ones stay where they are (he sees them under "new ideas from Claude"); they just stop blocking new ones. Until Dec 30 the cap counted every open concept, which froze suggestions from Dec 23 on.
 - Pick on or focus apps (focus first). Prefer apps with signs of real use: recent flags, recent data or log commits, recent merges.
 - Every suggestion must tie to the app's `vision` (`for` and `now`) and break nothing in `never`. Read his past `feedback` on proposals and every turned-down idea (the app's `denied` list in apps.json, plus concept flags with status "denied" and their `denyNote`). Never suggest anything close to a turned-down idea, and lean toward what he approved.
 - Use the app the way he would (serve it locally, headless, 390px) to find real friction. Good suggestions: smoother flows, clearer layout, small features that fit how he uses it, clean and sleek animations (never fast or flashy). Sounds only soft and sparing.
