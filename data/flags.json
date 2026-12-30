@@ -29,6 +29,25 @@
  ],
  "flags": [
   {
+   "id": "y1230wizvid",
+   "project": "RetroBat Wizard",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-30T07:00:00Z",
+   "text": "Wizard video: you approved the kit on Dec 20. Your part: fill in the 9 questions in R:\\HomeBox\\_nightshift\\proposals\\n1220wizvideo\\README.md and record the 6 short clips into its clips folder. Then a live chat cuts the video."
+  },
+  {
+   "id": "y1230steam",
+   "project": "HomeBox",
+   "part": "Steam",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-30T07:00:00Z",
+   "text": "Steam: if Jackbox Party Pack 3 is still open on the TV, close it. Then open Steam > Downloads and press Resume on Call of Duty: Black Ops III, MECCHA CHAMELEON and Dota 2 (they've been paused since Dec 26)."
+  },
+  {
    "id": "s20261229154447",
    "project": "Camp Map",
    "text": "Similar to the Shaka guide app just an idea of a Claude made Shaka guide customized to every road trip I go on for example already using camp map and all of the major roads and finding a little exciting things like museums and stuff a different route that you could take for different ideas just to make road trips a little bit more fun and have a little bit more going on on them and just in fact just being able to listen to it or add on little Lakeside detour or exploration of you go you know",
@@ -580,7 +599,7 @@
     "screen": "1536x695 computer",
     "look": "dark"
    },
-   "note": "Night shift: Study Decks keeps progress in the browser only, and the new Cloudflare address counts as a brand new browser, so it starts empty. On the old feirzen.github.io/study-decks site: Settings > Transfer > Export, then Import it here. Which deck was empty, and did you already use Transfer? (The plan in notes/fmxjenys1.md would make progress follow you automatically.)"
+   "note": "Study Decks keeps progress in the browser, and the new Cloudflare address counts as a new browser, so it started empty. Fix: on the old feirzen.github.io/study-decks site use Settings > Transfer > Export, then Import on the new one (or the plan in notes/fmxjenys1.md makes progress follow you on its own). Did Transfer bring it back, or should the night shift build the auto-sync plan?"
   },
   {
    "id": "fmxjij8tq",
@@ -672,7 +691,8 @@
     "look": "chameleon"
    },
    "editedAt": "2026-12-11T20:11:37.449Z",
-   "reviewedAt": "2026-12-11T20:11:37.449Z"
+   "reviewedAt": "2026-12-11T20:11:37.449Z",
+   "note": "Bilingual Blueprints is paused in the Apps tab, so the night shift skips this flag. Turn the app back on, or should I move this to For me?"
   },
   {
    "id": "fmxjf69fl",
@@ -1133,7 +1153,8 @@
    "kind": "fix",
    "status": "open",
    "source": "hub",
-   "created": "2026-12-10T06:27:49.607Z"
+   "created": "2026-12-10T06:27:49.607Z",
+   "note": "This is a full rebuild, too big for one night. Want the night shift to start with a plan (what stays, what goes, and the first coach screen) as a proposal you approve before any code changes?"
   },
   {
    "id": "fcfmove1",
@@ -1825,7 +1846,7 @@
    "created": "2026-12-26T17:40:00Z",
    "lane": "pc",
    "text": "Check that last night's Steam updates and the new faster PLAY both worked.",
-   "note": "Checked Dec 29 (PC night shift): good news, game-prep.log said 'quiet time: nothing changed, nothing to do' at 1:31 AM, so the fix-ups finally settled. The Steam step skipped again ('A Steam game is running (434170)', Jackbox 3, last started Dec 27 about 5:40 PM) while the PC sat idle, so that note is probably stuck: if Jackbox 3 isn't open on the TV, proposal n1229steamstuck fixes it. Still no PLAY since Dec 25 for the wizard.log check. Checked Dec 28 (PC night shift): the 1:30 AM Steam step skipped itself because a Steam game was running (434170, Jackbox Party Pack 3), so nothing new; close it before bed if it was left open. Still no PLAY since Dec 25, so the 'nothing changed' check is still waiting. game-prep.log said 'quiet time: something changed' again on Dec 27 and 28 with no files newer in roms, _Wizard\\Settings or Program\\scripts (3 folders deep), so something deeper or outside those folders keeps moving; worth a look in a live chat. Checked Dec 27 (PC night shift): the 1:30 AM run worked. The new step switched 7 games to update right away, and Unturned, PEAK, Super Battle Golf, Deep Rock Galactic and The Escapists 2 are now fully updated. Still paused: Call of Duty: Black Ops III, MECCHA CHAMELEON and Dota 2. Open Steam > Downloads and press Resume on those three. game-prep.log said 'quiet time: something changed' and 'all done' as hoped. Still to check: after your next PLAY, wizard.log should say 'getting games ready: nothing changed' (no PLAY since Dec 26). Read R:\\HomeBox\\Apps\\HomeBox\\logs\\steam-keep-ready.log after the Dec 27 1:30 AM run. Waiting on Dec 26: Unturned, Black Ops III, PEAK (10 GB), Super Battle Golf, MECCHA CHAMELEON, Deep Rock Galactic, Dota 2, The Escapists 2. The script now sets ScheduledAutoUpdate to 0 while Steam is shut; that step has not run on the PC yet. Black Ops III, MECCHA and Dota 2 showed as paused (StateFlags has 512) and may need Resume pressed on Steam's Downloads page. ALSO: in R:\\HomeBox\\Arcade\\RetroBat\\_Wizard\\Cache\\logs\\game-prep.log, the 1:30 AM run should say 'quiet time: something changed' and end with 'all done' (first run after the Dec 26 change). After the next time Steven plays, wizard.log should say 'getting games ready: nothing changed' at PLAY. If it still says 'something changed', compare Cache\\prep-state.txt's time with file dates in roms, _Wizard\\Settings and _Wizard\\Program\\scripts to see what moved. Undo copies end in .before-364 and homebox-nightly.ps1.before-prep."
+   "note": "Dec 29: the 1:31 AM game prep finally said 'nothing changed', so that part works. The Steam step skipped two nights because Steam still thinks Jackbox 3 is running (fix waiting: n1229steamstuck). Still to check after your next PLAY: wizard.log should say 'getting games ready: nothing changed'. Older details: the Dec 28 PC run entry."
   },
   {
    "id": "c1226dogpark2",
@@ -1850,7 +1871,7 @@
    "created": "2026-12-27T03:05:29Z",
    "lane": "pc",
    "text": "Add a Dog Park tile to Ruby's Doghouse (Games) that opens the big screen.",
-   "note": "Opens https://dog-park.wills-steven02.workers.dev/tv . The page already works with a controller (D-pad moves, A picks, B closes, Start opens the menu) and arrow keys. Check the Doghouse passes the controller through to a web page.",
+   "note": "Round 2 of the Dog Park switch is waiting on your pick: n1227dogpark2.",
    "resolvedAt": "2026-12-27T17:57:44Z",
    "resolution": "The Dog Park tile is in Games. It shows after the Doghouse restarts. Undo: catalog.json.before-b30."
   }
@@ -2755,7 +2776,7 @@
    "summary": "Not applied: a live chat had already added The Dog Park tile on Dec 27 using the couch mouse on purpose, and round 1 would have undone that and the new Classics text. This round keeps that tile as it is and only adds the optional pad: page switch on top of today's files, so approve it only if presses land twice when you try the tile, or deny it to keep the couch mouse.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1227dogpark",
    "images": [],
-   "status": "approved",
+   "status": "replaced",
    "created": "2026-12-27T10:20:00Z",
    "flagIds": [
     "c1226dogtile"
@@ -2769,7 +2790,8 @@
      "note": "Approved, but built before the live chat's Dog Park tile; round 1 files kept in round1\\."
     }
    ],
-   "reworkedAt": "2026-12-28T10:18:00Z"
+   "reworkedAt": "2026-12-28T10:18:00Z",
+   "replacedBy": "n1227dogpark2"
   },
   {
    "id": "n1229steamstuck",
@@ -2783,6 +2805,30 @@
    "status": "waiting",
    "created": "2026-12-29T10:22:00Z",
    "flagIds": []
+  },
+  {
+   "id": "n1227dogpark2",
+   "project": "HomeBox",
+   "lane": "pc",
+   "applyOn": "pc",
+   "revision": 2,
+   "title": "Dog Park tile: let the controller go straight to the page (round 2)",
+   "summary": "Your Dec 27 yes was for round 1, which would have undone the Dog Park tile a live chat added that day, so nothing was changed. Round 2 keeps that tile and only adds an optional switch: approve it if button presses land twice on the Dog Park, deny it to keep the couch mouse.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1227dogpark",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-28T10:18:00Z",
+   "flagIds": [
+    "c1226dogtile"
+   ],
+   "history": [
+    {
+     "round": 1,
+     "status": "approved",
+     "decidedAt": "2026-12-27T21:07:01.275Z",
+     "note": "Approved as n1227dogpark round 1; not applied because a live chat had already changed the tile."
+    }
+   ]
   }
  ],
  "runs": [
