@@ -29,6 +29,16 @@
  ],
  "flags": [
   {
+   "id": "y1230adblock",
+   "project": "RetroBat",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "lane": "pc",
+   "created": "2026-12-30T10:19:00Z",
+   "text": "Ad blocker for browser games: double-click R:\\HomeBox\\_nightshift\\proposals\\n1214adblock\\Add ad blocker to browser games.bat and press Add to Chrome once. Then open Poptropica from RetroBat and check the ads are gone (To test step t1215a1)."
+  },
+  {
    "id": "y1230wizvid",
    "project": "RetroBat Wizard",
    "kind": "you",
@@ -1823,7 +1833,7 @@
    "created": "2026-12-25T16:20:00Z",
    "lane": "pc",
    "text": "The Wizard runs out of window handles when it is left minimised for a long play session.",
-   "note": "Checked Dec 29 (PC night shift): no Wizard session since Dec 25 (wizard.log last written Dec 26), only one 'window objects: 34' line so far, so nothing to read yet. Cause not proven. From 3.6.2 on, wizard.log gets a \"window objects: N\" line each time the count grows by 500. After a long session, read those lines next to what else was logged at the time. Steady growth while minimised means something still runs then; a jump points at one event. Do not guess a fix before the log shows it."
+   "note": "Checked Dec 30: still no Wizard session since Dec 25, so the window-count lines have nothing to show yet. After a long session minimised, wizard.log's 'window objects: N' lines will show whether it grows steadily or jumps at one event. No fix until the log shows the cause."
   },
   {
    "id": "s1225steamupd",
@@ -1846,7 +1856,7 @@
    "created": "2026-12-26T17:40:00Z",
    "lane": "pc",
    "text": "Check that last night's Steam updates and the new faster PLAY both worked.",
-   "note": "Dec 29: the 1:31 AM game prep finally said 'nothing changed', so that part works. The Steam step skipped two nights because Steam still thinks Jackbox 3 is running (fix waiting: n1229steamstuck). Still to check after your next PLAY: wizard.log should say 'getting games ready: nothing changed'. Older details: the Dec 28 PC run entry."
+   "note": "The 1:30 AM Steam step skipped a third night (Dec 30) because Steam still thinks Jackbox 3 (434170) is running. Closing Jackbox 3 if it's open on the TV, or approving n1229steamstuck, gets updates going again. Still to check after your next PLAY: wizard.log should say 'getting games ready: nothing changed'."
   },
   {
    "id": "c1226dogpark2",
@@ -2882,29 +2892,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-14T23:30:00Z",
-   "lane": "pc",
-   "mode": "heavy",
-   "summary": "Extra proposals-only run while the backup catches up: found why the Wizard opens slowly and built the fix, found why Poptropica had ads, and planned the Wizard video.",
-   "items": [
-    {
-     "kind": "proposed",
-     "project": "RetroBat Wizard",
-     "text": "The Wizard opens up to 35 seconds faster after a play session."
-    },
-    {
-     "kind": "proposed",
-     "project": "RetroBat",
-     "text": "Browser games get the uBlock Origin Lite ad blocker with one click from you."
-    },
-    {
-     "kind": "proposed",
-     "project": "RetroBat Wizard",
-     "text": "Wizard video: a 3-clip recording plan, with two quick questions for you on the flag."
-    }
-   ]
-  },
-  {
    "at": "2026-12-15T03:10:00Z",
    "lane": "pc",
    "mode": "heavy",
@@ -3420,6 +3407,24 @@
      "kind": "suggested",
      "project": "Camp Map",
      "text": "A plan for your road trip guide idea."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-30T10:19:00Z",
+   "lane": "pc",
+   "mode": "heavy",
+   "summary": "Quiet night: backups and the helper are fine, nothing was safe to fix, and I added a to-do for the ad blocker you approved since that last click is yours.",
+   "items": [
+    {
+     "kind": "proposed",
+     "project": "RetroBat",
+     "text": "Added a to-do for your one-click ad blocker install, which was approved but sitting on Claude's side."
+    },
+    {
+     "kind": "failed",
+     "project": "HomeBox",
+     "text": "Steam's night update step skipped a third night because Steam still thinks Jackbox 3 is open."
     }
    ]
   }
