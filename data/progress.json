@@ -7,10 +7,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "One place for every fix, idea and test across your projects, so small stuff gets handled overnight.",
-   "status": "Dec 21: To test is down to a short list with a Later section, and the PC page has Doghouse, RetroBat and HomeBox sections.",
-   "next": "Try the two-finger hold on your iPhone.",
+   "status": "Dec 30: App check-up is built and waiting for your yes. It shows how much each app gets used and what could change.",
+   "next": "Approve or deny the App check-up in the Hub.",
    "who": "you",
-   "updated": "2026-12-21T22:47:01Z",
+   "updated": "2026-12-30T09:10:00Z",
    "app": "flag-hub",
    "labels": [
     "Flag Hub"

@@ -1874,6 +1874,31 @@
    "note": "Round 2 of the Dog Park switch is waiting on your pick: n1227dogpark2.",
    "resolvedAt": "2026-12-27T17:57:44Z",
    "resolution": "The Dog Park tile is in Games. It shows after the Doghouse restarts. Undo: catalog.json.before-b30."
+  },
+  {
+   "id": "s20261229233059",
+   "project": "Flag Hub",
+   "text": "An effectiveness check-up in the Flag Hub: look at all my apps, how much they've been used and what they've achieved, and whether anything should change. Stats on every app plus a short summary of how good it is, what could be better, and what's not being used at all, so I can see how I'm using them and where to improve.",
+   "kind": "fix",
+   "status": "proposed",
+   "source": "siri",
+   "heard": "An effectiveness survey from the flag club that basically just looks at all of my apps how much they've been used and what they've achieved and whether or not anything should be changed from them basically give me statistics on every app on how well it's working and can you give me a nice little summary on how good it is and what could be better or what's not being used at all so that I can see how I am using it and when I can improve",
+   "created": "2026-12-30T06:30:59Z",
+   "note": "Built as a proposal for you to approve: n1230checkup."
+  },
+  {
+   "id": "c1230roadtrip",
+   "project": "Camp Map",
+   "kind": "concept",
+   "status": "open",
+   "text": "For your road trip guide idea: I sketch how it could live in Camp Map (pick a route, get a short list of museums, viewpoints and odd stops along it, saved for offline) and what a first version would take",
+   "detail": "A short plan in notes/ with 2 or 3 ways to build it, where the stop data would come from, and a rough size. No app code until you pick one.",
+   "size": "S",
+   "cost": "a small piece of a light night",
+   "why": "Camp Map is already about cool spots nearby, even offline, and a trip guide gives it a reason to open before camping season.",
+   "helps": "s20261229154447",
+   "source": "night shift",
+   "created": "2026-12-30T09:10:00Z"
   }
  ],
  "proposals": [
@@ -2829,37 +2854,33 @@
      "note": "Approved as n1227dogpark round 1; not applied because a live chat had already changed the tile."
     }
    ]
+  },
+  {
+   "id": "n1230checkup",
+   "project": "Flag Hub",
+   "lane": "cloud",
+   "title": "App check-up: how each app is really getting used",
+   "summary": "A new pulse button on the Progress page opens a check-up that sorts every app into Going strong, Steady, Quiet or Not being used, with days used, flags fixed and a short note on what's working and what isn't. This month's read: Hub and Study Decks are carrying the load, Bulk Manager hasn't logged a workout since Oct 1, and Music Space has barely been opened.",
+   "link": "https://github.com/Feirzen/flag-hub/pull/26",
+   "images": [
+    "previews/n1230checkup/before.png",
+    "previews/n1230checkup/after.png"
+   ],
+   "spots": [
+    {
+     "x": 0.9,
+     "y": 0.05,
+     "r": 0.07
+    }
+   ],
+   "status": "waiting",
+   "created": "2026-12-30T09:10:00Z",
+   "flagIds": [
+    "s20261229233059"
+   ]
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-14T20:55:00Z",
-   "lane": "pc",
-   "mode": "big",
-   "summary": "Proposals-only night because the vault backup is 36 hours old: built new snow, rain and clouds for the Doghouse, made the wizard come back when RetroBat closes, and found why the wizard opens slowly.",
-   "items": [
-    {
-     "kind": "failed",
-     "project": "HomeBox",
-     "text": "The vault backup last ran Dec 13 at 1:31 AM, so nothing on the PC was changed tonight."
-    },
-    {
-     "kind": "proposed",
-     "project": "HomeBox",
-     "text": "Real snow with drifts and tile caps, better rain and drifting clouds, plus a Try the weather button."
-    },
-    {
-     "kind": "proposed",
-     "project": "RetroBat Wizard",
-     "text": "The wizard pops back up in front when you quit RetroBat."
-    },
-    {
-     "kind": "failed",
-     "project": "HomeBox",
-     "text": "Hub notes from Dec 12-14 (including the Steam and helper proposals) were stuck on the PC; they come in through the new night shift inbox."
-    }
-   ]
-  },
   {
    "at": "2026-12-14T23:30:00Z",
    "lane": "pc",
@@ -3381,6 +3402,24 @@
      "kind": "proposed",
      "project": "HomeBox",
      "text": "Dog Park switch set back to waiting: round 2 never got your pick, the old approval was for round 1."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-30T09:10:00Z",
+   "lane": "cloud",
+   "mode": "heavy",
+   "summary": "Built your App check-up as a proposal: it shows how much each app gets used and what to change, and it found Bulk Manager hasn't logged a workout since Oct 1.",
+   "items": [
+    {
+     "kind": "proposed",
+     "project": "Flag Hub",
+     "text": "App check-up page from your Siri note: stats and a short read on every app."
+    },
+    {
+     "kind": "suggested",
+     "project": "Camp Map",
+     "text": "A plan for your road trip guide idea."
     }
    ]
   }

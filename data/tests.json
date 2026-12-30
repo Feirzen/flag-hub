@@ -3776,11 +3776,6 @@
   },
   "homebox|Dog Park tile + new Classics": {
    "order": 1,
-   "tags": [
-    "At the TV",
-    "Controller",
-    "Quick"
-   ],
    "where": "At the TV",
    "mins": 6,
    "about": "A tile for the party games, and five new games in Classics. All tested in a browser with a keyboard, but not yet on the real TV with a real controller.",
