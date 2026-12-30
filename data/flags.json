@@ -2837,10 +2837,16 @@
    "summary": "The 1:30 AM Steam step has skipped two nights because Steam still says Jackbox 3 is running, even though the PC was idle. If Jackbox 3 isn't actually open on the TV, approve this and the step double-checks that a game is really open before skipping.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1229steamstuck",
    "images": [],
-   "status": "approved",
+   "status": "waiting",
    "created": "2026-12-29T10:22:00Z",
    "flagIds": [],
-   "decidedAt": "2026-12-30T17:13:16.531Z"
+   "history": [
+    {
+     "at": "2026-12-30T17:14:09.345Z",
+     "status": "reopened",
+     "from": "approved"
+    }
+   ]
   },
   {
    "id": "n1227dogpark2",
