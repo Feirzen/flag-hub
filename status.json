@@ -1,12 +1,12 @@
 {
  "mode": "heavy",
- "openFlags": 31,
+ "openFlags": 32,
  "waiting": 3,
  "lastRun": {
-  "at": "2026-12-30T09:10:00Z",
-  "summary": "Built your App check-up as a proposal: it shows how much each app gets used and what to change, and it found Bulk Manager hasn't logged a workout since Oct 1."
+  "at": "2026-12-30T10:19:00Z",
+  "summary": "Quiet night: backups and the helper are fine, nothing was safe to fix, and I added a to-do for the ad blocker you approved since that last click is yours."
  },
- "updated": "2026-12-30T09:10:00Z",
+ "updated": "2026-12-30T10:19:00Z",
  "suggestions": 7,
  "pcMode": "heavy"
 }
