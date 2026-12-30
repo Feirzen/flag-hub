@@ -101,7 +101,7 @@
     "Only visit was Dec 10, the move day"
    ],
    "good": "Everything you asked for shipped and nothing is broken.",
-   "better": "The Campfire path is built to pull you back a few times a week, and it isn't yet. A home screen widget or a gentle reminder might be the missing nudge.",
+   "better": "The Campfire path is built to pull you back a few times a week, and it isn't yet. Your Campfire widget may still point at the old address until you paste in the new code (it's on your To test list), so it lost its nudge.",
    "unused": "Practice and the Path, since the Cloudflare move."
   },
   "bulk-manager": {
