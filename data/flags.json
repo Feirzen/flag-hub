@@ -1161,10 +1161,14 @@
    "project": "Bulk Manager",
    "text": "So I think Bulk Manager needs a rebrand and rebuild. I like the workouts, and like the UI, the calroie tracker needs to become a feature rather than it's purpose. Instead make it a general workout coach, helpful for preparing for any goal from changing weight, hitting new muscle goals, running a race, or etc. Idk how to best achieve it, but I want all the HELPFUL features and not bells and whistles for smoke. I want substance and actually useful things.",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "hub",
    "created": "2026-12-10T06:27:49.607Z",
-   "note": "This is a full rebuild, too big for one night. Want the night shift to start with a plan (what stays, what goes, and the first coach screen) as a proposal you approve before any code changes?"
+   "note": "This is a full rebuild, too big for one night. Want the night shift to start with a plan (what stays, what goes, and the first coach screen) as a proposal you approve before any code changes?",
+   "resolvedAt": "2026-12-30T17:15:31.084Z",
+   "resolution": "marked done by you",
+   "askKept": "This is a full rebuild, too big for one night. Want the night shift to start with a plan (what stays, what goes, and the first coach screen) as a proposal you approve before any code changes?",
+   "reviewedAt": "2026-12-30T17:15:31.084Z"
   },
   {
    "id": "fcfmove1",
