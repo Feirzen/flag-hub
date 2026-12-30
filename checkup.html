@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>App check-up · Flag Hub</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f0f13">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<!-- In the head on purpose: it paints the Hub's look before anything shows. "follow" = same theme as the main Hub. -->
+<script src="kit/kit.js" data-app="flag-hub" data-name="Flag Hub" data-look="follow" data-gear="off"></script>
+<style>
+/* Colors come from the kit (the look picked on the main Hub). The fallbacks only matter if the kit can't load. */
+:root { --card:var(--surface,#18181f); --card2:var(--surface2,#131318); --line:var(--border,#26262f); --ink:var(--text,#ececf1); --ink2:var(--dim,#b9b9c4); --ink3:var(--muted,#7d7d89);
+  --yes:var(--ok,#4fd1a0); --no:var(--bad,#f37b7b); --mid:#4c9bf0; --quiet:#e0a94a; --grey:#7d7d89;
+  --fd:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif; --fb:"Instrument Sans",ui-sans-serif,system-ui,sans-serif; --ease:cubic-bezier(.2,.8,.2,1); }
+* { box-sizing: border-box; } html, body { margin: 0; }
+html { background: var(--bg,#0f0f13); }
+body { background: var(--bg,#0f0f13); color: var(--ink); font-family: var(--fb); padding: calc(16px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left)); -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent,#7c8cff); outline-offset: 2px; }
+svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+[hidden] { display: none !important; }
+.wrap { max-width: 640px; margin: 0 auto; }
+header { display: flex; align-items: center; gap: 12px; }
+.sq { width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); display: grid; place-items: center; color: var(--ink); flex: none; text-decoration: none; }
+.sq:active { transform: scale(.94); }
+h1 { font-family: var(--fd); font-size: 28px; line-height: 1.1; margin: 0; }
+.sub { color: var(--ink3); font-size: 13px; margin: 3px 0 0; }
+.lede { margin: 18px 0 12px; padding: 16px; border-radius: 18px; border: 1px solid var(--line);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent,#7c8cff) 14%, var(--card)), var(--card) 70%);
+  font-size: 15.5px; line-height: 1.5; animation: in .45s var(--ease) both; }
+.tally { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 6px; }
+.tally button { display: flex; flex-direction: column; justify-content: flex-start; border: 1px solid var(--line); background: var(--card); border-radius: 15px; padding: 9px 10px; text-align: left; transition: transform .2s var(--ease), border-color .2s; }
+.tally button:active { transform: scale(.97); }
+.tally button.on { border-color: var(--c); }
+.tally b { display: block; font-family: var(--fd); font-size: 22px; line-height: 1.1; color: var(--c); }
+.tally span { line-height: 1.25; font-size: 11.5px; color: var(--ink3); font-weight: 600; }
+h2 { font-family: var(--fd); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink3); margin: 22px 4px 8px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; margin-bottom: 10px; padding: 14px;
+  opacity: 0; transform: translateY(8px); animation: in .45s var(--ease) forwards; animation-delay: calc(var(--i) * 45ms); }
+@keyframes in { to { opacity: 1; transform: none; } }
+.hd { display: flex; align-items: center; gap: 11px; }
+.ic { width: 40px; height: 40px; border-radius: 11px; background: var(--card2); border: 1px solid var(--line); display: grid; place-items: center; font: 700 17px var(--fd); color: var(--ink2); overflow: hidden; flex: none; }
+.ic img { width: 100%; height: 100%; object-fit: cover; }
+.nm { font-family: var(--fd); font-weight: 700; font-size: 17px; flex: 1; min-width: 0; }
+.pill { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 9px; background: color-mix(in srgb, var(--c) 17%, transparent); color: var(--c); white-space: nowrap; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 12px 0 10px; }
+.stat { background: var(--card2); border-radius: 12px; padding: 8px 9px; min-width: 0; }
+.stat b { display: block; font-family: var(--fd); font-size: 19px; line-height: 1.1; }
+.stat span { display: block; font-size: 11px; color: var(--ink3); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stat.na b { color: var(--ink3); font-size: 15px; padding-top: 3px; }
+.days { display: flex; gap: 2px; margin-top: 5px; }
+.days i { flex: 1; height: 4px; border-radius: 2px; background: var(--line); transform-origin: bottom; }
+.days i.on { background: var(--c); animation: rise .5s var(--ease) both; animation-delay: calc(var(--i) * 45ms + var(--k) * 12ms + 200ms); }
+@keyframes rise { from { transform: scaleY(0); } }
+.lines { display: grid; gap: 7px; }
+.ln { display: flex; gap: 8px; font-size: 14px; line-height: 1.45; color: var(--ink2); }
+.ln svg { width: 16px; height: 16px; margin-top: 2px; }
+.ln.g svg { color: var(--yes); } .ln.b svg { color: var(--mid); } .ln.u svg { color: var(--quiet); }
+.sig { margin: 9px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 5px; }
+.sig li { font-size: 12px; color: var(--ink3); background: var(--card2); border-radius: 8px; padding: 3px 8px; }
+.quiet { display: grid; gap: 0; background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+.qrow { display: flex; align-items: center; gap: 10px; padding: 11px 14px; border-top: 1px solid var(--line); font-size: 14px; color: var(--ink2); }
+.qrow:first-child { border-top: 0; }
+.qrow .ic { width: 30px; height: 30px; border-radius: 8px; font-size: 13px; }
+.qrow .nm { font-size: 15px; font-weight: 600; font-family: var(--fb); color: var(--ink); }
+.qrow small { display: block; color: var(--ink3); font-size: 12.5px; font-weight: 400; margin-top: 1px; }
+.note { color: var(--ink3); font-size: 12.5px; line-height: 1.5; margin: 22px 4px 0; }
+.msg { text-align: center; color: var(--ink3); padding: 40px 10px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .card { opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="sq" href="progress.html" aria-label="Back to Progress"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+    <div><h1>App check-up</h1><p class="sub" id="sub">How each app is really getting used</p></div>
+  </header>
+  <div id="main"><p class="msg">Loading…</p></div>
+</div>
+<script>
+(function () {
+  'use strict';
+  /* data/report.json = the night shift's monthly read (days opened, short notes). Flag, fix and proposal numbers are counted
+     here from flags.json + archive.json, so they're always current. */
+  const onCF = !/github\.io$/.test(location.hostname);
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const dec = (b64) => new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\n/g, '')), (c) => c.charCodeAt(0)));
+  async function getFile(path) {
+    const r = onCF ? await fetch('/_fh/contents/' + path, { cache: 'no-store' })
+      : await fetch('https://raw.githubusercontent.com/Feirzen/flag-hub/main/' + path + '?t=' + Date.now());
+    if (r.status === 404) return null;
+    if (r.status === 401) throw new Error('signin');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    if (onCF) return JSON.parse(dec((await r.json()).content));
+    return r.json();
+  }
+  const V = {
+    thriving: ['Going strong', 'var(--yes)'], steady: ['Steady', 'var(--mid)'], quiet: ['Quiet', 'var(--quiet)'],
+    unused: ['Not being used', 'var(--no)'], paused: ['Paused', 'var(--grey)'], done: ['Done', 'var(--grey)']
+  };
+  const ORDER = ['thriving', 'steady', 'quiet', 'unused'];
+  const ICON = {
+    g: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>',
+    b: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>',
+    u: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></svg>'
+  };
+  const DAY = 864e5;
+  let R = null, apps = [], flags = [], props = [], filt = null;
+
+  function ago(iso) {
+    if (!iso) return ''; const d = (Date.now() - new Date(iso)) / DAY;
+    return d < 1 ? 'today' : d < 2 ? 'yesterday' : d < 14 ? Math.round(d) + ' days ago' : Math.round(d / 7) + ' weeks ago';
+  }
+  function within(iso, days) { const t = Date.parse(iso || ''); return t && Date.now() - t < days * DAY; }
+  function counts(a) {
+    const L = a.labels || [];
+    const fl = flags.filter((f) => L.includes(f.project));
+    return {
+      filed: fl.filter((f) => f.kind !== 'concept' && within(f.created, 30)).length,
+      fixed: fl.filter((f) => f.status === 'done' && within(f.resolvedAt, 30)).length,
+      shipped: props.filter((p) => L.includes(p.project) && p.status === 'shipped').length
+    };
+  }
+  function card(a, r, i) {
+    const [vName, vCol] = V[r.verdict] || V.steady, c = counts(a);
+    const icon = a.icon ? `<img src="${esc(a.icon)}" alt="" loading="lazy">` : esc((a.name || '?')[0]);
+    const hasDays = typeof r.days === 'number';
+    const bars = hasDays ? `<span class="days" aria-hidden="true">${Array.from({ length: 10 }, (_, k) => `<i class="${k < Math.min(10, Math.ceil(r.days / 3)) ? 'on' : ''}" style="--k:${k}"></i>`).join('')}</span>` : '';
+    const opened = hasDays ? `<div class="stat" title="${r.lastSeen ? 'Last seen ' + esc(r.lastSeen) : 'Not seen this month'}"><b>${r.days}</b><span>days used</span>${bars}</div>`
+      : `<div class="stat na" title="PC apps don't run on Cloudflare"><b>PC</b><span>not counted</span></div>`;
+    const lines = [['g', r.good], ['b', r.better], ['u', r.unused && 'Not used: ' + r.unused]].filter((x) => x[1])
+      .map(([k, t]) => `<div class="ln ${k}">${ICON[k]}<span>${esc(t)}</span></div>`).join('');
+    const sig = (r.signals || []).length ? `<ul class="sig">${r.signals.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>` : '';
+    return `<div class="card" style="--i:${i};--c:${vCol}">
+      <div class="hd"><span class="ic">${icon}</span><span class="nm">${esc(a.name)}</span><span class="pill">${vName}</span></div>
+      <div class="stats">${opened}
+        <div class="stat"><b>${c.filed}</b><span>flagged</span></div>
+        <div class="stat"><b>${c.fixed}</b><span>fixed</span></div>
+        <div class="stat"><b>${c.shipped}</b><span>shipped</span></div></div>
+      <div class="lines">${lines}</div>${sig}
+    </div>`;
+  }
+  function render() {
+    const rep = R.apps || {};
+    const list = apps.filter((a) => rep[a.id] && !a.hidden);
+    const live = list.filter((a) => ORDER.includes(rep[a.id].verdict));
+    const rest = list.filter((a) => !ORDER.includes(rep[a.id].verdict));
+    const tally = ORDER.map((v) => {
+      const n = live.filter((a) => rep[a.id].verdict === v).length;
+      return `<button data-v="${v}" class="${filt === v ? 'on' : ''}" style="--c:${V[v][1]}" aria-pressed="${filt === v}"><b>${n}</b><span>${V[v][0]}</span></button>`;
+    }).join('');
+    let i = 0;
+    const groups = ORDER.filter((v) => !filt || filt === v).map((v) => {
+      const g = live.filter((a) => rep[a.id].verdict === v);
+      return g.length ? `<h2>${V[v][0]}</h2>` + g.map((a) => card(a, rep[a.id], i++)).join('') : '';
+    }).join('');
+    const quiet = !filt && rest.length ? `<h2>Paused or done</h2><div class="quiet">${rest.map((a) => {
+      const r = rep[a.id], t = r.better || r.unused || r.good || '';
+      return `<div class="qrow"><span class="ic">${a.icon ? `<img src="${esc(a.icon)}" alt="" loading="lazy">` : esc((a.name || '?')[0])}</span><span class="nm" style="flex:1">${esc(a.name)}${t ? `<small>${esc(t)}</small>` : ''}</span><span class="pill" style="--c:var(--grey)">${V[r.verdict] ? V[r.verdict][0] : 'Paused'}</span></div>`;
+    }).join('')}</div>` : '';
+    $('#sub').textContent = `${R.window || 'This month'} · written ${ago(R.at)}`;
+    $('#main').innerHTML = `${R.summary ? `<div class="lede">${esc(R.summary)}</div>` : ''}<div class="tally" role="group" aria-label="Show">${tally}</div>${groups}${quiet}${R.usageNote ? `<p class="note">${esc(R.usageNote)}</p>` : ''}`;
+  }
+  async function load() {
+    try {
+      const [rp, fl, ar, ap] = await Promise.all([getFile('data/report.json'), getFile('data/flags.json'), getFile('data/archive.json').catch(() => null), getFile('data/apps.json')]);
+      if (!rp) { $('#main').innerHTML = '<p class="msg">No check-up yet. The night shift writes one at the start of each month.</p>'; return; }
+      R = rp; apps = (ap && ap.apps) || [];
+      flags = ((fl && fl.flags) || []).concat((ar && ar.flags) || []);
+      props = ((fl && fl.proposals) || []).concat((ar && ar.proposals) || []);
+      render();
+    } catch (e) {
+      $('#main').innerHTML = e.message === 'signin' ? '<p class="msg">Sign in first: open the Flag Hub, then come back.</p>' : '<p class="msg">Couldn\'t load. Pull down to try again.</p>';
+    }
+  }
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-v]'); if (!b) return;
+    filt = filt === b.dataset.v ? null : b.dataset.v; render();
+  });
+  load();
+})();
+</script>
+</body>
+</html>

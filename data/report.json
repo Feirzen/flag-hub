@@ -1,0 +1,177 @@
+{
+ "version": 1,
+ "_about": "The App check-up (checkup.html). The night shift rewrites this once a month: usage signals it can see from Cloudflare and GitHub, plus a short read on each app. Flag, fix and proposal counts are worked out live on the page from flags.json and archive.json, so they're never stale.",
+ "at": "2026-12-30T09:00:00Z",
+ "window": "Dec 1 to Dec 30",
+ "summary": "The Flag Hub and Study Decks are doing the heavy lifting, and HomeBox got the most new work this month. Bulk Manager is the big quiet one: no workout logged since Oct 1. Music Space barely got opened since the Cloudflare move.",
+ "usageNote": "Flagged and fixed count the last 30 days, shipped counts every proposal ever. Days used comes from Cloudflare: each time an app loads, its flag kit makes a call there. It's a rough count (Cloudflare samples small traffic), so read it as a little, some or a lot. PC apps don't run on Cloudflare, so they only have Hub numbers.",
+ "apps": {
+  "flag-hub": {
+   "verdict": "thriving",
+   "days": 11,
+   "lastSeen": "2026-12-30",
+   "signals": [
+    "Opened more than any other app",
+    "No proposal ever turned down"
+   ],
+   "good": "It's the one you open most, and nearly every flag gets fixed within a night or two.",
+   "better": "Six suggestions are sitting unanswered. A faster yes or no would make the suggestions sharper.",
+   "unused": "the Song requests page (one request ever, Dec 10)."
+  },
+  "study-decks": {
+   "verdict": "thriving",
+   "days": 5,
+   "lastSeen": "2026-12-24",
+   "signals": [
+    "Two finals decks added Dec 14 (CHEM 481, EXSC 362)",
+    "Last opened Dec 24"
+   ],
+   "good": "Your busiest app for building: the Tower and battle mode grew a lot, and you approved every proposal. Quiet since finals, which makes sense.",
+   "better": "Progress didn't follow you to the new address, and that flag still needs your answer. Worth settling before winter semester starts.",
+   "unused": "the public copy (one visit, Dec 10)."
+  },
+  "homebox": {
+   "verdict": "thriving",
+   "signals": [
+    "Doghouse builds 26 to 29 this month"
+   ],
+   "good": "The Doghouse is getting real family use and lots of new tiles.",
+   "better": "Several PC steps on your To test list are waiting on time at the TV. A 15 minute pass would clear most of them.",
+   "unused": ""
+  },
+  "retrobat-wizard": {
+   "verdict": "steady",
+   "signals": [
+    "Wizard video kit approved Dec 20, waiting on your clips"
+   ],
+   "good": "Stable enough that most of the work now is polish.",
+   "better": "The video and the 3.6 rollout both wait on you, not Claude.",
+   "unused": ""
+  },
+  "retrobat": {
+   "verdict": "steady",
+   "signals": [
+    "Ad blocker approved, needs one double-click from you"
+   ],
+   "good": "Runs mostly hands-off now.",
+   "better": "Steam updates have been stuck two nights. The fix is waiting for your yes.",
+   "unused": ""
+  },
+  "dog-park": {
+   "verdict": "steady",
+   "days": 2,
+   "lastSeen": "2026-12-29",
+   "signals": [
+    "Both days were right after launch",
+    "8 games live"
+   ],
+   "good": "Brand new and already got played.",
+   "better": "Three real-phone checks are on your To test list. Doing them at the next game night tells us what to build next.",
+   "unused": ""
+  },
+  "jam-index": {
+   "verdict": "quiet",
+   "days": 2,
+   "lastSeen": "2026-12-14",
+   "signals": [
+    "Last opened Dec 14",
+    "1 guest song request ever"
+   ],
+   "good": "It works and you haven't hit problems.",
+   "better": "Guest song requests barely happened (one so far). The request link may need a more obvious spot on the TV.",
+   "unused": "guest song requests."
+  },
+  "camp-map": {
+   "verdict": "quiet",
+   "days": 1,
+   "lastSeen": "2026-12-11",
+   "signals": [
+    "Last opened Dec 11",
+    "Road trip guide idea filed Dec 29"
+   ],
+   "good": "Winter is off season, so quiet is expected.",
+   "better": "Your new road trip guide idea could give it a reason to open before spring.",
+   "unused": ""
+  },
+  "music-space": {
+   "verdict": "quiet",
+   "days": 1,
+   "lastSeen": "2026-12-10",
+   "signals": [
+    "Only visit was Dec 10, the move day"
+   ],
+   "good": "Everything you asked for shipped and nothing is broken.",
+   "better": "The Campfire path is built to pull you back a few times a week, and it isn't yet. A home screen widget or a gentle reminder might be the missing nudge.",
+   "unused": "Practice and the Path, since the Cloudflare move."
+  },
+  "bulk-manager": {
+   "verdict": "unused",
+   "days": 0,
+   "lastSeen": "",
+   "signals": [
+    "Last workout logged Oct 1",
+    "Last weekly review Oct 18",
+    "Health Sync last ran Dec 17"
+   ],
+   "good": "Health Sync keeps your weight and steps coming in without you.",
+   "better": "You already said it needs a rebuild into a workout coach. That flag is waiting on one yes: should the night shift start with a plan?",
+   "unused": "workout logging, nutrition and the weekly reviews."
+  },
+  "panicbutton": {
+   "verdict": "paused",
+   "days": 1,
+   "lastSeen": "2026-12-11",
+   "good": "Done and calm, the way you wanted it.",
+   "better": "",
+   "unused": ""
+  },
+  "interview-prep": {
+   "verdict": "done",
+   "good": "Did its job: the interviews are over.",
+   "better": "",
+   "unused": ""
+  },
+  "claude-os": {
+   "verdict": "paused",
+   "good": "",
+   "better": "",
+   "unused": "The desk display is paused."
+  },
+  "blueprints": {
+   "verdict": "paused",
+   "good": "",
+   "better": "Four flags wait for it to have a repo.",
+   "unused": ""
+  },
+  "my-tastes": {
+   "verdict": "paused",
+   "good": "",
+   "better": "",
+   "unused": "No flags or visits yet."
+  },
+  "notemaker": {
+   "verdict": "paused",
+   "good": "",
+   "better": "",
+   "unused": ""
+  },
+  "trip-board": {
+   "verdict": "paused",
+   "good": "",
+   "better": "",
+   "unused": ""
+  },
+  "scribe-scheduler": {
+   "verdict": "paused",
+   "good": "",
+   "better": "Waiting on access to your boss's Google Sheet.",
+   "unused": ""
+  },
+  "timing-slider": {
+   "verdict": "done",
+   "good": "One-off page, did its job.",
+   "better": "",
+   "unused": ""
+  }
+ }
+}
