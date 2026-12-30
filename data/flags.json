@@ -598,7 +598,7 @@
    "project": "Study Decks",
    "text": "for some reason I have no progress here? I brought it over though. I'd love to get that back if you have any idea",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "app",
    "created": "2026-12-15T04:20:01.407Z",
    "where": {
@@ -609,7 +609,11 @@
     "screen": "1536x695 computer",
     "look": "dark"
    },
-   "note": "Study Decks keeps progress in the browser, and the new Cloudflare address counts as a new browser, so it started empty. Fix: on the old feirzen.github.io/study-decks site use Settings > Transfer > Export, then Import on the new one (or the plan in notes/fmxjenys1.md makes progress follow you on its own). Did Transfer bring it back, or should the night shift build the auto-sync plan?"
+   "note": "Study Decks keeps progress in the browser, and the new Cloudflare address counts as a new browser, so it started empty. Fix: on the old feirzen.github.io/study-decks site use Settings > Transfer > Export, then Import on the new one (or the plan in notes/fmxjenys1.md makes progress follow you on its own). Did Transfer bring it back, or should the night shift build the auto-sync plan?",
+   "resolvedAt": "2026-12-30T17:31:09.532Z",
+   "resolution": "marked done by you",
+   "askKept": "Study Decks keeps progress in the browser, and the new Cloudflare address counts as a new browser, so it started empty. Fix: on the old feirzen.github.io/study-decks site use Settings > Transfer > Export, then Import on the new one (or the plan in notes/fmxjenys1.md makes progress follow you on its own). Did Transfer bring it back, or should the night shift build the auto-sync plan?",
+   "reviewedAt": "2026-12-30T17:31:09.532Z"
   },
   {
    "id": "fmxjij8tq",
