@@ -2883,11 +2883,12 @@
      "r": 0.07
     }
    ],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-30T09:10:00Z",
    "flagIds": [
     "s20261229233059"
-   ]
+   ],
+   "decidedAt": "2026-12-30T17:13:05.886Z"
   }
  ],
  "runs": [
