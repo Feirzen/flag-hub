@@ -1,12 +1,12 @@
 {
  "mode": "heavy",
- "openFlags": 27,
- "waiting": 0,
+ "openFlags": 31,
+ "waiting": 2,
  "lastRun": {
   "at": "2026-12-29T10:22:00Z",
   "summary": "Backups and servers are fine, nothing was changed on the PC, and I built one small Steam fix for you to approve because a stuck Jackbox 3 note has blocked the overnight Steam updates two nights running."
  },
- "updated": "2026-12-29T10:22:00Z",
+ "updated": "2026-12-30T06:45:00Z",
  "suggestions": 6,
  "pcMode": "heavy"
 }
