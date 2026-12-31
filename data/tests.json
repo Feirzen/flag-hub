@@ -3158,6 +3158,16 @@
    "status": "open",
    "created": "2026-12-31T23:12:35Z",
    "tip": "The ? in the top corner is the same thing for a mouse. What you tick saves by itself."
+  },
+  {
+   "id": "t173",
+   "app": "dog-park",
+   "lane": "cloud",
+   "for": "Music and voice",
+   "step": "On your iPhone with the silent switch on, tap Just this phone, start Charades and tap I'm ready: action music plays, the last 10 seconds tick, and an alarm clock goes off at the end. Then listen to a few Bingo numbers on the TV: the voice sounds like a person.",
+   "status": "open",
+   "created": "2026-12-31T23:35:03Z",
+   "tip": "If something sounds off, tap the green note button and say which sound. Music can be turned off in the menu."
   }
  ],
  "guides": {
@@ -3797,6 +3807,14 @@
    "about": "Build 31 (Dec 31): What can we play? moved to a ? in the corner, Classics got Pong, Sudoku and Ruby Says, and Game night became an optional dice button. Checked on the real PC with a mouse and keyboard, not a real controller. The board games tick list needs him.",
    "do": "Try the ? button, Ruby Says and the Dog Park tile with a real controller.",
    "readyAt": "2026-12-31T23:12:35Z"
+  },
+  "dog-park|Music and voice": {
+   "order": 1,
+   "do": "Listen to the new music and narrator.",
+   "mins": 3,
+   "where": "Your iPhone and the TV",
+   "open": "https://dog-park.wills-steven02.workers.dev",
+   "about": "Sound can be checked for errors by a computer, but only ears can say if it is good. The silent switch only exists on a real iPhone."
   }
  },
  "_about": "RULES: read night-shift/to-test-standard.md before adding anything. In short: only steps that need his hands or his decision, never something he'd notice by himself or that you can check yourself; at most 15 active in all. tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken|retired, created, tip? (one plain line of help), readyAt? (restarts the expiry clock), retiredAt?, retiredWhy?}. guides: keyed \"app|for\", required for every group {order (lower shows first), do (one plain sentence: what to do), mins (how long the whole group takes), where, about (why, for other Claudes), open? (link to the thing to test), waitFor? (what has to happen first: puts the group in Later, out of the bubble), readyAt?}. Steps expire by themselves after 21 days (90 in Later). Never delete a step: set status retired with a retiredWhy. tests-rules.js does the counting."

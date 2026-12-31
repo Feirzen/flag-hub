@@ -1,12 +1,12 @@
 {
  "mode": "heavy",
- "openFlags": 49,
+ "openFlags": 32,
  "waiting": 3,
  "lastRun": {
   "at": "2026-12-31T10:22:00Z",
   "summary": "Steam updates are running again, and two proposals are waiting on you: a reworked Steam night step and a View button that opens the window picker."
  },
- "updated": "2026-12-31T10:22:00Z",
+ "updated": "2026-12-31T23:35:03Z",
  "suggestions": 8,
  "pcMode": "heavy"
 }
