@@ -2138,6 +2138,17 @@
    "helps": "fmw16spanish",
    "source": "night shift",
    "created": "2026-12-31T09:20:00Z"
+  },
+  {
+   "id": "c1231recomps",
+   "project": "RetroBat",
+   "kind": "you",
+   "status": "open",
+   "source": "chat",
+   "created": "2026-12-31T22:35:12Z",
+   "lane": "pc",
+   "text": "Look into recompiled games (old console games converted to run directly on Windows) and add the ones I like. Start with one N64 game as a test, then decide on more.",
+   "note": "Browse: recompsoftware.com/recompiled-games-list or heldgames.com/guides/recompiled-games-list. Good first picks: Mario Kart 64, Star Fox 64, Banjo-Kazooie. For Wii U, only Wind Waker HD looks finishable; keep Cemu for the rest. Each one needs files from your own copy. Download only from a project's official page, since fake fixes in comment threads can carry malware. Goal: each game shows in its original console's list (N64, not Windows), including Ship of Harkinian. Claude can set that up on the PC, but it hasn't been tested yet. Saves will probably start fresh, so keep the old ones."
   }
  ],
  "proposals": [
