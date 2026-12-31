@@ -3189,11 +3189,12 @@
    "summary": "With the couch mouse on, pressing View on its own opens the Windows + Tab picker so you can jump to any window or get out of full screen, and A picks one. Start + View still closes the app, and Games and Watching keep their View buttons.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1231couchview",
    "images": [],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-31T10:22:00Z",
    "flagIds": [
     "s20261230220852"
-   ]
+   ],
+   "decidedAt": "2026-12-31T17:25:13.085Z"
   }
  ],
  "runs": [
