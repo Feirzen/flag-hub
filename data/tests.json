@@ -3099,8 +3099,10 @@
    "lane": "cloud",
    "for": "First night at the park",
    "step": "With 2 or more real phones in a park, start any game, lock one phone for 20 seconds, then unlock it: it comes back to the same spot by itself.",
-   "status": "open",
-   "created": "2026-12-27T03:05:29Z"
+   "status": "retired",
+   "created": "2026-12-27T03:05:29Z",
+   "retiredAt": "2026-12-31T09:20:00Z",
+   "retiredWhy": "Three steps for one feature; he'll notice right away if a locked phone doesn't come back to its spot."
   },
   {
    "id": "t168",

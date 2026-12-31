@@ -7,10 +7,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "One place for every fix, idea and test across your projects, so small stuff gets handled overnight.",
-   "status": "Dec 30: App check-up is built and waiting for your yes. It shows how much each app gets used and what could change.",
-   "next": "Approve or deny the App check-up in the Hub.",
+   "status": "Dec 31: App check-up is live. Tap the pulse button on this page to see how each app is getting used.",
+   "next": "Add the missing repos to the night shift (it's on your For me list).",
    "who": "you",
-   "updated": "2026-12-30T09:10:00Z",
+   "updated": "2026-12-31T09:20:00Z",
    "app": "flag-hub",
    "labels": [
     "Flag Hub"
@@ -650,10 +650,10 @@
    "name": "The Dog Park",
    "area": "HomeBox",
    "stage": "live",
-   "status": "Dec 27: 20 games, favorites, better one-phone play, and team answers need most of the team to agree.",
-   "next": "Play another night and say what still feels off.",
+   "status": "Dec 31: your 17 new Dog Park notes are filed as flags, but the night shift can't open the dog-park repo yet.",
+   "next": "Add dog-park to the night shift's repos in a new chat (on your For me list).",
    "who": "you",
-   "updated": "2026-12-27T17:57:44Z",
+   "updated": "2026-12-31T09:20:00Z",
    "labels": [
     "The Dog Park"
    ]

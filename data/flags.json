@@ -1899,11 +1899,12 @@
    "project": "Flag Hub",
    "text": "An effectiveness check-up in the Flag Hub: look at all my apps, how much they've been used and what they've achieved, and whether anything should change. Stats on every app plus a short summary of how good it is, what could be better, and what's not being used at all, so I can see how I'm using them and where to improve.",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "siri",
    "heard": "An effectiveness survey from the flag club that basically just looks at all of my apps how much they've been used and what they've achieved and whether or not anything should be changed from them basically give me statistics on every app on how well it's working and can you give me a nice little summary on how good it is and what could be better or what's not being used at all so that I can see how I am using it and when I can improve",
    "created": "2026-12-30T06:30:59Z",
-   "note": "Built as a proposal for you to approve: n1230checkup."
+   "resolvedAt": "2026-12-31T09:20:00Z",
+   "resolution": "The App check-up is live: tap the pulse button on the Progress page."
   },
   {
    "id": "c1230roadtrip",
@@ -1918,6 +1919,234 @@
    "helps": "s20261229154447",
    "source": "night shift",
    "created": "2026-12-30T09:10:00Z"
+  },
+  {
+   "id": "s20261230212713a",
+   "project": "The Dog Park",
+   "text": "Dog Park music: add tense, action music for guessing and intense moments, make timers easier to hear, and play a retro alarm-clock buzzer when time runs out.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "So some ideas for the dog park there's definitely some OK music in there I'm impressed with what you did already but I think I need a little bit more from it I think I need some music for when you're guessing and when it's intense and if there's timers I want to hear the timer more and I want it to be a little bit more of action music when things are more intense I wanna buzzer when the sound goes off or you know the like retro alarm clocks buzzers when the time goes off or whatever I also have some audio files I would love to upload for some background music and maybe you can click in the settings which music style you want to listen to and you can do a couple different styles I don't know but I would love to get the music upgraded in general and have more sound effects throughout especially unique sound effects for different games not every sound but I'd like to get some unique side effects so that it's not the same like some spooky music for playing werewolf and some more action paste for a heads up and catchphrase",
+   "created": "2026-12-31T04:27:13Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?",
+   "from": "s20261230212713"
+  },
+  {
+   "id": "s20261230212713b",
+   "project": "The Dog Park",
+   "text": "Let me upload my own audio files for background music, and pick a music style in Settings (a few styles to choose from).",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "So some ideas for the dog park there's definitely some OK music in there I'm impressed with what you did already but I think I need a little bit more from it I think I need some music for when you're guessing and when it's intense and if there's timers I want to hear the timer more and I want it to be a little bit more of action music when things are more intense I wanna buzzer when the sound goes off or you know the like retro alarm clocks buzzers when the time goes off or whatever I also have some audio files I would love to upload for some background music and maybe you can click in the settings which music style you want to listen to and you can do a couple different styles I don't know but I would love to get the music upgraded in general and have more sound effects throughout especially unique sound effects for different games not every sound but I'd like to get some unique side effects so that it's not the same like some spooky music for playing werewolf and some more action paste for a heads up and catchphrase",
+   "created": "2026-12-31T04:27:13Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?",
+   "from": "s20261230212713"
+  },
+  {
+   "id": "s20261230212713c",
+   "project": "The Dog Park",
+   "text": "Give games their own music and a few unique sound effects: spooky for Werewolf, faster action music for Heads Up and Catchphrase.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "So some ideas for the dog park there's definitely some OK music in there I'm impressed with what you did already but I think I need a little bit more from it I think I need some music for when you're guessing and when it's intense and if there's timers I want to hear the timer more and I want it to be a little bit more of action music when things are more intense I wanna buzzer when the sound goes off or you know the like retro alarm clocks buzzers when the time goes off or whatever I also have some audio files I would love to upload for some background music and maybe you can click in the settings which music style you want to listen to and you can do a couple different styles I don't know but I would love to get the music upgraded in general and have more sound effects throughout especially unique sound effects for different games not every sound but I'd like to get some unique side effects so that it's not the same like some spooky music for playing werewolf and some more action paste for a heads up and catchphrase",
+   "created": "2026-12-31T04:27:13Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?",
+   "from": "s20261230212713"
+  },
+  {
+   "id": "s20261230215130",
+   "project": "The Dog Park",
+   "text": "The win confetti falls in three neat rows with the same colors in the same order. Make it more chaotic and random instead of parallel lines.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "The confetti that comes down when you wind is just like three rows of the same colors in the same order I'd love for it to be a little bit more chaotic than just like lines falling in parallel",
+   "created": "2026-12-31T04:51:30Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?"
+  },
+  {
+   "id": "s20261230215211a",
+   "project": "The Dog Park",
+   "text": "When I watch a how-to video, pause the background music while it plays.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "On the dog park sorry the last one I put was also from the dog park but this one is also dog park when you watch a video on how to I would love for the background music to pause while you do it also there are a couple random parts like for example heads up I can start someone else's turn for them even if I'm not the host I think we probably need it to be only the host or that person can start their turn",
+   "created": "2026-12-31T04:52:11Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?",
+   "from": "s20261230215211"
+  },
+  {
+   "id": "s20261230215211b",
+   "project": "The Dog Park",
+   "text": "Heads Up: anyone can start someone else's turn even if they're not the host. Only the host or that player should be able to start their turn.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "On the dog park sorry the last one I put was also from the dog park but this one is also dog park when you watch a video on how to I would love for the background music to pause while you do it also there are a couple random parts like for example heads up I can start someone else's turn for them even if I'm not the host I think we probably need it to be only the host or that person can start their turn",
+   "created": "2026-12-31T04:52:11Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?",
+   "from": "s20261230215211"
+  },
+  {
+   "id": "s20261230215345",
+   "project": "The Dog Park",
+   "text": "The voice that reads numbers and other things out loud sounds super robotic. Switch to a better, more natural voice.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "For the dog park we have got to get a different voice going because the voice that says all the numbers and stuff is just it's super robotic and bad and maybe that's just my computer I don't know if you're using built-in ones or if you're providing a voice but we've gotta change it somehow and I don't know how",
+   "created": "2026-12-31T04:53:45Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?"
+  },
+  {
+   "id": "s20261230215457",
+   "project": "The Dog Park",
+   "text": "Bingo: let me choose the color of my stamps, and maybe pick from a few bingo card styles.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "On bingo on the doghouse I would love to be able to choose the color of the stamps that I put down I would be kind of a fun addition to it or maybe different styles of bingo sheets I don't know",
+   "created": "2026-12-31T04:54:57Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?"
+  },
+  {
+   "id": "s20261230215932",
+   "project": "The Dog Park",
+   "text": "When someone gets bingo (and in most games), show everyone's cards on the TV at the end, not just the winner's. Give the winner some attention but give everyone credit. On my own phone, just mine or the winner's is fine.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "When someone gets bingo I would love to see everybody's cards and similar for most games and I mean specifically for the TV plus devices set up on the TV I'd love to see everyone's stuff on there even if they didn't win or if they did on my own phone I don't mind only seeing mine or only seeing the winners but I think being able to see them all on the TV is kind of fun like not too much attention to the winter but yes attention to the winner you know what I mean like everyone had fun so give everyone credit",
+   "created": "2026-12-31T04:59:32Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?"
+  },
+  {
+   "id": "s20261230220439a",
+   "project": "The Dog Park",
+   "text": "Bingo (and maybe other games): an option to keep playing after the first winner, so people can claim another bingo, or play first to three bingos.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "On dog park bingo and I don't know if this applies to any other games but I know people commonly like to play Uno or bingo and then say hey I know you got it first but let's keep playing till the next person gets it I think that could be a good feature so like bingo someone gets bingo keep playing and let people claim another bingo or first person to three bingo I don't know if we need that option but let it keep playing past the first winner also let's add Uno as a game definitely let's add that",
+   "created": "2026-12-31T05:04:39Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?",
+   "from": "s20261230220439"
+  },
+  {
+   "id": "s20261230220439b",
+   "project": "The Dog Park",
+   "text": "Add Uno as a game.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "On dog park bingo and I don't know if this applies to any other games but I know people commonly like to play Uno or bingo and then say hey I know you got it first but let's keep playing till the next person gets it I think that could be a good feature so like bingo someone gets bingo keep playing and let people claim another bingo or first person to three bingo I don't know if we need that option but let it keep playing past the first winner also let's add Uno as a game definitely let's add that",
+   "created": "2026-12-31T05:04:39Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?",
+   "from": "s20261230220439"
+  },
+  {
+   "id": "s20261230220513",
+   "project": "The Dog Park",
+   "text": "Add poker and blackjack to the Dog Park.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "Add poker and blackjack to the dog park?",
+   "created": "2026-12-31T05:05:13Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?"
+  },
+  {
+   "id": "s20261230222613",
+   "project": "The Dog Park",
+   "text": "In the game menu and voting, move the games you can play right now to the top, and keep the grayed-out ones (not enough players) below them.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "When looking at the menu and voting for games if games are grayed out because there aren't enough players maybe just move the games that you can play to the top and the rest of them can stay below on dog park",
+   "created": "2026-12-31T05:26:13Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?"
+  },
+  {
+   "id": "s20261230231125",
+   "project": "The Dog Park",
+   "text": "Add categories to Charades and Heads Up, including a Difficult mode. Some prompts (like a weatherman in a storm) are way harder than others (like a shark), so sort them by difficulty.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "Add categories to charades and make one of them be difficult mode also same with heads up because some of the charades ones are just more difficult like freaking three things at once like a weatherman in a storm or a news reporter in the storm kind of one that's way difficult but it's way too hard compared to crap or shark like some of them are easy and some of them are hard so let's just categorize them",
+   "created": "2026-12-31T06:11:25Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?"
+  },
+  {
+   "id": "s20261230231425",
+   "project": "The Dog Park",
+   "text": "Make as many games as possible work on just one device (pass the phone), and keep auto-detecting TV vs phone vs laptop. Examples: Wavelength (pass to the telepath, lock in the clue, then show only the clue, with a peek-back button), Codenames-style games, Scattergories with paper notepads, Two Truths and a Lie where everyone types theirs in and the group guesses on one screen. Some, like Secret Hitler, probably can't.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "So there are a lot of game modes I'm realizing but I would like to be able to play each game and as many game modes as possible so for example if I only am using this one device for example the TV or my phone I would love to be able to I like that you're automatically detecting TV your phone so keep doing that like laptop versus phone but if it's only one device if you're only playing on one device then that could be helpful for example for like wavelength you could play on a single device it would just be like pass the phone to the telepath or whoever is in charge they look at it try and figure out a code word then you click lock in code word and then let everyone else see just the code word and it's hitting the rest and then maybe there's a little button for like the per the secret person to look back you know or something like that I don't know some games would probably be almost impossible with this like secret Hitler would almost be impossible with one device but Lincoln would definitely be pretty easy for that or for example Scattergories you could probably just let everyone use their own notepads or something like that or some of these games that aren't available for a single device I think we could probably make work with a single device like two truths and a lie you could probably let each person type them all in and everyone enters them in and then it displays on one device and everyone has to guess a thing I don't know like I would be down for you to make some of them work on a single device and the Little",
+   "created": "2026-12-31T06:14:25Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?"
+  },
+  {
+   "id": "s20261230231501",
+   "project": "The Dog Park",
+   "text": "The \"put this on the TV?\" box is a big chunk of text, a bit confusing, and too close to the other boxes. Shorten the text, bold a few words, and add a small X so I can close it.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "A little while ago you added a little window for oh are you gonna put this on the TV or whatever and the little windows it's a big chunk attack and it's a little bit confusing and it's a little bit in the way it's a little too close to the other boxes most of these but I don't mind being there but maybe shorten the text make a couple letters bold or something or add a little X in the corner so I can clear it away because I don't need it most of the time I don't know",
+   "created": "2026-12-31T06:15:01Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?"
+  },
+  {
+   "id": "s20261230233044",
+   "project": "The Dog Park",
+   "text": "Background music only plays on the TV. When playing on one phone or device, play the music from that device. With several phones and no TV, let the phones play it too. With a TV, TV-only is fine.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "When I play the dog park on the TV the music does play and it works well but I could never get any background music to play on any phones whether I was only playing on one device or if they were controllers for the main game I don't mind if you're playing with the TV to only let sound come from the TV but I do think that for sure if you're only playing on one device on a phone or anything else I would love to come from that one and if you're playing on multiple devices without a main screen I would also be down for the device devices to play this music as well and everyone can figure out if they want to turn around",
+   "created": "2026-12-31T06:30:44Z",
+   "note": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?"
+  },
+  {
+   "id": "s20261230220852",
+   "project": "HomeBox",
+   "part": "Couch mouse",
+   "text": "Couch mouse: a controller button (maybe the View button, the one with two windows) that opens the Windows + Tab window picker, so I can switch windows and get out of full screen without a keyboard.",
+   "kind": "fix",
+   "status": "open",
+   "source": "siri",
+   "heard": "Four couch mouse this is a for sure needed something I need some sort of button that I can push maybe even the select button you know the one with the two windows on it on the Xbox thing pressing that while using couch mouse maybe opening up Windows button plus tab you know when I click the Windows button plus tab at the same time on a keyboard and that opens up all of my windows similar to old tab but the windows button plus tab and it opens up all of my open windows and I can click on which one I want to open that would be so helpful because I don't have a keyboard and I can't find the exit full screen button while only using a couch mouse",
+   "created": "2026-12-31T05:08:52Z"
+  },
+  {
+   "id": "y1231repos",
+   "project": "Flag Hub",
+   "text": "The night shift can't reach your dog-park, camp-map and Dance-index repos, so 17 Dog Park flags are stuck. In a new chat on claude.ai, ask Claude to add every repo the night shift needs (flag-hub, study-decks, music-space, bulk-manager, dog-park, camp-map, Dance-index and the rest) and then replace the nightly cloud task with a new one made in that chat.",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2026-12-31T09:20:00Z"
+  },
+  {
+   "id": "c1231spanish",
+   "project": "Big ideas",
+   "kind": "concept",
+   "status": "open",
+   "text": "For your Spanish course for Ri idea: a 4-question card for Ri (her level, accent, goal, minutes a day), then I write lesson 1 as a full script so you can hear if the Pimsleur style works for her.",
+   "detail": "The script would follow the prompt, pause, answer pattern with words coming back at growing gaps. Audio and Jellyfin come later, only if lesson 1 lands.",
+   "size": "S",
+   "cost": "a small piece of a light night",
+   "why": "Moves your Spanish course idea past its first blocker: knowing what Ri needs.",
+   "helps": "fmw16spanish",
+   "source": "night shift",
+   "created": "2026-12-31T09:20:00Z"
   }
  ],
  "proposals": [
@@ -2906,28 +3135,16 @@
      "r": 0.07
     }
    ],
-   "status": "approved",
+   "status": "shipped",
    "created": "2026-12-30T09:10:00Z",
    "flagIds": [
     "s20261229233059"
    ],
-   "decidedAt": "2026-12-30T17:13:05.886Z"
+   "decidedAt": "2026-12-30T17:13:05.886Z",
+   "shippedAt": "2026-12-31T09:20:00Z"
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-15T03:10:00Z",
-   "lane": "pc",
-   "mode": "heavy",
-   "summary": "Built the Ctrl+Alt+F flag planter for the whole PC as a proposal (it compiles with the real Doghouse code), ready to go in right after the helper fix.",
-   "items": [
-    {
-     "kind": "proposed",
-     "project": "HomeBox",
-     "text": "Ctrl+Alt+F anywhere on the PC opens a flag card with a screenshot; flags reach the Hub each night."
-    }
-   ]
-  },
   {
    "at": "2026-12-15T03:30:00Z",
    "lane": "pc",
@@ -3449,6 +3666,29 @@
      "kind": "failed",
      "project": "HomeBox",
      "text": "Steam's night update step skipped a third night because Steam still thinks Jackbox 3 is open."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-31T09:20:00Z",
+   "lane": "cloud",
+   "mode": "heavy",
+   "summary": "Shipped your App check-up, filed your 15 Siri notes as 18 flags, but the Dog Park ones are stuck because the night shift can't open that repo yet.",
+   "items": [
+    {
+     "kind": "merged",
+     "project": "Flag Hub",
+     "text": "App check-up is live on the Progress page."
+    },
+    {
+     "kind": "failed",
+     "project": "The Dog Park",
+     "text": "Couldn't work the 17 new Dog Park flags: the dog-park repo isn't added to the night shift."
+    },
+    {
+     "kind": "suggested",
+     "project": "Big ideas",
+     "text": "Offered a first lesson script for Ri's Spanish course."
     }
    ]
   }

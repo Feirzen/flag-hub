@@ -1,12 +1,12 @@
 {
  "mode": "heavy",
- "openFlags": 32,
- "waiting": 3,
+ "openFlags": 49,
+ "waiting": 1,
  "lastRun": {
-  "at": "2026-12-30T10:19:00Z",
-  "summary": "Quiet night: backups and the helper are fine, nothing was safe to fix, and I added a to-do for the ad blocker you approved since that last click is yours."
+  "at": "2026-12-31T09:20:00Z",
+  "summary": "Shipped your App check-up, filed your 15 Siri notes as 18 flags, but the Dog Park ones are stuck because the night shift can't open that repo yet."
  },
- "updated": "2026-12-30T10:19:00Z",
- "suggestions": 7,
+ "updated": "2026-12-31T09:20:00Z",
+ "suggestions": 8,
  "pcMode": "heavy"
 }
