@@ -422,10 +422,10 @@
    "area": "Doghouse",
    "stage": "testing",
    "purpose": "Your couch entertainment center: games, movies, music games and karaoke, built to share with family.",
-   "status": "Dec 27: Classics has five new games (Chess, Mancala, Reversi, Dots and Boxes, Solitaire) and there's a Dog Park tile. Both show after a Doghouse restart.",
-   "next": "When you're home Tuesday: scan the Doodle Telephone code with your phone.",
+   "status": "Dec 31: \"What can we play?\" is a ? in the corner that covers everything. Classics added Pong, Sudoku and Ruby Says. Doodle Telephone, Game show and Game night are off the wall.",
+   "next": "Press X on the home screen, then Y, and tick the board games you own.",
    "who": "you",
-   "updated": "2026-12-27T17:57:44Z",
+   "updated": "2026-12-31T23:12:35Z",
    "labels": [
     "HomeBox"
    ],
@@ -477,9 +477,14 @@
     {
      "t": "Steam updates overnight",
      "done": true
+    },
+    {
+     "t": "What can we play? in the corner, for everything",
+     "done": true
     }
    ],
    "testGroups": [
+    "homebox|Dog Park tile + new Classics",
     "homebox|Phone games + new tiles (build 29)",
     "homebox|Controller overhaul",
     "homebox|LAN party build",
