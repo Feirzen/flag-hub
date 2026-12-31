@@ -3105,7 +3105,7 @@
    "summary": "Your Dec 27 yes was for round 1, which would have undone the Dog Park tile a live chat added that day, so nothing was changed. Round 2 keeps that tile and only adds an optional switch: approve it if button presses land twice on the Dog Park, deny it to keep the couch mouse.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1227dogpark",
    "images": [],
-   "status": "waiting",
+   "status": "denied",
    "created": "2026-12-28T10:18:00Z",
    "flagIds": [
     "c1226dogtile"
@@ -3117,7 +3117,8 @@
      "decidedAt": "2026-12-27T21:07:01.275Z",
      "note": "Approved as n1227dogpark round 1; not applied because a live chat had already changed the tile."
     }
-   ]
+   ],
+   "decidedAt": "2026-12-31T17:25:27.751Z"
   },
   {
    "id": "n1230checkup",
