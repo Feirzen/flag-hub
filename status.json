@@ -1,12 +1,12 @@
 {
  "mode": "heavy",
  "openFlags": 49,
- "waiting": 1,
+ "waiting": 3,
  "lastRun": {
-  "at": "2026-12-31T09:20:00Z",
-  "summary": "Shipped your App check-up, filed your 15 Siri notes as 18 flags, but the Dog Park ones are stuck because the night shift can't open that repo yet."
+  "at": "2026-12-31T10:22:00Z",
+  "summary": "Steam updates are running again, and two proposals are waiting on you: a reworked Steam night step and a View button that opens the window picker."
  },
- "updated": "2026-12-31T09:20:00Z",
+ "updated": "2026-12-31T10:22:00Z",
  "suggestions": 8,
  "pcMode": "heavy"
 }
