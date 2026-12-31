@@ -1842,7 +1842,7 @@
    "created": "2026-12-25T16:20:00Z",
    "lane": "pc",
    "text": "The Wizard runs out of window handles when it is left minimised for a long play session.",
-   "note": "Checked Dec 30: still no Wizard session since Dec 25, so the window-count lines have nothing to show yet. After a long session minimised, wizard.log's 'window objects: N' lines will show whether it grows steadily or jumps at one event. No fix until the log shows the cause."
+   "note": "Checked Dec 31: still no Wizard session since Dec 25, so the window-count lines have nothing to show yet. After a long session minimised, wizard.log's 'window objects: N' lines will show whether it grows steadily or jumps at one event. No fix until the log shows the cause."
   },
   {
    "id": "s1225steamupd",
@@ -1865,7 +1865,7 @@
    "created": "2026-12-26T17:40:00Z",
    "lane": "pc",
    "text": "Check that last night's Steam updates and the new faster PLAY both worked.",
-   "note": "The 1:30 AM Steam step skipped a third night (Dec 30) because Steam still thinks Jackbox 3 (434170) is running. Closing Jackbox 3 if it's open on the TV, or approving n1229steamstuck, gets updates going again. Still to check after your next PLAY: wizard.log should say 'getting games ready: nothing changed'."
+   "note": "Steam updates are working again: the 1:30 AM step ran Dec 31 once Jackbox 3 was closed. Black Ops III, MECCHA CHAMELEON and Dota 2 still show an update waiting, so they likely still need Resume in Steam > Downloads. Still to check after your next PLAY: wizard.log should say 'getting games ready: nothing changed'."
   },
   {
    "id": "c1226dogpark2",
@@ -2120,10 +2120,11 @@
    "part": "Couch mouse",
    "text": "Couch mouse: a controller button (maybe the View button, the one with two windows) that opens the Windows + Tab window picker, so I can switch windows and get out of full screen without a keyboard.",
    "kind": "fix",
-   "status": "open",
+   "status": "proposed",
    "source": "siri",
    "heard": "Four couch mouse this is a for sure needed something I need some sort of button that I can push maybe even the select button you know the one with the two windows on it on the Xbox thing pressing that while using couch mouse maybe opening up Windows button plus tab you know when I click the Windows button plus tab at the same time on a keyboard and that opens up all of my windows similar to old tab but the windows button plus tab and it opens up all of my open windows and I can click on which one I want to open that would be so helpful because I don't have a keyboard and I can't find the exit full screen button while only using a couch mouse",
-   "created": "2026-12-31T05:08:52Z"
+   "created": "2026-12-31T05:08:52Z",
+   "note": "Built as proposal n1231couchview: with the couch mouse on, View alone opens the Windows + Tab picker, A picks a window. Start + View still closes the app. Want it in Watching too (Mute would move)?"
   },
   {
    "id": "y1231repos",
@@ -3075,7 +3076,7 @@
    "summary": "The 1:30 AM Steam step has skipped two nights because Steam still says Jackbox 3 is running, even though the PC was idle. If Jackbox 3 isn't actually open on the TV, approve this and the step double-checks that a game is really open before skipping.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1229steamstuck",
    "images": [],
-   "status": "redo",
+   "status": "replaced",
    "created": "2026-12-29T10:22:00Z",
    "flagIds": [],
    "history": [
@@ -3091,7 +3092,8 @@
     }
    ],
    "decidedAt": "2026-12-30T17:14:55.958Z",
-   "feedback": "Actually jackbox 3 was open lol, idk why but thanks. I just closed it. I like you not getting stuck, but that was also my bad. Idk what you want to do about it now."
+   "feedback": "Actually jackbox 3 was open lol, idk why but thanks. I just closed it. I like you not getting stuck, but that was also my bad. Idk what you want to do about it now.",
+   "replacedBy": "n1229steamstuckr2"
   },
   {
    "id": "n1227dogpark2",
@@ -3142,37 +3144,58 @@
    ],
    "decidedAt": "2026-12-30T17:13:05.886Z",
    "shippedAt": "2026-12-31T09:20:00Z"
-  }
- ],
- "runs": [
+  },
   {
-   "at": "2026-12-15T03:30:00Z",
+   "id": "n1229steamstuckr2",
+   "project": "HomeBox",
    "lane": "pc",
-   "mode": "heavy",
-   "summary": "Live with Steven: applied the helper fix, the new weather and the Steam tile fix, reworked the flag planter into a movable Ctrl+Alt+F dock with screenshot markup, and set it to switch on in tonight's rebuild.",
-   "items": [
+   "applyOn": "pc",
+   "title": "Steam night step: double-check a \"game running\" note, and name a game left open (round 2)",
+   "summary": "Jackbox really was open, so round 1's stuck-note guess was wrong; round 2 keeps the double-check and now names the game and says when the PC has sat untouched for hours, so you get a plain \"close it\" card. It never closes a game itself, and it's one file.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1229steamstuckr2",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-31T10:22:00Z",
+   "flagIds": [],
+   "revision": 2,
+   "history": [
     {
-     "kind": "shipped",
-     "project": "HomeBox",
-     "text": "Night shift helper no longer freezes after a Doghouse rebuild (once the helper restarts)."
+     "at": "2026-12-30T17:14:09.345Z",
+     "status": "reopened",
+     "from": "approved"
     },
     {
-     "kind": "shipped",
-     "project": "HomeBox",
-     "text": "New snow, rain and clouds in the Doghouse, with Try the weather in Settings."
+     "at": "2026-12-30T17:14:55.958Z",
+     "status": "redo",
+     "feedback": "Actually jackbox 3 was open lol, idk why but thanks. I just closed it. I like you not getting stuck, but that was also my bad. Idk what you want to do about it now."
     },
     {
-     "kind": "shipped",
-     "project": "HomeBox",
-     "text": "Steam tile opens the library window instead of a black Big Picture screen."
-    },
-    {
-     "kind": "proposed",
-     "project": "HomeBox",
-     "text": "Ctrl+Alt+F flag dock with Flag and Shot (draw on the screenshot); switches on in tonight's rebuild."
+     "round": 1,
+     "id": "n1229steamstuck",
+     "summary": "The 1:30 AM Steam step has skipped two nights because Steam still says Jackbox 3 is running, even though the PC was idle. If Jackbox 3 isn't actually open on the TV, approve this and the step double-checks that a game is really open before skipping.",
+     "status": "redo",
+     "feedback": "Actually jackbox 3 was open lol, idk why but thanks. I just closed it. I like you not getting stuck, but that was also my bad. Idk what you want to do about it now.",
+     "at": "2026-12-30T17:14:55.958Z"
     }
    ]
   },
+  {
+   "id": "n1231couchview",
+   "project": "HomeBox",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Couch mouse: View button opens the window picker (Windows + Tab)",
+   "summary": "With the couch mouse on, pressing View on its own opens the Windows + Tab picker so you can jump to any window or get out of full screen, and A picks one. Start + View still closes the app, and Games and Watching keep their View buttons.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1231couchview",
+   "images": [],
+   "status": "waiting",
+   "created": "2026-12-31T10:22:00Z",
+   "flagIds": [
+    "s20261230220852"
+   ]
+  }
+ ],
+ "runs": [
   {
    "at": "2026-12-15T09:12:00Z",
    "lane": "cloud",
@@ -3689,6 +3712,24 @@
      "kind": "suggested",
      "project": "Big ideas",
      "text": "Offered a first lesson script for Ri's Spanish course."
+    }
+   ]
+  },
+  {
+   "at": "2026-12-31T10:22:00Z",
+   "lane": "pc",
+   "mode": "heavy",
+   "summary": "Steam updates are running again, and two proposals are waiting on you: a reworked Steam night step and a View button that opens the window picker.",
+   "items": [
+    {
+     "kind": "proposed",
+     "project": "HomeBox",
+     "text": "Reworked: the Steam night step now names a game left open instead of guessing at a stuck note (n1229steamstuckr2)."
+    },
+    {
+     "kind": "proposed",
+     "project": "HomeBox",
+     "text": "Couch mouse View button opens the Windows + Tab window picker (n1231couchview)."
     }
    ]
   }
