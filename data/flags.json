@@ -3154,7 +3154,7 @@
    "summary": "Jackbox really was open, so round 1's stuck-note guess was wrong; round 2 keeps the double-check and now names the game and says when the PC has sat untouched for hours, so you get a plain \"close it\" card. It never closes a game itself, and it's one file.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n1229steamstuckr2",
    "images": [],
-   "status": "waiting",
+   "status": "approved",
    "created": "2026-12-31T10:22:00Z",
    "flagIds": [],
    "revision": 2,
@@ -3177,7 +3177,8 @@
      "feedback": "Actually jackbox 3 was open lol, idk why but thanks. I just closed it. I like you not getting stuck, but that was also my bad. Idk what you want to do about it now.",
      "at": "2026-12-30T17:14:55.958Z"
     }
-   ]
+   ],
+   "decidedAt": "2026-12-31T17:24:51.059Z"
   },
   {
    "id": "n1231couchview",
