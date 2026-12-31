@@ -23,6 +23,7 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 header { display: flex; align-items: center; gap: 10px; }
 header > a { width: 42px; height: 42px; border-radius: 12px; border: 1px solid var(--line); display: grid; place-items: center; }
 h1 { font-family: var(--fd); font-size: 28px; margin: 0; }
+header > a.ck { margin-left: auto; flex: none; }
 .sub { color: var(--ink3); font-size: 13px; margin: 2px 0 0; }
 .sum { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 16px 0 12px; }
 .sum button { border: 1px solid var(--line); background: var(--card); border-radius: 16px; padding: 10px 12px; text-align: left; transition: transform .2s var(--ease), border-color .2s; }
@@ -87,6 +88,7 @@ h2 { font-family: var(--fd); font-size: 13px; letter-spacing: .08em; text-transf
   <header>
     <a href="./" aria-label="Back to the Flag Hub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
     <div><h1>Progress</h1><p class="sub" id="sub">Where every project stands</p></div>
+    <a href="checkup.html" class="ck" aria-label="App check-up" title="App check-up: how each app is really getting used"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></a>
   </header>
   <div class="sum" id="sum"></div>
   <div class="filters" id="filters" role="group" aria-label="Show"></div>
