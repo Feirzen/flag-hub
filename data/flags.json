@@ -1931,7 +1931,8 @@
    "created": "2026-12-31T04:27:13Z",
    "from": "s20261230212713",
    "askKept": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?",
-   "reviewedAt": "2026-12-31T17:25:54.034Z"
+   "reviewedAt": "2026-12-31T17:25:54.034Z",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230212713b",
@@ -1944,7 +1945,8 @@
    "created": "2026-12-31T04:27:13Z",
    "from": "s20261230212713",
    "askKept": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?",
-   "reviewedAt": "2026-12-31T17:25:59.585Z"
+   "reviewedAt": "2026-12-31T17:25:59.585Z",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230212713c",
@@ -1957,7 +1959,8 @@
    "created": "2026-12-31T04:27:13Z",
    "from": "s20261230212713",
    "askKept": "The night shift can't open the dog-park repo yet, so this waits. Add it to the night shift (see the step on your For me list)?",
-   "reviewedAt": "2026-12-31T17:26:00.771Z"
+   "reviewedAt": "2026-12-31T17:26:00.771Z",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230215130",
@@ -1967,7 +1970,8 @@
    "status": "open",
    "source": "siri",
    "heard": "The confetti that comes down when you wind is just like three rows of the same colors in the same order I'd love for it to be a little bit more chaotic than just like lines falling in parallel",
-   "created": "2026-12-31T04:51:30Z"
+   "created": "2026-12-31T04:51:30Z",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230215211a",
@@ -1978,7 +1982,8 @@
    "source": "siri",
    "heard": "On the dog park sorry the last one I put was also from the dog park but this one is also dog park when you watch a video on how to I would love for the background music to pause while you do it also there are a couple random parts like for example heads up I can start someone else's turn for them even if I'm not the host I think we probably need it to be only the host or that person can start their turn",
    "created": "2026-12-31T04:52:11Z",
-   "from": "s20261230215211"
+   "from": "s20261230215211",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230215211b",
@@ -1989,7 +1994,8 @@
    "source": "siri",
    "heard": "On the dog park sorry the last one I put was also from the dog park but this one is also dog park when you watch a video on how to I would love for the background music to pause while you do it also there are a couple random parts like for example heads up I can start someone else's turn for them even if I'm not the host I think we probably need it to be only the host or that person can start their turn",
    "created": "2026-12-31T04:52:11Z",
-   "from": "s20261230215211"
+   "from": "s20261230215211",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230215345",
@@ -1999,7 +2005,8 @@
    "status": "open",
    "source": "siri",
    "heard": "For the dog park we have got to get a different voice going because the voice that says all the numbers and stuff is just it's super robotic and bad and maybe that's just my computer I don't know if you're using built-in ones or if you're providing a voice but we've gotta change it somehow and I don't know how",
-   "created": "2026-12-31T04:53:45Z"
+   "created": "2026-12-31T04:53:45Z",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230215457",
@@ -2009,7 +2016,8 @@
    "status": "open",
    "source": "siri",
    "heard": "On bingo on the doghouse I would love to be able to choose the color of the stamps that I put down I would be kind of a fun addition to it or maybe different styles of bingo sheets I don't know",
-   "created": "2026-12-31T04:54:57Z"
+   "created": "2026-12-31T04:54:57Z",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230215932",
@@ -2019,7 +2027,8 @@
    "status": "open",
    "source": "siri",
    "heard": "When someone gets bingo I would love to see everybody's cards and similar for most games and I mean specifically for the TV plus devices set up on the TV I'd love to see everyone's stuff on there even if they didn't win or if they did on my own phone I don't mind only seeing mine or only seeing the winners but I think being able to see them all on the TV is kind of fun like not too much attention to the winter but yes attention to the winner you know what I mean like everyone had fun so give everyone credit",
-   "created": "2026-12-31T04:59:32Z"
+   "created": "2026-12-31T04:59:32Z",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230220439a",
@@ -2030,7 +2039,8 @@
    "source": "siri",
    "heard": "On dog park bingo and I don't know if this applies to any other games but I know people commonly like to play Uno or bingo and then say hey I know you got it first but let's keep playing till the next person gets it I think that could be a good feature so like bingo someone gets bingo keep playing and let people claim another bingo or first person to three bingo I don't know if we need that option but let it keep playing past the first winner also let's add Uno as a game definitely let's add that",
    "created": "2026-12-31T05:04:39Z",
-   "from": "s20261230220439"
+   "from": "s20261230220439",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230220439b",
@@ -2041,7 +2051,8 @@
    "source": "siri",
    "heard": "On dog park bingo and I don't know if this applies to any other games but I know people commonly like to play Uno or bingo and then say hey I know you got it first but let's keep playing till the next person gets it I think that could be a good feature so like bingo someone gets bingo keep playing and let people claim another bingo or first person to three bingo I don't know if we need that option but let it keep playing past the first winner also let's add Uno as a game definitely let's add that",
    "created": "2026-12-31T05:04:39Z",
-   "from": "s20261230220439"
+   "from": "s20261230220439",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230220513",
@@ -2051,7 +2062,8 @@
    "status": "open",
    "source": "siri",
    "heard": "Add poker and blackjack to the dog park?",
-   "created": "2026-12-31T05:05:13Z"
+   "created": "2026-12-31T05:05:13Z",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230222613",
@@ -2061,7 +2073,8 @@
    "status": "open",
    "source": "siri",
    "heard": "When looking at the menu and voting for games if games are grayed out because there aren't enough players maybe just move the games that you can play to the top and the rest of them can stay below on dog park",
-   "created": "2026-12-31T05:26:13Z"
+   "created": "2026-12-31T05:26:13Z",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230231125",
@@ -2071,7 +2084,8 @@
    "status": "open",
    "source": "siri",
    "heard": "Add categories to charades and make one of them be difficult mode also same with heads up because some of the charades ones are just more difficult like freaking three things at once like a weatherman in a storm or a news reporter in the storm kind of one that's way difficult but it's way too hard compared to crap or shark like some of them are easy and some of them are hard so let's just categorize them",
-   "created": "2026-12-31T06:11:25Z"
+   "created": "2026-12-31T06:11:25Z",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230231425",
@@ -2081,7 +2095,8 @@
    "status": "open",
    "source": "siri",
    "heard": "So there are a lot of game modes I'm realizing but I would like to be able to play each game and as many game modes as possible so for example if I only am using this one device for example the TV or my phone I would love to be able to I like that you're automatically detecting TV your phone so keep doing that like laptop versus phone but if it's only one device if you're only playing on one device then that could be helpful for example for like wavelength you could play on a single device it would just be like pass the phone to the telepath or whoever is in charge they look at it try and figure out a code word then you click lock in code word and then let everyone else see just the code word and it's hitting the rest and then maybe there's a little button for like the per the secret person to look back you know or something like that I don't know some games would probably be almost impossible with this like secret Hitler would almost be impossible with one device but Lincoln would definitely be pretty easy for that or for example Scattergories you could probably just let everyone use their own notepads or something like that or some of these games that aren't available for a single device I think we could probably make work with a single device like two truths and a lie you could probably let each person type them all in and everyone enters them in and then it displays on one device and everyone has to guess a thing I don't know like I would be down for you to make some of them work on a single device and the Little",
-   "created": "2026-12-31T06:14:25Z"
+   "created": "2026-12-31T06:14:25Z",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230231501",
@@ -2091,7 +2106,8 @@
    "status": "open",
    "source": "siri",
    "heard": "A little while ago you added a little window for oh are you gonna put this on the TV or whatever and the little windows it's a big chunk attack and it's a little bit confusing and it's a little bit in the way it's a little too close to the other boxes most of these but I don't mind being there but maybe shorten the text make a couple letters bold or something or add a little X in the corner so I can clear it away because I don't need it most of the time I don't know",
-   "created": "2026-12-31T06:15:01Z"
+   "created": "2026-12-31T06:15:01Z",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230233044",
@@ -2101,7 +2117,8 @@
    "status": "open",
    "source": "siri",
    "heard": "When I play the dog park on the TV the music does play and it works well but I could never get any background music to play on any phones whether I was only playing on one device or if they were controllers for the main game I don't mind if you're playing with the TV to only let sound come from the TV but I do think that for sure if you're only playing on one device on a phone or anything else I would love to come from that one and if you're playing on multiple devices without a main screen I would also be down for the device devices to play this music as well and everyone can figure out if they want to turn around",
-   "created": "2026-12-31T06:30:44Z"
+   "created": "2026-12-31T06:30:44Z",
+   "skipUntil": "2027-01-03T22:39:58.000Z"
   },
   {
    "id": "s20261230220852",
