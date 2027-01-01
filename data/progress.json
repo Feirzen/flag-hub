@@ -7,10 +7,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "One place for every fix, idea and test across your projects, so small stuff gets handled overnight.",
-   "status": "Dec 31: App check-up is live. Tap the pulse button on this page to see how each app is getting used.",
-   "next": "Add the missing repos to the night shift (it's on your For me list).",
+   "status": "Jan 1 checkup: a flag you typed stays on screen if the sign-in ran out, instead of getting lost.",
+   "next": "Make the Study Decks repo private, then ask Claude to prep the other repos (see your For me flags).",
    "who": "you",
-   "updated": "2026-12-31T09:20:00Z",
+   "updated": "2027-01-01T16:22:50Z",
    "app": "flag-hub",
    "labels": [
     "Flag Hub"
@@ -146,10 +146,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "Dec 22: bad luck in the tower is live: the witch's trinket and vampire bites, on top of the dark brazier room and statue hall.",
-   "next": "Play a few floors past floor 3 and see if the bad luck feels fair. Flag it if it's too mean.",
+   "status": "Jan 1 checkup: shared decks on the public copy are safer to open, select-all questions in pasted decks grade right, and Transfer no longer skips decks with only stars or lesson marks.",
+   "next": "Answer the checkup flag: progress that follows you to every device.",
    "who": "you",
-   "updated": "2026-12-22T09:15:00Z",
+   "updated": "2027-01-01T16:22:50Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"
@@ -179,7 +179,7 @@
     },
     {
      "t": "Public version with logins",
-     "done": false
+     "done": true
     },
     {
      "t": "EXSC 362 Final deck",
@@ -212,10 +212,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Guitar, uke, piano and voice practice for you and Ri.",
-   "status": "Sheet notes (tap a word) and the update banner shipped Dec 10.",
-   "next": "Try the new notes and the update banner on your phone.",
+   "status": "Jan 1 checkup: an expired sign-in no longer blanks the app, notes save on songs opened from a lesson, and the mic always turns off.",
+   "next": "Answer the checkup flag.",
    "who": "you",
-   "updated": "2026-12-10T18:00:00Z",
+   "updated": "2027-01-01T16:22:50Z",
    "app": "music-space",
    "labels": [
     "Music Space"
@@ -233,10 +233,10 @@
    "area": "Apps",
    "stage": "testing",
    "purpose": "Find any song in your Just Dance, YARG, karaoke and ITGmania setups, and let guests request songs.",
-   "status": "Dance Index became Jam Index: four rooms (Dance, Rock, Sing, Step), song requests, soft animations and a TV mode.",
-   "next": "Run the Jam Index steps on the To test page.",
+   "status": "Jan 1 checkup: Try again works after a bad connection, scrolling the filter list keeps your picks, and Band night shows all 397 songs.",
+   "next": "Answer the checkup flag about the Step rows on phones.",
    "who": "you",
-   "updated": "2026-12-10T18:00:00Z",
+   "updated": "2027-01-01T16:22:50Z",
    "app": "jam-index",
    "labels": [
     "Jam Index",

@@ -29,6 +29,51 @@
  ],
  "flags": [
   {
+   "id": "y0101private",
+   "project": "Flag Hub",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2027-01-01T16:22:50Z",
+   "text": "App checkup, item 1, do this first: make the Study Decks repo private. On each device, open feirzen.github.io/study-decks first and use Settings > Transfer > Export if your progress is there, because that page goes away. Then on GitHub: study-decks > Settings > General > Change visibility > Private. Don't flip flag-hub or music-space yet: widgets and the settings gear on your public copies read from them. Tell Claude \"prep the other repos\" first."
+  },
+  {
+   "id": "y0101music",
+   "project": "Music Space",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2027-01-01T16:22:50Z",
+   "text": "App checkup, items 2, 5 and 6 need your yes: a sign-in cleanup on the public copy, sync fixes (unticked lesson steps come back, and the 5-minute warm-up gets reset), and recordings that stop when you change the key mid-take. Details are in the Jan 1 checkup chat. Answer there with the numbers you want."
+  },
+  {
+   "id": "y0101decks",
+   "project": "Study Decks",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2027-01-01T16:22:50Z",
+   "text": "App checkup, items 3 and 4 need your yes: progress that follows you to every device, and account fixes on the public copy. Details are in the Jan 1 checkup chat. Answer there with the numbers you want."
+  },
+  {
+   "id": "y0101jam",
+   "project": "Jam Index",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2027-01-01T16:22:50Z",
+   "text": "App checkup, needs your yes: (7) Step song rows are too wide on phones, so titles get cut to a few letters and the heart runs off the edge. Move the level boxes under the title? Also hide the Español chip in Sing until there are Spanish songs, since it does nothing now."
+  },
+  {
+   "id": "y0101hub",
+   "project": "Flag Hub",
+   "kind": "you",
+   "status": "open",
+   "source": "claude",
+   "created": "2027-01-01T16:22:50Z",
+   "text": "App checkup, items 8 and 9 need your yes: an update to song requests, and 16px text boxes on phones in the Hub and Music Space so the iPhone stops zooming in when you tap one. Details are in the Jan 1 checkup chat."
+  },
+  {
    "id": "y1230adblock",
    "project": "RetroBat",
    "kind": "you",
