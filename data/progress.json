@@ -7,10 +7,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "One place for every fix, idea and test across your projects, so small stuff gets handled overnight.",
-   "status": "Jan 1 checkup: a flag you typed stays on screen if the sign-in ran out, instead of getting lost.",
-   "next": "Make the Study Decks repo private, then ask Claude to prep the other repos (see your For me flags).",
+   "status": "Jan 1: ready to go private once the PC is checked and your widgets have the new code.",
+   "next": "Flip the repos in the order on your For me flag.",
    "who": "you",
-   "updated": "2027-01-01T16:22:50Z",
+   "updated": "2027-01-01T17:08:02Z",
    "app": "flag-hub",
    "labels": [
     "Flag Hub"
@@ -146,10 +146,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Your quiz decks, plus Battle mode to make studying fun.",
-   "status": "Jan 1 checkup: shared decks on the public copy are safer to open, select-all questions in pasted decks grade right, and Transfer no longer skips decks with only stars or lesson marks.",
-   "next": "Answer the checkup flag: progress that follows you to every device.",
+   "status": "Jan 1: your progress now saves to your account and follows you to every device. The public copy's accounts got safer too.",
+   "next": "Open it once on each device, then make the repo private (see your For me flag).",
    "who": "you",
-   "updated": "2027-01-01T16:22:50Z",
+   "updated": "2027-01-01T17:08:02Z",
    "app": "study-decks",
    "labels": [
     "Study Decks"
@@ -188,6 +188,10 @@
     {
      "t": "CHEM 481 Exam 4 deck",
      "done": true
+    },
+    {
+     "t": "Progress on every device",
+     "done": true
     }
    ],
    "testGroups": [
@@ -212,10 +216,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Guitar, uke, piano and voice practice for you and Ri.",
-   "status": "Jan 1 checkup: an expired sign-in no longer blanks the app, notes save on songs opened from a lesson, and the mic always turns off.",
-   "next": "Answer the checkup flag.",
+   "status": "Jan 1: sync keeps your latest changes, recordings keep going while you change keys, and the public copy has no sign-in box.",
+   "next": "Make the repo private (see your For me flag).",
    "who": "you",
-   "updated": "2027-01-01T16:22:50Z",
+   "updated": "2027-01-01T17:08:02Z",
    "app": "music-space",
    "labels": [
     "Music Space"
@@ -233,10 +237,10 @@
    "area": "Apps",
    "stage": "testing",
    "purpose": "Find any song in your Just Dance, YARG, karaoke and ITGmania setups, and let guests request songs.",
-   "status": "Jan 1 checkup: Try again works after a bad connection, scrolling the filter list keeps your picks, and Band night shows all 397 songs.",
-   "next": "Answer the checkup flag about the Step rows on phones.",
+   "status": "Jan 1: Step rows fit on phones, and song requests have a sturdier limit.",
+   "next": "Run the Jam Index steps on the To test page.",
    "who": "you",
-   "updated": "2027-01-01T16:22:50Z",
+   "updated": "2027-01-01T17:08:02Z",
    "app": "jam-index",
    "labels": [
     "Jam Index",

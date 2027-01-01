@@ -115,6 +115,12 @@ Each app can have a second, public Worker built from the same repo: `<app>-publi
   (`_cf/sd-public.js` + D1 database `study-decks-public`). Not planned: Panic Button (stays private, his call Dec 10),
   Flag Hub, NoteMaker, Trip Board, Interview Prep, GRE. Bulk Manager waits for its rebuild.
 
+## Private repos (Jan 1, 2027)
+
+- Nothing live needs study-decks or music-space to be public. Making a repo private also turns off its github.io page.
+- flag-hub: public copies and the RetroBat Wizard website get `kit.js` through Workers, and the Scriptable widgets can use a key. The PC side still has to be checked (flag `f0101pcraw`).
+- Study Decks progress lives in the D1 database `study-decks-progress` (private app only). Older versions are in `progress_history`.
+
 ## Bilingual Blueprints
 
 - The BB Hub already runs on Cloudflare (`bb-flag-hub` Worker + `bb-hub` database + login).

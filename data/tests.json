@@ -461,10 +461,11 @@
    "app": "flag-hub",
    "lane": "cloud",
    "for": "Home screen widgets",
-   "step": "In the Hub's Flag Hub page, scroll to Widgets, tap Copy code, and paste it over the old script in Scriptable. Do the same on the Music Space and Bulk Manager pages, then tap each widget: it opens the new address.",
+   "step": "In the Hub's Flag Hub page, scroll to Widgets, tap Copy code, and paste it over the old script in Scriptable. Do the same for Campfire on the Music Space page, then tap each widget: it opens the new address.",
    "status": "open",
    "created": "2026-12-10T14:12:47Z",
-   "flagId": "tfmxjekavn"
+   "flagId": "tfmxjekavn",
+   "tip": "Once flag-hub is private: open each Flag Hub script in Scriptable, tap play, and paste a GitHub key when it asks. Your Plant a Flag key works."
   },
   {
    "id": "t039",

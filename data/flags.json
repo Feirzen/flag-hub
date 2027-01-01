@@ -29,49 +29,68 @@
  ],
  "flags": [
   {
+   "id": "f0101pcraw",
+   "project": "HomeBox",
+   "kind": "fix",
+   "lane": "pc",
+   "status": "open",
+   "source": "claude",
+   "created": "2027-01-01T17:08:02Z",
+   "text": "Before flag-hub goes private: search the PC projects (Doghouse flag dock, HomeBox scripts, the PC night run) for anything reading flag-hub without a key, like raw.githubusercontent.com/Feirzen/flag-hub or feirzen.github.io/flag-hub. Fix small ones so they use the key already on the PC, then add a line to the For me flag y0101private saying flag-hub is safe to flip, or what still needs work. Don't change how any app is set up."
+  },
+  {
    "id": "y0101private",
    "project": "Flag Hub",
    "kind": "you",
    "status": "open",
    "source": "claude",
    "created": "2027-01-01T16:22:50Z",
-   "text": "App checkup, item 1, do this first: make the Study Decks repo private. On each device, open feirzen.github.io/study-decks first and use Settings > Transfer > Export if your progress is there, because that page goes away. Then on GitHub: study-decks > Settings > General > Change visibility > Private. Don't flip flag-hub or music-space yet: widgets and the settings gear on your public copies read from them. Tell Claude \"prep the other repos\" first."
+   "text": "Make your repos private, in this order. On GitHub: the repo > Settings > General > Danger Zone > Change visibility > Private.\n1. study-decks: first, on any device that has progress at the old address, open feirzen.github.io/study-decks, Settings > Transfer > Export, then Import that file at the new address. It then shows up on every device. Then flip it.\n2. music-space: ready now.\n3. flag-hub: last, after the PC run says nothing on the PC needs it public, and after you paste the new widget code (To test step) and its key.",
+   "editedAt": "2027-01-01T17:08:02Z"
   },
   {
    "id": "y0101music",
    "project": "Music Space",
    "kind": "you",
-   "status": "open",
+   "status": "done",
    "source": "claude",
    "created": "2027-01-01T16:22:50Z",
-   "text": "App checkup, items 2, 5 and 6 need your yes: a sign-in cleanup on the public copy, sync fixes (unticked lesson steps come back, and the 5-minute warm-up gets reset), and recordings that stop when you change the key mid-take. Details are in the Jan 1 checkup chat. Answer there with the numbers you want."
+   "text": "App checkup, items 2, 5 and 6 need your yes: a sign-in cleanup on the public copy, sync fixes (unticked lesson steps come back, and the 5-minute warm-up gets reset), and recordings that stop when you change the key mid-take. Details are in the Jan 1 checkup chat. Answer there with the numbers you want.",
+   "resolvedAt": "2027-01-01T17:08:02Z",
+   "resolution": "Live: the public copy has no sign-in, sync keeps your latest changes, and recording keeps going while you stay on the song."
   },
   {
    "id": "y0101decks",
    "project": "Study Decks",
    "kind": "you",
-   "status": "open",
+   "status": "done",
    "source": "claude",
    "created": "2027-01-01T16:22:50Z",
-   "text": "App checkup, items 3 and 4 need your yes: progress that follows you to every device, and account fixes on the public copy. Details are in the Jan 1 checkup chat. Answer there with the numbers you want."
+   "text": "App checkup, items 3 and 4 need your yes: progress that follows you to every device, and account fixes on the public copy. Details are in the Jan 1 checkup chat. Answer there with the numbers you want.",
+   "resolvedAt": "2027-01-01T17:08:02Z",
+   "resolution": "Live: your progress saves to your account and follows you, and the public copy's accounts are fixed."
   },
   {
    "id": "y0101jam",
    "project": "Jam Index",
    "kind": "you",
-   "status": "open",
+   "status": "done",
    "source": "claude",
    "created": "2027-01-01T16:22:50Z",
-   "text": "App checkup, needs your yes: (7) Step song rows are too wide on phones, so titles get cut to a few letters and the heart runs off the edge. Move the level boxes under the title? Also hide the Español chip in Sing until there are Spanish songs, since it does nothing now."
+   "text": "App checkup, needs your yes: (7) Step song rows are too wide on phones, so titles get cut to a few letters and the heart runs off the edge. Move the level boxes under the title? Also hide the Español chip in Sing until there are Spanish songs, since it does nothing now.",
+   "resolvedAt": "2027-01-01T17:08:02Z",
+   "resolution": "Live: Step rows fit on phones, and the Español chip only shows when there are Spanish songs."
   },
   {
    "id": "y0101hub",
    "project": "Flag Hub",
    "kind": "you",
-   "status": "open",
+   "status": "done",
    "source": "claude",
    "created": "2027-01-01T16:22:50Z",
-   "text": "App checkup, items 8 and 9 need your yes: an update to song requests, and 16px text boxes on phones in the Hub and Music Space so the iPhone stops zooming in when you tap one. Details are in the Jan 1 checkup chat."
+   "text": "App checkup, items 8 and 9 need your yes: an update to song requests, and 16px text boxes on phones in the Hub and Music Space so the iPhone stops zooming in when you tap one. Details are in the Jan 1 checkup chat.",
+   "resolvedAt": "2027-01-01T17:08:02Z",
+   "resolution": "Live: a sturdier limit on song requests, and text boxes don't make the iPhone zoom."
   },
   {
    "id": "y1230adblock",
