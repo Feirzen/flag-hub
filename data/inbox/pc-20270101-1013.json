@@ -1,0 +1,40 @@
+{
+ "flags": {
+  "c1226dogtile": {
+   "status": "done",
+   "resolvedAt": "2027-01-01T10:20:00Z",
+   "note": "You turned down the optional controller switch, so the Dog Park tile stays as it is, using the couch mouse. Checked Jan 1: the tile is still in Games in catalog.json.",
+   "resolution": "The Dog Park tile is in Games and uses the couch mouse. Undo: catalog.json.before-b30."
+  }
+ },
+ "newFlags": [],
+ "proposals": {
+  "n0101vaulttest": {
+   "id": "n0101vaulttest",
+   "project": "HomeBox",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Monthly backup test: only test files the Vault actually keeps",
+   "summary": "Your backup ran fine on Jan 1, but the monthly test restore picked a Wii U game file the backup skips on purpose, so the night got marked FAILED. This one-file fix makes the test pick only files the Vault really keeps, and it logs which path style worked so we also learn whether Restore from Vault is right.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n0101vaulttest",
+   "images": [],
+   "status": "waiting",
+   "created": "2027-01-01T10:20:00Z",
+   "flagIds": []
+  }
+ },
+ "runs": [
+  {
+   "at": "2027-01-01T10:20:00Z",
+   "lane": "pc",
+   "mode": "heavy",
+   "summary": "Your backups are fine, but the monthly backup test checked a file the Vault skips on purpose and got marked failed, so I changed nothing on the PC, held your two approved changes for tomorrow night, and built a fix for the test.",
+   "items": [
+    {"kind": "proposed", "project": "HomeBox", "text": "Monthly backup test now only picks files the Vault really keeps (n0101vaulttest)."},
+    {"kind": "failed", "project": "HomeBox", "text": "Held the approved Steam night step and couch View button until the backup shows OK again, as the rules require."},
+    {"kind": "fixed", "project": "HomeBox", "text": "Closed the Dog Park tile flag: you kept the couch mouse and the tile is still in Games."}
+   ]
+  }
+ ],
+ "tests": []
+}
