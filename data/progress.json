@@ -277,10 +277,10 @@
    "area": "Apps",
    "stage": "live",
    "purpose": "Free, dog-friendly, Civic-OK camping near Lehi, even with no signal.",
-   "status": "Works offline now, and you can export, import and share pins. A weekly scout adds a new area every Wednesday night.",
-   "next": "Test the offline mode and pins on your phone.",
+   "status": "Road trips are live. Lehi to Moab has 50 recorded tracks and 24 optional stops, plays from GPS, and works with no signal once saved.",
+   "next": "Save the trip on your phone, listen to a few stories, then try a short real drive.",
    "who": "you",
-   "updated": "2026-12-10T18:00:00Z",
+   "updated": "2027-01-01T17:02:47Z",
    "app": "camp-map",
    "labels": [
     "Camp Map"

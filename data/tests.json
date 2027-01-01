@@ -3168,6 +3168,50 @@
    "status": "open",
    "created": "2026-12-31T23:35:03Z",
    "tip": "If something sounds off, tap the green note button and say which sound. Music can be turned off in the menu."
+  },
+  {
+   "id": "t174",
+   "app": "camp-map",
+   "lane": "cloud",
+   "step": "On wifi, open Camp Map from your Home Screen, tap Trips, then Lehi to Moab, then Save for no signal: it should end with \"Saved on this phone\" and \"Works with no signal.\"",
+   "status": "open",
+   "created": "2027-01-01T17:02:47Z",
+   "link": "https://camp-map.wills-steven02.workers.dev/",
+   "tip": "Use the Home Screen app, not a Safari tab. They keep separate storage. If you don't see Trips, close the app all the way and open it again.",
+   "for": "Road trips"
+  },
+  {
+   "id": "t175",
+   "app": "camp-map",
+   "lane": "cloud",
+   "step": "On that same page, tap the round Play button next to four or five stories and listen: the voice should sound natural and say Lehi, Moab and Timpanogos right.",
+   "status": "open",
+   "created": "2027-01-01T17:02:47Z",
+   "link": "https://camp-map.wills-steven02.workers.dev/",
+   "tip": "If a word sounds wrong, plant a flag with the story's name and the word. It gets re-recorded by itself.",
+   "for": "Road trips"
+  },
+  {
+   "id": "t176",
+   "app": "camp-map",
+   "lane": "cloud",
+   "step": "Turn on airplane mode, close Camp Map all the way, open it, open the trip and tap Start: the hello clip plays and the screen stays on for 5 minutes without you touching it.",
+   "status": "open",
+   "created": "2027-01-01T17:02:47Z",
+   "link": "https://camp-map.wills-steven02.workers.dev/",
+   "tip": "Low Power Mode might let the screen sleep. Worth trying with it on and off.",
+   "for": "Road trips"
+  },
+  {
+   "id": "t177",
+   "app": "camp-map",
+   "lane": "cloud",
+   "step": "With somebody else driving, go from Main Street in Lehi onto I-15 South with the trip started: a story about Mount Timpanogos should start by itself around 3 miles in.",
+   "status": "open",
+   "created": "2027-01-01T17:02:47Z",
+   "link": "https://camp-map.wills-steven02.workers.dev/",
+   "tip": "Start music and Maps directions first. See whether the music stops when a story starts, and whether the Maps voice still talks. I couldn't confirm either without a real iPhone.",
+   "for": "Road trips"
   }
  ],
  "guides": {
@@ -3815,6 +3859,16 @@
    "where": "Your iPhone and the TV",
    "open": "https://dog-park.wills-steven02.workers.dev",
    "about": "Sound can be checked for errors by a computer, but only ears can say if it is good. The silent switch only exists on a real iPhone."
+  },
+  "camp-map|Road trips": {
+   "order": 12,
+   "tags": [
+    "Start here",
+    "Airplane mode"
+   ],
+   "where": "iPhone",
+   "mins": 20,
+   "about": "Your Shaka Guide idea, built. Camp Map now tells stories and points out stops by itself as you drive. Lehi to Moab is the first trip. The pretend drives all pass, so this is about the things only a real phone can show."
   }
  },
  "_about": "RULES: read night-shift/to-test-standard.md before adding anything. In short: only steps that need his hands or his decision, never something he'd notice by himself or that you can check yourself; at most 15 active in all. tests: one step each {id, app, lane cloud|pc, for (group name), step (what to do: what should happen), status open|done|broken|retired, created, tip? (one plain line of help), readyAt? (restarts the expiry clock), retiredAt?, retiredWhy?}. guides: keyed \"app|for\", required for every group {order (lower shows first), do (one plain sentence: what to do), mins (how long the whole group takes), where, about (why, for other Claudes), open? (link to the thing to test), waitFor? (what has to happen first: puts the group in Later, out of the bubble), readyAt?}. Steps expire by themselves after 21 days (90 in Later). Never delete a step: set status retired with a retiredWhy. tests-rules.js does the counting."
