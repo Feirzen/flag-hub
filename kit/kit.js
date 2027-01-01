@@ -263,6 +263,7 @@
 .fk-sheet{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:2147483003;width:min(420px,calc(100vw - 24px));background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:18px;padding:16px;box-shadow:0 16px 50px rgba(0,0,0,.4);animation:fk-up .32s cubic-bezier(.175,.885,.32,1.275)}
 @keyframes fk-up{from{opacity:0;transform:translate(-50%,30px)}to{opacity:1;transform:translateX(-50%)}}
 .fk-sheet textarea{width:100%;min-height:90px;border-radius:12px;border:1px solid var(--border);background:var(--surface2);color:var(--text);padding:10px;font-size:15px;resize:vertical;outline:none}
+@media (pointer:coarse){.fk textarea,.fk input[type=text]{font-size:16px !important}}
 .fk-sheet textarea:focus{border-color:var(--accent)}
 .fk-what{font-size:12px;color:var(--muted);margin:0 0 8px;word-break:break-word}
 .fk-err{color:var(--bad);font-size:12px;margin:6px 2px 0;min-height:1em}

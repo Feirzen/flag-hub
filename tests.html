@@ -99,6 +99,8 @@ h1 { font-family: var(--fd); font-size: 28px; line-height: 1.1; margin: 0; }
 .toast button { min-height: 36px; border: 0; border-radius: 10px; padding: 0 13px; background: color-mix(in srgb, var(--bg) 16%, transparent); color: inherit; font-weight: 700; }
 body.sheeting .toast { bottom: auto; top: calc(16px + env(safe-area-inset-top)); }   /* never on top of the pop-up's buttons */
 @media (prefers-reduced-motion: reduce) { * { animation-duration: .01ms !important; transition: none !important; } }
+/* iPhones zoom in when a text box under 16px is tapped */
+@media (pointer:coarse){input:not([type=checkbox]):not([type=range]):not([type=color]),select,textarea{font-size:16px !important}}
 </style>
 </head>
 <body>

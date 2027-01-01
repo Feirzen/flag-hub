@@ -10,6 +10,10 @@
     "binding": "ASSETS",
     "run_worker_first": ["/_fh/*"]
   },
+  // Guest song requests: 6 a minute from one network (a party on the same Wi-Fi shares it)
+  "ratelimits": [
+    { "name": "REQ_LIMIT", "namespace_id": "7301", "simple": { "limit": 6, "period": 60 } }
+  ],
   "previews": {},
   "workers_dev": true,
   "preview_urls": true,

@@ -116,7 +116,8 @@ async function handle(request, env) {
 /* ---------- song requests (public: guests on Jam Index can ask for songs) ----------
    One inbox for every app: data/requests.json, each entry tagged with its app and room.
    Anyone may ADD a request (no login), but only through this narrow door: short text
-   fields, known apps/tags only, one request per visitor every 20 seconds, 300 open max.
+   fields, known apps/tags only, 6 a minute per network (REQ_LIMIT in wrangler.jsonc), 40 an hour
+   in all, 300 open max. Finished ones are trimmed to the newest 200 so the file stays small.
    Reading and marking them done happens in requests.html, signed in like the rest of the Hub. */
 const REQUEST_APPS = { jam: ["dance", "rock", "sing", "step"] };
 const REQ_FILE = "data/requests.json";
@@ -131,9 +132,7 @@ async function songRequest(request, env) {
   const song = clip(body.song, 120), artist = clip(body.artist, 120), name = clip(body.name, 40);
   if (song.length < 2) return json(400, { error: "Type the song name." });
   const ip = request.headers.get("cf-connecting-ip") || "unknown";
-  const cache = caches.default, key = new Request(`https://rate.flag-hub/req/${encodeURIComponent(ip)}`);
-  if (await cache.match(key)) return json(429, { error: "One at a time! Try again in a few seconds." });
-  await cache.put(key, new Response("1", { headers: { "cache-control": "max-age=20" } }));
+  if (env.REQ_LIMIT && !(await env.REQ_LIMIT.limit({ key: "req:" + ip })).success) return json(429, { error: "Lots of requests just now. Try again in a minute." });
   const gh = (method, payload) => fetch(`https://api.github.com/repos/${REPO}/contents/${REQ_FILE}`, {
     method,
     headers: { authorization: `Bearer ${env.GITHUB_TOKEN}`, accept: "application/vnd.github+json", "user-agent": "flag-hub-worker", "x-github-api-version": "2022-11-28", "content-type": "application/json" },
@@ -149,6 +148,9 @@ async function songRequest(request, env) {
     } else if (cur.status !== 404) return json(502, { error: "Couldn't reach the inbox. Try again in a bit." });
     data.requests = Array.isArray(data.requests) ? data.requests : [];
     if (data.requests.filter((r) => r.status === "new").length >= 300) return json(429, { error: "The request box is full right now. Tell the host!" });
+    const hourAgo = new Date(Date.now() - 3600e3).toISOString();
+    if (data.requests.filter((r) => String(r.at) > hourAgo).length >= 40) return json(429, { error: "Lots of requests this hour. Try again a little later." });
+    let old = 0; data.requests = data.requests.slice().reverse().filter((r) => r.status === "new" || ++old <= 200).reverse();
     const dupe = data.requests.find((r) => r.status === "new" && r.tag === tag && r.song.toLowerCase() === song.toLowerCase());
     if (dupe) { dupe.votes = (dupe.votes || 1) + 1; } else data.requests.push(entry);
     const text = JSON.stringify(data, null, 1);

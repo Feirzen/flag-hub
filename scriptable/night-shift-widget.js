@@ -18,12 +18,31 @@ const MODES = {
 };
 const FLAG = "#ff5a3c";
 
+// The flag-hub repo can be public or private. If it's private, the widget needs a GitHub key once:
+// open this script in Scriptable, tap play, and paste it. It stays in this iPhone's Keychain.
+const TKEY = "flaghub.widget.key";
+const key = () => Keychain.contains(TKEY) ? Keychain.get(TKEY) : "";
 async function getJSON(path) {
-  try {
-    const r = new Request(RAW + path + "?t=" + Date.now());
-    r.timeoutInterval = 12;
-    return await r.loadJSON();
-  } catch (e) { return null; }
+  const ways = [];
+  if (key()) ways.push(["https://api.github.com/repos/Feirzen/flag-hub/contents/" + path, { Authorization: "Bearer " + key(), Accept: "application/vnd.github.raw+json" }]);
+  ways.push([RAW + path + "?t=" + Date.now(), {}]);
+  for (const [url, headers] of ways) {
+    try {
+      const r = new Request(url); r.headers = headers; r.timeoutInterval = 12;
+      const t = await r.loadString();
+      if (r.response && r.response.statusCode === 200) return JSON.parse(t);
+    } catch (e) {}
+  }
+  return null;
+}
+async function askKey() {
+  const a = new Alert();
+  a.title = "Flag Hub is private now";
+  a.message = "Paste a GitHub key that can read flag-hub (Contents: Read). Your Plant a Flag key works too.";
+  a.addSecureTextField("github_pat_...");
+  a.addAction("Save"); a.addCancelAction("Not now");
+  if (await a.presentAlert() === 0 && a.textFieldValue(0).trim()) { Keychain.set(TKEY, a.textFieldValue(0).trim()); return true; }
+  return false;
 }
 function ago(iso) {
   if (!iso) return "";
@@ -33,7 +52,8 @@ function ago(iso) {
   return Math.round(h / 24) + "d ago";
 }
 
-const status = await getJSON("status.json");
+let status = await getJSON("status.json");
+if (!status && config.runsInApp && await askKey()) status = await getJSON("status.json");
 const data = await getJSON("data/flags.json");
 const mode = MODES[(status && status.mode) || "light"] || MODES.light;
 const pcm = MODES[(status && status.pcMode) || "off"] || MODES.off;   // the PC run has its own switch

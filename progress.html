@@ -81,6 +81,8 @@ h2 { font-family: var(--fd); font-size: 13px; letter-spacing: .08em; text-transf
 .card.paused { opacity: .72; }
 .empty, .msg { text-align: center; color: var(--ink3); padding: 40px 10px; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .card { opacity: 1; transform: none; } }
+/* iPhones zoom in when a text box under 16px is tapped */
+@media (pointer:coarse){input:not([type=checkbox]):not([type=range]):not([type=color]),select,textarea{font-size:16px !important}}
 </style>
 </head>
 <body>

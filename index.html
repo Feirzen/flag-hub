@@ -517,6 +517,8 @@ header{padding-right:120px}
 .btn.wgok{background:var(--okc);color:#0b1410}
 @media (max-width:420px){.wg{flex-direction:column}.wgv{width:100%;justify-content:flex-start}}
 @media (prefers-reduced-motion:reduce){.wgm::after{animation:none;display:none}}
+/* iPhones zoom in when a text box under 16px is tapped */
+@media (pointer:coarse){input:not([type=checkbox]):not([type=range]):not([type=color]),select,textarea{font-size:16px !important}}
 </style>
 </head>
 <body class="v3">
@@ -952,7 +954,7 @@ const WIDGETS = {
     { name: "Night Shift", size: "medium", script: "Night Shift", src: "Feirzen/flag-hub/main/scriptable/night-shift-widget.js", about: "The night shift switch (cloud and PC) and any proposals waiting on you." },
   ],
   "music-space": [
-    { name: "Campfire", size: "medium", script: "Campfire", src: "Feirzen/music-space/main/widgets/Campfire Widget.js", about: "How campfire-ready you are, your 3-a-week sessions, and your next lesson. Small works too." },
+    { name: "Campfire", size: "medium", script: "Campfire", src: "Feirzen/flag-hub/main/scriptable/campfire-widget.js", about: "How campfire-ready you are, your 3-a-week sessions, and your next lesson. Small works too." },
   ],
   "bulk-manager": [
     { name: "Bulk", size: "medium", script: "Bulk", src: "Feirzen/bulk-manager/main/widget/widget.js", about: "Today's numbers at a glance; tap it to open the dashboard.", tap: true },
@@ -962,7 +964,8 @@ const WIDGETS = {
   ],
 };
 const W_CODE = {};
-const wRaw = w => "https://raw.githubusercontent.com/" + w.src.split("/").map(encodeURIComponent).join("/");
+/* the Hub's own widget files load from this address, so they keep working when the repo is private */
+const wRaw = w => Kit.cf && w.src.startsWith("Feirzen/flag-hub/main/") ? "/" + w.src.slice("Feirzen/flag-hub/main/".length) : "https://raw.githubusercontent.com/" + w.src.split("/").map(encodeURIComponent).join("/");
 const wGit = w => { const [o, r, br, ...rest] = w.src.split("/"); return `https://github.com/${o}/${r}/blob/${br}/${rest.map(encodeURIComponent).join("/")}`; };
 function wFetch(w) {
   if (!W_CODE[w.src]) W_CODE[w.src] = fetch(wRaw(w) + "?t=" + Date.now(), { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })

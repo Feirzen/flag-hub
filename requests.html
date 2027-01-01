@@ -49,6 +49,8 @@ h1 { font-family: var(--fd); font-size: 28px; margin: 0; }
 .tools button { flex: 1; height: 44px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); font-weight: 600; display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); opacity: 0; padding: 10px 16px; border-radius: 14px; background: var(--ink); color: var(--bg); font-weight: 600; transition: all .25s; pointer-events: none; }
 .toast.on { opacity: 1; transform: translate(-50%, 0); }
+/* iPhones zoom in when a text box under 16px is tapped */
+@media (pointer:coarse){input:not([type=checkbox]):not([type=range]):not([type=color]),select,textarea{font-size:16px !important}}
 </style>
 </head>
 <body>
