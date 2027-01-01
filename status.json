@@ -1,12 +1,12 @@
 {
  "mode": "heavy",
  "openFlags": 32,
- "waiting": 0,
+ "waiting": 1,
  "lastRun": {
-  "at": "2027-01-01T09:10:00Z",
-  "summary": "Quiet night: confirmed Dog Park is reachable, filed your Siri note about RetroBat favorites, tidied old done flags into the archive, and left two small ideas."
+  "at": "2027-01-01T10:20:00Z",
+  "summary": "Your backups are fine, but the monthly backup test checked a file the Vault skips on purpose and got marked failed, so I changed nothing on the PC, held your two approved changes for tomorrow night, and built a fix for the test."
  },
- "updated": "2027-01-01T09:10:00Z",
+ "updated": "2027-01-01T10:20:00Z",
  "suggestions": 10,
  "pcMode": "heavy"
 }
