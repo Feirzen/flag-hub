@@ -1955,9 +1955,10 @@
    "summary": "Your backup ran fine on Jan 1, but the monthly test restore picked a Wii U game file the backup skips on purpose, so the night got marked FAILED. This one-file fix makes the test pick only files the Vault really keeps, and it logs which path style worked so we also learn whether Restore from Vault is right.",
    "link": "R:\\HomeBox\\_nightshift\\proposals\\n0101vaulttest",
    "images": [],
-   "status": "waiting",
+   "status": "approved",
    "created": "2027-01-01T10:20:00Z",
-   "flagIds": []
+   "flagIds": [],
+   "decidedAt": "2027-01-01T17:14:19.897Z"
   }
  ],
  "runs": [
