@@ -165,100 +165,6 @@
    "created": "2026-12-16T09:11:00Z"
   },
   {
-   "id": "c1216check",
-   "project": "Study Decks",
-   "kind": "concept",
-   "status": "denied",
-   "text": "When a lesson's narration finishes, the player offers a quick 3-question check on that lesson, right there.",
-   "detail": "One tap starts three questions pulled from that lesson's chapter, so listening turns straight into recall. Skip it and nothing changes.",
-   "size": "M",
-   "cost": "about half a Medium night",
-   "why": "Makes the narrated lessons pull you into actually studying before a test, without touching the quiz screen.",
-   "source": "night shift",
-   "created": "2026-12-16T09:11:00Z",
-   "deniedAt": "2026-12-16T18:17:50.299Z"
-  },
-  {
-   "id": "fmxpnsosn",
-   "project": "Study Decks",
-   "text": "Not all my level ups are carrying over when I hit Later keep exploring. Maybe the ones I get while exploring and not from a monster it does that? idk.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-16T04:57:31.271Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://study-decks.wills-steven02.workers.dev/",
-    "element": null,
-    "says": null,
-    "screen": "1396x632 computer",
-    "look": "dark"
-   },
-   "proposal": "n1215fixes",
-   "resolvedAt": "2026-12-16T05:16:37Z",
-   "resolution": "Shipped in Study Decks PR 33 on Dec 15."
-  },
-  {
-   "id": "fmxpjcozj",
-   "project": "Study Decks",
-   "text": "in the arena, I'd love for the lights to always be on, even in a dim set floor",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-16T02:53:06.559Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://study-decks.wills-steven02.workers.dev/",
-    "element": "canvas#mapcv",
-    "says": "",
-    "screen": "1536x695 computer",
-    "look": "dark"
-   },
-   "proposal": "n1215fixes",
-   "resolvedAt": "2026-12-16T05:16:37Z",
-   "resolution": "Shipped in Study Decks PR 33 on Dec 15."
-  },
-  {
-   "id": "fmxphb761",
-   "project": "Study Decks",
-   "text": "supposedly I can click to zoom, but nothing happens.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-16T01:55:57.577Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://study-decks.wills-steven02.workers.dev/",
-    "element": "div#qt-sheet > div.qt-sheet-body:nth-of-type(2)",
-    "says": "Final half (below End of Midterm) The whole sheet Tap the sheet to zoom. Drag the corner to make this bigger.",
-    "screen": "1536x695 computer",
-    "look": "dark"
-   },
-   "proposal": "n1215fixes",
-   "resolvedAt": "2026-12-16T05:16:37Z",
-   "resolution": "Shipped in Study Decks PR 33 on Dec 15."
-  },
-  {
-   "id": "fmxph5brw",
-   "project": "Study Decks",
-   "text": "add a history button to the calculator please. Just to view the past calculations and allow me to select the text so I can copy paste it",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-16T01:51:23.612Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://study-decks.wills-steven02.workers.dev/",
-    "element": "div#qt-calc",
-    "says": "⠿ CALCULATOR DEG ✕ 49.5*1.6 = sin cos tan ( ) sin⁻¹ cos⁻¹ tan⁻¹ log ln x² √ ^ ×10ⁿ π 7 8 9 ÷ DEL 4 5 6 × AC 1 2 3 − ans ",
-    "screen": "1536x695 computer",
-    "look": "dark"
-   },
-   "proposal": "n1215fixes",
-   "resolvedAt": "2026-12-16T05:16:37Z",
-   "resolution": "Shipped in Study Decks PR 33 on Dec 15."
-  },
-  {
    "id": "fmxpgx2qe",
    "project": "Study Decks",
    "text": "Maybe a couple other interesting NPC's like a skeleton who will let you gamble your stats or stuff for legendary boons, like he lets you roll and if he rolls higher he'll take however much HP or he'll take both your boons or a skill or sum, and if not you get to roll for a rare or legendary boon or sum. And maybe a greedy goblin who offers to follow along and point you to all the bonuses like the tied up elf but he takes half of what you get. Idk things like that? You come up with some more good ones and I think if theres enough content that the game doesnt get old it will help me keep grinding questions lol.",
@@ -316,147 +222,6 @@
    "resolution": "Your rescued friend now runs to hidden sparkles and sometimes finds a mana crystal or boon scroll; the end gift is +20 XP and half your missing HP."
   },
   {
-   "id": "fmxpglvl9",
-   "project": "Study Decks",
-   "text": "ok the new iced design is better, but I honestly think it would look better without all the triangles. Theyre different colors so maybe just make the main shape bigger to include the whole monster, and then get rid of the spikes, maybe put one or two on the ground next to the monster for aesthetic. Side note, I feel like maybe bosses could get like a 33% chance of breaking the ice every turn even if you dont miss. You know?",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-16T01:36:16.173Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://study-decks.wills-steven02.workers.dev/",
-    "element": "div#enemySlot > div.act:nth-of-type(1) > div.body.idle-flap:nth-of-type(2) > canvas",
-    "says": "",
-    "screen": "1536x695 computer",
-    "look": "dark"
-   },
-   "proposal": "n1215fixes",
-   "resolvedAt": "2026-12-16T05:16:37Z",
-   "resolution": "Shipped in Study Decks PR 33 on Dec 15."
-  },
-  {
-   "id": "fmxpew081",
-   "project": "Study Decks",
-   "text": "I'd love to get an animation on map when this happens lol",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-16T00:48:09.505Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://study-decks.wills-steven02.workers.dev/",
-    "element": "div#mapbox > div.mapdlg.overmap",
-    "says": "AMBUSH! You kneel to cut the ropes and something lunges out of the shadows! It's a trap! A Coal Imp was lying in wait. F",
-    "screen": "1536x864 computer",
-    "look": "dark"
-   },
-   "proposal": "n1215items",
-   "resolvedAt": "2026-12-16T01:24:00Z",
-   "resolution": "Shipped in Study Decks PR 30: the trap ambush shakes the map, flashes red and the foe leaps out."
-  },
-  {
-   "id": "fmxpdwicl",
-   "project": "Study Decks",
-   "text": "yeah I'm going to need a button on the page if there's an equation sheet, cause if I need equations I want to be able to easily access them. Wherever the calculator button goes, put this there too.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-16T00:20:33.381Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://study-decks.wills-steven02.workers.dev/",
-    "element": null,
-    "says": null,
-    "screen": "1536x695 computer",
-    "look": "dark"
-   },
-   "proposal": "n1215sdfix",
-   "resolvedAt": "2026-12-16T00:44:00Z",
-   "resolution": "Shipped in Study Decks PR 28 on Dec 15."
-  },
-  {
-   "id": "fmxpddkzs",
-   "project": "Study Decks",
-   "text": "It could be cool if every boss has a cool intro, or like phases? Like the second half the golem splits into two halves or the oracle summons magic and starts floating and does double damage. idk, sum like that? And when they come into the scene maybe they have cool animations for coming in, or at first they do something unique idk? And maybe each one has specific traits, like golems are resistant to physical attacks from the knight or archer but oracles are resistant to the wizard's magic? Or like some strip you of your boons or idk. Some cool things like that?",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-16T00:05:50.344Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://study-decks.wills-steven02.workers.dev/",
-    "element": null,
-    "says": null,
-    "screen": "1536x695 computer",
-    "look": "dark"
-   },
-   "proposal": "n1215boss",
-   "resolvedAt": "2026-12-16T01:10:35Z",
-   "resolution": "Shipped in Study Decks PR 29 on Dec 15 (phase 2 stats follow in PR 30)."
-  },
-  {
-   "id": "fmxpctzwy",
-   "project": "Study Decks",
-   "text": "maybe when an enemy is frozen like this, we can make it not just a square but something more ice like? Like spikes of ice around them, or a rock shape? Like the perfect square is a little silly",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-15T23:50:36.562Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://study-decks.wills-steven02.workers.dev/",
-    "element": "div#enemySlot > div.act.a-hurt:nth-of-type(1) > div.body.idle-float:nth-of-type(2) > canvas",
-    "says": "",
-    "screen": "1536x695 computer",
-    "look": "dark"
-   },
-   "proposal": "n1215sdfix",
-   "resolvedAt": "2026-12-16T00:44:00Z",
-   "resolution": "Shipped in Study Decks PR 28 on Dec 15."
-  },
-  {
-   "id": "fmxpcs9s8",
-   "project": "Study Decks",
-   "text": "half of this is behind the edge of the view. I can only see the ghost of christmas",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-15T23:49:16.040Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://study-decks.wills-steven02.workers.dev/",
-    "element": "div#enemySlot > div.act:nth-of-type(1) > div.nameplate.boss:nth-of-type(1)",
-    "says": "THE GHOST OF CHRISTMAS PAST",
-    "screen": "1536x695 computer",
-    "look": "dark"
-   },
-   "proposal": "n1215sdfix",
-   "resolvedAt": "2026-12-16T00:44:00Z",
-   "resolution": "Shipped in Study Decks PR 28 on Dec 15."
-  },
-  {
-   "id": "fmxpcr9qw",
-   "project": "Study Decks",
-   "text": "ok I would like for it to track the boons you get, and if you roll enough commons or uncommons, you might get a higher chance a a higher rarity. When you get one, then it can drop to normal. Maybe, idk maybe I'm just impatient lol. Also a cool feature would be a hard trial or sum that gives you a tome of magic something that let's you get back a boon youve had before or something like that.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-15T23:48:29.336Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://study-decks.wills-steven02.workers.dev/",
-    "element": null,
-    "says": null,
-    "screen": "1536x695 computer",
-    "look": "dark"
-   },
-   "proposal": "n1215sdfix",
-   "note": "Luck streak is built (PR 28). The Tome to win back an old boon is split into its own flag.",
-   "resolvedAt": "2026-12-16T00:44:00Z",
-   "resolution": "Shipped in Study Decks PR 28 on Dec 15."
-  },
-  {
    "id": "s20261214164357",
    "project": "RetroBat",
    "text": "Song request: Golden, and the rest of the KPop Demon Hunters songs.",
@@ -491,70 +256,6 @@
    "resolution": "YARG's stage now draws at 30 frames a second with no glow effects and YARG gets above-normal CPU priority, so long sessions should stutter less. Undo: e04fb67 (settings.json copy in _nightshift\\backups\\n1219yarglag)"
   },
   {
-   "id": "f1214planter",
-   "project": "HomeBox",
-   "text": "Ctrl+Alt+F anywhere on the PC plants a flag about whatever's on screen (a tray tool, like the web apps' flag card).",
-   "kind": "fix",
-   "status": "done",
-   "source": "claude",
-   "lane": "pc",
-   "created": "2026-12-15T03:10:00Z",
-   "resolvedAt": "2026-12-15T10:21:00Z",
-   "resolution": "Ctrl+Alt+F flag dock is live in Doghouse build 24 (rebuild clean, log says it's ready, servers fine). Undo: 1c4f5da"
-  },
-  {
-   "id": "s20261214211203",
-   "project": "HomeBox",
-   "text": "Audio bookshelf on my computer under doghouse or I guess under the home box just had an update so maybe go in and doublecheck that it didn't screw anything up and that everything is working OK it says the server started so I don't know that that would need to be doublecheck if nothing needs to be double checked then we're all good I just got updated so if there is anything to worry about please check it out and if not don't worry about it",
-   "kind": "fix",
-   "status": "done",
-   "source": "siri",
-   "heard": "Audio bookshelf on my computer under doghouse or I guess under the home box just had an update so maybe go in and doublecheck that it didn't screw anything up and that everything is working OK it says the server started so I don't know that that would need to be doublecheck if nothing needs to be double checked then we're all good I just got updated so if there is anything to worry about please check it out and if not don't worry about it",
-   "created": "2026-12-15T05:47:13.622Z",
-   "resolvedAt": "2026-12-15T10:21:00Z",
-   "resolution": "Audiobookshelf updated cleanly from 2.38 to 2.39: its database opened, no data changes were needed and the server is answering; the only errors are that the Audiobooks and Ebooks folders are still empty, same as before the update. Nothing was changed. Undo: none needed"
-  },
-  {
-   "id": "fmxo8of3m",
-   "project": "Study Decks",
-   "text": "I would love a little button maybe for a calculator maybe whenevr I'm doing a question? Or on the settings gear? idk wherver is best, It doesnt have to bring up a custom made one, but maybe it could bring up the computer's calculator? Can you do that? If not feel free to make a custom simple calculator. I would need trig functions and e x 10 or whatever those are and log, but nothing bigger than that. Simple but intuitive and easy to work, and dragable to different parts of the screen. Hopefully you dont even need to make one though.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-15T05:06:31.666Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://study-decks.wills-steven02.workers.dev/",
-    "element": null,
-    "says": null,
-    "screen": "1536x695 computer",
-    "look": "dark"
-   },
-   "proposal": "n1215sdfix",
-   "resolvedAt": "2026-12-16T00:44:00Z",
-   "resolution": "Shipped in Study Decks PR 28 on Dec 15."
-  },
-  {
-   "id": "fmxo7ueyk",
-   "project": "Study Decks",
-   "text": "Whenever I get asked a confidence check AND discover a new scroll at the same time, ask the confidence check first, and AFTER do the new scroll. I just erad about a new concept for 5 min, and then got asked about the last question which I already forgot lol",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-15T04:43:11.804Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://study-decks.wills-steven02.workers.dev/",
-    "element": null,
-    "says": null,
-    "screen": "1536x864 computer",
-    "look": "dark"
-   },
-   "proposal": "n1215sdfix",
-   "resolvedAt": "2026-12-16T00:44:00Z",
-   "resolution": "Shipped in Study Decks PR 28 on Dec 15."
-  },
-  {
    "id": "fmxo78q7z",
    "project": "Study Decks",
    "text": "For any audio that plays, I'd love to get a button next to the speed for CC (captions) and then get one line at a time of captions at the bottom of the screen if enabled. Then, if I scroll and the player goes to the bottom, the player goes under the captions and they keep going along with what I'm hearing at the same time. Maybe also add a Aa button to size up or down the captions, making them take more or less of the screen.",
@@ -572,26 +273,6 @@
    },
    "resolvedAt": "2026-12-19T09:24:00Z",
    "resolution": "Narrated tracks have a CC button: captions show line by line above the player, with an Aa size button."
-  },
-  {
-   "id": "fmxo7439f",
-   "project": "Study Decks",
-   "text": "the snow in the background is awesome, however I'd love for it to go behind the text boxes if possible. When it glides over the front of the text its a little distracting",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-15T04:22:43.587Z",
-   "where": {
-    "app": "study-decks",
-    "page": "https://study-decks.wills-steven02.workers.dev/",
-    "element": null,
-    "says": null,
-    "screen": "1536x864 computer",
-    "look": "dark"
-   },
-   "proposal": "n1215sdfix",
-   "resolvedAt": "2026-12-16T00:44:00Z",
-   "resolution": "Shipped in Study Decks PR 28 on Dec 15."
   },
   {
    "id": "fmxo70m4f",
@@ -614,30 +295,6 @@
    "resolution": "marked done by you",
    "askKept": "Study Decks keeps progress in the browser, and the new Cloudflare address counts as a new browser, so it started empty. Fix: on the old feirzen.github.io/study-decks site use Settings > Transfer > Export, then Import on the new one (or the plan in notes/fmxjenys1.md makes progress follow you on its own). Did Transfer bring it back, or should the night shift build the auto-sync plan?",
    "reviewedAt": "2026-12-30T17:31:09.532Z"
-  },
-  {
-   "id": "fmxjij8tq",
-   "project": "HomeBox",
-   "text": "The snow anuimation is very silly, just too layers of sliding dots. I don't mind it being dots but it's too linear, I'm going to need some more movement and motion, and maybe a couple snowflakes up close to give away that it's snow. Maybe some snow collecting on a couple places too? like across the bottom or on the apps or stuff? I havent seen any of the other weather stuff will you look at that too and see if its any good?",
-   "kind": "fix",
-   "status": "done",
-   "source": "hub",
-   "created": "2026-12-11T21:43:35.534Z",
-   "resolvedAt": "2026-12-15T03:20:00Z",
-   "resolution": "New Doghouse weather is in: drifting snow with piles and tile caps, leaning rain, drifting clouds, plus Try the weather in Settings > Behavior. It shows after the Doghouse next restarts (tonight's rebuild). Undo: 1d4a05a"
-  },
-  {
-   "id": "tfmxjg4bhu",
-   "project": "HomeBox",
-   "kind": "fix",
-   "status": "done",
-   "source": "test",
-   "created": "2026-12-11T20:35:59.922Z",
-   "text": "Test didn't pass (Doghouse builds 19-22): \"Couch mouse: the paw animation works both ways and the controller stays on.\" What happened: yes this worked great, but it also happens when there is no xbox controller connected. I do have a mouse and keyboard obviously, but is there a way to keep the animatino from happening if I dont even have any controllers that could use couch mouse? Like I dont want to see the controller stuff if the controllers not there",
-   "lane": "pc",
-   "nightNote": "Dec 14: the helper answers again (test servers passed: Jellyfin, Audiobookshelf, Dashboard all up), and build 23 with the paw fix is live. Not marked done yet: tonight was proposals-only because the vault backup is 36 hours old. Next normal night: snapshot 'flag tfmxjg4bhu: paw hides with no controller (b23)', mark done, add the 3 To test steps from 2026-12-13-pc-run.json.",
-   "resolvedAt": "2026-12-15T10:21:00Z",
-   "resolution": "The paw and couch mouse now only show up when a controller was on in the last 3 seconds (Doghouse build 23, kept in build 24). Undo: 75105b0"
   },
   {
    "id": "tnmxjfwg05",
@@ -665,30 +322,6 @@
    "resolution": "The Wizard opens faster after you play, because it uses the game names it already has and updates them in the background. It's in Wizard 3.6.2 on Dev: open the Wizard and press Update now to get it."
   },
   {
-   "id": "tnmxjfhrie",
-   "project": "HomeBox",
-   "kind": "fix",
-   "status": "done",
-   "source": "test-note",
-   "created": "2026-12-11T20:18:27.590Z",
-   "text": "Noticed while testing (the test itself passed: After the drive move): Opening steam from the homebox is horribleee. It opens completely black and wont work. Only after I close the steam big picture mode thing will steam load in a normal window not big picture. take a look, it's been frustrating. I dont mind launching big picture mode, but if that doesnt work I'm fine using couch mouse and regular window.",
-   "lane": "pc",
-   "resolvedAt": "2026-12-15T03:20:00Z",
-   "resolution": "The Steam tile now opens Steam's normal library window instead of the black Big Picture screen; drive it with couch mouse. Undo: 1d4a05a"
-  },
-  {
-   "id": "tnmxjfcmba",
-   "project": "HomeBox",
-   "kind": "fix",
-   "status": "done",
-   "source": "test-note",
-   "created": "2026-12-11T20:14:27.574Z",
-   "text": "Noticed while testing (the test itself passed: After the drive move): Does apollo need to become part of the startup docket or whatever? If not resolve this flag for me.",
-   "lane": "pc",
-   "resolvedAt": "2026-12-12T10:30:00Z",
-   "resolution": "No: Apollo runs as its own Windows service (ApolloService), which Windows starts by itself at boot, so it doesn't need to be in the HomeBox startup. Nothing changed. Undo: nothing to undo."
-  },
-  {
    "id": "fmxjf797x",
    "project": "Bilingual Blueprints",
    "text": "my little gecko icon is missing his body lol. Also are there ay other options or menu items that belong in this little gear tray?",
@@ -708,63 +341,6 @@
    "reviewedAt": "2026-12-30T17:30:56.254Z",
    "note": "Bilingual Blueprints is paused in the Apps tab, so the night shift skips this flag. Turn the app back on, or should I move this to For me?",
    "askKept": "Bilingual Blueprints is paused in the Apps tab, so the night shift skips this flag. Turn the app back on, or should I move this to For me?"
-  },
-  {
-   "id": "fmxjf69fl",
-   "project": "Bilingua Desk Hub",
-   "text": "check for updates says github nnot reachable? Is that a real error or a one off? \n\nedit: woah, all these flags reached here rather than the BD flag hub. I'd like to separate them if we can. Like youre the same AI, there wont be claude seperation, but the BD flag setup should send flags to the BD flag hub, and the personal one goes here. Then the night shifts should run separatly as well- I intend to eventually maybe open a claude business account for BD that can run totally separately, so keep that seperation in mind.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-11T20:09:30.945Z",
-   "where": {
-    "app": "bb-flag-hub",
-    "page": "https://bb-flag-hub.wills-steven02.workers.dev/#flags",
-    "element": "main#view > div.view > div.head:nth-of-type(1) > button.btn.ghost",
-    "says": "Check for updates",
-    "screen": "1280x551 computer",
-    "look": "chameleon"
-   },
-   "editedAt": "2026-12-11T20:13:25.847Z",
-   "reviewedAt": "2026-12-14T20:17:30.719Z",
-   "note": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?",
-   "resolvedAt": "2026-12-14T20:17:30.719Z",
-   "resolution": "marked done by you",
-   "askKept": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?"
-  },
-  {
-   "id": "fmxjf5dj1",
-   "project": "Bilingua Desk Hub",
-   "text": "I'd love to add a little BD Hub icon and a BD builder site icon, (btw the BD Hub might need a slightly different icon than the builder site, maybe just a different color or sum idk.) that function similarly to my personal flag hub's app pages, and allow me to add the falgs to specific apps. \nAlso, we'll want to have another system for dividing flags per client of mine, so that they are organized well on my screen, and you can limit the usage per client.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-11T20:08:49.597Z",
-   "where": {
-    "app": "bb-flag-hub",
-    "page": "https://bb-flag-hub.wills-steven02.workers.dev/#flags",
-    "element": "main#view",
-    "says": "Flags Edit requests from client sites Check for updates Open Needs OK Fixed All All clients Nothing here.",
-    "screen": "1280x551 computer",
-    "look": "chameleon"
-   },
-   "note": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?",
-   "resolvedAt": "2026-12-14T20:17:25.797Z",
-   "resolution": "marked done by you",
-   "askKept": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?",
-   "reviewedAt": "2026-12-14T20:17:25.797Z"
-  },
-  {
-   "id": "fmxjf0qdt",
-   "project": "Flag Hub",
-   "text": "unsure, but is the ctl alt f setup working for every page including side pages? It's not showing when I so it on the jam index pages at all, or the to test page here on the flag hub",
-   "kind": "fix",
-   "status": "done",
-   "source": "hub",
-   "created": "2026-12-11T20:05:12.977Z",
-   "note": "The Hub's To test page part is built (PR 21). The Jam Index part lives in Feirzen/Dance-index, which the night shift's GitHub access can't reach yet.",
-   "resolvedAt": "2026-12-15T09:12:00Z",
-   "resolution": "Ctrl+Alt+F and the three-finger tap now open the flag card on the To test, Progress and Requests pages."
   },
   {
    "id": "tnmxjexroz",
@@ -800,61 +376,6 @@
    "note": "Jam Index lives in Feirzen/Dance-index, which the night shift's GitHub access doesn't include, so it can't check why Ctrl+Alt+F misses there. Add that repo to the night shift, or move this to For me.",
    "resolvedAt": "2026-12-25T16:20:00Z",
    "resolution": "Already fixed in the Jam Index code, just never closed here: the Ctrl+Alt+F flag card is on every Jam Index page."
-  },
-  {
-   "id": "fmxjeroav",
-   "project": "Flag Hub",
-   "text": "please make it so I stop getting emails about every single PR on gtihub? Also for BD. I want emails for if something is wrong, but otherwise idc.",
-   "kind": "fix",
-   "status": "done",
-   "source": "hub",
-   "created": "2026-12-11T19:58:10.375Z",
-   "resolvedAt": "2026-12-13T08:58:00Z",
-   "resolution": "Ready: notes/fmxjeroav.md (the 2-minute GitHub settings change that stops the PR emails but keeps the failure ones)."
-  },
-  {
-   "id": "fmxjenys1",
-   "project": "Flag Hub",
-   "text": "So there are lots of apps that have different systems for saving data and such, I'd like to make a much more uniform system- for example some use passwrods for personal data (I dont mind it, but a login is already being used elsewhere and is way better.) So like music space and the panic button could use my cloudflare logins instead. I'd love that. And then other apps have a private data repo and a public page repo, I dont need two now that we can close it off to the public with cloudflare right? Maybe make a plan for the best setup for all my apps and their needs so we dont have wild and random setups across the board?",
-   "kind": "fix",
-   "status": "done",
-   "source": "hub",
-   "created": "2026-12-11T19:55:17.329Z",
-   "resolvedAt": "2026-12-15T09:12:00Z",
-   "resolution": "Plan written: notes/fmxjenys1.md (Cloudflare login as the only login, keys on each worker, data in each app's own private repo, in 5 small steps)."
-  },
-  {
-   "id": "tfmxjekavn",
-   "project": "Flag Hub",
-   "kind": "fix",
-   "status": "done",
-   "source": "test",
-   "created": "2026-12-11T19:52:26.387Z",
-   "text": "Test didn't pass (Cloudflare move): \"Re-copy the changed Scriptable widgets from the repo's scriptable folder (Music Space Campfire, Flag Hub large, Night Shift, Bulk Manager, Interview Prep) and tap each: it opens the new address. The Night Shift widget now shows the PC switch too.\" What happened: Ok, I havent done this yet so once you do my next ask move it back to \"to test\" \n\nThis is the perfect thing to include in the flag hub's app page, if it has a widget add a little menu saying it's size and displaying the widget, and then add a little copy button to copy the scripteable code so I can paste it. That should always show the most updated widgets and stuff.",
-   "resolvedAt": "2026-12-15T09:12:00Z",
-   "resolution": "App pages in the Hub now have a Widgets section with a Copy code button and setup steps."
-  },
-  {
-   "id": "fmxjeby8b",
-   "project": "Flag Hub",
-   "text": "camp map's button to open it here is broken and wont load? Also jam hub? Help me out with those?",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-11T19:45:56.747Z",
-   "where": {
-    "app": "flag-hub",
-    "page": "https://flag-hub.wills-steven02.workers.dev/#apps",
-    "element": "main#view > div.view > section:nth-of-type(1) > div.lib:nth-of-type(1) > button.app.on:nth-of-type(13) > span.nm:nth-of-type(2)",
-    "says": "Camp Map",
-    "screen": "1280x551 computer",
-    "look": "dark"
-   },
-   "priority": true,
-   "reviewedAt": "2026-12-11T19:56:05.851Z",
-   "editedAt": "2026-12-11T19:56:05.851Z",
-   "resolvedAt": "2026-12-12T09:00:38Z",
-   "resolution": "Camp Map's and Jam Index's pages in the Hub crashed because their 'Right now' goal is one line instead of a list; they open again. The apps themselves were fine."
   },
   {
    "id": "fmxjearvg",
@@ -918,33 +439,6 @@
    "resolution": "The PC page now has Doghouse, RetroBat and HomeBox sections, each Doghouse app has its own tile you can flag, and the Siri and share setup is tucked into one dropdown."
   },
   {
-   "id": "fmxjdaytq",
-   "project": "Unsorted",
-   "text": "A lot of my cloudflare apps are taking a long tim eto load on my phone... any way to make them load faster? Also many bring up the THIS CONENCTUIION IS NOT PRIVATE when I try to load it, any way to deactivate that for my apps? Also my xfinity wifi filter even blocks them.\n\nMy answer: Ok but it belongs to ALL Cloudflare, and it’s still for you. All of the cloud flare apps have just been taking a long time to load and I’d love to know if you can figure out how to fix it.",
-   "kind": "fix",
-   "status": "done",
-   "source": "hub",
-   "created": "2026-12-11T19:17:11.246Z",
-   "priority": true,
-   "note": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?",
-   "resolvedAt": "2026-12-14T20:17:09.073Z",
-   "resolution": "marked done by you",
-   "askKept": "No repo for this, so the night shift can't do it. Move it to For me, PC, or Ideas?",
-   "reviewedAt": "2026-12-14T20:17:09.073Z"
-  },
-  {
-   "id": "fmxi5g73k",
-   "project": "Flag Hub",
-   "text": "All the new icons on the top of flag hub are awesome but cover up the title at the top of the phone page. Would you move the title and page down for me?",
-   "kind": "fix",
-   "status": "done",
-   "source": "hub",
-   "created": "2026-12-10T22:49:32.144Z",
-   "priority": true,
-   "resolvedAt": "2026-12-12T09:00:38Z",
-   "resolution": "On phones the Hub title and counts now start just below the round icon row instead of under it."
-  },
-  {
    "id": "fmxi4csdd",
    "project": "Music Space",
    "text": "Get all the songs on the song grocery list!",
@@ -954,51 +448,6 @@
    "created": "2026-12-10T22:18:53.474Z"
   },
   {
-   "id": "fmxi26dhp",
-   "project": "Music Space",
-   "text": "Claude test flag (Dec 10), sent through the gear after the cache fix. Safe to ignore.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-10T21:17:55.022Z",
-   "where": {
-    "app": "music-space",
-    "page": "https://music-space.wills-steven02.workers.dev/",
-    "element": null,
-    "says": null,
-    "screen": "1036x524 computer",
-    "look": "dark"
-   },
-   "resolvedAt": "2026-12-10T21:18:53Z",
-   "resolution": "Test flag from the To test list: saving from an app works."
-  },
-  {
-   "id": "fmxi21td1",
-   "project": "Music Space",
-   "text": "Claude test flag from the To test list (Dec 10). Safe to ignore, Claude closes it.",
-   "kind": "fix",
-   "status": "done",
-   "source": "app",
-   "created": "2026-12-10T21:14:22.309Z",
-   "where": {
-    "app": "music-space",
-    "page": "https://music-space.wills-steven02.workers.dev/"
-   },
-   "resolvedAt": "2026-12-10T21:14:48Z",
-   "resolution": "Test flag from the To test list. Saving from an app to the Hub works."
-  },
-  {
-   "id": "i1210big5",
-   "project": "Flag Hub",
-   "kind": "fix",
-   "status": "done",
-   "source": "chat",
-   "created": "2026-12-10T17:51:05Z",
-   "text": "Build the public side of the Cloudflare apps as planned in the Cloudflare move chat (public copies with their own logins or fake data, your data stays private). First step built: public copies of Music Space and Study Decks (waiting under Needs you).",
-   "resolvedAt": "2026-12-10T22:18:36Z",
-   "resolution": "Live Dec 10: music-space-public and study-decks-public (make your own decks, free accounts, share links). Panic Button stays private; Bulk Manager waits for its rebuild."
-  },
-  {
    "id": "i1210big4",
    "project": "Bilingual Blueprints",
    "kind": "idea",
@@ -1006,51 +455,6 @@
    "source": "chat",
    "created": "2026-12-10T17:51:05Z",
    "text": "Try a hands-off BB growth run: Claude finds leads, builds sample sites and drafts outreach, checks in with you often. Maybe a second business Claude account later if usage runs out."
-  },
-  {
-   "id": "i1210big3",
-   "project": "HomeBox",
-   "kind": "idea",
-   "status": "done",
-   "source": "chat",
-   "created": "2026-12-10T17:51:05Z",
-   "text": "Go-Box: the Doghouse setup on the external drive. Runs everything that runs well locally; only streams Steam or heavy emulated games (no special controllers) from the Hub. Tie it into RetroBat or the Doghouse, whichever is cleaner.",
-   "resolvedAt": "2026-12-10T19:00:00Z",
-   "resolution": "Built Dec 10 in chat: Go-Box Doghouse with per-tile rules, Moonlight to Apollo streaming, safe sync and Sync now. Test steps are on To test (Go-Box groups). Undo: the .before-gobox copies next to each changed file."
-  },
-  {
-   "id": "i1210big2",
-   "project": "HomeBox",
-   "kind": "idea",
-   "status": "done",
-   "source": "chat",
-   "created": "2026-12-10T17:51:05Z",
-   "text": "Doghouse: finish all the themes and idle screens, and add a new theme in Camp Map's hand-drawn style. Dec 10: concepts for the Camp Map theme (and the empty Prism slot) shown in chat first; Studio idle screens get real light versions, Gouache gets idle screens.",
-   "resolvedAt": "2026-12-10T22:20:00Z",
-   "resolution": "Built Dec 10: Field Journal look (his pick, light + dark), native light idle screens for Studio, new Gouache and Field Journal idle screens, Ruby's walk on every look. Prism slot left empty by his choice. Undo: .before-themes copies."
-  },
-  {
-   "id": "i1210big1",
-   "project": "HomeBox",
-   "kind": "idea",
-   "status": "done",
-   "source": "chat",
-   "created": "2026-12-10T17:51:05Z",
-   "text": "Doghouse: build or connect every app tile still marked \"coming\". Dec 10 picks: build Classics, Lyric maker and Storybook maker (next chat). Build challenge, Family recipes, Where in the world and 3D print stay coming soon.",
-   "resolvedAt": "2026-12-10T22:20:00Z",
-   "resolution": "Built Dec 10: Classics, Lyric maker and Storybook maker open inside the Doghouse and save to Personal\\Creations. Build challenge, Recipes, Where in the world and 3D print stay coming soon by his pick. Undo: .before-minis copies."
-  },
-  {
-   "id": "fh1210av1",
-   "project": "HomeBox",
-   "kind": "fix",
-   "status": "done",
-   "lane": "pc",
-   "source": "claude",
-   "created": "2026-12-10T17:36:15Z",
-   "text": "Tangled (2010) gives a \"fatal player error\" in Jellyfin. The file your brother ripped is AV1 video, and the Z240's Quadro P2200 can't hardware-decode AV1, so transcoding crashes. Fix: Jellyfin Dashboard > Playback > Transcoding, turn off AV1 under hardware decoding so it falls back to the CPU. Also check other new rips for AV1, and note in the rip steps to use H.264 or HEVC from now on.",
-   "resolvedAt": "2026-12-10T17:51:05Z",
-   "resolution": "Not a problem: you checked and Tangled plays fine, AV1 works in Jellyfin."
   },
   {
    "id": "fh1210usb",
@@ -1078,30 +482,6 @@
    "source": "claude",
    "created": "2026-12-10T17:36:15Z",
    "text": "Scribe schedule tool: your boss loved the mockups and leans toward the calendar grid (A) with the week board (B) as the review-before-locking view. Next step is building it into her Google Sheet. To start, share the sheet with your Google account (edit access) and open a chat saying \"build the scheduler\". Kept out of the night shift since it's work."
-  },
-  {
-   "id": "frbw36pub",
-   "project": "RetroBat Wizard",
-   "kind": "fix",
-   "status": "done",
-   "source": "claude",
-   "created": "2026-12-10T17:20:23.928Z",
-   "priority": true,
-   "lane": "pc",
-   "text": "Publish wizard 3.6 to DEV only, following NIGHTSHIFT.md and tools/PUBLISHING.md. Naverog asked for 3.6 to be published once it's ready. The code is already merged on retrobat-wizard main (PR #6: the friends key goes only to the wizard's own repo, with a no-key fallback). Steps: (1) bring the changed files (Program/scripts/UpdateEngine.ps1, GameLibrary.ps1, SetupPack.ps1) from repo main onto the drive's _Wizard folder, since the drive is the source of truth; (2) run tools/tests/test-repokey.ps1 plus test-update, test-channels, test-games and test-installer; ANY failure: stop, publish nothing, and report it; (3) if all pass, bump version to 3.6.0, build and publish to the DEV channel only (latest-dev.ini), and rebuild installer/RetroBat-Wizard-Installer.zip since Install-Wizard.ps1 changed; (4) never touch latest.ini (Stable): that waits for Naverog to try Dev on his own drive. Report in the run log and leave To test steps.",
-   "resolvedAt": "2026-12-11T17:05:00Z",
-   "resolution": "Wizard 3.6.0 is on the Dev channel (build commit 4d3f5e7 on branch 3.6-dev, latest-dev.ini on main 7eff893); Stable stays 3.5.1. Repo key tests 65/65, every other suite identical to 3.5.1. Undo: point latest-dev.ini back at 911400b."
-  },
-  {
-   "id": "fbig1210",
-   "project": "Flag Hub",
-   "kind": "you",
-   "status": "done",
-   "source": "claude",
-   "created": "2026-12-10T12:16:00Z",
-   "text": "Night shift big run is done. What to look at:\n1. Jam Index polish (waiting in the Hub): songs float in softly, Rock's title sways like a poster, Step glows like an arcade sign, Sing breathes soft neon. On the TV, arrow keys or a controller move a big focus ring (A opens, B goes back).\n2. Music Space sheet notes (waiting): tap any lyric word on a guitar, uke or piano sheet to drop a marker above it, like the vocals tab.\n3. Music Space version stamp (waiting): nothing changes in the app. It's a one-command way to make sure phones always get updates.\n4. Study Decks heroes: a suggestion card with 6 new Grim-style heroes and a boss look. Reply with a number for each class.\nNeeds you:\n5. Jam Index isn't in your app library yet, so the night shift can't merge its proposal when you approve. Add it in the Hub (repo Feirzen/Dance-index) or ask Claude to.\n6. Camp Map export and share wasn't built: this scheduled task can't reach the camp-map or study-decks repos. In a claude.ai chat, ask Claude to add every repo the night shift uses (including camp-map and study-decks) and recreate the task there.\n7. I couldn't open the live Jam Index or send the test request from the cloud, so try it on your phone:\n a. Open https://dance-index.wills-steven02.workers.dev/ and tap a room. Songs should load.\n b. In the Dance room, tap the music-note button. The request sheet should start on Dance (small fix shipped tonight). Send a test song with your name.\n c. Open the Hub: the music-note badge should show 1. If the app says requests open soon, the Flag Hub's GitHub key or the dance-index link isn't set yet. Then mark the test as skip.\n8. Heads up: Cloudflare's preview builds for branches fail on every PR, including Jam Index PR #1 that you already merged. Normal deploys from main work fine, so this doesn't block anything. If you want branch previews, open one of those failed builds in the Cloudflare dashboard and send Claude the error.",
-   "resolvedAt": "2026-12-10T14:12:47Z",
-   "resolution": "Moved to the To test page."
   },
   {
    "id": "c1210grim",
@@ -1137,31 +517,6 @@
    "editedAt": "2026-12-10T22:18:43Z"
   },
   {
-   "id": "frbw36cf",
-   "project": "RetroBat Wizard",
-   "kind": "fix",
-   "status": "done",
-   "source": "claude",
-   "created": "2026-12-10T06:48:00.163Z",
-   "priority": true,
-   "lane": "pc",
-   "text": "BIG CHANGE, PROPOSAL ONLY (never ship, never publish a release, never change latest.ini or latest-dev.ini, never make the repo private): build wizard 3.6 so the repo can go private later without breaking friends' drives. Why: the installer zip in the public repo has the friends key (GitHub key for retrobat-wizard-social) built in, so anyone can unpack it; and every drive downloads updates (UpdateEngine.ps1 Invoke-UpdFetch / Get-UpdRawUrl) and the library (GameLibrary.ps1 Get-LibCatalog / Invoke-LibFetch, raw.githubusercontent.com/Feirzen/retrobat-wizard) with no key, so going private today would break them. Build on a branch: (1) when a friends key exists (Get-SocialToken) and the URL is raw.githubusercontent.com/Feirzen/retrobat-wizard/..., add 'Authorization: token <key>' to those requests; with no key, behave exactly as today. Never send the key to any other host, and never log it. (2) Same for the installer (Install-Wizard.ps1, $RBI.Token) when it downloads package/wizard-package.zip. (3) Tests in tools/tests for: key present, key missing, other hosts get no header. Run the existing tests too. Then write the proposal for Naverog: what changed, test results, and the go-private order: release 3.6 to Dev, then Stable; wait until every drive reports 3.6; he edits the friends key so it can also read retrobat-wizard (or makes a new one) and sends it out; make the repo private; move the website to Cloudflare behind a Friends login; turn off GitHub Pages. Follow NIGHTSHIFT.md for proposals.",
-   "resolvedAt": "2026-12-10T16:54:45.217Z",
-   "resolution": "Merged (code only, nothing released): wizard 3.6 sends the friends key only to its own repo. Run the PC tests on the To test list before publishing 3.6."
-  },
-  {
-   "id": "fmxh6jxit",
-   "project": "Claude OS",
-   "text": "Ok for Claude OS- I'm going to need something to change. I think it's best use is #1 the cool visuals on my desk and #2 a nice spotify controller, barely better than my phone sitting next to it. All the rest is just a solution looking for a porblem. I think the only huge potential wins it could get into would be integrating into my claude workflow, making projects easier to see and visualize and potentially making them run better, as well as keeping tabs on where things stand. I work in lots of sessions and one database to come back to all the time might be very helpful, especially on multiple devices. Similar to flag hub, but not only visualizing problems, visualizing progress and apps or project's  statuses and etc. Basically a mirror to the flag hub, but the progress and purposes side of it? Idk, maybe we just need to expand the flag hub and retire Claude OS instead, I need it to update quickly and be more helpful than annoying you know? Sometimes there are so many chats it's hard to keep up, but I dont want to add extra steps that hinder our progress either if every chat has to check in with this app all the time, I'd hate to waste so much usage. If we could do it without wasting usage though? I'd love a dashboard for statuses on projects and such. Especially if I can view it from all devices and see flags and all that.",
-   "kind": "fix",
-   "status": "done",
-   "source": "hub",
-   "created": "2026-12-10T06:32:39.797Z",
-   "priority": true,
-   "resolvedAt": "2026-12-10T17:43:13Z",
-   "resolution": "Done both ways. Claude OS 3.0 is just the desk visuals and music now (other panels are off, still in Settings > Panels if you miss one), with the background tinting to the album's colors, a big album view (tap the art), tap-to-seek, shuffle, repeat and Up next. The status dashboard you wanted is the new Progress board in Flag Hub (bar-chart button, top right), which Claude and the night shift keep current with no extra steps in your chats."
-  },
-  {
    "id": "fmxh6dplz",
    "project": "Bulk Manager",
    "text": "So I think Bulk Manager needs a rebrand and rebuild. I like the workouts, and like the UI, the calroie tracker needs to become a feature rather than it's purpose. Instead make it a general workout coach, helpful for preparing for any goal from changing weight, hitting new muscle goals, running a race, or etc. Idk how to best achieve it, but I want all the HELPFUL features and not bells and whistles for smoke. I want substance and actually useful things.",
@@ -1176,66 +531,6 @@
    "reviewedAt": "2026-12-30T17:15:31.084Z"
   },
   {
-   "id": "fcfmove1",
-   "project": "Flag Hub",
-   "kind": "you",
-   "status": "done",
-   "source": "claude",
-   "created": "2026-12-08T00:17:31.139Z",
-   "text": "Cloudflare move is prepped and waiting on you. Nothing live changed. When ready, tell Claude \"go\". Checklist and notes: https://github.com/Feirzen/flag-hub/blob/cloudflare/MIGRATION.md",
-   "resolvedAt": "2026-12-10T17:36:15Z",
-   "resolution": "The move happened Dec 10. Test steps are on the To test page under Cloudflare move."
-  },
-  {
-   "id": "fmwzl4wqo",
-   "project": "Flag Hub",
-   "text": "The buttons on the flags and flag hub don’t react when I push them. They take a long time to react such as the trash, checkmark arrows to move or priority buttons they all seem to take a while to react, and I need them to react faster so that I at least know that it worked and I don’t need to press it again because if I go to press it again and it worked but was delayed I’ll accidentally press the next one so I just need the buttons to react immediately even if the flag takes its time to go where it needs to go. I just need the buttons to work immediately. Also, if we can get it to react completely faster that would also be pretty nice but bigger deal is that the flags buttons work",
-   "kind": "fix",
-   "status": "done",
-   "source": "hub",
-   "created": "2026-11-27T23:01:02.016Z",
-   "resolvedAt": "2026-12-01T08:57:27Z",
-   "resolution": "Flags now move the instant you tap and save to GitHub in the background; if a save fails, the flag pops back."
-  },
-  {
-   "id": "s20261118160834",
-   "project": "RetroBat",
-   "text": "For RetroBat: I'd be down to get into Xbox Kinect and other games that use cameras.",
-   "kind": "idea",
-   "status": "done",
-   "source": "siri",
-   "heard": "For Retrobat I would be down to get into Xbox connect and other games that use cameras",
-   "created": "2026-11-18T23:08:34Z",
-   "resolvedAt": "2026-12-09T21:33:04.221Z",
-   "resolution": "marked done by you"
-  },
-  {
-   "id": "s20261118142357",
-   "project": "Flag Hub",
-   "text": "I use Plant a Flag for brainstorming while driving or thinking. Long brain dumps need splitting into separate actionable flags across projects, with side notes sent where they belong. Does that need a new setup, or can the night shift just do it each night?",
-   "kind": "fix",
-   "status": "done",
-   "source": "siri",
-   "heard": "So also for this plant a flag thing I definitely feel like I use it a lot for just brainstorming like while I'm driving or thinking so I definitely feel like a current setup is great and also I think a lot of times I'll just be brainstorming so I might need you to on the Night Shift and dissect a lot of what they write into actual actionable flags and some of the content will just be like sidenote or things that belong in other places I don't know if that means I need to do a whole new set up or if that means that just every night shift you might be interacting with a lot of different projects trying to understand all of my thoughts but",
-   "created": "2026-11-18T21:23:57Z",
-   "note": "Right now each Siri note becomes one flag. To have the night shift split a brain dump into several flags, its cloud prompt needs one added line. Ask in a chat and it can be added; no new setup needed.\nClaude did a piece of this: notes/c1120dump.md",
-   "reviewedAt": "2026-11-27T22:56:38.468Z",
-   "resolvedAt": "2026-12-10T17:36:15Z",
-   "resolution": "Added: the night shift now splits long Siri brain dumps into separate flags (one per to-do, side thoughts go to Ideas), each linked back to what you said."
-  },
-  {
-   "id": "fmw16steamrb",
-   "project": "RetroBat",
-   "kind": "fix",
-   "status": "done",
-   "source": "claude",
-   "created": "2026-11-16T09:20:00Z",
-   "text": "Bug: Steam has a hard time connecting with RetroBat. Launching Steam games from RetroBat throws lots of little popups and issues, none of them controller friendly. Make Steam launches from RetroBat smooth and controller-only (check how Steam is started, any Steam popups, focus returning to RetroBat on exit). Related: the cloud sync error flag fmvv9xqib.",
-   "note": "Built 2026-11-22, waiting on a test: PLAY now starts Steam quietly in the tray (-silent) so a Steam game never cold-starts Steam and RetroBat stops killing Steam when the game closes; RetroBat's menu is pulled back to the front when a game ends; Steam games get a both-sticks couch mouse (handed to the Doghouse when it runs).",
-   "resolvedAt": "2026-12-09T21:36:10.390Z",
-   "resolution": "marked done by you"
-  },
-  {
    "id": "fmw16spanish",
    "project": "Big ideas",
    "kind": "idea",
@@ -1243,18 +538,6 @@
    "source": "claude",
    "created": "2026-11-16T09:20:00Z",
    "text": "Pimsleur-style Spanish course for Ri: original ~20 minute audio lessons (prompt, pause to answer out loud, correct answer, words returning at growing intervals), Latin American voices, MP3s served through Jellyfin. Need first: her level, accent, goal, and minutes per day."
-  },
-  {
-   "id": "fmw16immich",
-   "project": "Big ideas",
-   "kind": "idea",
-   "status": "done",
-   "source": "claude",
-   "created": "2026-11-16T09:20:00Z",
-   "text": "Immich: self-hosted Google Photos on the Z240. Auto phone backup, face recognition, partner sharing like iCloud's shared library, and a free-up-space feature. Only start once backups are solid (new internal drive + dad's 4TB backup), and keep iCloud until then.",
-   "note": "Claude did a piece of this: notes/c1123immich.md",
-   "resolvedAt": "2026-12-09T21:36:24.101Z",
-   "resolution": "marked done by you"
   },
   {
    "id": "fmvzovk96",
@@ -1326,45 +609,6 @@
    "reviewedAt": "2026-11-23T15:54:36.017Z",
    "reviewEvery": 21,
    "note": "Plan for the Wizard video: record 3 short clips with OBS (it's already in Apps\\OBS): 1) pressing PLAY from the Doghouse and RetroBat opening, 2) the Wizard's Play and Saves tabs driven with a controller, 3) a game starting with the start video. About 60 to 90 seconds total with soft music, then Claude cuts it together for the site's \"Video coming soon\" spot. Two quick questions before you record: voiceover or just text captions, and should it show the Go-Box at a friend's house too?"
-  },
-  {
-   "created": "2026-10-19T16:10:00-06:00",
-   "kind": "you",
-   "project": "3DS Setup",
-   "source": "reminders",
-   "status": "done",
-   "text": "Inject game titles to 3DS main page?",
-   "id": "rem-01",
-   "prevKind": "idea",
-   "reviewedAt": "2026-10-21T19:45:57.384Z",
-   "resolvedAt": "2026-12-09T21:35:36.907Z",
-   "resolution": "marked done by you"
-  },
-  {
-   "created": "2026-10-19T16:10:00-06:00",
-   "kind": "you",
-   "project": "3DS Setup",
-   "source": "reminders",
-   "status": "done",
-   "text": "Set up GB emulators. Open_gba_firm? Can be played natively or emulated: native is faster, emulated has lots of perks.",
-   "id": "rem-02",
-   "prevKind": "idea",
-   "reviewedAt": "2026-10-21T19:46:00.228Z",
-   "resolvedAt": "2026-12-09T21:35:51.412Z",
-   "resolution": "marked done by you"
-  },
-  {
-   "created": "2026-10-19T16:10:00-06:00",
-   "kind": "you",
-   "project": "3DS Setup",
-   "source": "reminders",
-   "status": "done",
-   "text": "Set up DS emulator (TWiLight Menu)",
-   "id": "rem-03",
-   "prevKind": "idea",
-   "reviewedAt": "2026-10-21T19:46:04.380Z",
-   "resolvedAt": "2026-12-09T21:35:47.461Z",
-   "resolution": "marked done by you"
   },
   {
    "created": "2026-10-19T16:10:00-06:00",
@@ -1469,18 +713,6 @@
   },
   {
    "created": "2026-10-19T16:10:00-06:00",
-   "kind": "fix",
-   "project": "Jellyfin",
-   "source": "reminders",
-   "status": "done",
-   "text": "Jellyfin (ARR stack?): stream ripped DVDs to Roku. Ideas: FAST channels (Pluto, Tubi), IPTV m3u live TV, plugins for live TV, intro/credit skipping, trailers.",
-   "id": "rem-19",
-   "reviewedAt": "2026-10-25T05:24:17.688Z",
-   "resolvedAt": "2026-12-11T10:18:00Z",
-   "resolution": "Plan approved and left in R:\\HomeBox\\_nightshift\\proposals\\n1209jelly: Jellyfin Roku app, DVDs ripped to MKV, Intro Skipper for skip buttons, no IPTV. Nothing changed on the PC."
-  },
-  {
-   "created": "2026-10-19T16:10:00-06:00",
    "kind": "you",
    "project": "RetroBat",
    "source": "reminders",
@@ -1491,119 +723,6 @@
    "reviewEvery": 21
   },
   {
-   "created": "2026-10-19T16:10:00-06:00",
-   "kind": "you",
-   "project": "RetroBat",
-   "source": "reminders",
-   "status": "done",
-   "text": "Add more console intro videos and find new RetroBat startup videos",
-   "id": "rem-45",
-   "prevKind": "idea",
-   "reviewedAt": "2026-10-21T19:44:52.476Z",
-   "resolvedAt": "2026-12-09T21:32:58.197Z",
-   "resolution": "marked done by you"
-  },
-  {
-   "id": "c1120saves",
-   "project": "3DS Setup",
-   "kind": "fix",
-   "status": "done",
-   "text": "For your 3DS save backup flag: simple steps to back up every save with Checkpoint and copy them to your PC.\n\nIt includes how often to do it and a quick check that a backup actually restores.",
-   "source": "concept",
-   "created": "2026-11-20T21:51:56.290Z",
-   "helps": "rem-05",
-   "concept": {
-    "pitch": "For your 3DS save backup flag: simple steps to back up every save with Checkpoint and copy them to your PC.",
-    "detail": "It includes how often to do it and a quick check that a backup actually restores.",
-    "size": "S",
-    "cost": "a small piece of a light night",
-    "why": "Protects hours of play before anything else on the 3DS list.",
-    "helps": "rem-05",
-    "created": "2026-11-20T21:47:59Z"
-   },
-   "plantedAt": "2026-11-20T21:51:56.290Z",
-   "reviewedAt": "2026-11-20T21:51:56.290Z",
-   "resolvedAt": "2026-12-10T17:36:15Z",
-   "resolution": "Steps are in the For me flag \"Make sure save states are backed up\" now, so they sit with the to-do they help."
-  },
-  {
-   "id": "c1122dogkb",
-   "project": "HomeBox",
-   "kind": "fix",
-   "lane": "pc",
-   "status": "done",
-   "source": "claude",
-   "created": "2026-11-22T07:30:00Z",
-   "text": "Ruby's Doghouse: same keyboard and couch-mouse update RetroBat just got (Steven asked for both to match).\n\n1) Swap the Windows touch keyboard (TabTip) for the new controller keyboard: R:\\HomeBox\\Arcade\\RetroBat\\_Wizard\\Program\\scripts\\PadKeyboard.cs. It is one C# 5 class (WinForms, no focus stealing, types through SendInput as Unicode), so copy it into Apps\\HomeBoxHome\\src and compile it in with HomeBox.cs. Its API: Open, Dismiss, IsOpen, Nav(dx,dy), Press, Backspace, Space, TypeEnter, CursorLeft, CursorRight, ToggleShift, Tick (call every ~16 ms). Map it Xbox style from XInput: D-pad or a left-stick flick moves (repeat after 380 ms, then every 90), A types, X deletes, Y space, LB/RB move the text cursor, LT shift, Menu = Enter and close, B close. Keep Menu opening it and the auto-open when a text box gets focus.\n2) Two mice fight in RetroBat browser/Flash games: skip the Doghouse couch mouse (and its L3+R3 toggle) while the named mutex Local\\RetroBatCouchMouse exists. RetroBat's own couch mouse already steps aside for Steam and Jackbox games whenever HomeBox.exe is running.\n3) Start Steam with -silent at sign-in, after the R: drive shows up (homebox-startup.ps1), so Steam games never cold-start Steam (the pop-ups) and RetroBat never kills Steam mid cloud-save.",
-   "priority": true,
-   "note": "Steven 2026-11-25: definitely wants this. The Doghouse still uses TabTip (checked HomeBox.cs build 8). PadKeyboard.cs now also has soft built-in sounds (Sounds = true/false), so copying the file brings them along.",
-   "resolvedAt": "2026-12-11T10:18:00Z",
-   "resolution": "All three parts are in: the Doghouse controller keyboard and couch-mouse handoff were already built, and Steam now starts quietly in the tray at sign-in. Undo: a24a859"
-  },
-  {
-   "id": "c1123immich",
-   "project": "Big ideas",
-   "kind": "fix",
-   "status": "done",
-   "helps": "fmw16immich",
-   "text": "For your Immich idea: I write a safe, numbered plan for the Z240 (backups first, then install, iPhone auto-backup, and partner sharing) so it's ready the day your drives are in.\n\nNotes only, nothing gets installed. It would also cover how to keep iCloud running side by side until you trust it.",
-   "source": "concept",
-   "created": "2026-11-23T15:53:04.249Z",
-   "concept": {
-    "pitch": "For your Immich idea: I write a safe, numbered plan for the Z240 (backups first, then install, iPhone auto-backup, and partner sharing) so it's ready the day your drives are in.\n\nNotes only, nothing gets installed. It would also cover how to keep iCloud running side by side until you trust it.",
-    "helps": "fmw16immich",
-    "created": "2026-11-23T15:53:03.224Z"
-   },
-   "plantedAt": "2026-11-23T15:53:04.249Z",
-   "reviewedAt": "2026-11-23T15:53:04.249Z",
-   "resolvedAt": "2026-12-06T09:00:00Z",
-   "resolution": "Ready: notes/c1123immich.md"
-  },
-  {
-   "id": "tst1210pb",
-   "project": "Panic Button",
-   "kind": "you",
-   "status": "done",
-   "source": "claude",
-   "created": "2026-12-10T06:28:48.271Z",
-   "text": "Test the Panic Button update (merged Dec 10): 1) Open it once with signal, then reopen. 2) Airplane mode on, log something: home and Saved should say \"Not synced · retry\". 3) Airplane off, tap retry: Syncing…, then Synced and the note goes away. 4) On weak signal it should open within a few seconds, never hang.",
-   "resolvedAt": "2026-12-10T14:12:47Z",
-   "resolution": "Moved to the To test page."
-  },
-  {
-   "id": "tst1210ms",
-   "project": "Music Space",
-   "kind": "you",
-   "status": "done",
-   "source": "claude",
-   "created": "2026-12-10T06:28:48.271Z",
-   "text": "Test the Music Space update (merged Dec 10): 1) Open once and close; next open should show \"New version ready · Refresh\", tap it, your stuff is still there. 2) Tap the little sync dot: Last synced + Retry. 3) Start autoscroll on a song and leave the phone: screen stays on. 4) Tuner with mic blocked shows a clear message + Try again.",
-   "resolvedAt": "2026-12-10T14:12:47Z",
-   "resolution": "Moved to the To test page."
-  },
-  {
-   "id": "tst1210sd",
-   "project": "Study Decks",
-   "kind": "you",
-   "status": "done",
-   "source": "claude",
-   "created": "2026-12-10T06:28:48.271Z",
-   "text": "Test the Study Decks update (merged Dec 10): 1) Open online, close, airplane mode on, reopen and start a quiz: it should still work. 2) In Battle the gold-framed story box has no colored line on the left. 3) Hall of Fame box still at the bottom and opens. 4) Pinch to zoom works on the home page.",
-   "resolvedAt": "2026-12-10T14:12:47Z",
-   "resolution": "Moved to the To test page."
-  },
-  {
-   "id": "tst1210cm",
-   "project": "Camp Map",
-   "kind": "you",
-   "status": "done",
-   "source": "claude",
-   "created": "2026-12-10T06:28:48.271Z",
-   "text": "Test the Camp Map update (merged Dec 10): 1) Airplane mode, reopen: map opens; tap a spot, weather says \"Weather unavailable offline\". 2) If a \"Couldn't load…\" banner shows, reconnect and tap Retry. 3) Tap Directions on a spot: opens Apple Maps. 4) Gear menu shows \"Data refreshed <date>\".",
-   "resolvedAt": "2026-12-10T14:12:47Z",
-   "resolution": "Moved to the To test page."
-  },
-  {
    "id": "s20261212103259",
    "project": "RetroBat",
    "text": "Ads showed up all over Tropical when I opened its window. Make sure the ad blocker works on all the web browser games.",
@@ -1612,21 +731,6 @@
    "source": "siri",
    "heard": "On Retrobat I realized when I opened up tropical and opened the window and they were ads all over it so I would love to figure out how to get rid of the ads I know that there's an ad blocker but for some reason I guess it didn't work on that one or that occasion so I wanna make sure the ad blocker works all of the web browser games",
    "created": "2026-12-12T17:32:59Z"
-  },
-  {
-   "id": "s20261213192859",
-   "project": "Jam Index",
-   "text": "Make the QR code pop up in front of every game we play on the Doghouse (YARG, karaoke, all of them), not just Just Dance, and have it point to that song so people can listen to it.\n\nMy answer: Love it. Move it to PC doghouse. Great.",
-   "kind": "fix",
-   "status": "done",
-   "source": "siri",
-   "heard": "For jam index I want to make it so that it shows up in front of every game that we played on doghouse so that the QR code pops up for every single one including yard and karaoke and all of them because right now it's only happening on the just dance so I want to happen to all of them and also the jam deck directing it to the song so you can listen to it I also want the last one to change from YouTube music to YouTube",
-   "created": "2026-12-14T02:28:59Z",
-   "note": "Night shift: the pop-up in front of games probably runs on the Doghouse PC, not the Jam Index site. Move it to PC if so. Also, the night shift can't reach the Dance-index repo yet.",
-   "resolvedAt": "2026-12-14T20:18:26.584Z",
-   "resolution": "marked done by you",
-   "askKept": "Night shift: the pop-up in front of games probably runs on the Doghouse PC, not the Jam Index site. Move it to PC if so. Also, the night shift can't reach the Dance-index repo yet.",
-   "reviewedAt": "2026-12-14T20:18:26.584Z"
   },
   {
    "id": "s20261213192859b",
@@ -1651,80 +755,6 @@
    "source": "siri",
    "heard": "For me for rock band or yard on the doghouse I want to find a whole bunch of Disney songs that I could put into the system",
    "created": "2026-12-14T03:51:16Z"
-  },
-  {
-   "id": "c1215tome",
-   "project": "Study Decks",
-   "kind": "fix",
-   "status": "done",
-   "source": "claude",
-   "created": "2026-12-16T00:37:48Z",
-   "text": "Tome of Remembering: a hard trial (map room or rare event) that rewards a tome letting you bring back one boon your hero has had before. Needs a per-hero boon history (hero.boonHistory) recorded in lvlRoll in game.js. Split from flag fmxpcr9qw; the luck streak half shipped in PR 28.",
-   "where": {
-    "app": "study-decks"
-   },
-   "proposal": "n1215boss",
-   "resolvedAt": "2026-12-16T01:10:35Z",
-   "resolution": "Shipped in Study Decks PR 29 on Dec 15 (phase 2 stats follow in PR 30)."
-  },
-  {
-   "id": "y1215chemsheet",
-   "project": "Study Decks",
-   "kind": "you",
-   "status": "done",
-   "source": "claude",
-   "created": "2026-12-16T01:00:54Z",
-   "text": "Send Claude the real CHEM 481 equation sheet (PDF, screenshot or photo from Learning Suite) so the 📄 button on the Exam 4 deck shows it. Right now CHEM decks hide 📄 because only a typed version exists.",
-   "where": {
-    "app": "study-decks"
-   },
-   "proposal": "n1215chem",
-   "resolvedAt": "2026-12-16T01:30:52Z",
-   "resolution": "Shipped in Study Decks PR 31: real sheet on every CHEM 481 deck, plus crops in the ETC lessons."
-  },
-  {
-   "id": "c1215bag",
-   "project": "Study Decks",
-   "kind": "fix",
-   "status": "done",
-   "source": "chat",
-   "created": "2026-12-16T03:06:13Z",
-   "proposal": "n1215bag",
-   "text": "Items don't show anywhere and the Tome only shows at level-up, where using it costs the pick (Dec 15 chat). Wants to see items when found and after fights.",
-   "where": {
-    "app": "study-decks"
-   },
-   "resolvedAt": "2026-12-16T03:08:35Z",
-   "resolution": "Shipped in Study Decks PR 32: pixel backpack bag on both HUDs, You found pop-ups, free Tome use."
-  },
-  {
-   "id": "c1215tomeui",
-   "project": "Study Decks",
-   "kind": "fix",
-   "status": "done",
-   "source": "chat",
-   "created": "2026-12-16T05:12:04Z",
-   "proposal": "n1215fixes",
-   "text": "Tome button is white on white, the boon list misses some of this hero's boons, and the picker is too big for the screen (Dec 15 chat).",
-   "where": {
-    "app": "study-decks"
-   },
-   "resolvedAt": "2026-12-16T05:16:37Z",
-   "resolution": "Shipped in Study Decks PR 33 on Dec 15."
-  },
-  {
-   "id": "c1215quiet",
-   "project": "Study Decks",
-   "kind": "fix",
-   "status": "done",
-   "source": "chat",
-   "created": "2026-12-16T05:46:26Z",
-   "resolvedAt": "2026-12-16T05:46:26Z",
-   "text": "Level-up screen keeps reopening every room and monster after hitting Later; wants it only for new level-ups, plus a mute toggle (Dec 15 chat).",
-   "resolution": "Shipped in Study Decks PR 34: Later is remembered, only new levels pop up, and Options has a Level-up pop-ups switch.",
-   "where": {
-    "app": "study-decks"
-   }
   },
   {
    "id": "s20261218170852",
@@ -2154,10 +1184,11 @@
    "project": "Flag Hub",
    "text": "No need to rebuild the night shift. Since Dec 31 its rulebook tells it to open every repo in the app list by itself, private ones too. Tonight's run is the first real test: if Dog Park work shows up in the morning, this is done.",
    "kind": "fix",
-   "status": "open",
+   "status": "done",
    "source": "claude",
    "created": "2026-12-31T09:20:00Z",
-   "note": "Cloud run: once you've opened the dog-park repo, mark this done. If you couldn't, put the exact error here."
+   "resolvedAt": "2027-01-01T09:10:00Z",
+   "resolution": "The cloud run reached the private dog-park repo tonight through the GitHub connector (the add-repo tool isn't in this run), so Dog Park flags can be worked from now on."
   },
   {
    "id": "c1231spanish",
@@ -2183,226 +1214,46 @@
    "lane": "pc",
    "text": "Look into recompiled games (old console games converted to run directly on Windows) and add the ones I like. Start with one N64 game as a test, then decide on more.",
    "note": "Browse: recompsoftware.com/recompiled-games-list or heldgames.com/guides/recompiled-games-list. Good first picks: Mario Kart 64, Star Fox 64, Banjo-Kazooie. For Wii U, only Wind Waker HD looks finishable; keep Cemu for the rest. Each one needs files from your own copy. Download only from a project's official page, since fake fixes in comment threads can carry malware. Goal: each game shows in its original console's list (N64, not Windows), including Ship of Harkinian. Claude can set that up on the PC, but it hasn't been tested yet. Saves will probably start fresh, so keep the old ones."
+  },
+  {
+   "id": "s20261231155835",
+   "project": "RetroBat",
+   "text": "Turn on the Favorites custom collection, then go through my favorites and pick the best group games to play with friends.",
+   "kind": "you",
+   "status": "open",
+   "source": "siri",
+   "heard": "For me I want to enable the favorites custom collection and then go through my favorites of all of the best group games to play with friends",
+   "created": "2026-12-31T22:58:35Z"
+  },
+  {
+   "id": "c0101shelf",
+   "project": "Study Decks",
+   "kind": "concept",
+   "status": "open",
+   "text": "Tuck last semester away: hold a class on the home screen to fold it into a small Past classes shelf at the bottom, so your winter classes sit right on top.",
+   "detail": "Only changes what the home screen shows on this device. Your decks and progress stay exactly as they are, and one tap on the shelf brings a class back.",
+   "size": "S",
+   "cost": "a small piece of a light night",
+   "why": "New semester starts soon, and the app is meant to be the thing you open before a test, not a pile of fall decks.",
+   "source": "night shift",
+   "created": "2027-01-01T09:10:00Z"
+  },
+  {
+   "id": "c0101golden",
+   "project": "RetroBat",
+   "kind": "concept",
+   "status": "open",
+   "helps": "s20261214164357",
+   "text": "For your Golden song request flag: I find YARG / Clone Hero charts for Golden and the other KPop Demon Hunters songs, with links and which ones have drums and vocals.",
+   "detail": "A short list in notes you can download from, best-charted version first. I can add good Disney charts for your other song flag while I'm at it.",
+   "size": "S",
+   "cost": "a small piece of a light night",
+   "why": "Moves your For me song flag forward without you digging through chart sites.",
+   "source": "night shift",
+   "created": "2027-01-01T09:10:00Z"
   }
  ],
  "proposals": [
-  {
-   "id": "p1210sdpub",
-   "project": "Study Decks",
-   "lane": "cloud",
-   "title": "Public Study Decks: make your own decks, free accounts, sharing",
-   "summary": "Anyone can use Study Decks at its own -public address: a sample deck, Battle mode, and Make your own deck (copy a prompt, paste it into their AI with a study guide, paste the deck back). Optional free accounts (no email, a recovery code instead) keep their decks on every device, and any deck can be shared by link. Your decks, audio and figures are blocked there, and nothing of yours changes.",
-   "link": "https://github.com/Feirzen/study-decks/pull/25",
-   "images": [],
-   "status": "shipped",
-   "created": "2026-12-10T18:15:30Z",
-   "flagIds": [
-    "i1210big5"
-   ],
-   "decidedAt": "2026-12-10T20:28:18.452Z",
-   "shippedAt": "2026-12-10T20:46:43Z"
-  },
-  {
-   "id": "p1210mspub",
-   "project": "Music Space",
-   "lane": "cloud",
-   "title": "Public copy of Music Space",
-   "summary": "Anyone can use Music Space at its own -public address: built-in songs, lessons and tools, with their stuff saved in their browser. No sync, no Spotify, no family password, and the lessons say \"your duet partner\" instead of Ri. Your private app doesn't change.",
-   "link": "https://github.com/Feirzen/music-space/pull/9",
-   "images": [],
-   "status": "shipped",
-   "created": "2026-12-10T18:15:30Z",
-   "flagIds": [
-    "i1210big5"
-   ],
-   "decidedAt": "2026-12-10T20:28:23.485Z",
-   "shippedAt": "2026-12-10T20:46:39Z"
-  },
-  {
-   "id": "prbw36",
-   "project": "RetroBat Wizard",
-   "lane": "pc",
-   "applyOn": "pc",
-   "title": "Wizard 3.6: ready for a private repo",
-   "summary": "Nothing changes for players: drives with a friends key send it only to the wizard's own GitHub repo, and fall back to the old way if GitHub turns it down. Approving merges the code only; releasing 3.6 and making the repo private are separate steps after the PC tests pass.",
-   "link": "https://github.com/Feirzen/retrobat-wizard/pull/6",
-   "images": [],
-   "status": "shipped",
-   "created": "2026-12-10T16:44:14.650Z",
-   "flagIds": [
-    "frbw36cf"
-   ],
-   "decidedAt": "2026-12-10T16:54:45.217Z",
-   "shippedAt": "2026-12-10T16:54:45.217Z"
-  },
-  {
-   "id": "p1128instant",
-   "project": "Flag Hub",
-   "lane": "cloud",
-   "title": "Flags move the instant you tap",
-   "summary": "Tapping done, delete, move, or priority moves the flag right away and saves to GitHub in the background. If a save fails, the flag pops back and the status line says so.",
-   "link": "https://github.com/Feirzen/flag-hub/pull/16",
-   "images": [
-    "previews/p1128instant/before.png",
-    "previews/p1128instant/after.png"
-   ],
-   "status": "shipped",
-   "created": "2026-11-28T09:05:00Z",
-   "flagIds": [
-    "fmwzl4wqo"
-   ],
-   "decidedAt": "2026-11-30T19:46:44.901Z",
-   "shippedAt": "2026-12-01T08:57:27Z"
-  },
-  {
-   "id": "n1209steam",
-   "project": "HomeBox",
-   "lane": "pc",
-   "applyOn": "pc",
-   "title": "Steam waits quietly in the tray from sign-in",
-   "summary": "The Doghouse keyboard and couch-mouse parts of this flag were already built, so only the Steam part was left. At sign-in, HomeBox now starts Steam silently in the tray (same rules as RetroBat's PLAY), so Steam and Jackbox tiles open without pop-ups and cloud saves always finish.",
-   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1209steam",
-   "images": [],
-   "status": "shipped",
-   "created": "2026-12-09T22:40:00Z",
-   "flagIds": [
-    "c1122dogkb"
-   ],
-   "decidedAt": "2026-12-10T06:33:12.061Z",
-   "shippedAt": "2026-12-11T10:18:00Z"
-  },
-  {
-   "id": "n1209jelly",
-   "project": "HomeBox",
-   "lane": "pc",
-   "applyOn": "pc",
-   "title": "Jellyfin on the Roku: a short plan",
-   "summary": "Add the free Jellyfin Roku app, rip DVDs to MKV, and add Intro Skipper so the Roku shows Skip Intro and Skip Credits buttons. Skip the FAST and IPTV playlists in Jellyfin (the popular ones were shut down and the rest are shaky); use Pluto or Tubi's own Roku apps instead.",
-   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1209jelly",
-   "images": [],
-   "status": "shipped",
-   "created": "2026-12-09T22:40:00Z",
-   "flagIds": [
-    "rem-19"
-   ],
-   "decidedAt": "2026-12-10T06:03:53.416Z",
-   "shippedAt": "2026-12-11T10:18:00Z"
-  },
-  {
-   "id": "p1210jamfx",
-   "project": "Jam Index",
-   "lane": "cloud",
-   "title": "Jam Index: soft animations, room touches, and TV mode",
-   "summary": "Songs rise in gently when a room opens, Rock's title sways like a taped-up poster, Step glows like an arcade marquee, and Sing breathes soft neon, all off with Reduce Motion. On the Doghouse TV, arrow keys, a remote or a controller move a big focus ring around every page (A opens, B goes back), and the buttons stay in the same spots in every room.",
-   "link": "https://github.com/Feirzen/Dance-index/pull/2",
-   "images": [
-    "previews/p1210jamfx/before.png",
-    "previews/p1210jamfx/after.png"
-   ],
-   "spots": [
-    {
-     "x": 0.4,
-     "y": 0.37,
-     "r": 0.12
-    },
-    {
-     "x": 0.82,
-     "y": 0.86,
-     "r": 0.12
-    }
-   ],
-   "status": "shipped",
-   "created": "2026-12-10T11:55:00Z",
-   "flagIds": [],
-   "shippedAt": "2026-12-10T14:05:16Z",
-   "decidedAt": "2026-12-10T14:05:16Z"
-  },
-  {
-   "id": "p1210msnotes",
-   "project": "Music Space",
-   "lane": "cloud",
-   "title": "Tap a word on guitar, uke or piano sheets to add a note",
-   "summary": "Like the vocals tab: tap any lyric word on a chord sheet to put a small marker above it, like strum down, let it ring, mute or change early (piano gets pedal, roll it and left hand). Each instrument keeps its own notes per song, and they sync with your other devices.",
-   "link": "https://github.com/Feirzen/music-space/pull/7",
-   "images": [
-    "previews/p1210msnotes/before.png",
-    "previews/p1210msnotes/after.png"
-   ],
-   "spots": [
-    {
-     "x": 0.33,
-     "y": 0.17,
-     "r": 0.1
-    },
-    {
-     "x": 0.27,
-     "y": 0.27,
-     "r": 0.1
-    }
-   ],
-   "status": "shipped",
-   "created": "2026-12-10T12:05:00Z",
-   "flagIds": [],
-   "shippedAt": "2026-12-10T14:05:16Z",
-   "decidedAt": "2026-12-10T14:05:16Z"
-  },
-  {
-   "id": "p1210msstamp",
-   "project": "Music Space",
-   "lane": "cloud",
-   "title": "One command keeps phones on the newest version",
-   "summary": "Adds a tiny script that stamps sw.js with a fingerprint of the app files, so phones always see \"New version ready\" after a change and nobody has to remember to bump the version by hand. Nothing in the app changes; if you like it, the same script copies into your other apps.",
-   "link": "https://github.com/Feirzen/music-space/pull/8",
-   "images": [
-    "previews/p1210msstamp/before.png",
-    "previews/p1210msstamp/after.png"
-   ],
-   "status": "shipped",
-   "created": "2026-12-10T12:13:00Z",
-   "flagIds": [],
-   "shippedAt": "2026-12-10T14:05:16Z",
-   "decidedAt": "2026-12-10T14:05:16Z"
-  },
-  {
-   "id": "p1210cmpins",
-   "project": "Camp Map",
-   "lane": "cloud",
-   "title": "Export, import and share your pins",
-   "summary": "The gear menu gets My pins: save your pins as a GPX file that opens in Apple Maps, or bring them back in without duplicates. Every spot card gets a Share button that sends the name plus an Apple Maps link, great for Ri.",
-   "link": "https://github.com/Feirzen/camp-map/pull/2",
-   "images": [],
-   "status": "shipped",
-   "created": "2026-12-10T14:07:55Z",
-   "flagIds": [],
-   "decidedAt": "2026-12-10T16:54:45.217Z",
-   "shippedAt": "2026-12-10T16:54:45.217Z"
-  },
-  {
-   "id": "n1211title",
-   "project": "Flag Hub",
-   "lane": "cloud",
-   "title": "Title no longer hidden under the top icons on phones",
-   "summary": "On your phone, the Flag Hub title and counts now sit just below the row of round icons instead of underneath them. Wide screens look the same; made as a proposal because you edited the Hub in the last day.",
-   "link": "https://github.com/Feirzen/flag-hub/pull/18",
-   "images": [
-    "previews/n1211title/before.png",
-    "previews/n1211title/after.png"
-   ],
-   "spots": [
-    {
-     "x": 0.3,
-     "y": 0.11,
-     "r": 0.12
-    }
-   ],
-   "status": "shipped",
-   "created": "2026-12-11T09:05:00Z",
-   "flagIds": [
-    "fmxi5g73k"
-   ],
-   "decidedAt": "2026-12-11T19:11:30.548Z",
-   "shippedAt": "2026-12-12T09:00:38Z"
-  },
   {
    "id": "n1212links",
    "project": "Flag Hub",
@@ -2443,51 +1294,6 @@
    "shippedAt": "2026-12-19T09:24:00Z"
   },
   {
-   "id": "n1213flagcard",
-   "project": "Flag Hub",
-   "lane": "cloud",
-   "title": "Flag card on the To test, Progress and Requests pages",
-   "summary": "Ctrl+Alt+F and the three-finger tap now open the flag card on the Hub's side pages too, not just the main page. Those pages keep their own look: no gear, no color changes.",
-   "link": "https://github.com/Feirzen/flag-hub/pull/21",
-   "images": [
-    "previews/n1213flagcard/before.png",
-    "previews/n1213flagcard/after.png"
-   ],
-   "spots": [
-    {
-     "x": 0.58,
-     "y": 0.95,
-     "r": 0.06
-    }
-   ],
-   "status": "shipped",
-   "created": "2026-12-13T08:58:00Z",
-   "flagIds": [
-    "fmxjf0qdt"
-   ],
-   "decidedAt": "2026-12-14T20:15:11.558Z",
-   "shippedAt": "2026-12-15T09:12:00Z"
-  },
-  {
-   "id": "n1214widgets",
-   "project": "Flag Hub",
-   "lane": "cloud",
-   "title": "Widgets on app pages, with a Copy code button",
-   "summary": "Each app page in the Hub now has a Widgets section with a size preview, a Copy code button that grabs the newest Scriptable code, and the setup steps. Flag Hub, Music Space, Bulk Manager and Interview Prep widgets are wired up.",
-   "link": "https://github.com/Feirzen/flag-hub/pull/22",
-   "images": [
-    "previews/n1214widgets/before.png",
-    "previews/n1214widgets/after.png"
-   ],
-   "status": "shipped",
-   "created": "2026-12-14T09:20:00Z",
-   "flagIds": [
-    "tfmxjekavn"
-   ],
-   "decidedAt": "2026-12-14T20:14:54.178Z",
-   "shippedAt": "2026-12-15T09:12:00Z"
-  },
-  {
    "id": "n1214wizspeed",
    "project": "RetroBat Wizard",
    "lane": "pc",
@@ -2519,55 +1325,6 @@
     "s20261212103259"
    ],
    "feedback": "Approved by Steven in chat. Nothing for the night shift to apply: Steven double-clicks the .bat in the proposal folder once. Set shipped when a To test step for it is checked off."
-  },
-  {
-   "id": "n1212steam",
-   "project": "HomeBox",
-   "lane": "pc",
-   "applyOn": "pc",
-   "title": "Steam tile: fix the black Big Picture screen",
-   "summary": "Big Picture goes black when one Steam setting (GPU accelerated rendering in web views) is off, so the README has a 1-minute check to try first. If it's still black, approving this makes the Steam tile open Steam's normal library window instead, driven with couch mouse.",
-   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1212steam",
-   "images": [],
-   "status": "shipped",
-   "created": "2026-12-12T10:30:00Z",
-   "flagIds": [
-    "tnmxjfhrie"
-   ],
-   "shippedAt": "2026-12-15T03:20:00Z",
-   "feedback": "Approved by Steven in chat; applied live (snapshot 1d4a05a)."
-  },
-  {
-   "id": "n1213helper",
-   "project": "HomeBox",
-   "lane": "pc",
-   "applyOn": "pc",
-   "title": "Night shift helper: stop freezing after a Doghouse rebuild",
-   "summary": "The helper waits for every app a rebuild opens, and the Doghouse never closes, so it froze for the rest of the night after a rebuild. This makes it wait only for the rebuild script itself (1 file); until it's applied, a PC restart unfreezes it.",
-   "link": "R:\\HomeBox\\_nightshift\\proposals\\n1213helper",
-   "images": [],
-   "status": "shipped",
-   "created": "2026-12-13T10:25:00Z",
-   "flagIds": [],
-   "shippedAt": "2026-12-15T03:20:00Z",
-   "feedback": "Approved by Steven in chat; applied live (snapshot 1d4a05a). Takes effect when the helper restarts (PC restart or sign-in)."
-  },
-  {
-   "id": "n1214weather",
-   "project": "HomeBox",
-   "lane": "pc",
-   "applyOn": "pc",
-   "title": "Doghouse weather: real snow, better rain, actual clouds",
-   "summary": "Snow now falls at three depths with sway, gusts and a few big crystals, piles up along the bottom and caps some tiles; rain leans with the wind and clouds drift across the top. Settings gets a Try the weather button so you can see each one without waiting for a storm. The link opens a preview with before and after pictures.",
-   "link": "https://claude.ai/artifact/GJAmZNngKJNMwjHzBm4E9K",
-   "images": [],
-   "status": "shipped",
-   "created": "2026-12-14T20:55:00Z",
-   "flagIds": [
-    "fmxjij8tq"
-   ],
-   "shippedAt": "2026-12-15T03:20:00Z",
-   "feedback": "Approved by Steven in chat; applied live (snapshot 1d4a05a)."
   },
   {
    "id": "n1214wizback",
@@ -2627,117 +1384,6 @@
    ],
    "decidedAt": "2026-12-16T18:16:50.041Z",
    "shippedAt": "2026-12-19T09:24:00Z"
-  },
-  {
-   "id": "n1215sdfix",
-   "project": "Study Decks",
-   "lane": "cloud",
-   "title": "Calculator + equation sheet on questions, icy frozen foes, boss names fit, boon luck, snow behind cards, checks before scrolls",
-   "summary": "Built live with you on Dec 15. A 🧮 calculator (trig, log, ln, ×10ⁿ, draggable) and a 📄 equation sheet button sit next to the star on every question. Frozen foes get a jagged ice shell instead of a square. Long boss names wrap and stay inside the arena. Rolling commons or uncommons builds luck (up to 8) for better rare and legendary odds; 8 is a sure rare or better. Also includes the earlier snow and confidence check fixes. No progress or saves are touched. Approve to merge it.",
-   "link": "https://github.com/Feirzen/study-decks/pull/28",
-   "images": [
-    "previews/n1215sdfix/before.png",
-    "previews/n1215sdfix/after.png"
-   ],
-   "status": "shipped",
-   "created": "2026-12-16T00:37:48Z",
-   "flagIds": [
-    "fmxpdwicl",
-    "fmxpctzwy",
-    "fmxpcs9s8",
-    "fmxpcr9qw",
-    "fmxo8of3m",
-    "fmxo7ueyk",
-    "fmxo7439f"
-   ],
-   "decidedAt": "2026-12-16T00:44:00Z",
-   "shippedAt": "2026-12-16T00:44:00Z"
-  },
-  {
-   "id": "n1215boss",
-   "project": "Study Decks",
-   "lane": "cloud",
-   "title": "Boss intros, traits and phase 2, Tome of Memory, real equation sheet only",
-   "summary": "Bosses walk in with a line, show one trait, and hit phase 2 at half health: golems split in two, slime kings burst into three, liches and dragons take off, the showman silences your boons, the rest enrage. Beat a boss on Hard or without getting hit for a Tome of Memory that brings back a lost boon. The 📄 button now shows only the real sheet picture (EXSC works, CHEM waits for the image).",
-   "link": "https://github.com/Feirzen/study-decks/pull/29",
-   "images": [],
-   "status": "shipped",
-   "created": "2026-12-16T01:00:54Z",
-   "flagIds": [
-    "fmxpddkzs",
-    "c1215tome"
-   ],
-   "decidedAt": "2026-12-16T01:10:35Z",
-   "shippedAt": "2026-12-16T01:10:35Z"
-  },
-  {
-   "id": "n1215items",
-   "project": "Study Decks",
-   "lane": "cloud",
-   "title": "Phase 2 bosses get real stats, item pixel art, map ambush animation",
-   "summary": "Phase 2 is a real fight now: the boss gets a second wind (+25 to 35% HP), hits 1.3 to 2x harder, and can strike back even when you answer right (never a knockout). Its trait gets stronger too. New pixel icons for the Tome of Memory, mana crystals, keys and every quest item pop in on loot and sit in the map list and battle HUD. Springing the captive trap now shakes the map and the ambusher leaps out.",
-   "link": "https://github.com/Feirzen/study-decks/pull/30",
-   "images": [],
-   "status": "shipped",
-   "created": "2026-12-16T01:10:35Z",
-   "flagIds": [
-    "fmxpew081"
-   ],
-   "decidedAt": "2026-12-16T01:24:00Z",
-   "shippedAt": "2026-12-16T01:24:00Z"
-  },
-  {
-   "id": "n1215chem",
-   "project": "Study Decks",
-   "lane": "cloud",
-   "title": "Your real CHEM 481 equation sheet on the 📄 button",
-   "summary": "The sheet you sent, shown as an image on every CHEM 481 deck (tap to zoom, drag the corner to resize), plus pieces of it inside the two ETC lessons where those equations are taught.",
-   "link": "https://github.com/Feirzen/study-decks/pull/31",
-   "images": [],
-   "status": "shipped",
-   "created": "2026-12-16T01:29:52Z",
-   "flagIds": [
-    "y1215chemsheet"
-   ],
-   "decidedAt": "2026-12-16T01:30:52Z",
-   "shippedAt": "2026-12-16T01:30:52Z"
-  },
-  {
-   "id": "n1215bag",
-   "project": "Study Decks",
-   "lane": "cloud",
-   "title": "Bag button, item pop-ups, free Tome use",
-   "summary": "A 🎒 bag sits next to your boons on the map and in battle, showing your items. Tap it to see each one and use a Tome of Memory anytime for free (no level-up pick). A 'You found' pop-up with the item art shows whenever you get a key, mana crystal, quest item or tome.",
-   "link": "https://github.com/Feirzen/study-decks/pull/32",
-   "images": [],
-   "status": "shipped",
-   "created": "2026-12-16T03:06:13Z",
-   "flagIds": [
-    "c1215bag"
-   ],
-   "decidedAt": "2026-12-16T03:08:35Z",
-   "shippedAt": "2026-12-16T03:08:35Z"
-  },
-  {
-   "id": "n1215fixes",
-   "project": "Study Decks",
-   "lane": "cloud",
-   "title": "Tome picker fix, saved free rolls, calculator history, zoom, ice, lit Arena",
-   "summary": "Tome button readable, picker fits your screen and lists every boon your hero has had. Free boon rolls from shrines and the stranger are saved until you use them (that was the lost level-ups). Sheet tap-to-zoom works. Calculator has a copyable history. Ice is one clean shell and bosses can smash out. The Arena stays lit on dark floors.",
-   "link": "https://github.com/Feirzen/study-decks/pull/33",
-   "images": [],
-   "status": "shipped",
-   "created": "2026-12-16T05:12:04Z",
-   "flagIds": [
-    "fmxpnsosn",
-    "fmxphb761",
-    "fmxph5brw",
-    "fmxpglvl9",
-    "fmxpjcozj",
-    "c1215tomeui"
-   ],
-   "decidedAt": "2026-12-16T05:16:37Z",
-   "shippedAt": "2026-12-16T05:16:37Z"
   },
   {
    "id": "n1215wishlist",
@@ -3235,54 +1881,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-15T09:12:00Z",
-   "lane": "cloud",
-   "mode": "medium",
-   "summary": "Switched the Hub to Off / Light / Medium / Heavy, shipped the side page flag card and widgets, reworked the link buttons, and built hero looks plus two Study Decks fixes as proposals.",
-   "items": [
-    {
-     "kind": "fixed",
-     "project": "Flag Hub",
-     "text": "Night shift switch is now Off, Light, Medium and Heavy with signal bars, and the Hub folds in the PC run's inbox notes."
-    },
-    {
-     "kind": "merged",
-     "project": "Flag Hub",
-     "text": "Flag card on the To test, Progress and Requests pages."
-    },
-    {
-     "kind": "merged",
-     "project": "Flag Hub",
-     "text": "Widgets section with Copy code on app pages."
-    },
-    {
-     "kind": "fixed",
-     "project": "Flag Hub",
-     "text": "Both home screen widgets show the new Medium and Heavy modes."
-    },
-    {
-     "kind": "proposed",
-     "project": "Flag Hub",
-     "text": "Reworked: round cat for the GitHub button, buttons fit on phones."
-    },
-    {
-     "kind": "proposed",
-     "project": "Study Decks",
-     "text": "Pick one of two Grim looks for each new hero."
-    },
-    {
-     "kind": "proposed",
-     "project": "Study Decks",
-     "text": "Snow behind the cards, and confidence checks before new scrolls."
-    },
-    {
-     "kind": "fixed",
-     "project": "Flag Hub",
-     "text": "Plan for one login and data setup across all apps: notes/fmxjenys1.md."
-    }
-   ]
-  },
-  {
    "at": "2026-12-15T10:21:00Z",
    "lane": "pc",
    "mode": "big",
@@ -3768,6 +2366,29 @@
      "kind": "proposed",
      "project": "HomeBox",
      "text": "Couch mouse View button opens the Windows + Tab window picker (n1231couchview)."
+    }
+   ]
+  },
+  {
+   "at": "2027-01-01T09:10:00Z",
+   "lane": "cloud",
+   "mode": "heavy",
+   "summary": "Quiet night: confirmed Dog Park is reachable, filed your Siri note about RetroBat favorites, tidied old done flags into the archive, and left two small ideas.",
+   "items": [
+    {
+     "kind": "fixed",
+     "project": "Flag Hub",
+     "text": "Confirmed the night shift can open the private dog-park repo, so that flag is done."
+    },
+    {
+     "kind": "suggested",
+     "project": "Study Decks",
+     "text": "Offered a Past classes shelf so winter classes sit on top."
+    },
+    {
+     "kind": "suggested",
+     "project": "RetroBat",
+     "text": "Offered to find YARG charts for Golden and the other KPop Demon Hunters songs."
     }
    ]
   }

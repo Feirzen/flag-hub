@@ -1,12 +1,12 @@
 {
  "mode": "heavy",
  "openFlags": 32,
- "waiting": 3,
+ "waiting": 0,
  "lastRun": {
-  "at": "2026-12-31T10:22:00Z",
-  "summary": "Steam updates are running again, and two proposals are waiting on you: a reworked Steam night step and a View button that opens the window picker."
+  "at": "2027-01-01T09:10:00Z",
+  "summary": "Quiet night: confirmed Dog Park is reachable, filed your Siri note about RetroBat favorites, tidied old done flags into the archive, and left two small ideas."
  },
- "updated": "2026-12-31T23:35:03Z",
- "suggestions": 8,
+ "updated": "2027-01-01T09:10:00Z",
+ "suggestions": 10,
  "pcMode": "heavy"
 }
