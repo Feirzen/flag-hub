@@ -153,7 +153,7 @@ async function songRequest(request, env) {
     if (dupe) { dupe.votes = (dupe.votes || 1) + 1; } else data.requests.push(entry);
     const text = JSON.stringify(data, null, 1);
     const b64 = btoa(Array.from(new TextEncoder().encode(text), (b) => String.fromCharCode(b)).join(""));
-    const put = await gh("PUT", { message: `Song request (${tag}): ${song}`, content: b64, ...(sha ? { sha } : {}) });
+    const put = await gh("PUT", { message: `Song request (${tag})`, content: b64, ...(sha ? { sha } : {}) });
     if (put.ok) return json(200, { ok: true, votes: dupe ? dupe.votes : 1 });
     if (put.status !== 409 && put.status !== 422) return json(502, { error: "Couldn't save the request. Try again in a bit." });
   }

@@ -624,7 +624,11 @@
           await store.change("data/flags.json", data => { data.flags = data.flags || []; data.flags.unshift(flag); }, "Flag: " + NAME);
           clearFlagUI(); toast("Flag sent to your Hub.");
           return;
-        } catch (e) { go.disabled = false; go.textContent = "Send flag"; if (e.code !== "token") { err.textContent = "Couldn't reach the Hub. Opening GitHub instead."; } }
+        } catch (e) {
+          go.disabled = false; go.textContent = "Try again";
+          /* never throw the note away: an expired login or a dead connection used to close the card and lose it */
+          if (CF || e.code !== "token") { err.textContent = "Couldn't save to the Hub. Your note is still here. Try again, or copy it and reload the page to sign in."; return; }
+        }
       }
       window.open(issueURL(note, d), "_blank", "noopener");
       clearFlagUI();

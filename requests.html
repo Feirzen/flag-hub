@@ -124,10 +124,10 @@ h1 { font-family: var(--fd); font-size: 28px; margin: 0; }
       const item = data.requests.find((r) => r.id === id); if (!item) break;
       const before = item.status; item.status = status; item.doneAt = status === 'new' ? undefined : new Date().toISOString();
       try {
-        const r = await fetch('/_fh/contents/' + FILE, { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ message: `Requests: ${status} "${item.song}"`, content: enc(JSON.stringify(data, null, 1)), sha }) });
+        const r = await fetch('/_fh/contents/' + FILE, { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ message: `Requests: one marked ${status}`, content: enc(JSON.stringify(data, null, 1)), sha }) });
         if (r.ok) { sha = (await r.json()).content.sha; row.classList.add('gone'); setTimeout(render, 280); toast(status === 'done' ? 'Marked added ✓' : status === 'skip' ? 'Skipped' : 'Moved back'); busy = false; return; }
         item.status = before;
-        if (r.status === 409 || r.status === 422) { await load(); continue; } // someone added a request meanwhile
+        if (r.status === 409 || r.status === 422) { await load(); if (tries) toast('The list just changed. Tap it once more.'); continue; } // someone added a request meanwhile
         throw new Error('HTTP ' + r.status);
       } catch (e) { item.status = before; toast("Couldn't save. Check your connection."); break; }
     }
