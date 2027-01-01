@@ -981,14 +981,14 @@
    "project": "HomeBox",
    "part": "Doghouse",
    "kind": "fix",
-   "status": "proposed",
+   "status": "done",
    "source": "claude",
    "created": "2026-12-27T03:05:29Z",
    "lane": "pc",
    "text": "Add a Dog Park tile to Ruby's Doghouse (Games) that opens the big screen.",
-   "note": "Round 2 of the Dog Park switch is waiting on your pick: n1227dogpark2.",
-   "resolvedAt": "2026-12-27T17:57:44Z",
-   "resolution": "The Dog Park tile is in Games. It shows after the Doghouse restarts. Undo: catalog.json.before-b30."
+   "note": "You turned down the optional controller switch, so the Dog Park tile stays as it is, using the couch mouse. Checked Jan 1: the tile is still in Games in catalog.json.",
+   "resolvedAt": "2027-01-01T10:20:00Z",
+   "resolution": "The Dog Park tile is in Games and uses the couch mouse. Undo: catalog.json.before-b30."
   },
   {
    "id": "s20261229233059",
@@ -1945,37 +1945,22 @@
     "s20261230220852"
    ],
    "decidedAt": "2026-12-31T17:25:13.085Z"
+  },
+  {
+   "id": "n0101vaulttest",
+   "project": "HomeBox",
+   "lane": "pc",
+   "applyOn": "pc",
+   "title": "Monthly backup test: only test files the Vault actually keeps",
+   "summary": "Your backup ran fine on Jan 1, but the monthly test restore picked a Wii U game file the backup skips on purpose, so the night got marked FAILED. This one-file fix makes the test pick only files the Vault really keeps, and it logs which path style worked so we also learn whether Restore from Vault is right.",
+   "link": "R:\\HomeBox\\_nightshift\\proposals\\n0101vaulttest",
+   "images": [],
+   "status": "waiting",
+   "created": "2027-01-01T10:20:00Z",
+   "flagIds": []
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-15T10:21:00Z",
-   "lane": "pc",
-   "mode": "big",
-   "summary": "Switched on the Ctrl+Alt+F flag dock, closed the no-controller paw fix and the Audiobookshelf update check, and built a bigger RetroBat wishlist as a proposal.",
-   "items": [
-    {
-     "kind": "shipped",
-     "project": "HomeBox",
-     "text": "Ctrl+Alt+F flag dock is live on the PC after a clean Doghouse rebuild."
-    },
-    {
-     "kind": "fixed",
-     "project": "HomeBox",
-     "text": "The couch mouse paw stays hidden when no controller is on."
-    },
-    {
-     "kind": "fixed",
-     "project": "HomeBox",
-     "text": "Checked Audiobookshelf after its update: all good, nothing needed fixing."
-    },
-    {
-     "kind": "proposed",
-     "project": "RetroBat",
-     "text": "Wishlist gets Flash classics, sports picks and a few big classics."
-    }
-   ]
-  },
   {
    "at": "2026-12-16T09:11:00Z",
    "lane": "cloud",
@@ -2457,6 +2442,29 @@
      "kind": "suggested",
      "project": "RetroBat",
      "text": "Offered to find YARG charts for Golden and the other KPop Demon Hunters songs."
+    }
+   ]
+  },
+  {
+   "at": "2027-01-01T10:20:00Z",
+   "lane": "pc",
+   "mode": "heavy",
+   "summary": "Your backups are fine, but the monthly backup test checked a file the Vault skips on purpose and got marked failed, so I changed nothing on the PC, held your two approved changes for tomorrow night, and built a fix for the test.",
+   "items": [
+    {
+     "kind": "proposed",
+     "project": "HomeBox",
+     "text": "Monthly backup test now only picks files the Vault really keeps (n0101vaulttest)."
+    },
+    {
+     "kind": "failed",
+     "project": "HomeBox",
+     "text": "Held the approved Steam night step and couch View button until the backup shows OK again, as the rules require."
+    },
+    {
+     "kind": "fixed",
+     "project": "HomeBox",
+     "text": "Closed the Dog Park tile flag: you kept the couch mouse and the tile is still in Games."
     }
    ]
   }
