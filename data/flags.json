@@ -1319,6 +1319,33 @@
    "why": "Moves your For me song flag forward without you digging through chart sites.",
    "source": "night shift",
    "created": "2027-01-01T09:10:00Z"
+  },
+  {
+   "id": "c0102campset",
+   "project": "Music Space",
+   "kind": "concept",
+   "status": "open",
+   "text": "Campfire set: before a fire, tap a few songs you can already play to make tonight's set, then swipe from one song sheet to the next in order while you play.",
+   "detail": "Only uses the songs already on Songs you can play right now. The set is just a short list on this phone, your songs and progress stay the same.",
+   "size": "M",
+   "cost": "about half a Medium night",
+   "why": "The whole point of the Campfire path is playing songs around a real fire, and this makes that night smooth.",
+   "source": "night shift",
+   "created": "2027-01-02T09:05:00Z"
+  },
+  {
+   "id": "c0102recomps",
+   "project": "RetroBat",
+   "kind": "concept",
+   "status": "open",
+   "helps": "c1231recomps",
+   "text": "For your recompiled games flag: I list the N64 games that have a solid Windows version, what each one needs to run, and pick the best one to test first, with links.",
+   "detail": "A short note you can skim, best first test game on top, so the PC run or a chat can set it up next.",
+   "size": "S",
+   "cost": "a small piece of a light night",
+   "why": "Moves your For me recomps flag forward without you digging through forums.",
+   "source": "night shift",
+   "created": "2027-01-02T09:05:00Z"
   }
  ],
  "proposals": [
@@ -1963,34 +1990,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-16T09:11:00Z",
-   "lane": "cloud",
-   "mode": "medium",
-   "summary": "Built Study Decks captions and the helpful rescued friend as proposals, folded in the PC run's notes, and left two suggestions.",
-   "items": [
-    {
-     "kind": "proposed",
-     "project": "Study Decks",
-     "text": "CC captions with a size button for every narrated lesson, ready for a look."
-    },
-    {
-     "kind": "proposed",
-     "project": "Study Decks",
-     "text": "Your rescued friend points out sparkles and sometimes finds an item, ready for a look."
-    },
-    {
-     "kind": "suggested",
-     "project": "Study Decks",
-     "text": "A quick 3-question check when a lesson's narration ends."
-    },
-    {
-     "kind": "suggested",
-     "project": "Big ideas",
-     "text": "Compare 3 ways to build your kitchen touchscreen."
-    }
-   ]
-  },
-  {
    "at": "2026-12-16T10:22:00Z",
    "lane": "pc",
    "mode": "big",
@@ -2466,6 +2465,24 @@
      "kind": "fixed",
      "project": "HomeBox",
      "text": "Closed the Dog Park tile flag: you kept the couch mouse and the tile is still in Games."
+    }
+   ]
+  },
+  {
+   "at": "2027-01-02T09:05:00Z",
+   "lane": "cloud",
+   "mode": "heavy",
+   "summary": "Quiet night with nothing of yours waiting for me, so I left two ideas and trimmed the To test list back to 15.",
+   "items": [
+    {
+     "kind": "suggested",
+     "project": "Music Space",
+     "text": "Campfire set: pick tonight's songs and swipe through them in order."
+    },
+    {
+     "kind": "suggested",
+     "project": "RetroBat",
+     "text": "For your recomps flag: a short list of the best N64 games to try first."
     }
    ]
   }
