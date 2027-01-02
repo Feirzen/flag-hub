@@ -1,0 +1,37 @@
+{
+ "flags": {
+  "f0101pcraw": {
+   "status": "done",
+   "resolvedAt": "2027-01-02T10:24:00Z",
+   "resolution": "Searched the Doghouse, HomeBox scripts and setup, the Dashboard config and the Wizard program on the PC: nothing reads flag-hub without a key (the flag dock saves to the PC and the night run uses the GitHub connector), so the PC side is safe to flip flag-hub private. Undo: nothing changed.",
+   "note": "PC side is clear: nothing on the PC reads flag-hub publicly. The rest of y0101private step 3 (widget code and key) is still yours."
+  },
+  "s20261230220852": {
+   "status": "done",
+   "resolvedAt": "2027-01-02T10:24:00Z",
+   "resolution": "With the couch mouse on, pressing View by itself now opens the Windows + Tab picker and A picks a window; Start + View still closes the app. Doghouse rebuilt and came back fine. Undo: eb73f10",
+   "note": "Live since Jan 2. Press View with the couch mouse on to try it."
+  }
+ },
+ "newFlags": [],
+ "proposals": {
+  "n0101vaulttest": {"status": "shipped", "shippedAt": "2027-01-02T10:24:00Z"},
+  "n1229steamstuckr2": {"status": "shipped", "shippedAt": "2027-01-02T10:24:00Z"},
+  "n1231couchview": {"status": "shipped", "shippedAt": "2027-01-02T10:24:00Z"}
+ },
+ "runs": [
+  {
+   "at": "2027-01-02T10:24:00Z",
+   "lane": "pc",
+   "mode": "heavy",
+   "summary": "Shipped your three approved changes (the couch View button, the smarter Steam night step and the fixed monthly backup test) and confirmed nothing on the PC needs flag-hub to stay public.",
+   "items": [
+    {"kind": "shipped", "project": "HomeBox", "text": "Couch mouse: View on its own opens the Windows + Tab window picker; Doghouse rebuilt fine."},
+    {"kind": "shipped", "project": "HomeBox", "text": "Steam night step now double-checks a running game and names one left open."},
+    {"kind": "shipped", "project": "HomeBox", "text": "Monthly backup test only picks files the Vault keeps; the Feb 1 line in backup.log is the real check."},
+    {"kind": "fixed", "project": "HomeBox", "text": "Nothing on the PC reads flag-hub without a key, so the PC side is safe to make it private."}
+   ]
+  }
+ ],
+ "tests": []
+}
